@@ -1,0 +1,532 @@
+﻿zh,fr,Note
+string,string,string
+中文原文：代码里 t(…)、L(…) 写的字，一字不差；{名字} 是代码填进去的数或名字,"fr 译文：{名字}、{P1%} 原样保留，位置可以挪；按数量变的写 {n, plural, one {…} other {…}}；空着时按退回顺序显示（多数语言先退英文）",在哪出现（文件名，npm run lang 自动填），给翻译和审校的人看
+武器 1,Arme 1,core/character/slots.ts
+武器 2,Arme 2,core/character/slots.ts
+插件 A,Module A,core/character/slots.ts
+插件 B,Module B,core/character/slots.ts
+插件 C,Module C,core/character/slots.ts
+插件 D,Module D,core/character/slots.ts
+插件 E,Module E,core/character/slots.ts
+插件 F,Module F,core/character/slots.ts
+闪避,Esquive,game/style/partIcons.ts
+背包 1,Sac 1,core/character/slots.ts
+背包 2,Sac 2,core/character/slots.ts
+插件 G,Module G,core/character/slots.ts
+背包 3,Sac 3,core/character/slots.ts
+背包 4,Sac 4,core/character/slots.ts
+选择,Choisir,game/ui/ArcMenu.ts
+秒,s,game/ui/partText.ts
+你在冷区里,Vous êtes en zone froide,core/enemy/commander/Commander.ts
+按权重,Par poids,core/enemy/commander/Commander.ts
+轮射永远能用,Tir en rotation toujours dispo,core/enemy/commander/Commander.ts
+抢点喷口,Évent détourné,core/enemy/monsters/boss/closedai.ts
+清零,Remise à zéro,core/enemy/monsters/boss/closedai.ts
+该清零了,Remise à zéro imminente,core/enemy/monsters/boss/closedai.ts
+你站在喷口上,Vous êtes sur une bouche,core/enemy/monsters/boss/closedai.ts
+抛卵,Lancer d'œufs,core/enemy/monsters/device/husk.ts
+压爪,Griffe écrasante,core/enemy/monsters/elite/hrok.ts
+探爪,Griffe chercheuse,core/enemy/monsters/elite/hrok.ts
+切割光,Rayon découpeur,core/enemy/monsters/elite/hrok.ts
+抓货投掷,Lancer de cargaison,core/enemy/monsters/elite/hrok.ts
+破城冲锋,Charge de siège,core/enemy/monsters/elite/hrok.ts
+再冲一次,Nouvelle charge,core/enemy/monsters/elite/hrok.ts
+震地,Frappe sismique,core/enemy/monsters/elite/hrok.ts
+碎片风暴,Tempête d'éclats,core/enemy/monsters/elite/hrok.ts
+甲壳横扫,Balayage de carapace,core/enemy/monsters/elite/sanzi.ts
+酸液喷吐,Crachat acide,core/enemy/monsters/elite/sanzi.ts
+掘地突袭,Attaque souterraine,core/enemy/monsters/elite/sanzi.ts
+在喷酸射程内（一阶段射程打折）,À portée du jet d'acide (réduite en phase 1),core/enemy/monsters/elite/sanzi.ts
+找巢床,Chercher un lit de nid,core/enemy/monsters/elite/sanzi.ts
+点火圈,Allumer le cercle de feu,core/enemy/monsters/elite/sanzi.ts
+还有空的巢床,Un lit de nid est libre,core/enemy/monsters/elite/sanzi.ts
+有能点的火圈,Un cercle de feu peut être allumé,core/enemy/monsters/elite/sanzi.ts
+移动,Déplacement,game/ui/run/PrepareHud.ts
+纵劈,Taille verticale,core/enemy/monsters/elite/seep.ts
+居合,Iaido,core/enemy/monsters/elite/seep.ts
+连闪,Pas éclairs,core/enemy/monsters/elite/seep.ts
+跃斩,Taille bondissante,core/enemy/monsters/elite/seep.ts
+见切,Contre mikiri,core/enemy/monsters/elite/seep.ts
+踏地,Piétinement,core/enemy/monsters/elite/seep.ts
+贴身太久,Trop longtemps au contact,core/enemy/monsters/elite/seep.ts
+热浪,Vague de chaleur,core/enemy/monsters/normal/ember.ts
+滚火桶,Baril roulant,core/enemy/monsters/normal/ember.ts
+游,Nager,core/enemy/monsters/elite/whale.ts
+甩尾,Coup de queue,core/enemy/monsters/elite/whale.ts
+扑岸,Bond sur la rive,core/enemy/monsters/elite/whale.ts
+喷汽,Jet de vapeur,core/enemy/monsters/elite/whale.ts
+沸潮,Marée bouillante,core/enemy/monsters/elite/whale.ts
+你在它甩尾的范围里,Vous êtes à portée de sa queue,core/enemy/monsters/elite/whale.ts
+扑得到你,Peut vous atteindre,core/enemy/monsters/elite/whale.ts
+热潮,Marée brûlante,core/enemy/monsters/elite/whale.ts
+间歇泉,Geysers,core/enemy/monsters/elite/whale.ts
+鲸跃,Saut de baleine,core/enemy/monsters/elite/whale.ts
+在池里等一下,Attendre dans le bassin,core/enemy/monsters/elite/whale.ts
+引得它鲸跃,Peut provoquer son Saut de baleine,core/enemy/monsters/elite/whale.ts
+你离它够远,Vous êtes assez loin,core/enemy/monsters/elite/whale.ts
+上一招不是间歇泉,La dernière attaque n'était pas Geysers,core/enemy/monsters/elite/whale.ts
+上一招不是热潮,La dernière attaque n'était pas Marée brûlante,core/enemy/monsters/elite/whale.ts
+你在干地上,Vous êtes au sec,core/enemy/monsters/elite/whale.ts
+潜咬,Morsure immergée,core/enemy/monsters/elite/whale.ts
+你在水里,Vous êtes dans l'eau,core/enemy/monsters/elite/whale.ts
+自爆,Autodestruction,core/enemy/monsters/normal/assembler.ts
+醒了,Réveillé,core/enemy/monsters/normal/assembler.ts
+吸附,Agrippement,core/enemy/monsters/normal/barnacle.ts
+爬到了亮着的冷却装置边上,Arrivé près d'un refroidisseur allumé,core/enemy/monsters/normal/barnacle.ts
+酸液抛射,Lancer d'acide,core/enemy/monsters/normal/spitter.ts
+啃咬,Morsure,core/enemy/monsters/normal/scrap.ts
+冲撞,Charge,core/enemy/monsters/normal/piper.ts
+盾击,Coup de bouclier,core/enemy/monsters/tough/lidguard.ts
+射击,Tir,core/enemy/monsters/normal/gunner.ts
+横闪,Esquive latérale,core/enemy/monsters/tough/brood.ts
+孵化,Éclosion,core/enemy/monsters/tough/brood.ts
+甩囊,Moulinet de poche,core/enemy/monsters/tough/brood.ts
+跑开,Fuir,core/enemy/monsters/tough/brood.ts
+侧闪,Pas de côté,core/enemy/monsters/tough/fisheye.ts
+冷枪·大弹,Tir embusqué : balle lourde,core/enemy/monsters/tough/fisheye.ts
+冷枪·三连,Tir embusqué : rafale,core/enemy/monsters/tough/fisheye.ts
+冷血大弹,Balle de sang-froid,core/enemy/monsters/tough/fisheye.ts
+换位置,Changer de position,core/enemy/monsters/tough/fisheye.ts
+火焰喷射,Jet de flammes,core/enemy/monsters/tough/welder.ts
+盾冲,Charge au bouclier,core/enemy/monsters/tough/lidguard.ts
+双爪,Double griffe,core/enemy/monsters/tough/lidguard.ts
+扑咬,Bond mordant,core/enemy/monsters/tough/lidguard.ts
+突刺,Estoc,core/enemy/monsters/tough/mantis.ts
+连扑两次,Double bond,core/enemy/monsters/tough/mantis.ts
+爪击,Coup de griffe,core/enemy/monsters/tough/mantis.ts
+往后跳开,Saut arrière,core/enemy/monsters/tough/mantis.ts
+护符,Talisman protecteur,core/enemy/monsters/tough/onmyoji.ts
+缚阵,Sceau d'entrave,core/enemy/monsters/tough/onmyoji.ts
+瞬身,Clignement,core/enemy/monsters/tough/onmyoji.ts
+献身符,Talisman sacrificiel,core/enemy/monsters/tough/onmyoji.ts
+符纸齐发,Nuée de talismans,core/enemy/monsters/tough/onmyoji.ts
+身边有没贴护符的强悍怪,Costaud sans talisman à proximité,core/enemy/monsters/tough/onmyoji.ts
+正在献身,Sacrifice en cours,core/enemy/monsters/tough/onmyoji.ts
+还没放符纸齐发,Nuée de papier pas encore lancée,core/enemy/monsters/tough/onmyoji.ts
+拍击,Claque,core/enemy/monsters/tough/presser.ts
+蓄力冲刺,Ruée chargée,core/enemy/monsters/tough/presser.ts
+冲刺＋旋转,Ruée + vrille,core/enemy/monsters/tough/presser.ts
+夹缝齐射,Salve en tenaille,core/enemy/monsters/tough/rivet.ts
+预判连射,Rafale anticipée,core/enemy/monsters/tough/rivet.ts
+锁定连射,Rafale verrouillée,core/enemy/monsters/tough/rivet.ts
+大弹,Balle lourde,core/enemy/monsters/tough/rivet.ts
+横移换角度,Pas de côté,core/enemy/monsters/tough/rivet.ts
+冲斩,Ruée tranchante,core/enemy/monsters/tough/samurai.ts
+二连斩,Double entaille,core/enemy/monsters/tough/samurai.ts
+回身斩,Taille en revers,core/enemy/monsters/tough/samurai.ts
+贴炸药,Pose de charge,core/enemy/monsters/tough/sapper.ts
+扑,Bond,core/enemy/monsters/tough/sapper.ts
+抱雷,Étreinte explosive,core/enemy/monsters/tough/sapper.ts
+还有没坏的炮塔,Il reste une tourelle intacte,core/enemy/monsters/tough/sapper.ts
+漏罐炸开,Fuite explosive,core/enemy/monsters/tough/welder.ts
+带火冲,Ruée enflammée,core/enemy/monsters/tough/welder.ts
+武器,Arme,game/ui/ResultScreen.ts
+{name} {tier} 级,{name} R{tier},core/run/Inventory.ts
+这个槽位是空的,Cet emplacement est vide,core/run/Inventory.ts
+只能升级武器和插件,Seuls armes et modules s'améliorent,core/run/Inventory.ts
+固定品级部件不能升级,Pièce à rang fixe : amélioration impossible,core/run/Inventory.ts
+已是最高品级,Déjà au rang max,core/run/Inventory.ts
+没有这个掉落物,Butin introuvable,core/run/Inventory.ts
+已达到可带走的数量，先丢下一个再捡,Limite atteinte. Jetez-en un d'abord,core/run/Inventory.ts
+槽位已满，先丢下一个部件,Emplacements pleins. Jetez une pièce d'abord,core/run/Inventory.ts
+新部件要先确认奖励才能拆解,Validez les récompenses avant de démonter,core/run/Inventory.ts
+没有可移动的部件,Aucune pièce à déplacer,core/run/Inventory.ts
+类型不符，不能放进这个槽位,Type incompatible avec cet emplacement,core/run/Inventory.ts
+对方部件类型不符，不能互换,Type de l'autre pièce incompatible. Échange impossible,core/run/Inventory.ts
+需要两个部件,Il faut deux pièces,core/run/Inventory.ts
+新部件要先确认奖励才能合成,Validez les récompenses avant de fusionner,core/run/Inventory.ts
+只有同一种部件、同品级才能合成,Seules deux pièces identiques de même rang fusionnent,core/run/Inventory.ts
+固定品级部件不能合成,Pièce à rang fixe : fusion impossible,core/run/Inventory.ts
+这个强化不能加到这把武器上,Cette amélioration ne va pas sur cette arme,core/run/Inventory.ts
+{names}已到期,{names} a expiré,core/run/RunState.ts
+回复了 {n} 点生命,{n} PV restaurés,core/run/RunState.ts
+恢复了 {n} 点生命,{n} PV récupérés,core/run/growth.ts
+{name} 升到了 {tier} 级,{name} passe au rang {tier},core/run/growth.ts
+战斗中不能拾取,Ramassage impossible en combat,core/run/RunState.ts
+只能在整备阶段丢弃,Jeter seulement pendant l'Équipement,core/run/RunState.ts
+只能在整备阶段调整,Réorganiser seulement pendant l'Équipement,core/run/RunState.ts
+只能在整备阶段合成,Fusionner seulement pendant l'Équipement,core/run/RunState.ts
+现在没有可选的强化,Aucune amélioration à choisir,core/run/RunState.ts
+只能在整备阶段拆解,Démonter seulement pendant l'Équipement,core/run/RunState.ts
+蓄力,Charge,game/ui/partText.ts
+{tier} 级,Rang {tier},game/ui/mergeOption.ts
+插件,Module,game/style/partIcons.ts
+炮塔,Tourelles,game/ui/pushShared.ts
+左键,LMB,game/ui/prepare/infoBlock.ts
+右键,RMB,game/ui/prepare/infoBlock.ts
+部件,Pièce,game/ui/PrepareView.ts
+本体强化,Améliorations de châssis,game/ui/ResultScreen.ts
+测试场,Champ de tir,game/maps/testArena.ts
+精英,Élite,game/ui/LevelHud.ts
+返回主菜单,Menu principal,game/ui/ResultScreen.ts
+不限,Illimité,game/ui/prepare/dragPreview.ts
+伤害,Dégâts,game/ui/mergeOption.ts
+热量,Chaleur,game/style/partIcons.ts
+通用,Général,game/style/partIcons.ts
+音乐,Musique,game/ui/settingsPage.ts
+{n} 秒,{n} s,game/ui/prepare/dragPreview.ts
+预览,Aperçu,game/ui/PrepareView.ts
+暂停,Pause,game/ui/ChoiceCards.ts
+继续,Reprendre,game/ui/run/pauseMenu.ts
+关卡编辑器,Éditeur de niveaux,game/scenes/MenuScene.ts
+行为树编辑器,Éditeur d'arbres de comportement,game/scenes/MenuScene.ts
+特效编辑器,Éditeur d'effets,game/scenes/MenuScene.ts
+取消,Annuler,game/scenes/MenuScene.ts
+知道了,Compris,game/scenes/MenuScene.ts
+致命一击,Coup fatal,game/feedback/DeathFx.ts
+测试靶,Mannequin,game/run/RunController.ts
+战斗中,Combat,game/run/RunController.ts
+领奖,Récompenses,game/run/RunController.ts
+整备,Équipement,game/run/RunController.ts
+离开,Départ,game/run/RunController.ts
+胜利,Victoire,game/run/RunController.ts
+失败,Défaite,game/run/RunController.ts
+第 {n} / {total} 关  {name}（{mode}关）,Niveau {n} / {total}  {name} (mode {mode}),game/run/RunController.ts
+带走 {n} / {max},Emporter {n} / {max},game/run/RunController.ts
+{name}  已拥有,{name}  (possédé),game/run/RunController.ts
+拾取,Ramasser,game/run/RunController.ts
+{mode}关,Niveau {mode},game/run/RunController.ts
+战斗结束后才能拾取,Ramassage après le combat,game/run/RunController.ts
+拾取：{name},Ramassé : {name},core/run/growth.ts
+读取配置,Chargement,game/scenes/BootScene.ts
+配置有错误，修正 CSV 并保存后自动继续,Erreurs de config. Corrigez le CSV et sauvegardez pour continuer,game/scenes/BootScene.ts
+{key} 显示信息,{key} Afficher les infos,game/scenes/HudScene.ts
+F1 调试  ·  {info} 信息栏  ·  F3 刷怪  ·  {clean} 干净画面,F1 Debug  ·  {info} Infos  ·  F3 Spawn  ·  {clean} Vue épurée,game/scenes/HudScene.ts
+干净画面：开发内容已隐藏，按 {key} 恢复,"Vue épurée : outils de dev masqués, {key} pour rétablir",game/scenes/HudScene.ts
+干净画面已关闭,Vue épurée désactivée,game/scenes/HudScene.ts
+信息栏（{key} 隐藏/显示）,Infos ({key} masquer/afficher),game/scenes/HudScene.ts
+{theme} · 最终首领,{theme} · Boss final,game/scenes/HudScene.ts
+{theme} · 精英,{theme} · Élite,game/scenes/HudScene.ts
+返回,Retour,game/scenes/MenuScene.ts
+继续@存档,Continuer,game/scenes/MenuScene.ts
+重新开始,Nouvelle partie,game/scenes/MenuScene.ts
+开始游戏,Jouer,game/scenes/MenuScene.ts
+开启教学,Tutoriel,game/scenes/MenuScene.ts
+设置,Paramètres,game/scenes/MenuScene.ts
+编辑器,Éditeurs,game/scenes/MenuScene.ts
+退出,Quitter,game/scenes/MenuScene.ts
+"浏览器版本不能由页面关闭窗口，
+请直接关闭这个标签页。","La version navigateur ne peut pas fermer sa fenêtre.
+Fermez cet onglet directement.",game/scenes/MenuScene.ts
+存档作废,Sauvegarde invalide,game/scenes/MenuScene.ts
+"游戏内容改过，上次的存档对不上了，
+只能重新开始。","Le jeu a changé depuis votre sauvegarde.
+Il faut commencer une nouvelle partie.",game/scenes/MenuScene.ts
+存档里的这一局会被放弃。,La partie sauvegardée sera abandonnée.,game/scenes/MenuScene.ts
+关闭,Fermer,game/scenes/MenuScene.ts
+场景读取失败：{error},Échec du chargement de la scène : {error},game/scenes/SandboxScene.ts
+配置已更新：{file},Config mise à jour : {file},game/scenes/SandboxScene.ts
+配置已重新读取,Config rechargée,game/scenes/SandboxScene.ts
+配置有 {n} 处错误，未生效，见左上角列表,Configuration non appliquée : {n} erreurs (liste en haut à gauche),game/scenes/SandboxScene.ts
+测试场没有整备,Pas d'équipement au champ de tir,game/scenes/SandboxScene.ts
+掩体后的测试靶,Mannequin derrière un abri,game/scenes/sandbox/TestDummies.ts
+击退靶（普通小怪）,Mannequin de recul (sbire),game/scenes/sandbox/TestDummies.ts
+战斗结束：{name}  用时 {sec} 秒,Combat terminé : {name}  Temps {sec} s,game/scenes/sandbox/battleEvents.ts
+战斗结束：场上怪物已清空,Combat terminé : ennemis éliminés,game/scenes/sandbox/battleEvents.ts
+第 {n} / {total} 波,Vague {n} / {total},game/scenes/sandbox/battleEvents.ts
+Boss 进入第 {n} 阶段,Le Boss entre en phase {n},game/scenes/sandbox/battleEvents.ts
+生命归零（测试场自动回满）,PV à zéro (rechargés au champ de tir),game/scenes/sandbox/battleEvents.ts
+无法开火,Tir impossible,game/ui/graphData.ts
+用时 {time},Temps {time},game/ui/levelHud/Captions.ts
+过载,Surchauffe,game/ui/Crosshair.ts
+无敌,Invincible,game/ui/levelHud/FoeBar.ts
+击杀,Élimination,game/style/partIcons.ts
+受伤,Blessure,game/style/partIcons.ts
+护盾,Bouclier,game/style/partIcons.ts
+伤,Dg,game/style/partLabels.ts
+追,Gu,game/style/partLabels.ts
+穿,Pe,game/style/partLabels.ts
+爆,Ex,game/style/partLabels.ts
+裂,Sc,game/style/partLabels.ts
+冻,Gl,game/style/partLabels.ts
+电,Ar,game/style/partLabels.ts
+灼,Br,game/style/partLabels.ts
+溢,Db,game/style/partLabels.ts
+弹,Ri,game/style/partLabels.ts
+开,Oui,game/ui/ArcMenu.ts
+关,Non,game/ui/ArcMenu.ts
+调整,Ajuster,game/ui/ArcMenu.ts
+确认,Confirmer,game/ui/ArcMenu.ts
+已有,Possédé,game/ui/ChoiceCards.ts
+机器广播,Diffusion machine,game/ui/CommLines.ts
+回火 · 日志,Temper · Journal,game/ui/CommLines.ts
+人类军炮塔,Tourelle humaine,game/ui/CommLines.ts
+合成,Fusion,game/ui/ConnectionGraph.ts
+强悍怪掉落,Butin de costaud,game/ui/LevelFx.ts
+精英掉落,Butin d'élite,game/ui/LevelFx.ts
+里程碑奖励,Récompense de palier,game/ui/LevelFx.ts
+保底掉落,Butin garanti,game/ui/LevelFx.ts
+里程碑 {n} / {total},Palier {n} / {total},game/ui/LevelHud.ts
+奖励掉落,Récompense lâchée,game/ui/LevelHud.ts
+目标达成！,Objectif atteint !,game/ui/LevelHud.ts
+里程碑 {n} / {total} · 奖励掉落,Palier {n} / {total} · Récompense lâchée,game/ui/LevelHud.ts
+首领正在逼近,Le Boss approche,game/ui/LevelHud.ts
+精英正在逼近,Une élite approche,game/ui/LevelHud.ts
+大批敌人正在逼近,Une horde approche,game/ui/LevelHud.ts
+警报！,Alerte !,game/ui/LevelHud.ts
+狂暴！,Frénésie !,game/ui/LevelHud.ts
+怪物发狂了，撑到最后,Les ennemis sont enragés. Tenez jusqu'au bout,game/ui/LevelHud.ts
+撑住了！,Vous avez tenu !,game/ui/LevelHud.ts
+剩余的怪物全部消散,Les ennemis restants se dissipent,game/ui/LevelHud.ts
+时间到,Temps écoulé,game/ui/LevelHud.ts
+达成 {n} / {total} 个里程碑,Paliers atteints : {n} / {total},game/ui/LevelHud.ts
+战线已夺回！,Ligne reprise !,game/ui/LevelHud.ts
+击败 {name}！,{name} vaincu !,game/ui/LevelHud.ts
+电磁干扰,Brouillage,game/ui/LevelHud.ts
+插件断开一半，武器照常,Moitié des modules coupés. Les armes fonctionnent.,game/ui/LevelHud.ts
+插件断开，武器照常,Modules coupés. Les armes fonctionnent.,game/ui/LevelHud.ts
+干扰解除,Brouillage levé,game/ui/LevelHud.ts
+插件恢复,Modules rétablis,game/ui/LevelHud.ts
+清场！,Zone nettoyée !,game/ui/LevelHud.ts
+丢到地上,Jeter,game/ui/PrepareView.ts
+拆解,Démonter,game/ui/PrepareView.ts
+确认奖励,Valider les récompenses,game/ui/PrepareView.ts
+战斗已暂停：只能调整槽位,Combat en pause : emplacements modifiables uniquement,game/ui/PrepareView.ts
+"绿圈是能放的位置
+拖到外面松开：取消","Cercles verts : places valides
+Relâcher dehors : annuler",game/ui/PrepareView.ts
+不能放入,Placement impossible,game/ui/PrepareView.ts
+合成完成：保留强化「{names}」,Fusion terminée : améliorations conservées « {names} »,game/ui/PrepareView.ts
+」「," », « ",game/ui/PrepareView.ts
+合成完成：{name} {tier} 级,Fusion terminée : {name} rang {tier},game/ui/PrepareView.ts
+已丢到地上，关闭整备界面后可以重新拾取,Jeté au sol. Fermez l'équipement pour le reprendre,game/ui/PrepareView.ts
+拆解 +{xp} 经验,Démonter +{xp} XP,game/ui/PrepareView.ts
+确认奖励后才能拆,Validez d'abord les récompenses,game/ui/PrepareView.ts
+再点一次确认,Cliquez à nouveau pour confirmer,game/ui/PrepareView.ts
+现在不能拆解,Démontage impossible pour l'instant,game/ui/PrepareView.ts
+拆解了{name}：+{xp} 经验,{name} démonté : +{xp} XP,game/ui/PrepareView.ts
+确认奖励：{n} 个部件已拥有，地上其余部件已消失,"Récompenses validées : {n, plural, one {# pièce acquise} other {# pièces acquises}} ; le reste au sol a disparu",game/ui/PrepareView.ts
+确认奖励：{n} 个部件已拥有,"Récompenses validées : {n, plural, one {# pièce acquise} other {# pièces acquises}}",game/ui/PrepareView.ts
+损毁,Détruite,game/ui/PushHud.ts
+被攻击,Attaquée,game/ui/PushHud.ts
+没通电,Hors tension,game/ui/PushHud.ts
+充能中,En charge,game/ui/PushHud.ts
+开火中,Tir en cours,game/ui/PushHud.ts
+带走 {n} 件,Emporter {n},game/ui/PushHud.ts
+干扰中 · 断开 {n} 个插件,"Brouillage · {n, plural, one {# module coupé} other {# modules coupés}}",game/ui/PushHud.ts
+干扰中,Brouillage,game/ui/PushHud.ts
+死亡回放 · 死前 {n} 秒（倒放）,Replay · {n} s avant la mort,game/ui/ReplayWindow.ts
+◀◀ 倒放,◀◀ REMBOBINAGE,game/ui/ReplayWindow.ts
+−{n} 秒,−{n} s,game/ui/ReplayWindow.ts
+生命归零,PV épuisés,game/ui/ReplayWindow.ts
+死前 {s} 秒,{s} s avant la mort,game/ui/ReplayWindow.ts
+/ {total} 关,/ {total},game/ui/ResultScreen.ts
+用时,Temps,game/ui/ResultScreen.ts
+击败敌人,Éliminations,game/ui/ResultScreen.ts
+无,Aucun,game/ui/ResultScreen.ts
+还没有强化,Aucune amélioration,game/ui/ResultScreen.ts
+再来一局,Rejouer,game/ui/ResultScreen.ts
+瞄准,Viser,game/ui/run/PrepareHud.ts
+热量环,Anneau de Chaleur,game/ui/run/TutorialHud.ts
+放弃本局,Abandonner la partie,game/ui/run/ResultFlow.ts
+按失败结算,Compte comme une défaite,game/ui/run/pauseMenu.ts
+放弃后按失败结算。,Abandonner compte comme une défaite.,game/ui/run/pauseMenu.ts
+这一关从头打,Le niveau reprendra du début,game/ui/run/pauseMenu.ts
+本局不保留,Partie non conservée,game/ui/run/pauseMenu.ts
+"回到主菜单以后可以继续，
+这一关从头打。","Vous pourrez reprendre depuis le menu principal ;
+le niveau recommencera du début.",game/ui/run/pauseMenu.ts
+本局不保留，直接回到主菜单。,Cette partie ne sera pas conservée. Retour au menu principal.,game/ui/run/pauseMenu.ts
+暂停@标题,Pause,game/ui/run/pauseMenu.ts
+留下处理,Rester,game/ui/run/pauseMenu.ts
+直接离开,Partir quand même,game/ui/run/pauseMenu.ts
+部件会消失,Les pièces seront perdues,game/ui/run/pauseMenu.ts
+确认并前往,Confirmer et partir,game/ui/run/pauseMenu.ts
+带走手上的 {n} 件,Emporter les {n} en main,game/ui/run/pauseMenu.ts
+还有部件未处理,Pièces non récupérées,game/ui/run/pauseMenu.ts
+"地上 {ground} 个，手上未确认 {hand} 个。
+离开后它们会消失，本局不能找回。","{ground} au sol, {hand} non validées en main.
+Si vous partez, elles seront perdues pour cette partie.",game/ui/run/pauseMenu.ts
+选择 1 个新强化,Choisissez 1 nouvelle amélioration,game/ui/mergeOption.ts
+合成完成：新增「{name}」,Fusion terminée : ajout de « {name} »,game/ui/run/ChoiceFlow.ts
+升到 {n} 级,Niveau {n},game/ui/run/ChoiceFlow.ts
+升级,Niveau supérieur,game/ui/run/ChoiceFlow.ts
+选择 1 个本体强化,Choisissez 1 amélioration de châssis,game/ui/run/ChoiceFlow.ts
+{name}：{desc},{name} : {desc},game/ui/run/ChoiceFlow.ts
+获得本体强化：{name},Amélioration de châssis obtenue : {name},game/ui/run/ChoiceFlow.ts
+教学,Tutoriel,game/ui/TipCard.ts
+确认奖励（还能带走 {n} 件）,Valider les récompenses (encore {n} à emporter),game/ui/confirmLabel.ts
+确认奖励：带走 {take} 件（之后还能再带 {rest} 件）,Valider les récompenses : emporter {take} ({rest} de plus ensuite),game/ui/confirmLabel.ts
+确认奖励：带走 {take} 件（带满了）,Valider les récompenses : emporter {take} (limite atteinte),game/ui/confirmLabel.ts
+确认奖励：带走 {take} 件，地上其余 {lost} 件会消失,"Valider les récompenses : emporter {take}, les {lost} autres au sol disparaîtront",game/ui/confirmLabel.ts
+左,G,game/ui/graphData.ts
+右,D,game/ui/graphData.ts
+击杀 {n},Élim. {n},game/ui/levelHud/Captions.ts
+最终首领,Boss final,game/ui/levelHud/FoeBar.ts
+{rank} · 第 {n} 阶段,{rank} · Phase {n},game/ui/levelHud/FoeBar.ts
+连杀 ×{n},Combo ×{n},game/ui/levelHud/HordeCount.ts
+连杀,Combo,game/ui/StreakMeter.ts
+剩余,Restant,game/ui/levelHud/ObjectiveTrack.ts
+坚持住,Tenez bon,game/ui/levelHud/modeArcs.ts
+最后一波,Dernière vague,game/ui/levelHud/modeArcs.ts
+第 {n} 波,Vague {n},game/ui/levelHud/modeArcs.ts
+普通,Assaut,game/ui/levelShared.ts
+割草,Horde,game/ui/levelShared.ts
+限时生存,Survie,game/ui/levelShared.ts
+抢战线,Poussée,game/ui/levelShared.ts
+Boss,Boss,game/ui/levelShared.ts
+消灭全部 {n} 波敌人,Éliminez les {n} vagues,game/ui/levelShared.ts
+{sec} 秒内击杀 {n} 只,Éliminez {n} ennemis en {sec} s,game/ui/levelShared.ts
+坚持 {sec} 秒,Tenez {sec} s,game/ui/levelShared.ts
+把车推进占领圈，守住倒计时,Poussez le chariot dans la zone et tenez bon,game/ui/levelShared.ts
+击败 {name},Abattez {name},game/ui/levelShared.ts
+第 {n} / {total} 关,Niveau {n} / {total},game/ui/levelShared.ts
+测试,Test,game/ui/levelShared.ts
+已拥有,Possédé,game/ui/partText.ts
+新部件：确认奖励后才算拥有,Nouvelle pièce : acquise après validation des récompenses,game/ui/partText.ts
+剩余关卡,Niveaux restants,game/ui/partText.ts
+关@单位,niveaux,game/ui/partText.ts
+开火间隔,Intervalle de tir,game/ui/mergeOption.ts
+每发热量,Chaleur / tir,game/ui/mergeOption.ts
+强化,Améliorations,game/ui/partText.ts
+本体强化 · {n} 个,Améliorations de châssis · {n},game/ui/prepare/BodyCards.ts
+还没有本体强化：升级时四选一获得,Aucune amélioration : 1 au choix par montée de niveau,game/ui/prepare/BodyCards.ts
+这一关的收获,Butin du niveau,game/ui/prepare/LootTray.ts
+已带走 {n} / 上限 {max},Emportées {n} / {max},game/ui/prepare/LootTray.ts
+{tier} 级@短,R{tier},game/ui/prepare/LootTray.ts
+在{slot},Dans {slot},game/ui/prepare/LootTray.ts
+已装上：{slot},Équipé : {slot},game/ui/prepare/LootTray.ts
+手上没有新部件,Aucune nouvelle pièce en main,game/ui/prepare/LootTray.ts
+这一关不掉部件,Aucune pièce à ce niveau,game/ui/prepare/LootTray.ts
+已经拿满，地上还有 {n} 件捡不了,"Limite atteinte : {n, plural, one {# pièce reste} other {# pièces restent}} au sol",game/ui/prepare/LootTray.ts
+地上还有 {n} 件没捡,Encore {n} au sol,game/ui/prepare/LootTray.ts
+点击一个部件，把它拿起来看,Cliquez sur une pièce pour l'examiner,game/ui/prepare/detailBlocks.ts
+"空槽位
+这个槽位只连着插件，不连武器：
+放在这里的插件只影响相连的插件","Emplacement vide
+Cet emplacement n'est relié qu'à des modules, pas aux armes :
+un module ici n'affecte que les modules reliés",game/ui/prepare/detailBlocks.ts
+空槽位,Emplacement vide,game/ui/prepare/detailBlocks.ts
+在背包,Dans le sac,game/ui/prepare/detailBlocks.ts
+对{name}无效：{reason},Sans effet sur {name} : {reason},game/ui/prepare/detailBlocks.ts
+对它无效：{reason},Sans effet ici : {reason},game/ui/prepare/detailBlocks.ts
+受到的影响,Affecté par,game/ui/prepare/detailBlocks.ts
+没有插件影响它,Aucun module ne l'affecte,game/ui/prepare/detailBlocks.ts
+搭档武器不产热，这把武器可能无法开火,L'arme partenaire ne produit pas de Chaleur ; cette arme risque de ne pas tirer,game/ui/prepare/detailBlocks.ts
+搭档充热较慢，过载约需 {n} 秒,Le partenaire chauffe lentement : Surchauffe en {n} s environ,game/ui/prepare/detailBlocks.ts
+{tier} 级已是最高品级，不能再合成,"Le rang {tier} est le maximum, fusion impossible",game/ui/prepare/dragPreview.ts
+需要 2 个同类 {tier} 级{kind}才能合成,"Fusion : il faut 2 pièces identiques ({kind}, rang {tier})",game/ui/prepare/dragPreview.ts
+换下来的{name}会去背包槽位（不生效）,{name} sera déplacé en case de sac (inactif),game/ui/prepare/dragPreview.ts
+换下来的{name}会去{slot},{name} sera déplacé vers {slot},game/ui/prepare/dragPreview.ts
+预览 // {what},Aperçu // {what},game/ui/prepare/dragPreview.ts
+不能合成,Fusion impossible,game/ui/prepare/dragPreview.ts
+合成：{from} 级 → {to} 级,Fusion : rang {from} → rang {to},game/ui/prepare/dragPreview.ts
+生命周期：回满,Durée de vie : restaurée,game/ui/prepare/dragPreview.ts
+效果变化,Changement d'effet,game/ui/prepare/dragPreview.ts
+{name} 不能放进{slot},{name} ne peut pas aller dans {slot},game/ui/prepare/dragPreview.ts
+不能互换,Échange impossible,game/ui/prepare/dragPreview.ts
+武器对比,Comparaison d'armes,game/ui/prepare/dragPreview.ts
+互换,Échanger,game/ui/prepare/dragPreview.ts
+放入,Placer,game/ui/prepare/dragPreview.ts
+放进背包槽位：不生效，不消耗生命周期,"Vers une case de sac : inactif, durée de vie non consommée",game/ui/prepare/dragPreview.ts
+放下去以后连着,Relié une fois placé,game/ui/prepare/dragPreview.ts
+放下去以后受到的影响,"Affecté par, une fois placé",game/ui/prepare/dragPreview.ts
+离开原位后不再连着,Plus relié une fois déplacé,game/ui/prepare/dragPreview.ts
+离开原位后失去,Perdu une fois déplacé,game/ui/prepare/dragPreview.ts
+每秒伤害,Dégâts / s,game/ui/prepare/dragPreview.ts
+每秒产热,Chaleur / s,game/ui/prepare/dragPreview.ts
+当前,Actuel,game/ui/prepare/infoBlock.ts
+换上,Nouveau,game/ui/prepare/infoBlock.ts
+收获,Butin,game/ui/prepare/layout.ts
+装配,Équiper,game/ui/prepare/layout.ts
+制导只作用于弹丸和手雷,Le guidage n'agit que sur les projectiles et les grenades,game/ui/prepare/linkInfo.ts
+反弹只作用于弹丸和光束,Le ricochet n'agit que sur les projectiles et les rayons,game/ui/prepare/linkInfo.ts
+分裂对光环无效,La scission est sans effet sur les auras,game/ui/prepare/linkInfo.ts
+只作用于武器，对插件无效,N'agit que sur les armes (sans effet sur les modules),game/ui/prepare/linkInfo.ts
+分裂要连着一把能分裂的武器，才有小弹,La scission doit être reliée à une arme divisible pour créer des copies,game/ui/prepare/linkInfo.ts
+它不对命中起反应，分裂的小弹触发不了,Il ne réagit pas aux impacts : les copies de scission ne le déclenchent pas,game/ui/prepare/linkInfo.ts
+它不造成伤害，没有可响应或加成的伤害,Il n'inflige pas de dégâts : rien à déclencher ni à amplifier,game/ui/prepare/linkInfo.ts
+背包槽位 1,Case de sac 1,game/ui/prepare/slotInfo.ts
+背包槽位 2,Case de sac 2,game/ui/prepare/slotInfo.ts
+背包槽位 3,Case de sac 3,game/ui/prepare/slotInfo.ts
+背包槽位 4,Case de sac 4,game/ui/prepare/slotInfo.ts
+插件槽,Emplacement de module,game/ui/prepare/slotInfo.ts
+回到战斗,Retour au combat,game/ui/prepare/stage.ts
+背包槽位,Cases de sac,game/ui/prepare/stage.ts
+靠近车才会走,Restez près du chariot pour l'avancer,game/ui/pushShared.ts
+清掉车旁的敌人,Éliminez les ennemis près du chariot,game/ui/pushShared.ts
+打碎路障,Détruisez la barricade,game/ui/pushShared.ts
+战线已夺回,Ligne reprise,game/ui/pushShared.ts
+炮塔充能,Tourelle en charge,game/ui/pushShared.ts
+守住,Tenez,game/ui/pushShared.ts
+车停了：{why},Chariot arrêté : {why},game/ui/pushShared.ts
+推车前进,Poussez le chariot,game/ui/pushShared.ts
+炮塔 {n},Tourelle {n},game/ui/pushShared.ts
+音效,Son,game/ui/settingsPage.ts
+全屏,Plein écran,game/ui/settingsPage.ts
+语言,Langue,game/ui/settingsPage.ts
+（翻译中）,(traduction en cours),game/ui/settingsPage.ts
+灼×{n},Brûlure×{n},game/view/TargetView.ts
+总伤害 {n},Total {n},game/view/TargetView.ts
+初步测试,Test préliminaire,game/view/menu/MenuDial.ts
+吐酸球,Crachat acide,core/enemy/monsters/elite/sanzi.ts
+你离她够远（放风筝）,Joueur assez loin (kiting),core/enemy/monsters/elite/sanzi.ts
+连环掘地,Fouissement en chaîne,core/enemy/monsters/elite/sanzi.ts
+生命低到能用连环掘地,Vie assez basse pour le fouissement en chaîne,core/enemy/monsters/elite/sanzi.ts
+选择新强化（第 {n} 个，共 {total} 个）,Choisir une amélioration ({n} sur {total}),game/ui/mergeOption.ts
+已有的强化,Améliorations acquises,game/ui/ChoiceCards.ts
+常驻,Permanent,game/ui/OwnedPanel.ts
+还有 {n} 项,{n} de plus,game/ui/OwnedPanel.ts
+{name}也会触发这一组,{name} les déclenche aussi,game/ui/OwnedPanel.ts
+新,Nouveau,game/ui/OwnedPanel.ts
+会触发这张,Déclenche cette carte,game/ui/OwnedPanel.ts
+回到选牌,Retour au choix,game/ui/OwnedPanel.ts
+相连的插件,Modules reliés,game/ui/ChoiceCards.ts
+暂无演示,Pas de démo,game/ui/ChoiceCards.ts
+选完才完成合成，不能取消,La fusion est validée dès votre choix. Impossible d’annuler.,game/ui/ChoiceCards.ts
+点射,Coup par coup,game/ui/partText.ts
+点一下开一枪，按住不会连发,Un tir par clic ; maintenir ne répète pas,game/ui/partText.ts
+按住蓄力，松开才投出,"Maintenez pour charger, relâchez pour lancer",game/ui/partText.ts
+重看教学,Revoir le tutoriel,game/ui/settingsPage.ts
+"看过的教学提示会从头再出一遍，
+下一关起生效。","Les conseils du tutoriel déjà vus s’afficheront de nouveau,
+à partir du niveau suivant.",game/ui/settingsPage.ts
+重看,Revoir,game/ui/settingsPage.ts
+教学还没走完：照左边的提示做完，门才会开,Tutoriel inachevé : suivez les conseils à gauche pour ouvrir la porte,game/run/RunController.ts
+先把两把同种的武器合成，门才会开,Fusionnez d’abord les deux armes identiques pour ouvrir la porte,game/run/RunController.ts
+仅能在过载模式下开火,Ne tire qu’en Surchauffe,game/ui/partText.ts
+升级@合成,Amélioration,game/ui/prepare/dragPreview.ts
+特殊武器强化二选一 ×{n},1 amélioration d’arme spéciale à choisir parmi 2 ×{n},game/ui/prepare/dragPreview.ts
+特殊武器强化二选一,1 amélioration d’arme spéciale à choisir parmi 2,game/ui/prepare/dragPreview.ts
+强化已齐，不用再选,Toutes les améliorations acquises ; aucun choix,game/ui/prepare/dragPreview.ts
+目前在背包槽位中，不生效,"Actuellement en case de sac, inactif",game/ui/prepare/detailBlocks.ts
+开火,Tirer,game/ui/run/PrepareHud.ts
+左侧武器,Arme gauche,game/ui/prepare/slotInfo.ts
+右侧武器,Arme droite,game/ui/prepare/slotInfo.ts
+特殊武器,Arme spéciale,core/character/slots.ts
+"空槽位
+只放特殊武器（游隼、杜鹃、雷鸟），用右键开火","Emplacement vide
+Armes spéciales uniquement (Pèlerin, Coucou, Oiseau-tonnerre). Tir au RMB",game/ui/prepare/detailBlocks.ts
+特殊武器槽,Emplacement d’arme spéciale,game/ui/prepare/slotInfo.ts
+减少闪烁,Moins de flashs,game/ui/settingsPage.ts
+使命完成,Mission accomplie,game/ui/ResultScreen.ts
+特殊武器槽打通第 {n} 关才解锁,L’emplacement d’arme spéciale se débloque après le niveau {n},core/run/Inventory.ts
+读取资源 {n}%,Chargement {n} %,game/scenes/MenuScene.ts
+产卵,Ponte,core/enemy/monsters/elite/sanzi.ts
+短扑,Bond court,core/enemy/monsters/elite/sanzi.ts
+拄刀,Lame plantée,core/enemy/monsters/elite/seep.ts
+号令,Ordre,core/enemy/monsters/elite/seep.ts
+一文字,Ichimonji,core/enemy/monsters/elite/seep.ts
+本阵前移,Avancée du camp,core/enemy/monsters/elite/seep.ts
+步法,Jeu de jambes,core/enemy/monsters/elite/seep.ts
+三连斩,Triple entaille,core/enemy/monsters/elite/seep.ts
+乱突,Rafale d'estocs,core/enemy/monsters/elite/seep.ts
+影斩,Entaille d'ombre,core/enemy/monsters/elite/seep.ts
+飞燕,Hirondelle volante,core/enemy/monsters/elite/seep.ts
+该往前压了,Il faut avancer,core/enemy/monsters/elite/seep.ts
+你露在开阔处,Tu es à découvert,core/enemy/monsters/elite/seep.ts
+你离得远或躲着,Tu es loin ou caché,core/enemy/monsters/elite/seep.ts
+换接口,Changer de port,core/enemy/monsters/boss/closedai.ts
+放射甩货,Salve de cargaison,core/enemy/monsters/boss/closedai.ts
+合围甩货,Étau de cargaison,core/enemy/monsters/boss/closedai.ts
+组装线,Chaîne d'assemblage,core/enemy/monsters/boss/closedai.ts
+吸冷,Siphon de refroidissement,core/enemy/monsters/boss/closedai.ts
+断冷,Coupure de refroidissement,core/enemy/monsters/boss/closedai.ts
+刃环外放,Déploiement de l'anneau de lames,core/enemy/monsters/boss/closedai.ts
+夺塔,Prise de tourelle,core/enemy/monsters/boss/closedai.ts
+桩间电弧,Arc entre pylônes,core/enemy/monsters/boss/closedai.ts
+该换接口了,Il faut changer de port,core/enemy/monsters/boss/closedai.ts
+组装体不多,Peu d'assembleurs,core/enemy/monsters/boss/closedai.ts
+有能吸的冷区,Zone froide à siphonner,core/enemy/monsters/boss/closedai.ts
+有能换的冷区,Zone froide à basculer,core/enemy/monsters/boss/closedai.ts
+有能夺的炮塔,Tourelle à prendre,core/enemy/monsters/boss/closedai.ts

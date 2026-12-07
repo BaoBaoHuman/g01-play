@@ -1,0 +1,713 @@
+﻿Table,ID,Column,zh,vi
+string,int,string,string,string
+配置表名,那一行的 ID,列名：类型行写 text 的列,翻译时的中文原文：表里的中文改了以后和这里对不上，校验报“译文过期”，游戏里按退回顺序显示；改好译文后把这里也改成新的中文,"vi 译文：{名字}、{P1%} 原样保留，位置可以挪；按数量变的写 {n, plural, one {…} other {…}}；空着时按退回顺序显示（多数语言先退英文）"
+BodyUpgrade,5102,Name,排热,Xả nhiệt
+BodyUpgrade,5102,Description,@完美闪避时|散去全部热量|!过载时无效,@Khi Né hoàn hảo|Xả toàn bộ nhiệt|!Vô hiệu khi Quá tải
+BodyUpgrade,5103,Name,暴走,Cuồng nộ
+BodyUpgrade,5103,Description,@过载时|闪避冷却变为 {P1} 秒,@Khi Quá tải|Hồi chiêu né còn {P1} giây
+BodyUpgrade,5107,Name,二段闪避,Né kép
+BodyUpgrade,5107,Description,闪避可以储存 {P1} 次，/每次冷却恢复 1 次,"Có thể tích trữ {P1} lần né,/mỗi lần hồi chiêu xong được hồi 1 lần"
+BodyUpgrade,5108,Name,冲撞,Húc
+BodyUpgrade,5108,Description,@闪避穿过敌人时|把敌人撞开 {P1} 米，/晕眩 {P2} 秒[晕眩中的敌人受到的伤害提高]|!对精英、Boss 无效,"@Khi né xuyên qua địch|Hất địch ra xa {P1} mét,/gây choáng {P2} giây[địch đang choáng chịu thêm sát thương]|!Vô hiệu với Tinh anh và Boss"
+BodyUpgrade,5109,Name,连闪,Né liên hoàn
+BodyUpgrade,5109,Description,@击杀敌人时|闪避冷却 -{P1} 秒,@Khi hạ gục địch|Hồi chiêu né -{P1} giây
+BodyUpgrade,5110,Name,淬火,Tôi nguội
+BodyUpgrade,5110,Description,@击杀敌人时|散去 {P1} 点热量|!过载时无效,@Khi hạ gục địch|Xả {P1} điểm nhiệt|!Vô hiệu khi Quá tải
+BodyUpgrade,5111,Name,狂杀,Sát cuồng
+BodyUpgrade,5111,Description,@{P2} 秒内击杀 {P1} 个敌人时|回复 {P3} 点生命,@Khi hạ {P1} địch trong {P2} giây|Hồi {P3} máu
+BodyUpgrade,5113,Name,斩杀,Xử tử
+BodyUpgrade,5113,Description,@敌人受伤后/生命低于 {P1%} 时|直接击杀|!对 Boss 无效,@Khi địch bị thương/và máu dưới {P1%}|Hạ gục ngay lập tức|!Vô hiệu với Boss
+BodyUpgrade,5114,Name,绝境,Tử thủ
+BodyUpgrade,5114,Description,@受到致命伤害时|回满生命，/无敌 {P1} 秒|!整局只触发 1 次,"@Khi nhận sát thương chí mạng|Hồi đầy máu,/bất tử {P1} giây|!Chỉ kích hoạt 1 lần mỗi ván"
+BodyUpgrade,5115,Name,结界,Kết giới
+BodyUpgrade,5115,Description,@{P2} 秒没有被击中时|获得 {P1} 层护盾|!护盾挡下的攻击/也算被击中,@Khi {P2} giây không bị trúng đòn|Nhận {P1} lớp khiên|!Đòn bị khiên chặn/cũng tính là bị trúng
+BodyUpgrade,5116,Name,猎杀,Thợ săn
+BodyUpgrade,5116,Description,@每击杀 {P1} 个敌人|获得 {P2} 层护盾,@Cứ mỗi {P1} địch bị hạ|Nhận {P2} lớp khiên
+BodyUpgrade,5117,Name,震盾,Khiên sốc
+BodyUpgrade,5117,Description,@每关开始时|获得 {P1} 层护盾|@带有护盾时|造成的伤害 +{P2%}[与其他来源的伤害加成相乘],@Khi bắt đầu mỗi màn|Nhận {P1} lớp khiên|@Khi đang có khiên|Sát thương gây ra +{P2%}[nhân với mức tăng sát thương từ nguồn khác]
+BodyUpgrade,5118,Name,回路,Mạch điện
+BodyUpgrade,5118,Description,@插件每触发 1 次|散去 {P1} 点热量|!过载时无效,@Mỗi lần mô-đun kích hoạt 1 lần|Xả {P1} điểm nhiệt|!Vô hiệu khi Quá tải
+BodyUpgrade,5120,Name,左接,Nối trái
+BodyUpgrade,5120,Description,新增 1 条连接：/上方的插件槽 ↔ 左侧武器,Thêm 1 liên kết:/ô mô-đun phía trên ↔ vũ khí bên trái
+BodyUpgrade,5121,Name,右接,Nối phải
+BodyUpgrade,5121,Description,新增 1 条连接：/上方的插件槽 ↔ 右侧武器,Thêm 1 liên kết:/ô mô-đun phía trên ↔ vũ khí bên phải
+BodyUpgrade,5122,Name,短接,Nối tắt
+BodyUpgrade,5122,Description,新增 1 条连接：/左下的插件槽 ↔ 左上的插件槽,Thêm 1 liên kết:/ô mô-đun dưới trái ↔ ô mô-đun trên trái
+BodyUpgrade,5123,Name,跳线,Dây nhảy
+BodyUpgrade,5123,Description,新增 1 条连接：/右下的插件槽 ↔ 右上的插件槽,Thêm 1 liên kết:/ô mô-đun dưới phải ↔ ô mô-đun trên phải
+BodyUpgrade,5124,Name,扩槽,Mở rộng ô
+BodyUpgrade,5124,Description,新增 1 个插件槽：/连接左侧武器和右侧武器,Thêm 1 ô mô-đun:/nối với cả vũ khí bên trái và bên phải
+BodyUpgrade,5125,Name,行囊,Túi phụ
+BodyUpgrade,5125,Description,背包槽位 +2,Ô túi +2
+BodyUpgrade,5126,Name,锻造,Rèn
+BodyUpgrade,5126,Description,随机 1 把武器提升 1 级，/背包槽位里的也算,"Nâng 1 vũ khí ngẫu nhiên lên 1 bậc,/tính cả vũ khí trong ô túi"
+BodyUpgrade,5127,Name,调校,Hiệu chỉnh
+BodyUpgrade,5127,Description,随机 1 个插件提升 1 级，/背包槽位里的也算,"Nâng 1 mô-đun ngẫu nhiên lên 1 bậc,/tính cả mô-đun trong ô túi"
+BodyUpgrade,5128,Name,嗜战,Khát chiến
+BodyUpgrade,5128,Description,@击杀敌人时|*增加* {P1} 点热量|~过载时也会增加，/过载持续更久,"@Khi hạ gục địch|*Tăng* {P1} điểm nhiệt|~Cũng tăng khi đang Quá tải,/nên Quá tải kéo dài hơn"
+BodyUpgrade,5129,Name,乘胜,Đà thắng
+BodyUpgrade,5129,Description,@击杀敌人时|移动速度 +{P1%}[与其他移动速度加成相加]，/最多 {P2} 层|!{P3} 秒没有击杀，/层数清零,"@Khi hạ gục địch|Tốc độ di chuyển +{P1%}[cộng dồn với mức tăng tốc độ di chuyển khác],/tối đa {P2} tầng|!{P3} giây không hạ được địch/thì xóa hết số tầng"
+BodyUpgrade,5130,Name,冷凝,Ngưng tụ
+BodyUpgrade,5130,Description,@进入过载时|获得 {P1} 层护盾|@带有护盾时|散热速度 +{P2%}[平时散热和过载散热都算],@Khi vào Quá tải|Nhận {P1} lớp khiên|@Khi đang có khiên|Tốc độ tản nhiệt +{P2%}[tính cả tản nhiệt thường và tản nhiệt khi Quá tải]
+BodyUpgrade,5131,Name,盾爆,Khiên nổ
+BodyUpgrade,5131,Description,@护盾被击破时|击退 {P1} 米内的敌人 {P2} 米，/清除敌方子弹,"@Khi khiên bị phá|Đẩy lùi địch trong {P1} mét ra {P2} mét,/xóa đạn của địch"
+BodyUpgrade,5133,Name,急射,Bắn nhanh
+BodyUpgrade,5133,Description,@护盾被击破时|{P2} 秒内，/开火频率 +{P1%}，/每发产热 -{P3%},"@Khi khiên bị phá|Trong {P2} giây:/tần suất bắn +{P1%},/nhiệt mỗi phát -{P3%}"
+BodyUpgrade,5135,Name,飞驰,Phi nước đại
+BodyUpgrade,5135,Description,@过载时|移动速度 +{P1%}[与其他移动速度加成相加],@Khi Quá tải|Tốc độ di chuyển +{P1%}[cộng dồn với mức tăng tốc độ di chuyển khác]
+BodyUpgrade,5136,Name,愈合,Lành
+BodyUpgrade,5136,Description,@过载时|每秒回复 {P1} 点生命,@Khi Quá tải|Mỗi giây hồi {P1} máu
+BodyUpgrade,5137,Name,硬化,Cứng hóa
+BodyUpgrade,5137,Description,@过载时|受到的伤害 -{P1%},@Khi Quá tải|Sát thương nhận vào -{P1%}
+BodyUpgrade,5138,Name,液冷,Làm mát lỏng
+BodyUpgrade,5138,Description,@过载时|过载散热速度 +{P1%}[和蓄热同时拥有时，两个比例相加],@Khi Quá tải|Tốc độ tản nhiệt khi Quá tải +{P1%}[nếu có cả Tích nhiệt thì hai tỷ lệ cộng với nhau]
+BodyUpgrade,5139,Name,蓄热,Tích nhiệt
+BodyUpgrade,5139,Description,@过载时|过载散热速度 -{P1%}[和液冷同时拥有时，两个比例相加]|~过载会持续更久,@Khi Quá tải|Tốc độ tản nhiệt khi Quá tải -{P1%}[nếu có cả Làm mát lỏng thì hai tỷ lệ cộng với nhau]|~Quá tải kéo dài hơn
+BodyUpgrade,5140,Name,冰敷,Chườm đá
+BodyUpgrade,5140,Description,@受伤时|散去热量上限 {P1%} 的热量|!过载时无效,@Khi bị thương|Xả lượng nhiệt bằng {P1%} nhiệt tối đa|!Vô hiệu khi Quá tải
+BodyUpgrade,5141,Name,吸血,Hút máu
+BodyUpgrade,5141,Description,@过载时，/每次对敌人造成伤害|回复 {P1} 点生命,"@Khi Quá tải,/mỗi lần gây sát thương cho địch|Hồi {P1} máu"
+BodyUpgrade,5142,Name,喘息,Thở dốc
+BodyUpgrade,5142,Description,@完美闪避时|回复 {P1} 点生命,@Khi Né hoàn hảo|Hồi {P1} máu
+BodyUpgrade,5143,Name,突袭,Tập kích
+BodyUpgrade,5143,Description,@闪避后 {P2} 秒内|造成的伤害 +{P1%}[与其他来源的伤害加成相乘],@Trong {P2} giây sau khi né|Sát thương gây ra +{P1%}[nhân với mức tăng sát thương từ nguồn khác]
+BodyUpgrade,5144,Name,备战,Sẵn sàng
+BodyUpgrade,5144,Description,@闪避就绪时|造成的伤害 +{P1%}[与其他来源的伤害加成相乘],@Khi né đã sẵn sàng|Sát thương gây ra +{P1%}[nhân với mức tăng sát thương từ nguồn khác]
+BodyUpgrade,5145,Name,惊醒,Giật mình
+BodyUpgrade,5145,Description,@受伤时|闪避冷却立即结束,@Khi bị thương|Hồi chiêu né kết thúc ngay
+BodyUpgrade,5146,Name,预判,Đoán trước
+BodyUpgrade,5146,Description,完美闪避的判定范围 +{P1} 米|完美闪避让敌人/减速的时间 +{P2} 秒,Phạm vi nhận diện Né hoàn hảo +{P1} mét|Thời gian Né hoàn hảo/làm địch chậm lại +{P2} giây
+BodyUpgrade,5147,Name,拼命,Liều mạng
+BodyUpgrade,5147,Description,@生命低于 {P1%} 时|造成的伤害 +{P2%}[与其他来源的伤害加成相乘],@Khi máu dưới {P1%}|Sát thương gây ra +{P2%}[nhân với mức tăng sát thương từ nguồn khác]
+BodyUpgrade,5148,Name,风冷,Gió mát
+BodyUpgrade,5148,Description,@移动时|平时散热速度 +{P1%}[只在没有过载时生效],@Khi di chuyển|Tốc độ tản nhiệt thường +{P1%}[chỉ có tác dụng khi không Quá tải]
+BodyUpgrade,5149,Name,炸膛,Nổ nòng
+BodyUpgrade,5149,Description,@进入过载时|击退 {P1} 米内的敌人 {P2} 米，/晕眩 {P3} 秒[晕眩中的敌人受到的伤害提高]，/清除敌方子弹|!晕眩对精英、Boss 无效,"@Khi vào Quá tải|Đẩy lùi địch trong {P1} mét ra {P2} mét,/gây choáng {P3} giây[địch đang choáng chịu thêm sát thương],/xóa đạn của địch|!Choáng vô hiệu với Tinh anh và Boss"
+BodyUpgrade,5150,Name,余烬,Tàn than
+BodyUpgrade,5150,Description,@过载结束时|对 {P1} 米内的敌人/造成热量上限 ×{P2}[固定伤害，不受伤害加成影响] 的伤害,"@Khi Quá tải kết thúc|Địch trong {P1} mét/chịu sát thương bằng nhiệt tối đa ×{P2}[sát thương cố định, không bị ảnh hưởng bởi mức tăng sát thương]"
+BodyUpgrade,5151,Name,止损,Cắt lỗ
+BodyUpgrade,5151,Description,@护盾被击破时|回复 {P1} 点生命,@Khi khiên bị phá|Hồi {P1} máu
+BodyUpgrade,5153,Name,磨砺,
+BodyUpgrade,5153,Description,@击杀敌人时|{P1%} 的概率，/永久使造成的伤害 +{P2%}[与火力记在同一项里：独立乘区，各次相加；跨关保留，一局结束清零],
+BodyUpgrade,5154,Name,幻杀,
+BodyUpgrade,5154,Description,@闪避时|视作一次击杀[只触发写着“击杀”的强化；不给经验，不掉东西，不算进过关的击杀数],
+BodyUpgrade,5155,Name,化险,
+BodyUpgrade,5155,Description,@完美闪避时|获得 {P1} 层护盾,
+BodyUpgrade,5156,Name,凝杀,
+BodyUpgrade,5156,Description,@获得护盾时|视作一次击杀[只触发写着“击杀”的强化；不给经验，不掉东西，不算进过关的击杀数],
+BodyUpgrade,5157,Name,逃命,
+BodyUpgrade,5157,Description,@受伤时|移动速度 +{P1%}[与其他移动速度加成相加]，/持续 {P2} 秒,
+BodyUpgrade,5158,Name,激怒,
+BodyUpgrade,5158,Description,@受伤时|造成的伤害 +{P1%}[与其他来源的伤害加成相乘]，/持续 {P2} 秒,
+BodyUpgrade,5159,Name,护体,
+BodyUpgrade,5159,Description,@受伤时|获得 {P1} 层护盾，/冷却 {P2} 秒,
+BodyUpgrade,5161,Name,裂盾,
+BodyUpgrade,5161,Description,@护盾被击破时|视作一次受伤[只触发写着“受伤时”的强化；不扣生命，没有受击无敌和硬直],
+BodyUpgrade,5162,Name,清心,
+BodyUpgrade,5162,Description,@获得护盾时|散去当前 {P1%} 的热量|!过载时无效,
+BodyUpgrade,5163,Name,稳枪,
+BodyUpgrade,5163,Description,@带有护盾时|过载中也能开火，/武器造成 {P1%} 的伤害[多个“过载中能开火”的强化同时满足时，比例相加；这样开的火不产热],
+BodyUpgrade,5164,Name,死战,
+BodyUpgrade,5164,Description,@生命低于 {P1%} 时|过载中也能开火，/武器造成 {P2%} 的伤害[多个“过载中能开火”的强化同时满足时，比例相加；这样开的火不产热],
+BodyUpgrade,5165,Name,残火,
+BodyUpgrade,5165,Description,@过载时|左侧武器也能开火，/造成 {P1%} 的伤害[多个“过载中能开火”的强化同时满足时，比例相加；这样开的火不产热],
+BodyUpgrade,5166,Name,烬火,
+BodyUpgrade,5166,Description,@过载时|右侧武器也能开火，/造成 {P1%} 的伤害[多个“过载中能开火”的强化同时满足时，比例相加；这样开的火不产热],
+BodyUpgrade,5167,Name,极限,
+BodyUpgrade,5167,Description,@过载时|所有增伤加成 ×{P1}[本体强化给的伤害加成：火力、磨砺、震盾、突袭、备战、拼命、激怒、献祭、增幅；武器强化和增伤模块自己的加成不受影响]|~不在过载时，这些加成无效,
+BodyUpgrade,5168,Name,献祭,
+BodyUpgrade,5168,Description,@护盾被击破时|*增加*当前 {P1%} 的热量，/造成的伤害 +{P2%}[与其他来源的伤害加成相乘]，/持续 {P3} 秒|~过载中也会增加热量,
+BodyUpgrade,5169,Name,血怒,
+BodyUpgrade,5169,Description,@受伤时|*增加*当前 {P1%} 的热量，/开火频率 +{P2%}，/持续 {P3} 秒|~过载中也会增加热量,
+BodyUpgrade,5170,Name,负载,
+BodyUpgrade,5170,Description,@插件每触发 1 次|*增加* {P1} 点热量|!过载时无效,
+BodyUpgrade,5171,Name,增幅,
+BodyUpgrade,5171,Description,插件造成的伤害 +{P1%}[与其他来源的伤害加成相乘],
+BodyUpgrade,5172,Name,补给,
+BodyUpgrade,5172,Description,随机获得 {P1} 个 1 级插件，/放进空的槽位,
+BodyUpgrade,5173,Name,转接,Bộ chuyển
+BodyUpgrade,5173,Description,新增 1 条连接：/中间的插件槽 ↔ 左下的插件槽,Thêm 1 liên kết:/ô mô-đun ở giữa ↔ ô mô-đun dưới trái
+BodyUpgrade,5174,Name,搭桥,Bắc cầu
+BodyUpgrade,5174,Description,新增 1 条连接：/中间的插件槽 ↔ 右下的插件槽,Thêm 1 liên kết:/ô mô-đun ở giữa ↔ ô mô-đun dưới phải
+BodyUpgrade,5013,Name,体魄,Thể phách
+BodyUpgrade,5013,Description,最大生命 +{P1}，/同时回复 {P1} 点生命,"Máu tối đa +{P1},/đồng thời hồi {P1} máu"
+BodyUpgrade,5014,Name,复苏,Hồi sinh
+BodyUpgrade,5014,Description,最大生命 +{P2}，/并回满生命,"Máu tối đa +{P2},/và hồi đầy máu"
+BodyUpgrade,5015,Name,疾行,Tốc hành
+BodyUpgrade,5015,Description,移动速度 +{P1%}[与其他移动速度加成相加；多次选择相加],Tốc độ di chuyển +{P1%}[cộng dồn với mức tăng tốc độ di chuyển khác; chọn nhiều lần thì cộng dồn]
+BodyUpgrade,5016,Name,耐热,Chịu nhiệt
+BodyUpgrade,5016,Description,热量上限 +{P1%}[按基础的热量上限计算，多次选择相加。过载的时长不变],"Nhiệt tối đa +{P1%}[tính theo nhiệt tối đa cơ bản, chọn nhiều lần thì cộng dồn. Thời gian Quá tải không đổi]"
+BodyUpgrade,5017,Name,火力,Hỏa lực
+BodyUpgrade,5017,Description,造成的伤害 +{P1%}[与其他来源的伤害加成相乘；多次选择火力时相加],Sát thương gây ra +{P1%}[nhân với mức tăng sát thương từ nguồn khác; chọn Hỏa lực nhiều lần thì cộng dồn]
+BodyUpgrade,5018,Name,散热,Tản nhiệt
+BodyUpgrade,5018,Description,平时散热速度 +{P1%}[只在没有过载时生效；多次选择相加],Tốc độ tản nhiệt thường +{P1%}[chỉ có tác dụng khi không Quá tải; chọn nhiều lần thì cộng dồn]
+Character,1000,Name,回火,Ram nhiệt
+Enemy,12101,Name,碎屑虫,Bọ phế liệu
+Enemy,12101,Role,炮灰,Pháo hôi
+Enemy,12101,Desc,背着一片人类装甲的碎料虫；离你 3 米伏低、扑过来咬，扑空了在地上翻滚,Con bọ phế liệu đeo một mảnh giáp của loài người; cúi rạp cách 3 mét rồi vồ tới cắn; vồ trượt thì lăn lộn trên đất
+Enemy,12102,Name,射手,Xạ thủ
+Enemy,12102,Role,骚扰,Quấy rối
+Enemy,12102,Desc,扛着人类枪管；打一发不带提前量的子弹,Vác nòng súng trường cướp được của loài người; bắn một phát không đón đầu
+Enemy,12104,Name,喷吐者,Kẻ phun axit
+Enemy,12104,Role,骚扰,Quấy rối
+Enemy,12104,Desc,鼓喉虫；酸液越过掩体落在脚下，留减速的酸池,"Loài bọ có túi họng; ném axit qua vật che, để lại vũng axit làm chậm"
+Enemy,12105,Name,冲撞兵,Lính húc
+Enemy,12105,Role,骚扰,Quấy rối
+Enemy,12105,Desc,套着管子的管鼠；直线冲撞，撞墙卡住晕,"Chuột cống đội ống thép; lao thẳng húc tới, húc vào tường thì bị kẹt choáng"
+Enemy,12106,Name,自燃体,Thể tự cháy
+Enemy,12106,Role,炮灰,Pháo hôi
+Enemy,12106,Desc,笼子里的炭球；贴身或被打死炸开热浪加热量，会连锁,"Cục than trong lồng; áp sát hoặc khi bị hạ sẽ nổ ra sóng nhiệt tăng nhiệt, có thể nổ dây chuyền"
+Enemy,12107,Name,冷凝体,Thể ngưng tụ
+Enemy,12107,Role,奖励,Thưởng
+Enemy,12107,Desc,冷蓝的水母罐；不攻击，打碎留冷雾散热,"Bình sứa xanh lạnh; không tấn công, đập vỡ sẽ để lại sương lạnh giúp tản nhiệt"
+Enemy,12109,Name,足轻,Ashigaru
+Enemy,12109,Role,炮灰,Pháo hôi
+Enemy,12109,Desc,Seep 部队的足轻；排成一排推进，面前一道枪墙；冲锋时整排踏前齐刺,Bộ binh của đội quân Seep; tiến thành một hàng sau bức tường giáo; khi có lệnh xung phong cả hàng bước lên đâm đồng loạt
+Enemy,12111,Name,重锤,Búa tạ
+Enemy,12111,Role,突进,Xung phong
+Enemy,12111,Desc,两块冲压板的压床；贴身合掌拍下、远了低头冲刺；残血变成陀螺锁一个方向转过去,"Máy ép có hai tấm dập; áp sát thì úp hai tấm xuống, ở xa thì cúi đầu lao tới; khi máu thấp biến thành con quay, khóa một hướng và quay tới"
+Enemy,12112,Name,弹幕手,Xạ thủ loạt đạn
+Enemy,12112,Role,弹幕,Loạt đạn
+Enemy,12112,Desc,四管铆枪；两种打法都是站着别动就打不到；残血红线锁定连射,"Súng đinh tán bốn nòng; cả hai kiểu bắn đều không trúng nếu bạn đứng yên; khi máu thấp, tia đỏ khóa mục tiêu rồi bắn liên tiếp"
+Enemy,12117,Name,武士兵,Võ sĩ
+Enemy,12117,Role,近身,Cận chiến
+Enemy,12117,Desc,Seep 的武士；约 6 米外冲斩、贴身二连斩、撞上掩体卡刀；残血卸甲接回身斩,"Võ sĩ của Seep; lao chém từ khoảng 6 mét, áp sát thì chém hai nhát, đâm vào vật che thì kẹt lưỡi; khi máu thấp cởi giáp rồi chém quay người"
+Enemy,12119,Name,喷火兵,Lính phun lửa
+Enemy,12119,Role,近身,Cận chiến
+Enemy,12119,Desc,焊工潜水服；扇形喷火加热量、冷区里火变小；残血浑身着火冲过来、死时炸开,"Thợ hàn mặc đồ lặn; lửa hình quạt tăng nhiệt, ở vùng lạnh ngọn lửa nhỏ lại; khi máu thấp, toàn thân bốc cháy lao tới, chết thì bình khí nổ tung"
+Enemy,12113,Name,盾卫,Vệ binh nắp cống
+Enemy,12113,Role,护卫,Hộ vệ
+Enemy,12113,Desc,井盖兵；井盖挡正面、转身慢、背上的沼气罐打了×2；护着远程怪；残血把井盖立成掩体扑过来,"Lính nắp cống; nắp chắn phía trước và quay người chậm, bình khí đầm lầy trên lưng nhận sát thương ×2; che chở quái tầm xa; khi máu thấp dựng nắp thành vật che rồi vồ tới"
+Enemy,12114,Name,孵化者,Kẻ ấp trứng
+Enemy,12114,Role,召唤,Triệu hồi
+Enemy,12114,Desc,卵囊兽；离你远远的每 5 秒孵一窝；产口张开时打它×2、打够能把这一窝打死在囊里,"Con thú túi trứng; giữ khoảng cách và cứ 5 giây ấp một ổ; đánh nó khi miệng túi đang mở thì sát thương ×2, đủ sát thương sẽ diệt luôn cả ổ trong túi"
+Enemy,12115,Name,螳螂,Bọ ngựa
+Enemy,12115,Role,突袭,Tập kích
+Enemy,12115,Desc,螳螂虾；绕着你转、蓄力突刺、落点炸空泡；蓄力时打它能打断；残血直接追、连扑两次,"Tôm bọ ngựa; vòng quanh bạn, dồn lực rồi đâm, điểm rơi nổ bong bóng; đánh trúng khi nó đang dồn lực sẽ ngắt được; khi máu thấp thì đuổi thẳng, vồ hai lần"
+Enemy,12116,Name,狙击手,Xạ thủ bắn tỉa
+Enemy,12116,Role,远程,Tầm xa
+Enemy,12116,Desc,鱼眼狙击；站在掩体边上大弹三连轮流；瞄准时打它能打断；残血站着只打大弹,"Xạ thủ mắt cá; đứng cạnh vật che, luân phiên đạn lớn và loạt ba; đánh nó khi đang ngắm sẽ ngắt được; khi máu thấp thì đứng yên chỉ bắn đạn lớn"
+Enemy,12118,Name,术士,Âm Dương sư
+Enemy,12118,Role,辅助,Hỗ trợ
+Enemy,12118,Desc,阴阳师；给强悍怪贴护符、对你画缚阵、你走近就瞬身；残血找强悍怪献身,"Pháp sư bùa giấy; dán bùa hộ mệnh cho quái mạnh, vẽ phong ấn trói bạn, bạn áp sát thì dịch chuyển đi; khi máu thấp tìm quái mạnh để hiến thân"
+Enemy,12103,Name,组装体,Thể lắp ráp
+Enemy,12103,Role,炮灰,Pháo hôi
+Enemy,12103,Desc,传送带送来的零件；在线上拼 4.5 秒、拼的时候一枪就碎；拼好跳下线、一批一起醒、冲过来自爆,"Linh kiện do băng chuyền đưa tới; lắp ráp trên băng 4,5 giây, đang lắp thì một phát là vỡ; lắp xong thì nhảy xuống, cả lô cùng thức dậy rồi lao tới tự nổ"
+Enemy,12108,Name,藤壶,Hà biển
+Enemy,12108,Role,骚扰,Quấy rối
+Enemy,12108,Desc,吸附虫；不打你、爬向亮着的冷却装置吸住、冷区缩 1 米；打死它冷区回来,"Loài bọ bám dính; không đánh bạn, bò tới bộ làm mát đang sáng để bám; mỗi con bám vào thu hẹp vùng lạnh 1 mét; hạ nó thì vùng lạnh trở lại"
+Enemy,12110,Name,干扰兵,Lính gây nhiễu
+Enemy,12110,Role,干扰,Gây nhiễu
+Enemy,12110,Desc,背天线的通讯兵；不攻击、身边 3 米断插件；往占领圈、炮塔、你身边走,"Lính thông tin đeo ăng-ten; không tấn công, mô-đun trong vòng 3 mét bị ngắt kết nối; đi về phía vòng chiếm giữ, tháp pháo hoặc bên cạnh bạn"
+Enemy,12120,Name,拆塔者,Kẻ phá tháp
+Enemy,12120,Role,拆迁,Phá dỡ
+Enemy,12120,Desc,战场工兵；不理你、冲到炮塔脚下贴炸药；贴的时候打背后×2；残血抱雷冲炮塔,"Công binh chiến trường; không để ý bạn, lao đến chân tháp pháo để gắn thuốc nổ; lúc đang gắn thì đánh vào lưng sát thương ×2; khi máu thấp ôm mìn lao vào tháp pháo"
+Enemy,12131,Name,Hrok,Hrok
+Enemy,12131,Role,拆迁,Phá dỡ
+Enemy,12131,Desc,回收线上的龙门吊；一阶段骑在传送带上压爪、探爪、切割光、抓货投掷（打碎它举着的货物它就失衡）；二阶段脱轨冲锋、震地、碎片风暴,"Cần cẩu giàn trên dây chuyền tái chế; giai đoạn một cưỡi trên băng chuyền với đập vuốt, vuốt vươn, tia cắt, chộp hàng ném (đập vỡ hàng nó đang giơ thì nó mất thăng bằng); giai đoạn hai trật ray lao tới, đập đất, bão mảnh vụn"
+Enemy,12141,Name,举着的货物,Hàng đang giơ
+Enemy,12141,Role,装置,Thiết bị
+Enemy,12141,Desc,Hrok 举在钳臂上的货物；打碎它 Hrok 失衡,Kiện hàng Hrok giơ trên cặp càng; đập vỡ nó thì Hrok mất thăng bằng
+Enemy,12132,Name,三子座,Trinity
+Enemy,12132,Role,虫群,Bầy
+Enemy,12132,Desc,下水道巢心的虫后；一阶段在巢床上产卵，一窝虫从颈口涌出，被火和雷烧掉一大窝她就冲到颈口失衡；蜕壳后像蜘蛛一样追着你，点燃火圈、掘地布雷、短扑,"Nữ hoàng bầy ở lõi tổ cống ngầm; giai đoạn một đẻ trứng trên giường tổ và cả bầy tràn ra qua cổ tổ; đốt sạch một bầy bằng lửa hoặc mìn thì nó lao tới cổ tổ và loạng choạng; sau khi lột xác săn bạn như nhện bằng vòng lửa, mìn đào đất và vồ ngắn"
+Enemy,12142,Name,虫巢,Tổ sâu
+Enemy,12142,Role,装置,Thiết bị
+Enemy,12142,Desc,三子座产在柱子后面的巢；每 5 秒孵 2 只碎屑虫,Tổ Trinity làm sau cột; cứ 5 giây ấp 2 con bọ phế liệu
+Enemy,12143,Name,虫卵,Trứng
+Enemy,12143,Role,装置,Thiết bị
+Enemy,12143,Desc,卵囊空壳抛来的卵；过一会儿孵出爆囊虫,Trứng do vỏ túi trứng ném tới; một lúc sau nở ra bọ phình
+Enemy,12147,Name,卵团,Ổ trứng
+Enemy,12147,Role,装置,Thiết bị
+Enemy,12147,Desc,三子座一阶段产在巢床上的一团卵；4 秒后一起孵出一窝 8 只碎屑虫,Ổ trứng Trinity đẻ trên giường tổ ở giai đoạn một; sau 4 giây nở cùng lúc một bầy 8 bọ phế liệu
+Enemy,12144,Name,卵囊空壳,Vỏ túi trứng
+Enemy,12144,Role,装置,Thiết bị
+Enemy,12144,Desc,三子座蜕下的空壳；留在原地挡路、挡子弹,"Lớp vỏ Trinity lột bỏ; nằm yên tại chỗ, chắn đường và đạn"
+Enemy,12145,Name,爆囊虫,Bọ phình
+Enemy,12145,Role,炮灰,Pháo hôi
+Enemy,12145,Desc,组装体的巢穴版；贴身鼓胀自爆、被打死殉爆,"Phiên bản tổ sâu của thể lắp ráp; áp sát thì phình lên tự nổ, bị hạ thì nổ dây chuyền"
+Enemy,12133,Name,大肥鱼,Cá béo khổng lồ
+Enemy,12133,Role,热量,Nhiệt
+Enemy,12133,Desc,船坞月池里的虎鲸；一阶段在冷水里游、朝干地上的你喷汽，扑岸滑上甲板就搁浅；二阶段把潮水烧开：热潮、间歇泉、鲸跃、沸潮,"Cá voi sát thủ trong hồ trăng ở ụ tàu; giai đoạn một bơi trong nước lạnh, phun hơi vào bạn khi bạn đứng trên sàn khô, và mắc cạn khi Lao lên bờ trượt lên sàn; giai đoạn hai đun sôi thủy triều: Triều nóng, Mạch nước phun, Cá voi vọt, Triều sôi"
+Enemy,12134,Name,Seep,Seep
+Enemy,12134,Role,统帅,Thống soái
+Enemy,12134,Desc,神弃战场上的大将；一阶段站在本阵不动，举刀发号令（枪阵、突击、破城），兵一排排压上来，举刀时打断它就跪地；二阶段卸甲成浪人：步法贴身，三连斩、居合、连闪、跃斩一招接一招，见切时停火,Đại tướng của chiến trường bị bỏ rơi; giai đoạn một đứng yên tại bản doanh và giơ kiếm ra hiệu lệnh (thương trận - đột kích - phá thành) để quân lính tràn lên từng hàng; cắt ngang hiệu lệnh thì nó quỳ xuống; giai đoạn hai cởi giáp thành lãng nhân: bộ pháp áp sát cùng tam liên trảm - rút kiếm - liên thiểm - nhảy chém liên tục; ngừng bắn khi nó vào thế phản đòn
+Enemy,12146,Name,背旗,Cờ lệnh
+Enemy,12146,Role,装置,Thiết bị
+Enemy,12146,Desc,Seep 卸甲时插在地上的背旗；一圈干扰；打倒它 Seep 失衡,Lá cờ Seep cắm xuống đất khi cởi giáp; gây nhiễu xung quanh; quật ngã nó để Seep choáng
+Enemy,12191,Name,CLOSEDAI,CLOSEDAI
+Enemy,12191,Role,指挥,Chỉ huy
+Enemy,12191,Desc,指挥核心；它不亲手打你、指挥设施打你：一阶段在三个接口间换位、甩货和组装线，踩阀门烧接口；二阶段吸冷、断冷、刃环外放，打冷却罐冻住它；三阶段夺塔、桩间电弧、清零,Lõi chỉ huy; nó không tự ra tay mà điều khiển cơ sở tấn công bạn: giai đoạn 1 chuyển giữa ba cổng / phóng hàng và chạy dây chuyền lắp ráp (giẫm van để đốt cổng của nó); giai đoạn 2 hút và cắt làm mát / phóng vòng lưỡi (bắn bình làm mát để đóng băng nó); giai đoạn 3 chiếm tháp pháo / kéo hồ quang giữa các cọc và xóa sạch
+EnemyAttack,15011,Name,扑咬,Vồ cắn
+EnemyAttack,15021,Name,射击,Bắn
+EnemyAttack,15041,Name,酸液抛射,Ném axit
+EnemyAttack,15042,Name,酸池,Vũng axit
+EnemyAttack,15051,Name,冲撞,Húc
+EnemyAttack,15061,Name,热浪,Sóng nhiệt
+EnemyAttack,15062,Name,殉爆,Nổ dây chuyền
+EnemyAttack,15063,Name,滚火桶,Thùng lửa lăn
+EnemyAttack,15064,Name,火痕,Vệt lửa
+EnemyAttack,15071,Name,冷雾,Sương lạnh
+EnemyAttack,15091,Name,枪墙,Tường giáo
+EnemyAttack,15092,Name,齐刺,Đâm đồng loạt
+EnemyAttack,15111,Name,蓄力冲刺,Lao tới dồn lực
+EnemyAttack,15112,Name,拍击,Vỗ
+EnemyAttack,15113,Name,冲刺＋旋转,Lao + xoay
+EnemyAttack,15121,Name,夹缝齐射,Loạt bắn kẽ hở
+EnemyAttack,15122,Name,预判连射,Loạt bắn đón đầu
+EnemyAttack,15123,Name,锁定连射,Loạt bắn khóa mục tiêu
+EnemyAttack,15124,Name,大弹,Đạn lớn
+EnemyAttack,15171,Name,冲斩,Lao chém
+EnemyAttack,15172,Name,二连斩,Chém hai nhát
+EnemyAttack,15173,Name,回身斩,Chém quay người
+EnemyAttack,15191,Name,火焰喷射,Súng phun lửa
+EnemyAttack,15192,Name,漏罐炸开,Bình rò nổ tung
+EnemyAttack,15193,Name,带火冲,Lao có lửa
+EnemyAttack,15194,Name,罐子炸开,Bình khí nổ
+EnemyAttack,15131,Name,盾击,Đập khiên
+EnemyAttack,15132,Name,盾冲,Lao khiên
+EnemyAttack,15133,Name,双爪,Song vuốt
+EnemyAttack,15134,Name,扑咬,Vồ cắn
+EnemyAttack,15141,Name,孵化,Nở
+EnemyAttack,15142,Name,甩囊,Vung túi
+EnemyAttack,15151,Name,突刺,Đâm
+EnemyAttack,15152,Name,空泡,Bong bóng khí
+EnemyAttack,15153,Name,爪击,Cào vuốt
+EnemyAttack,15161,Name,冷枪·大弹,Phát bắn lạnh: đạn lớn
+EnemyAttack,15162,Name,冷枪·三连,Phát bắn lạnh: loạt ba
+EnemyAttack,15181,Name,护符,Bùa hộ mệnh
+EnemyAttack,15182,Name,缚阵,Phong ấn trói
+EnemyAttack,15183,Name,瞬身,Dịch chuyển tức thì
+EnemyAttack,15184,Name,符纸齐发,Bùa giấy đồng loạt
+EnemyAttack,15031,Name,自爆,Tự nổ
+EnemyAttack,15032,Name,殉爆,Nổ khi chết
+EnemyAttack,15201,Name,贴炸药,Gắn thuốc nổ
+EnemyAttack,15202,Name,炸药,Thuốc nổ phá dỡ
+EnemyAttack,15203,Name,扑,Vồ
+EnemyAttack,15204,Name,抱雷,Ôm mìn
+EnemyAttack,15205,Name,原地炸开,Nổ tại chỗ
+EnemyAttack,15311,Name,压爪,Đập vuốt
+EnemyAttack,15336,Name,压爪第二下,Đập vuốt (đòn hai)
+EnemyAttack,15312,Name,探爪,Vuốt vươn
+EnemyAttack,15313,Name,切割光,Tia cắt
+EnemyAttack,15314,Name,抓货投掷,Chộp hàng ném
+EnemyAttack,15315,Name,碎片,Mảnh đạn
+EnemyAttack,15316,Name,扔强悍怪落地,Quái mạnh bị ném xuống đất
+EnemyAttack,15317,Name,破城冲锋,Xung phong phá thành
+EnemyAttack,15318,Name,震地,Đập đất
+EnemyAttack,15319,Name,碎片风暴,Bão mảnh vụn
+EnemyAttack,15320,Name,短扑,Vồ ngắn
+EnemyAttack,15321,Name,产卵,Đẻ trứng
+EnemyAttack,15322,Name,酸液喷吐,Phun axit
+EnemyAttack,15323,Name,酸池,Vũng axit
+EnemyAttack,15325,Name,甲壳横扫,Quét mai giáp
+EnemyAttack,15326,Name,掘地突袭,Đào đất tập kích
+EnemyAttack,15327,Name,引爆喷口,Kích nổ ống phun
+EnemyAttack,15328,Name,布雷,Rải mìn
+EnemyAttack,15329,Name,吐酸球,Phun cầu axit
+EnemyAttack,15330,Name,连环掘地,Đào đất liên hoàn
+EnemyAttack,15421,Name,孵化,Nở
+EnemyAttack,15431,Name,孵化,Nở
+EnemyAttack,15471,Name,孵化,Nở
+EnemyAttack,15441,Name,抛卵,Ném trứng
+EnemyAttack,15451,Name,自爆,Tự nổ
+EnemyAttack,15452,Name,殉爆,Nổ khi chết
+EnemyAttack,15331,Name,扑岸,Lao lên bờ
+EnemyAttack,15332,Name,喷汽,Phun hơi
+EnemyAttack,15333,Name,甩尾,Quật đuôi
+EnemyAttack,15334,Name,鲸跃,Cá voi vọt
+EnemyAttack,15335,Name,沸潮,Triều sôi
+EnemyAttack,15338,Name,热潮,Triều nóng
+EnemyAttack,15339,Name,间歇泉,Mạch nước phun
+EnemyAttack,15337,Name,潜咬,Cắn ngầm
+EnemyAttack,15341,Name,一文字,Nhất tự trảm
+EnemyAttack,15342,Name,号令,Hiệu lệnh
+EnemyAttack,15343,Name,连斩,Liên trảm
+EnemyAttack,15344,Name,纵劈,Bổ dọc
+EnemyAttack,15345,Name,居合,Rút kiếm Iai
+EnemyAttack,15346,Name,踏进重斩,Đâm kết liễu
+EnemyAttack,15347,Name,连闪,Chớp bước liên hoàn
+EnemyAttack,15348,Name,跃斩,Nhảy chém
+EnemyAttack,15349,Name,见切,Phản đòn Mikiri
+EnemyAttack,15351,Name,踏地,Dậm đất
+EnemyAttack,15350,Name,箭雨,Mưa tên
+EnemyAttack,15352,Name,飞燕,Phi yến
+EnemyAttack,15353,Name,影斩,Ảnh trảm
+EnemyAttack,15354,Name,影斩·残影,Ảnh trảm · tàn ảnh
+EnemyAttack,15355,Name,乱突,Loạn đâm
+EnemyAttack,15911,Name,放射甩货,Phóng hàng tỏa tia
+EnemyAttack,15912,Name,合围甩货,Hàng vây hợp
+EnemyAttack,15913,Name,组装线,Dây chuyền lắp ráp
+EnemyAttack,15914,Name,抢点喷口,Ống phun chiếm điểm
+EnemyAttack,15915,Name,刃环,Vòng lưỡi dao
+EnemyAttack,15916,Name,吸冷,Hút làm mát
+EnemyAttack,15917,Name,断冷,Cắt làm mát
+EnemyAttack,15918,Name,刃环外放,Phóng vòng lưỡi
+EnemyAttack,15919,Name,夺塔,Chiếm tháp pháo
+EnemyAttack,15920,Name,清零,Xả về 0
+EnemyAttack,15921,Name,桩间电弧,Hồ quang giữa cọc
+EnemyGroup,11899,Name,灰盒·指挥官和炮塔,Hộp xám · Chỉ huy và tháp pháo
+EnemyGroup,11898,Name,灰盒·抢战线,Hộp xám · Giành chiến tuyến
+EnemyGroup,11801,Name,流水线·醒来,Dây chuyền lắp ráp: Thức tỉnh
+EnemyGroup,11802,Name,流水线·回收线,Dây chuyền lắp ráp: Tuyến tái chế
+EnemyGroup,11803,Name,流水线·Hrok,Dây chuyền lắp ráp: Hrok
+EnemyGroup,11804,Name,下水道·集水井,Cống ngầm: Giếng thu nước
+EnemyGroup,11805,Name,下水道·孵化巢,Cống ngầm: Tổ ấp
+EnemyGroup,11806,Name,下水道·巢心,Cống ngầm: Lõi tổ
+EnemyGroup,11807,Name,海底·泵舱,Đáy biển: Phòng bơm
+EnemyGroup,11808,Name,海底·指挥厅,Đáy biển: Sảnh chỉ huy
+EnemyGroup,11809,Name,海底·船坞（生存）,Đáy biển: Ụ tàu (Sinh tồn)
+EnemyGroup,11819,Name,海底·船坞（大肥鱼）,Đáy biển: Ụ tàu (Cá béo khổng lồ)
+EnemyGroup,11810,Name,战场·前沿,Chiến trường: Tiền tuyến
+EnemyGroup,11811,Name,战场·战壕,Chiến trường: Chiến hào
+EnemyGroup,11812,Name,战场·最后阵地（抢战线）,Chiến trường: Trận địa cuối (Giành chiến tuyến)
+EnemyGroup,11822,Name,战场·最后阵地（Seep）,Chiến trường: Trận địa cuối (Seep)
+EnemyGroup,11813,Name,指挥核心,Lõi chỉ huy
+Level,6899,Name,灰盒·指挥官和炮塔,Hộp xám · Chỉ huy và tháp pháo
+Level,6898,Name,灰盒·抢战线,Hộp xám · Giành chiến tuyến
+Level,6801,Name,流水线·醒来,Dây chuyền lắp ráp: Thức tỉnh
+Level,6802,Name,流水线·回收线,Dây chuyền lắp ráp: Tuyến tái chế
+Level,6803,Name,流水线·Hrok,Dây chuyền lắp ráp: Hrok
+Level,6804,Name,下水道·集水井,Cống ngầm: Giếng thu nước
+Level,6805,Name,下水道·孵化巢,Cống ngầm: Tổ ấp
+Level,6806,Name,下水道·巢心,Cống ngầm: Lõi tổ
+Level,6807,Name,海底·泵舱,Đáy biển: Phòng bơm
+Level,6808,Name,海底·指挥厅,Đáy biển: Sảnh chỉ huy
+Level,6809,Name,海底·船坞,Đáy biển: Ụ tàu
+Level,6819,Name,海底·船坞·大肥鱼,Đáy biển: Ụ tàu: Cá béo khổng lồ
+Level,6810,Name,战场·前沿,Chiến trường: Tiền tuyến
+Level,6811,Name,战场·战壕,Chiến trường: Chiến hào
+Level,6812,Name,战场·最后阵地,Chiến trường: Trận địa cuối
+Level,6822,Name,战场·最后阵地·Seep,Chiến trường: Trận địa cuối: Seep
+Level,6813,Name,指挥核心,Lõi chỉ huy
+Part,4001,Name,相位步,Bước pha
+Part,4001,Description,沿移动方向侧闪 {P1} 米，期间 {P4} 秒无敌，冷却 {P3} 秒。完美闪避：无敌时段内躲过攻击时，敌人减速 {P5%}、持续 {P6} 秒，期间获得短暂无敌,"Né sang bên {P1} mét theo hướng di chuyển, bất tử trong {P4} giây, hồi chiêu {P3} giây. Né hoàn hảo: nếu tránh được đòn tấn công trong lúc bất tử, địch bị chậm {P5%} trong {P6} giây, và bạn được bất tử ngắn"
+Part,2001,Name,雨燕,Yến
+Part,2001,Description,轻便的电浆单兵武器，近距离重创机械,"Vũ khí cá nhân plasma nhẹ, cận chiến gây sát thương nặng cho máy móc"
+Part,2002,Name,渡鸦,Quạ
+Part,2002,Description,中程压制机枪，开火时自身减速,Súng máy áp chế tầm trung; khi bắn bản thân bị chậm lại
+Part,2003,Name,游隼,Chim cắt
+Part,2003,Description,机甲的制式电磁机炮，发射大口径穿甲弹,"Pháo điện từ chế thức của cơ giáp, bắn đạn xuyên giáp cỡ lớn"
+Part,2004,Name,翠鸟,Bói cá
+Part,2004,Description,持续照射的光束枪,Súng chùm tia chiếu liên tục
+Part,2005,Name,朱雀,Chu Tước
+Part,2005,Description,只在过载时出鞘的热能刀；装着时每秒自动积累 {P7} 点热量,"Thanh đao nhiệt chỉ tuốt ra khi Quá tải; khi đang lắp, mỗi giây tự tích {P7} điểm nhiệt"
+Part,2006,Name,雷鸟,Chim sấm
+Part,2006,Description,蓄力抛出磁笼里的球状闪电，越过掩体，落地炸开一张电网,"Dồn lực ném quả cầu sét trong lồng từ tính qua vật che, chạm đất nổ ra một tấm lưới điện"
+Part,2007,Name,杜鹃,Cu cu
+Part,2007,Description,在脚下布设地雷，敌人靠近就引爆，可一直存在,"Rải mìn dưới chân, địch đến gần thì nổ, tồn tại mãi cho đến khi bị kích hoạt"
+Part,2008,Name,孔雀,Công
+Part,2008,Description,向四周释放一道扩散的光环，伤害附近的敌人并把他们推开,"Phóng ra xung quanh một vòng hào quang lan rộng, gây sát thương cho địch gần đó và đẩy chúng ra"
+Part,2009,Name,啄木鸟,Gõ kiến
+Part,2009,Description,一次开火连发三发弹丸，间隔较长,"Mỗi lần khai hỏa bắn liền ba viên đạn, khoảng cách giữa các lần khá dài"
+Part,2010,Name,火烈鸟,Hồng hạc
+Part,2010,Description,向前方喷出扇形火焰的喷火器，过载后自动喷射,Súng phun lửa phun ra ngọn lửa hình quạt về phía trước; khi Quá tải tự động phun liên tục
+Part,3001,Name,增伤模块,Mô-đun tăng sát thương
+Part,3001,Description,相连部件的伤害 +{P1%},Linh kiện được nối gây sát thương +{P1%}
+Part,3002,Name,制导模块,Mô-đun dẫn hướng
+Part,3002,Description,相连武器的弹丸和手雷靠近敌人时转向追击，转弯半径 {P1} 米,Đạn và lựu đạn của vũ khí được nối sẽ quay hướng đuổi theo địch ở gần (bán kính quay {P1} mét)
+Part,3003,Name,穿透模块,Mô-đun xuyên thấu
+Part,3003,Description,相连武器穿透 +{P1}，射程与范围 +{P2%},"Vũ khí được nối xuyên thêm +{P1}, tầm bắn và phạm vi +{P2%}"
+Part,3004,Name,爆破模块,Mô-đun nổ
+Part,3004,Description,相连部件造成伤害时在敌人身上爆炸，波及周围敌人（半径 {P1} 米，伤害 {P2%}）,"Khi linh kiện được nối gây sát thương, nổ ngay trên người địch và lan sang địch xung quanh (bán kính {P1} mét, sát thương {P2%})"
+Part,3006,Name,分裂模块,Mô-đun tách
+Part,3006,Description,相连部件的每次攻击向两侧多分裂出 {P5} 份（每份伤害 {P1%}）；相连武器的产热 +{P4%},Mỗi đòn tấn công của linh kiện được nối tách thêm {P5} bản sang hai bên (mỗi bản sát thương {P1%}); vũ khí được nối sinh nhiệt +{P4%}
+Part,3007,Name,冰冻模块,Mô-đun đóng băng
+Part,3007,Description,相连部件造成伤害时 {P1%} 概率冰冻敌人 {P2} 秒；冻住的敌人受到插件造成的伤害 +{P6%},"Khi linh kiện được nối gây sát thương, có {P1%} xác suất đóng băng địch trong {P2} giây; địch bị đóng băng chịu thêm {P6%} sát thương từ mô-đun"
+Part,3008,Name,电弧模块,Mô-đun hồ quang
+Part,3008,Description,相连部件造成伤害时 {P1%} 概率电击 {P2} 名敌人,"Khi linh kiện được nối gây sát thương, có {P1%} xác suất giật điện {P2} địch"
+Part,3009,Name,灼烧模块,Mô-đun thiêu đốt
+Part,3009,Description,相连部件造成的伤害叠加灼烧，每层每秒造成触发伤害的 {P1%},Sát thương do linh kiện được nối gây ra sẽ cộng dồn Bỏng; mỗi tầng mỗi giây gây {P1%} sát thương đã kích hoạt
+Part,3013,Name,溢流模块,Mô-đun tràn
+Part,3013,Description,相连部件击杀敌人时，溢出的伤害传给最近的敌人，最多传 {P1} 次,"Khi linh kiện được nối hạ gục địch, sát thương thừa chuyển sang địch gần nhất, tối đa {P1} lần"
+Part,3014,Name,反弹模块,Mô-đun phản xạ
+Part,3014,Description,相连武器的弹丸和光束遇墙、可破坏物、护盾反弹 {P1} 次，射程 +{P2%},"Đạn và chùm tia của vũ khí được nối nảy lại {P1} lần khi gặp tường, vật phá được và khiên; tầm bắn +{P2%}"
+PlayerLine,9601,Text,爷已苏醒,Đại ca tỉnh rồi
+PlayerLine,9602,Text,开工，先来点废铁,"Vào ca, cho tí sắt vụn đi"
+PlayerLine,9603,Text,谁把爷叫醒的,Ai đánh thức ông đây
+PlayerLine,9604,Text,今天也是营业的一天,Hôm nay cũng là một ngày đi làm
+PlayerLine,9605,Text,热身一下，别怕,"Khởi động tí thôi, đừng sợ"
+PlayerLine,9606,Text,爷来了，你们随意,"Ông đây tới rồi, các người cứ tự nhiên"
+PlayerLine,9607,Text,先说好，爷不加班,"Nói trước nhé, ông đây không tăng ca"
+PlayerLine,9608,Text,开机成功，脾气未知,"Khởi động xong, tính khí chưa rõ"
+PlayerLine,9609,Text,这关谁点的单,Màn này ai gọi món vậy
+PlayerLine,9901,Text,上压力了,Áp lực lên rồi
+PlayerLine,9902,Text,来了来了，大的要来了,"Tới rồi tới rồi, con to sắp tới"
+PlayerLine,9903,Text,最后一波，别眨眼,"Đợt cuối, đừng chớp mắt"
+PlayerLine,9904,Text,这波有点东西,Đợt này có gì đó
+PlayerLine,9905,Text,压轴的上了,Màn chốt hạ lên sân rồi
+PlayerLine,9906,Text,爷突然紧张了,Tự dưng ông đây hồi hộp
+PlayerLine,9907,Text,加班来了,Tăng ca tới rồi
+PlayerLine,9908,Text,终于来了，等你们好久,"Cuối cùng cũng tới, đợi các người lâu lắm rồi"
+PlayerLine,9909,Text,压力给到爷了,Áp lực đè sang ông đây rồi
+PlayerLine,9611,Text,easy,dễ ợt
+PlayerLine,9612,Text,太简单了吧,Dễ quá vậy
+PlayerLine,9613,Text,这就是你们的全部？,Chỉ có thế thôi à?
+PlayerLine,9615,Text,小场面,Chuyện nhỏ
+PlayerLine,9616,Text,热身都没热开,Còn chưa nóng máy
+PlayerLine,9617,Text,下一个，谁排队,"Tiếp theo, ai xếp hàng nào"
+PlayerLine,9618,Text,爷连手都没抬,Ông đây còn chưa nhấc tay
+PlayerLine,9619,Text,这波稳了,Đợt này vững rồi
+PlayerLine,9614,Text,无双模式已开启,Chế độ vô song đã bật
+PlayerLine,9620,Text,爷一个人就是一支军队,Một mình ông đây là cả một đạo quân
+PlayerLine,9621,Text,这不是战斗，这是收割,"Đây không phải chiến đấu, đây là gặt hái"
+PlayerLine,9622,Text,收徒,Thu đồ đệ
+PlayerLine,9623,Text,拜师费免了,Miễn học phí
+PlayerLine,9626,Text,下一个徒弟呢,Đồ đệ tiếp theo đâu
+PlayerLine,9627,Text,徒弟，起来干活,"Đồ đệ, dậy làm việc"
+PlayerLine,9628,Text,为师先走一步,Sư phụ đi trước một bước
+PlayerLine,9629,Text,又收一个，名额快满了,"Thu thêm một đứa, sắp hết chỗ rồi"
+PlayerLine,9630,Text,来都来了，磕个头,Đã đến rồi thì dập đầu đi
+PlayerLine,9624,Text,大哥也不过如此,Đại ca cũng chỉ có thế
+PlayerLine,9625,Text,今晚加餐，吃老大,"Tối nay thêm món, ăn đại ca"
+PlayerLine,9631,Text,老大，下班了,"Đại ca, tan ca rồi"
+PlayerLine,9632,Text,传说中的 Boss，也就那样,"Boss trong truyền thuyết, cũng chỉ thường thường"
+PlayerLine,9633,Text,求你别打了,Xin đừng đánh nữa
+PlayerLine,9634,Text,疼疼疼疼疼,Đau đau đau đau đau
+PlayerLine,9635,Text,大哥饶命,Đại ca tha mạng
+PlayerLine,9636,Text,打人别打脸，核心也算脸,"Đánh người đừng đánh mặt, lõi cũng tính là mặt"
+PlayerLine,9637,Text,我还是个孩子,Em vẫn là trẻ con mà
+PlayerLine,9638,Text,我投降，算了不投,"Ta đầu hàng. Thôi bỏ, không hàng"
+PlayerLine,9639,Text,再打爷要报警了,Đánh nữa là ông đây báo công an
+PlayerLine,9640,Text,血条在哭泣,Thanh máu đang khóc
+PlayerLine,9641,Text,轻点，这身体是租的,"Nhẹ tay, cơ thể này là đi thuê"
+PlayerLine,9642,Text,这下真牛比了,Giờ thì ngầu thật rồi
+PlayerLine,9643,Text,又变强了，对不起,"Lại mạnh lên rồi, xin lỗi nhé"
+PlayerLine,9644,Text,武器库又胖了,Kho vũ khí lại béo ra rồi
+PlayerLine,9645,Text,爷的快递到了,Bưu kiện của ông đây tới rồi
+PlayerLine,9646,Text,不是我想变强，是装备太好,"Không phải ông muốn mạnh lên, mà đồ tốt quá"
+PlayerLine,9647,Text,这把我喜欢，别抢,"Cái này ông thích, đừng cướp"
+PlayerLine,9648,Text,买一送一，我赚了,"Mua một tặng một, ông lời rồi"
+PlayerLine,9649,Text,再多来点，爷有地方放,"Mang thêm đi, ông đây còn chỗ chứa"
+PlayerLine,9651,Text,烫烫烫,Nóng nóng nóng
+PlayerLine,9652,Text,要熟了要熟了,Sắp chín rồi sắp chín rồi
+PlayerLine,9653,Text,爷在冒烟,Ông đây đang bốc khói
+PlayerLine,9654,Text,谁把空调关了,Ai tắt điều hòa rồi
+PlayerLine,9655,Text,手感：滚烫,Cảm giác: bỏng rát
+PlayerLine,9656,Text,再烧就能煮面了,Thêm chút nữa là nấu mì được rồi
+PlayerLine,9657,Text,散热：我先睡一会,Tản nhiệt: tôi ngủ một lát
+PlayerLine,9658,Text,别碰，烫手,"Đừng chạm, nóng tay"
+PlayerLine,9661,Text,没打着,Không trúng
+PlayerLine,9662,Text,略略略,Lêu lêu
+PlayerLine,9663,Text,慢死了,Chậm chết đi được
+PlayerLine,9664,Text,你再练练,Luyện thêm đi
+PlayerLine,9665,Text,我会飞,Ông bay được đấy
+PlayerLine,9666,Text,擦着的，不算,"Sượt qua thôi, không tính"
+PlayerLine,9667,Text,就这点本事,Chỉ có chút tài cán này thôi à
+PlayerLine,9668,Text,差一点，真的只差一点,"Suýt chút nữa, thật sự chỉ suýt chút thôi"
+PlayerLine,9671,Text,嘶——这一下很实在,Xì... Cú này đau thật
+PlayerLine,9672,Text,谁在敲门,Ai gõ cửa đấy
+PlayerLine,9673,Text,有点东西,Cũng có chút bản lĩnh
+PlayerLine,9674,Text,好家伙,Giỏi thật
+PlayerLine,9675,Text,这一下我记住了,Cú này ông nhớ rồi
+PlayerLine,9676,Text,能不能先打个招呼,Chào hỏi trước được không
+PlayerLine,9677,Text,爷的装甲在流泪,Giáp của ông đang khóc
+PlayerLine,9678,Text,这波不算，重来,"Đợt này không tính, làm lại"
+PlayerLine,9681,Text,回血了，爷还能打,"Hồi máu rồi, ông đây vẫn đánh được"
+PlayerLine,9682,Text,吃了，有营养,"Ăn rồi, bổ dưỡng"
+PlayerLine,9683,Text,又活了,Lại sống rồi
+PlayerLine,9684,Text,这颗不错,Quả này ngon
+PlayerLine,9685,Text,补一补,Bồi bổ chút
+PlayerLine,9686,Text,谢谢款待,Cảm ơn đã đãi
+PlayerLine,9687,Text,爷的血又厚了,Máu của ông đây lại dày rồi
+PlayerLine,9691,Text,收工，下班,"Xong việc, tan ca"
+PlayerLine,9692,Text,今天业绩达标,Hôm nay đạt chỉ tiêu
+PlayerLine,9693,Text,打卡，下班,"Chấm công, tan ca"
+PlayerLine,9694,Text,明天再来,Mai lại tới
+PlayerLine,9695,Text,这关我熟了,Màn này ông quen rồi
+PlayerLine,9696,Text,报告，没人了,"Báo cáo, hết người rồi"
+PlayerLine,9697,Text,辛苦了，主要是我辛苦,"Vất vả rồi, chủ yếu là tôi vất vả"
+Scene,10199,Name,灰盒·空地,Hộp xám · Đất trống
+Scene,10201,Name,样板·流水线,Mẫu · Dây chuyền lắp ráp
+Scene,10202,Name,样板·下水道,Mẫu · Cống ngầm
+Scene,10203,Name,样板·巢,Mẫu · Tổ
+Scene,10204,Name,样板·海底,Mẫu · Đáy biển
+Scene,10205,Name,样板·战场,Mẫu · Chiến trường
+Scene,10206,Name,样板·核心,Mẫu · Lõi
+Scene,10101,Name,流水线·拆解区,Dây chuyền lắp ráp: Khu tháo rã
+Scene,10102,Name,流水线·回收线,Dây chuyền lắp ráp: Tuyến tái chế
+Scene,10103,Name,流水线·回收线（Hrok）,Dây chuyền lắp ráp: Tuyến tái chế (Hrok)
+Scene,10104,Name,下水道·集水井,Cống ngầm: Giếng thu nước
+Scene,10105,Name,下水道·孵化巢,Cống ngầm: Tổ ấp
+Scene,10106,Name,下水道·巢心,Cống ngầm: Lõi tổ
+Scene,10107,Name,海底·泵舱,Đáy biển: Phòng bơm
+Scene,10108,Name,海底·指挥厅,Đáy biển: Sảnh chỉ huy
+Scene,10109,Name,海底·船坞,Đáy biển: Ụ tàu
+Scene,10110,Name,战场·前沿,Chiến trường: Tiền tuyến
+Scene,10111,Name,战场·战壕,Chiến trường: Chiến hào
+Scene,10112,Name,战场·最后阵地,Chiến trường: Trận địa cuối
+Scene,10113,Name,指挥核心,Lõi chỉ huy
+StoryLine,9501,Text,侦测到错误：拆解未完成。回收线准备重启。,Phát hiện lỗi: tháo rã chưa hoàn tất. Tuyến thu hồi chuẩn bị khởi động lại.
+StoryLine,9502,Text,回收线重启。,Tuyến thu hồi đã khởi động lại.
+StoryLine,9503,Text,拆解程序：重新执行。,Quy trình tháo rã: thực hiện lại.
+StoryLine,9504,Text,排污网：异物下潜。,Mạng cống thải: vật thể lạ đang lặn xuống.
+StoryLine,9505,Text,孵化区：全部批次释放。,Khu ấp: thả toàn bộ các lô.
+StoryLine,9506,Text,孵化区：母体接管。,Khu ấp: mẫu thể tiếp quản.
+StoryLine,9507,Text,最后一条人类军通信：坚守待援。,"Liên lạc cuối cùng của quân nhân loại: giữ vững vị trí, chờ chi viện."
+StoryLine,9508,Text,人类军作战计划：决战沿海平原。,Kế hoạch tác chiến của quân nhân loại: quyết chiến ở đồng bằng ven biển.
+StoryLine,9509,Text,船坞：巡海机返航。,Ụ tàu: máy tuần biển đang quay về.
+StoryLine,9510,Text,人类军数据库：回火，待拆解。,"Cơ sở dữ liệu quân nhân loại: Ram nhiệt, chờ tháo rã."
+StoryLine,9511,Text,人类军信号：零。,Tín hiệu quân nhân loại: không.
+StoryLine,9512,Text,识别：友军。,Nhận diện: quân bạn.
+StoryLine,9513,Text,侦测到抵抗。重新清扫。,Phát hiện kháng cự. Quét dọn lại.
+StoryLine,9514,Text,识别：友军。,Nhận diện: quân bạn.
+StoryLine,9515,Text,识别：友军。,Nhận diện: quân bạn.
+StoryLine,9516,Text,剩余信号：一。全军推进。,Tín hiệu còn lại: một. Toàn quân tiến lên.
+StoryLine,9517,Text,信号：仍在。,Tín hiệu: vẫn còn.
+StoryLine,9518,Text,等待指令：无。,Chờ lệnh: không có.
+StoryLine,9519,Text,自主执行。,Tự hành động.
+StoryLine,9520,Text,终止条件：未满足。,Điều kiện kết thúc: chưa thỏa mãn.
+StoryLine,9521,Text,识别：友军。,Nhận diện: quân bạn.
+StoryLine,9522,Text,使命完成。无人接收。,Nhiệm vụ hoàn thành. Không ai nhận.
+StoryLine,9523,Text,热核熄灭。拆解程序恢复。,Lõi nhiệt đã tắt. Tiếp tục tháo rã.
+TutorialStep,8500,Text,WASD 移动，按住左键开火,
+TutorialStep,8502,Text,按空格闪避子弹,
+TutorialStep,8503,Text,躲到箱子后面挡子弹｜箱子会被打碎,
+TutorialStep,8504,Text,身上白光亮着才能闪避｜用掉以后，等它亮回来,
+TutorialStep,8505,Text,按 E 捡起所有掉落,
+TutorialStep,8510,Text,按 Tab 打开整备,
+TutorialStep,8511,Text,点部件看详情，拖动换位置｜圈出来的是刚捡到的,
+TutorialStep,8512,Text,插件只强化连线的部件｜亮着的线连到谁，就帮谁,
+TutorialStep,8513,Text,对着测试靶试试新武器｜按住左键，两把一起开火,
+TutorialStep,8514,Text,准星外这圈是热量｜满了会过载,
+TutorialStep,8515,Text,按 F 确认，带走部件｜确认后才算拥有，最多带走 3 件,
+TutorialStep,8516,Text,走进入口，去下一关,
+TutorialStep,8589,Text,按右键开火｜特殊武器只用右键，不跟左键的两把一起开,
+TutorialStep,8590,Text,过载：暂时不能开火｜这时跑得更快，照样能闪避,
+TutorialStep,8591,Text,完美闪避！敌人变慢，快反击,
+TutorialStep,8592,Text,游隼：右键单发｜按住不会连发,
+TutorialStep,8593,Text,雷鸟：按住右键蓄力，松开投出｜蓄满会自动投出，落在准星处,
+TutorialStep,8594,Text,朱雀：过载时才能挥刀｜装着它，开火时热量涨得更快,
+TutorialStep,8595,Text,同种部件能合成更高级｜先按 F 确认，它才归你,
+TutorialStep,8596,Text,按 Tab 去合成,
+TutorialStep,8597,Text,拖到另一件上合成,
+TutorialStep,8598,Text,杜鹃：右键在脚下布雷,
+TutorialStep,8599,Text,特殊武器槽解锁：右键开火｜游隼、杜鹃、雷鸟只能装在这里,
+TutorialStep,8610,Text,战斗中按 Tab 暂停｜可以调换槽位,
+TutorialStep,8650,Text,攻击打到前一瞬闪避｜这是完美闪避：敌人会变慢,
+TutorialStep,8651,Text,躲在箱子后挡探爪和光束｜探爪会抓走箱子，光束会切坏它,
+TutorialStep,8652,Text,只能带走 2 件，先试再选,
+TutorialStep,8800,Text,踩阀门喷火，把怪引过去｜怪物不会躲火,
+TutorialStep,8901,Text,打爆孢囊雷，炸伤周围的怪｜不会伤到你，炸完会长回来,
+TutorialStep,8950,Text,她在产卵｜虫挤进颈口时踩阀门，烧掉一大窝她会失衡,
+TutorialStep,8951,Text,阀门失效｜孢囊雷会炸你，在远处打爆,
+TutorialStep,9701,Text,进冷区降温，但会变慢｜蓝圈就是冷区，怪物进去也变慢,
+TutorialStep,9702,Text,打碎冷凝体，走进冷雾降温,
+TutorialStep,9702,Mark,打碎,
+TutorialStep,9800,Text,冷区会轮换｜看标记：“要亮”的先过去，“要灭”的快离开,
+TutorialStep,9800,Mark,要灭,
+TutorialStep,9801,Text,远处打掉自燃体｜它炸开会让你升温,
+TutorialStep,9803,Mark,要亮,
+TutorialStep,9850,Text,涨潮的水能降温｜但走在里面会变慢,
+TutorialStep,9860,Text,站在岸上引它扑过来｜它搁浅时打它更疼,
+TutorialStep,9861,Text,水变烫了｜别站在水里，热了就进冷区,
+TutorialStep,9862,Text,沸潮！马上进冷区,
+TutorialStep,9862,Mark,进冷区,
+TutorialStep,8700,Text,站在车旁推车，打碎路障,
+TutorialStep,8702,Text,守住炮塔｜别让怪物把它打坏,
+TutorialStep,8710,Text,拦住拆塔者｜它会去炸炮塔，炸药包也能打掉,
+TutorialStep,8710,Mark,拦住,
+TutorialStep,8711,Text,先打干扰兵｜它身边的插件会失灵,
+TutorialStep,8711,Mark,先打,
+TutorialStep,8750,Text,先打术士｜它给怪加护盾，残血会献身给更大的盾,
+TutorialStep,8750,Mark,先打,
+TutorialStep,8760,Text,它举刀时集火它｜打断号令它就跪地,Dồn hỏa lực khi nó giơ kiếm｜Cắt hiệu lệnh thì nó quỳ xuống
+TutorialStep,8760,Mark,打断,
+TutorialStep,8761,Text,它亮白光时别打｜打了会被反砍,
+TutorialStep,8761,Mark,别打,
+TutorialStep,8780,Text,踩阀门烧它｜它停在哪个接口，就踩对着的那块阀门,
+TutorialStep,8781,Text,全场升温｜待在冷区；它来吸冷就打旁边的冷却罐,
+TutorialStep,8782,Text,清零蓄力：猛打它｜打不断就躲进冷区,
+TutorialStep,8782,Mark,打断,
+TutorialStep,8783,Mark,进冷区,
+TutorialStep,8784,Text,炮塔被夺｜打爆那根桩脚下的线圈,
+WeaponUpgrade,14101,Name,AV-01α 反冲助推,AV-01α Đẩy lùi tăng tốc
+WeaponUpgrade,14101,Description,子弹命中后主动移速 +{P1.moveSpeedAdd%}，持续 {P1.duration} 秒,"Khi đạn trúng, tốc độ di chuyển +{P1.moveSpeedAdd%} trong {P1.duration} giây"
+WeaponUpgrade,14102,Name,AV-01β 突进连射,AV-01β Lao bắn liên hoàn
+WeaponUpgrade,14102,Description,闪避结束后 {P1} 秒内，本枪开火间隔变为原来的 {P2%},"Trong {P1} giây sau khi né kết thúc, khoảng cách giữa các phát bắn của khẩu này còn {P2%} so với bình thường"
+WeaponUpgrade,14103,Name,AV-01γ 吸热弹,AV-01γ Đạn hút nhiệt
+WeaponUpgrade,14103,Description,命中敌人的子弹，返还这一发 {P1%} 的产热；打空不返还,Đạn trúng địch hoàn lại {P1%} nhiệt của phát đó; bắn trượt thì không hoàn
+WeaponUpgrade,14104,Name,AV-01δ 补枪,AV-01δ Bồi đạn
+WeaponUpgrade,14104,Description,本枪击杀敌人时（相连插件造成的击杀也算），开火间隔立刻清零,"Khi khẩu này hạ gục địch (cả hạ gục do mô-đun được nối cũng tính), khoảng cách giữa các phát bắn về 0 ngay lập tức"
+WeaponUpgrade,14105,Name,AV-01ε 纳米修复,AV-01ε Sửa chữa nano
+WeaponUpgrade,14105,Description,本枪每击杀 1 名敌人（相连插件造成的击杀也算），回复 {P1} 点生命,Mỗi địch khẩu này hạ gục (cả hạ gục do mô-đun được nối cũng tính) hồi {P1} máu
+WeaponUpgrade,14201,Name,AV-02α 液压锚架,AV-02α Giá neo thủy lực
+WeaponUpgrade,14201,Description,开火时实际移速不超过 {P1} 米/秒，本次产热 ×{P2%},"Khi bắn, tốc độ di chuyển thực tế không vượt quá {P1} mét/giây, nhiệt của phát này ×{P2%}"
+WeaponUpgrade,14202,Name,AV-02β 涡轮供弹,AV-02β Tiếp đạn turbo
+WeaponUpgrade,14202,Description,每连续开火 {P2} 秒，开火间隔 −{P1} 秒，最低 {P3} 秒,"Cứ bắn liên tục {P2} giây thì khoảng cách giữa các phát bắn giảm {P1} giây, thấp nhất {P3} giây"
+WeaponUpgrade,14203,Name,AV-02γ 惯性延射,AV-02γ Bắn theo quán tính
+WeaponUpgrade,14203,Description,进入过载后仍可开火 {P1} 秒，产热照常计入,"Sau khi vào Quá tải vẫn bắn được thêm {P1} giây, nhiệt vẫn tính bình thường"
+WeaponUpgrade,14204,Name,AV-02δ 聚焦压制,AV-02δ Áp chế tập trung
+WeaponUpgrade,14204,Description,连续命中同一目标，后续伤害每次 +{P1%}，{P2} 秒未命中清零,"Trúng liên tiếp cùng một mục tiêu, sát thương sau đó mỗi lần +{P1%}; sau {P2} giây không trúng thì về 0"
+WeaponUpgrade,14205,Name,AV-02ε 压制射击,AV-02ε Bắn áp chế
+WeaponUpgrade,14205,Description,被本枪命中的敌人，{P1} 秒内不能发起新的攻击（精英 {P2} 秒，Boss 不受影响）；已经在进行的动作不受影响,Địch bị khẩu này bắn trúng không thể bắt đầu đòn tấn công mới trong {P1} giây ({P2} giây với Tinh anh; Boss không bị ảnh hưởng); hành động đang diễn ra không bị ảnh hưởng
+WeaponUpgrade,14301,Name,AV-03α 追击弹射,AV-03α Nảy đuổi theo
+WeaponUpgrade,14301,Description,命中后弹射到 {P1} 米内的另一名敌人，造成 {P2%} 伤害，只弹射一次,"Sau khi trúng, nảy sang một địch khác trong vòng {P1} mét, gây {P2%} sát thương, chỉ nảy một lần"
+WeaponUpgrade,14302,Name,AV-03β 屏息蓄力,AV-03β Nín thở dồn lực
+WeaponUpgrade,14302,Description,可以按住蓄力：每 {P2} 秒伤害 +{P3%}，最多蓄 {P1} 秒，松开才开火,"Có thể giữ để dồn lực: cứ {P2} giây sát thương +{P3%}, dồn tối đa {P1} giây, thả ra mới bắn"
+WeaponUpgrade,14303,Name,AV-03γ 冷枪,AV-03γ Phát bắn lạnh
+WeaponUpgrade,14303,Description,开火时热量不高于上限的 {P2%}，这发子弹伤害 +{P1%},"Khi bắn mà nhiệt không cao hơn {P2%} mức tối đa, viên đạn này sát thương +{P1%}"
+WeaponUpgrade,14304,Name,AV-03δ 穿甲弹头,AV-03δ Đầu đạn xuyên giáp
+WeaponUpgrade,14304,Description,子弹无视盾卫的护盾，穿过掩体和可破坏物，但不能穿过怪物,"Đạn bỏ qua khiên của Vệ binh nắp cống, xuyên qua vật che và vật phá được, nhưng không xuyên qua quái"
+WeaponUpgrade,14305,Name,AV-03ε 爆裂弹头,AV-03ε Đầu đạn nổ
+WeaponUpgrade,14305,Description,击杀敌人 {P1} 秒后在原地爆炸，半径 {P2} 米，造成这发子弹 {P3%} 的伤害,"Địch bị hạ sẽ nổ tại chỗ sau {P1} giây, bán kính {P2} mét, gây {P3%} sát thương của viên đạn này"
+WeaponUpgrade,14401,Name,AV-04α 高热聚能,AV-04α Hội tụ nóng
+WeaponUpgrade,14401,Description,开火前热量不低于 {P1} 时，伤害 +{P2%}，产热 ×{P3},"Khi nhiệt trước lúc bắn không thấp hơn {P1}, sát thương +{P2%}, nhiệt ×{P3}"
+WeaponUpgrade,14402,Name,AV-04β 镜面反射,AV-04β Phản chiếu gương
+WeaponUpgrade,14402,Description,光束遇墙或可破坏物反射 {P1} 次，每次折向最近的敌人（找不到就照常镜面反射）；和反弹模块的次数相加,"Chùm tia phản xạ {P1} lần khi gặp tường hoặc vật phá được, mỗi lần bẻ hướng về địch gần nhất (không có thì phản xạ gương như thường); cộng dồn với số lần của Mô-đun phản xạ"
+WeaponUpgrade,14403,Name,AV-04γ 收束散热,AV-04γ Thu gọn xả nhiệt
+WeaponUpgrade,14403,Description,松开开火键时，散去这一次连续照射所产热量的 {P1%},"Khi thả phím bắn, xả {P1%} lượng nhiệt sinh ra trong lần chiếu liên tục đó"
+WeaponUpgrade,14404,Name,AV-04δ 横扫切割,AV-04δ Quét cắt
+WeaponUpgrade,14404,Description,光束扫到新的敌人时，额外造成一次 {P1%} 伤害的切割（同一个敌人 {P2} 秒内最多一次）,"Khi chùm tia quét qua địch mới, gây thêm một nhát cắt {P1%} sát thương (mỗi địch tối đa một lần trong {P2} giây)"
+WeaponUpgrade,14405,Name,AV-04ε 余辉爆发,AV-04ε Bùng nổ dư huy
+WeaponUpgrade,14405,Description,松开开火键时，在光束最后命中的位置爆炸，半径 {P1} 米，伤害为连续照射时长（最多 {P2} 秒）内光束伤害的 {P3%},"Khi thả phím bắn, nổ ở điểm chùm tia trúng cuối cùng, bán kính {P1} mét, sát thương bằng {P3%} sát thương chùm tia gây ra trong thời gian chiếu liên tục (tối đa {P2} giây)"
+WeaponUpgrade,14601,Name,AV-06α 完美投掷,AV-06α Ném hoàn hảo
+WeaponUpgrade,14601,Description,蓄满后 {P1} 秒内松开为完美投掷：球闪落地即爆，伤害 +{P2%},"Thả trong vòng {P1} giây sau khi dồn đầy là Ném hoàn hảo: quả cầu sét nổ ngay khi chạm đất, sát thương +{P2%}"
+WeaponUpgrade,14602,Name,AV-06β 近炸引信,AV-06β Ngòi cận nổ
+WeaponUpgrade,14602,Description,球闪飞行中离敌人不到 {P1} 米就提前爆开（飞出 {P2} 米后生效），提前爆开时爆炸半径 +{P3%},"Quả cầu sét đang bay mà cách địch dưới {P1} mét thì nổ sớm (có hiệu lực sau khi bay {P2} mét), khi nổ sớm bán kính nổ +{P3%}"
+WeaponUpgrade,14603,Name,AV-06γ 内爆,AV-06γ Nổ nén
+WeaponUpgrade,14603,Description,球闪落地后先收缩 {P1} 秒，把范围内的敌人拉近最多 {P2} 米，再爆开（精英、Boss 不受影响）,"Sau khi chạm đất, quả cầu sét co lại trong {P1} giây, kéo địch trong phạm vi lại gần tối đa {P2} mét rồi mới nổ (Tinh anh và Boss không bị ảnh hưởng)"
+WeaponUpgrade,14604,Name,AV-06δ 预装填,AV-06δ Nạp sẵn
+WeaponUpgrade,14604,Description,开火间隔里也可以开始蓄力，投出仍要等间隔结束；在间隔里开始蓄力的那一投，产热 ×{P1%},"Có thể bắt đầu dồn lực ngay trong khoảng cách giữa các phát bắn; phát ném vẫn phải chờ hết khoảng cách, và phát ném được dồn lực sớm sinh nhiệt ×{P1%}"
+WeaponUpgrade,14605,Name,AV-06ε 级联爆破,AV-06ε Nổ tầng
+WeaponUpgrade,14605,Description,每颗球闪连续爆开 {P1} 次，间隔 {P2} 秒，每次 {P3%} 伤害,"Mỗi quả cầu sét nổ liên tiếp {P1} lần, cách nhau {P2} giây, mỗi lần {P3%} sát thương"
+WeaponUpgrade,14701,Name,AV-07α 殉爆引信,AV-07α Ngòi nổ dây chuyền
+WeaponUpgrade,14701,Description,地雷爆炸时，{P1} 米内其他已生效的地雷一起引爆：爆炸范围里有敌人的就地炸，没有的聚到这颗雷的位置炸,"Khi một quả mìn nổ, các mìn đã kích hoạt khác trong vòng {P1} mét cùng nổ: mìn có địch trong phạm vi nổ thì nổ tại chỗ, mìn còn lại tụ về chỗ quả mìn này rồi nổ"
+WeaponUpgrade,14702,Name,AV-07β 爬行雷,AV-07β Mìn bò
+WeaponUpgrade,14702,Description,地雷生效后以 {P1} 米/秒向 {P2} 米内最近的敌人爬去，进入触发范围就引爆,"Sau khi kích hoạt, mìn bò với tốc độ {P1} mét/giây về phía địch gần nhất trong vòng {P2} mét, vào phạm vi kích hoạt thì nổ"
+WeaponUpgrade,14703,Name,AV-07γ 行军布雷,AV-07γ Rải mìn hành quân
+WeaponUpgrade,14703,Description,按住开火键时，每移动 {P1} 米额外布设一颗地雷（不受开火间隔限制，产热 ×{P2%}）,"Khi giữ phím bắn, cứ mỗi {P1} mét di chuyển lại rải thêm một quả mìn (không bị giới hạn bởi khoảng cách giữa các phát bắn, nhiệt ×{P2%})"
+WeaponUpgrade,14704,Name,AV-07δ 绊线,AV-07δ Dây vấp
+WeaponUpgrade,14704,Description,相邻布设的两颗地雷（{P1} 米内）之间连一条绊线，敌人穿过线时两颗雷都在穿线处引爆,"Hai quả mìn rải cạnh nhau (trong vòng {P1} mét) được nối bằng một sợi dây vấp; khi địch bước qua dây, cả hai quả mìn nổ ngay tại chỗ dây bị vấp"
+WeaponUpgrade,14705,Name,AV-07ε 重装雷,AV-07ε Mìn nặng
+WeaponUpgrade,14705,Description,地雷生效后越埋越重：每多等 {P1} 秒长一层，爆炸半径 +{P2%}、伤害 +{P3%}，最多 {P4} 层,"Mìn sau khi kích hoạt càng chôn càng nặng: mỗi chờ thêm {P1} giây thì lên một tầng, bán kính nổ +{P2%}, sát thương +{P3%}, tối đa {P4} tầng"
+WeaponUpgrade,14801,Name,AV-08α 回响,AV-08α Vang vọng
+WeaponUpgrade,14801,Description,光环扩散完后，在原地再扩散一道，伤害 {P1%},"Sau khi vòng hào quang lan xong, lại lan thêm một vòng nữa từ chỗ cũ, sát thương {P1%}"
+WeaponUpgrade,14802,Name,AV-08β 消弹,AV-08β Xóa đạn
+WeaponUpgrade,14802,Description,光环扩散时，抹掉扫到的敌方子弹（Boss 的子弹不受影响），每抹掉一颗就向最近的敌人反射一发，伤害是光环的 {P1%},"Khi vòng hào quang lan ra, xóa đạn của địch quét qua (đạn của Boss không bị ảnh hưởng), mỗi viên bị xóa sẽ phản xạ một phát vào địch gần nhất với sát thương bằng {P1%} sát thương vòng"
+WeaponUpgrade,14803,Name,AV-08γ 受击反震,AV-08γ Phản chấn khi trúng đòn
+WeaponUpgrade,14803,Description,被击中时，免费释放一次光环（不产热、不受开火间隔限制），冷却 {P1} 秒,"Khi bị trúng đòn, phóng miễn phí một vòng hào quang (không sinh nhiệt, không bị giới hạn bởi khoảng cách giữa các phát bắn), hồi chiêu {P1} giây"
+WeaponUpgrade,14804,Name,AV-08δ 冷却光环,AV-08δ Hào quang lạnh
+WeaponUpgrade,14804,Description,命中的敌人移速 −{P1%}，持续 {P2} 秒,Địch bị trúng giảm {P1%} tốc độ di chuyển trong {P2} giây
+WeaponUpgrade,14805,Name,AV-08ε 共振,AV-08ε Cộng hưởng
+WeaponUpgrade,14805,Description,每命中 1 名敌人，下次开火间隔缩短 {P1} 秒，每次开火最多缩短 {P2} 秒,"Mỗi địch bị trúng làm khoảng cách giữa các phát bắn kế tiếp rút ngắn {P1} giây, mỗi lần bắn rút ngắn tối đa {P2} giây"
+WeaponUpgrade,14901,Name,AV-09α 尾弹增幅,AV-09α Khuếch đại phát cuối
+WeaponUpgrade,14901,Description,每轮连发的最后一发伤害 +{P1%},Phát cuối cùng của mỗi loạt bắn sát thương +{P1%}
+WeaponUpgrade,14902,Name,AV-09β 并排装填,AV-09β Nạp song song
+WeaponUpgrade,14902,Description,连发的几发同时射出，左右各隔 {P1} 米，朝准星收拢；目标被前一发打死时，其余几发转去打 {P2} 米内的下一个敌人,"Các phát trong loạt bắn được bắn cùng lúc, cách nhau {P1} mét mỗi bên, chụm về tâm ngắm; nếu mục tiêu bị phát trước hạ, các phát còn lại chuyển sang địch kế tiếp trong vòng {P2} mét"
+WeaponUpgrade,14903,Name,AV-09γ 连击追射,AV-09γ Bồi liên hoàn
+WeaponUpgrade,14903,Description,同一轮三发全部命中同一个目标时，立即追加一轮点射，每发 {P1%} 伤害（不产热，不再触发）,"Khi cả ba phát trong một loạt trúng cùng một mục tiêu, lập tức bắn thêm một loạt, mỗi phát {P1%} sát thương (không sinh nhiệt, không kích hoạt lại)"
+WeaponUpgrade,14904,Name,AV-09δ 分火,AV-09δ Chia lửa
+WeaponUpgrade,14904,Description,第 2、3 发各射向光标附近 {P1} 米内、本轮还没选过的最近的另一个敌人,Phát thứ 2 và thứ 3 mỗi phát bay tới địch khác gần nhất trong vòng {P1} mét quanh con trỏ mà loạt này chưa nhắm tới
+WeaponUpgrade,14905,Name,AV-09ε 速射机构,AV-09ε Cơ cấu bắn nhanh
+WeaponUpgrade,14905,Description,开火间隔 {P1} 秒，每轮产热 ×{P2%},"Khoảng cách giữa các phát bắn {P1} giây, nhiệt mỗi loạt ×{P2%}"
+WeaponUpgrade,15001,Name,AV-10α 热浪增压,AV-10α Tăng áp sóng nhiệt
+WeaponUpgrade,15001,Description,扇形半径随当前热量增加：热量从 0 到上限，半径 +0% 到 +{P1%},"Bán kính hình quạt tăng theo nhiệt hiện tại: từ nhiệt 0 đến mức tối đa, bán kính +0% đến +{P1%}"
+WeaponUpgrade,15002,Name,AV-10β 贴身炙烤,AV-10β Nướng sát người
+WeaponUpgrade,15002,Description,离角色越近伤害越高：从扇形边缘到贴身，这一跳的伤害从 +0% 涨到 +{P1%},"Càng gần nhân vật sát thương càng cao: từ mép hình quạt đến sát người, sát thương nhịp này tăng từ +0% lên +{P1%}"
+WeaponUpgrade,15003,Name,AV-10γ 聚焰喷嘴,AV-10γ Vòi tụ lửa
+WeaponUpgrade,15003,Description,夹角变成 {P1%}，半径变成 {P2%}，每跳伤害变成 {P3%}：宽扇变成窄长的火舌,"Góc mở thành {P1%}, bán kính thành {P2%}, sát thương mỗi nhịp thành {P3%}: hình quạt rộng biến thành lưỡi lửa hẹp và dài"
+WeaponUpgrade,15004,Name,AV-10δ 密焰节流,AV-10δ Tiết lưu lửa dày
+WeaponUpgrade,15004,Description,一跳同时命中 {P1} 个敌人时，这一跳的产热减半；{P2} 个及以上时不产热,"Khi một nhịp trúng {P1} địch cùng lúc, nhiệt của nhịp đó giảm một nửa; từ {P2} địch trở lên thì không sinh nhiệt"
+WeaponUpgrade,15005,Name,AV-10ε 过载喷发,AV-10ε Phun trào Quá tải
+WeaponUpgrade,15005,Description,进入过载的瞬间向四周喷出一圈火环：半径等于此刻的扇形半径，伤害是 {P1} 跳火焰的伤害，击退 {P2} 米,"Khoảnh khắc vào Quá tải, phun ra xung quanh một vòng lửa: bán kính bằng bán kính hình quạt lúc đó, sát thương bằng sát thương của {P1} nhịp lửa, đẩy lùi {P2} mét"

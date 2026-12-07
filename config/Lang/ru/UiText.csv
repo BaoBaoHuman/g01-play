@@ -1,0 +1,531 @@
+﻿zh,ru,Note
+string,string,string
+中文原文：代码里 t(…)、L(…) 写的字，一字不差；{名字} 是代码填进去的数或名字,"ru 译文：{名字}、{P1%} 原样保留，位置可以挪；按数量变的写 {n, plural, one {…} other {…}}；空着时按退回顺序显示（多数语言先退英文）",在哪出现（文件名，npm run lang 自动填），给翻译和审校的人看
+武器 1,Оружие 1,core/character/slots.ts
+武器 2,Оружие 2,core/character/slots.ts
+插件 A,Модуль A,core/character/slots.ts
+插件 B,Модуль B,core/character/slots.ts
+插件 C,Модуль C,core/character/slots.ts
+插件 D,Модуль D,core/character/slots.ts
+插件 E,Модуль E,core/character/slots.ts
+插件 F,Модуль F,core/character/slots.ts
+闪避,Уклонение,game/style/partIcons.ts
+背包 1,Рюкзак 1,core/character/slots.ts
+背包 2,Рюкзак 2,core/character/slots.ts
+插件 G,Модуль G,core/character/slots.ts
+背包 3,Рюкзак 3,core/character/slots.ts
+背包 4,Рюкзак 4,core/character/slots.ts
+选择,Выбрать,game/ui/ArcMenu.ts
+秒,с,game/ui/partText.ts
+你在冷区里,вы в холодной зоне,core/enemy/commander/Commander.ts
+按权重,по весу,core/enemy/commander/Commander.ts
+轮射永远能用,залп по очереди доступен всегда,core/enemy/commander/Commander.ts
+抢点喷口,Захват клапана,core/enemy/monsters/boss/closedai.ts
+清零,Обнуление,core/enemy/monsters/boss/closedai.ts
+该清零了,Пора обнулять,core/enemy/monsters/boss/closedai.ts
+你站在喷口上,вы стоите на клапане,core/enemy/monsters/boss/closedai.ts
+抛卵,Метание яиц,core/enemy/monsters/device/husk.ts
+压爪,Удар когтем,core/enemy/monsters/elite/hrok.ts
+探爪,Щуп-коготь,core/enemy/monsters/elite/hrok.ts
+切割光,Режущий луч,core/enemy/monsters/elite/hrok.ts
+抓货投掷,Бросок груза,core/enemy/monsters/elite/hrok.ts
+破城冲锋,Штурмовой рывок,core/enemy/monsters/elite/hrok.ts
+再冲一次,Ещё один рывок,core/enemy/monsters/elite/hrok.ts
+震地,Сотрясение земли,core/enemy/monsters/elite/hrok.ts
+碎片风暴,Буря обломков,core/enemy/monsters/elite/hrok.ts
+甲壳横扫,Взмах панциря,core/enemy/monsters/elite/sanzi.ts
+酸液喷吐,Плевок кислотой,core/enemy/monsters/elite/sanzi.ts
+掘地突袭,Подкоп-налёт,core/enemy/monsters/elite/sanzi.ts
+在喷酸射程内（一阶段射程打折）,в зоне плевка кислотой (в фазе 1 дальность меньше),core/enemy/monsters/elite/sanzi.ts
+找巢床,Поиск ложа,core/enemy/monsters/elite/sanzi.ts
+点火圈,Поджог кольца,core/enemy/monsters/elite/sanzi.ts
+还有空的巢床,есть свободное ложе гнезда,core/enemy/monsters/elite/sanzi.ts
+有能点的火圈,есть сегмент кольца для поджога,core/enemy/monsters/elite/sanzi.ts
+移动,Движение,game/ui/run/PrepareHud.ts
+纵劈,Вертикальный рубящий удар,core/enemy/monsters/elite/seep.ts
+居合,Иайдо,core/enemy/monsters/elite/seep.ts
+连闪,Цепь уклонений,core/enemy/monsters/elite/seep.ts
+跃斩,Прыжок с рубящим ударом,core/enemy/monsters/elite/seep.ts
+见切,Микири,core/enemy/monsters/elite/seep.ts
+踏地,Топот,core/enemy/monsters/elite/seep.ts
+贴身太久,Слишком долго вплотную,core/enemy/monsters/elite/seep.ts
+热浪,Тепловая волна,core/enemy/monsters/normal/ember.ts
+滚火桶,Катящаяся бочка,core/enemy/monsters/normal/ember.ts
+游,Плыть,core/enemy/monsters/elite/whale.ts
+甩尾,Взмах хвоста,core/enemy/monsters/elite/whale.ts
+扑岸,Бросок на берег,core/enemy/monsters/elite/whale.ts
+喷汽,Выброс пара,core/enemy/monsters/elite/whale.ts
+沸潮,Кипящий прилив,core/enemy/monsters/elite/whale.ts
+你在它甩尾的范围里,вы в зоне взмаха хвоста,core/enemy/monsters/elite/whale.ts
+扑得到你,может дотянуться до вас,core/enemy/monsters/elite/whale.ts
+热潮,Горячий прилив,core/enemy/monsters/elite/whale.ts
+间歇泉,Гейзеры,core/enemy/monsters/elite/whale.ts
+鲸跃,Китовый прыжок,core/enemy/monsters/elite/whale.ts
+在池里等一下,Ждать в бассейне,core/enemy/monsters/elite/whale.ts
+引得它鲸跃,можно спровоцировать китовый прыжок,core/enemy/monsters/elite/whale.ts
+你离它够远,вы достаточно далеко,core/enemy/monsters/elite/whale.ts
+上一招不是间歇泉,прошлый приём — не гейзеры,core/enemy/monsters/elite/whale.ts
+上一招不是热潮,прошлый приём — не горячий прилив,core/enemy/monsters/elite/whale.ts
+你在干地上,вы на сухой палубе,core/enemy/monsters/elite/whale.ts
+潜咬,Укус из глубины,core/enemy/monsters/elite/whale.ts
+你在水里,вы в воде,core/enemy/monsters/elite/whale.ts
+自爆,Самоподрыв,core/enemy/monsters/normal/assembler.ts
+醒了,Проснулся,core/enemy/monsters/normal/assembler.ts
+吸附,Присасывание,core/enemy/monsters/normal/barnacle.ts
+爬到了亮着的冷却装置边上,добрался до работающего охладителя,core/enemy/monsters/normal/barnacle.ts
+酸液抛射,Метание кислоты,core/enemy/monsters/normal/spitter.ts
+啃咬,Укус,core/enemy/monsters/normal/scrap.ts
+冲撞,Таран,core/enemy/monsters/normal/piper.ts
+盾击,Удар щитом,core/enemy/monsters/tough/lidguard.ts
+射击,Выстрел,core/enemy/monsters/normal/gunner.ts
+横闪,Боковой уворот,core/enemy/monsters/tough/brood.ts
+孵化,Вылупление,core/enemy/monsters/tough/brood.ts
+甩囊,Взмах мешком,core/enemy/monsters/tough/brood.ts
+跑开,Отбежать,core/enemy/monsters/tough/brood.ts
+侧闪,Боковой уворот,core/enemy/monsters/tough/fisheye.ts
+冷枪·大弹,Холодный выстрел · Крупный снаряд,core/enemy/monsters/tough/fisheye.ts
+冷枪·三连,Холодный выстрел · Тройная очередь,core/enemy/monsters/tough/fisheye.ts
+冷血大弹,Хладнокровный крупный снаряд,core/enemy/monsters/tough/fisheye.ts
+换位置,Смена позиции,core/enemy/monsters/tough/fisheye.ts
+火焰喷射,Огнемёт,core/enemy/monsters/tough/welder.ts
+盾冲,Рывок со щитом,core/enemy/monsters/tough/lidguard.ts
+双爪,Двойной удар когтями,core/enemy/monsters/tough/lidguard.ts
+扑咬,Бросок-укус,core/enemy/monsters/tough/lidguard.ts
+突刺,Выпад,core/enemy/monsters/tough/mantis.ts
+连扑两次,Двойной бросок,core/enemy/monsters/tough/mantis.ts
+爪击,Удар когтем,core/enemy/monsters/tough/mantis.ts
+往后跳开,Прыжок назад,core/enemy/monsters/tough/mantis.ts
+护符,Оберег,core/enemy/monsters/tough/onmyoji.ts
+缚阵,Печать-путы,core/enemy/monsters/tough/onmyoji.ts
+瞬身,Бумажный скачок,core/enemy/monsters/tough/onmyoji.ts
+献身符,Жертвенный оберег,core/enemy/monsters/tough/onmyoji.ts
+符纸齐发,Рой талисманов,core/enemy/monsters/tough/onmyoji.ts
+身边有没贴护符的强悍怪,рядом есть громила без оберега,core/enemy/monsters/tough/onmyoji.ts
+正在献身,приносит себя в жертву,core/enemy/monsters/tough/onmyoji.ts
+还没放符纸齐发,рой талисманов ещё не применён,core/enemy/monsters/tough/onmyoji.ts
+拍击,Хлопок,core/enemy/monsters/tough/presser.ts
+蓄力冲刺,Заряженный рывок,core/enemy/monsters/tough/presser.ts
+冲刺＋旋转,Рывок с вращением,core/enemy/monsters/tough/presser.ts
+夹缝齐射,Залп из щели,core/enemy/monsters/tough/rivet.ts
+预判连射,Очередь с упреждением,core/enemy/monsters/tough/rivet.ts
+锁定连射,Очередь по захвату,core/enemy/monsters/tough/rivet.ts
+大弹,Крупный,core/enemy/monsters/tough/rivet.ts
+横移换角度,Боковой сдвиг,core/enemy/monsters/tough/rivet.ts
+冲斩,Рубящий рывок,core/enemy/monsters/tough/samurai.ts
+二连斩,Двойной удар,core/enemy/monsters/tough/samurai.ts
+回身斩,Удар с разворотом,core/enemy/monsters/tough/samurai.ts
+贴炸药,Закладка заряда,core/enemy/monsters/tough/sapper.ts
+扑,Бросок,core/enemy/monsters/tough/sapper.ts
+抱雷,Объятия с миной,core/enemy/monsters/tough/sapper.ts
+还有没坏的炮塔,остались целые турели,core/enemy/monsters/tough/sapper.ts
+漏罐炸开,Взрыв баллона,core/enemy/monsters/tough/welder.ts
+带火冲,Огненный рывок,core/enemy/monsters/tough/welder.ts
+武器,Оружие,game/ui/ResultScreen.ts
+{name} {tier} 级,{name} · Ранг {tier},core/run/Inventory.ts
+这个槽位是空的,Этот слот пуст,core/run/Inventory.ts
+只能升级武器和插件,Усилить можно только оружие и модули,core/run/Inventory.ts
+固定品级部件不能升级,Детали с фиксированным рангом нельзя усилить,core/run/Inventory.ts
+已是最高品级,Уже максимальный ранг,core/run/Inventory.ts
+没有这个掉落物,Такого трофея нет,core/run/Inventory.ts
+已达到可带走的数量，先丢下一个再捡,Лимит переноса достигнут. Сначала выбросьте что-нибудь,core/run/Inventory.ts
+槽位已满，先丢下一个部件,Слоты заполнены. Сначала выбросьте деталь,core/run/Inventory.ts
+新部件要先确认奖励才能拆解,Новые детали можно разобрать только после подтверждения наград,core/run/Inventory.ts
+没有可移动的部件,Нет детали для перемещения,core/run/Inventory.ts
+类型不符，不能放进这个槽位,Тип не подходит для этого слота,core/run/Inventory.ts
+对方部件类型不符，不能互换,"Тип второй детали не подходит, обмен невозможен",core/run/Inventory.ts
+需要两个部件,Нужны две детали,core/run/Inventory.ts
+新部件要先确认奖励才能合成,Новые детали можно слить только после подтверждения наград,core/run/Inventory.ts
+只有同一种部件、同品级才能合成,Слить можно только одинаковые детали одного ранга,core/run/Inventory.ts
+固定品级部件不能合成,Детали с фиксированным рангом слить нельзя,core/run/Inventory.ts
+这个强化不能加到这把武器上,Это усиление нельзя поставить на это оружие,core/run/Inventory.ts
+{names}已到期,Ресурс исчерпан: {names},core/run/RunState.ts
+回复了 {n} 点生命,Восстановлено ОЗ: {n},core/run/RunState.ts
+恢复了 {n} 点生命,Восстановлено ОЗ: {n},core/run/growth.ts
+{name} 升到了 {tier} 级,{name} повышен до ранга {tier},core/run/growth.ts
+战斗中不能拾取,В бою подбирать нельзя,core/run/RunState.ts
+只能在整备阶段丢弃,Выбрасывать можно только во время снаряжения,core/run/RunState.ts
+只能在整备阶段调整,Переставлять можно только во время снаряжения,core/run/RunState.ts
+只能在整备阶段合成,Сливать можно только во время снаряжения,core/run/RunState.ts
+现在没有可选的强化,Сейчас нет доступных усилений,core/run/RunState.ts
+只能在整备阶段拆解,Разбирать можно только во время снаряжения,core/run/RunState.ts
+蓄力,Заряд,game/ui/partText.ts
+{tier} 级,Ранг {tier},game/ui/mergeOption.ts
+插件,Модуль,game/style/partIcons.ts
+炮塔,Турели,game/ui/pushShared.ts
+左键,ЛКМ,game/ui/prepare/infoBlock.ts
+右键,ПКМ,game/ui/prepare/infoBlock.ts
+部件,Деталь,game/ui/PrepareView.ts
+本体强化,Улучшения корпуса,game/ui/ResultScreen.ts
+测试场,Полигон,game/maps/testArena.ts
+精英,Элита,game/ui/LevelHud.ts
+返回主菜单,Главное меню,game/ui/ResultScreen.ts
+不限,Без лимита,game/ui/prepare/dragPreview.ts
+伤害,Урон,game/ui/mergeOption.ts
+热量,Тепло,game/style/partIcons.ts
+通用,Общее,game/style/partIcons.ts
+音乐,Музыка,game/ui/settingsPage.ts
+{n} 秒,{n} с,game/ui/prepare/dragPreview.ts
+预览,Просмотр,game/ui/PrepareView.ts
+暂停,Пауза,game/ui/ChoiceCards.ts
+继续,Продолжить,game/ui/run/pauseMenu.ts
+关卡编辑器,Редактор этапов,game/scenes/MenuScene.ts
+行为树编辑器,Редактор деревьев поведения,game/scenes/MenuScene.ts
+特效编辑器,Редактор эффектов,game/scenes/MenuScene.ts
+取消,Отмена,game/scenes/MenuScene.ts
+知道了,Понятно,game/scenes/MenuScene.ts
+致命一击,Смертельный удар,game/feedback/DeathFx.ts
+测试靶,Мишень,game/run/RunController.ts
+战斗中,Бой,game/run/RunController.ts
+领奖,Награды,game/run/RunController.ts
+整备,Снаряжение,game/run/RunController.ts
+离开,Уход,game/run/RunController.ts
+胜利,Победа,game/run/RunController.ts
+失败,Провал,game/run/RunController.ts
+第 {n} / {total} 关  {name}（{mode}关）,Этап {n} / {total}  {name} ({mode}),game/run/RunController.ts
+带走 {n} / {max},Забрать {n} / {max},game/run/RunController.ts
+{name}  已拥有,{name}  (есть),game/run/RunController.ts
+拾取,Подобрать,game/run/RunController.ts
+{mode}关,Этап: {mode},game/run/RunController.ts
+战斗结束后才能拾取,Подобрать можно после боя,game/run/RunController.ts
+拾取：{name},Подобрано: {name},core/run/growth.ts
+读取配置,Загрузка,game/scenes/BootScene.ts
+配置有错误，修正 CSV 并保存后自动继续,Ошибка в конфигурации. Исправьте CSV и сохраните — игра продолжится сама,game/scenes/BootScene.ts
+{key} 显示信息,{key} Показать инфо,game/scenes/HudScene.ts
+F1 调试  ·  {info} 信息栏  ·  F3 刷怪  ·  {clean} 干净画面,F1 Отладка  ·  {info} Инфо  ·  F3 Враги  ·  {clean} Чистый кадр,game/scenes/HudScene.ts
+干净画面：开发内容已隐藏，按 {key} 恢复,"Чистый кадр: служебные элементы скрыты, {key} — вернуть",game/scenes/HudScene.ts
+干净画面已关闭,Чистый кадр выключен,game/scenes/HudScene.ts
+信息栏（{key} 隐藏/显示）,Инфо ({key} скрыть/показать),game/scenes/HudScene.ts
+{theme} · 最终首领,{theme} · Финальный босс,game/scenes/HudScene.ts
+{theme} · 精英,{theme} · Элита,game/scenes/HudScene.ts
+返回,Назад,game/scenes/MenuScene.ts
+继续@存档,Продолжить,game/scenes/MenuScene.ts
+重新开始,Заново,game/scenes/MenuScene.ts
+开始游戏,Начать игру,game/scenes/MenuScene.ts
+开启教学,Обучение,game/scenes/MenuScene.ts
+设置,Настройки,game/scenes/MenuScene.ts
+编辑器,Редакторы,game/scenes/MenuScene.ts
+退出,Выход,game/scenes/MenuScene.ts
+"浏览器版本不能由页面关闭窗口，
+请直接关闭这个标签页。","В браузерной версии страница не может закрыть окно.
+Закройте эту вкладку сами.",game/scenes/MenuScene.ts
+存档作废,Сохранение недействительно,game/scenes/MenuScene.ts
+"游戏内容改过，上次的存档对不上了，
+只能重新开始。","Игра обновилась, прежнее сохранение не подходит.
+Нужно начать заново.",game/scenes/MenuScene.ts
+存档里的这一局会被放弃。,Забег из сохранения будет брошен.,game/scenes/MenuScene.ts
+关闭,Закрыть,game/scenes/MenuScene.ts
+场景读取失败：{error},Не удалось загрузить сцену: {error},game/scenes/SandboxScene.ts
+配置已更新：{file},Конфигурация обновлена: {file},game/scenes/SandboxScene.ts
+配置已重新读取,Конфигурация перезагружена,game/scenes/SandboxScene.ts
+配置有 {n} 处错误，未生效，见左上角列表,"Ошибок в конфигурации: {n}, она не применена. Список слева вверху",game/scenes/SandboxScene.ts
+测试场没有整备,На полигоне нет снаряжения,game/scenes/SandboxScene.ts
+掩体后的测试靶,Мишень за укрытием,game/scenes/sandbox/TestDummies.ts
+击退靶（普通小怪）,Мишень для отбрасывания (рядовой),game/scenes/sandbox/TestDummies.ts
+战斗结束：{name}  用时 {sec} 秒,Бой окончен: {name}  Время: {sec} с,game/scenes/sandbox/battleEvents.ts
+战斗结束：场上怪物已清空,Бой окончен: все враги уничтожены,game/scenes/sandbox/battleEvents.ts
+第 {n} / {total} 波,Волна {n} / {total},game/scenes/sandbox/battleEvents.ts
+Boss 进入第 {n} 阶段,Босс переходит в фазу {n},game/scenes/sandbox/battleEvents.ts
+生命归零（测试场自动回满）,Здоровье на нуле (на полигоне восстановится),game/scenes/sandbox/battleEvents.ts
+无法开火,Огонь невозможен,game/ui/graphData.ts
+用时 {time},Время: {time},game/ui/levelHud/Captions.ts
+过载,Перегрузка,game/ui/Crosshair.ts
+无敌,Неуязвимость,game/ui/levelHud/FoeBar.ts
+击杀,Убийство,game/style/partIcons.ts
+受伤,,game/style/partIcons.ts
+护盾,,game/style/partIcons.ts
+伤,Ур,game/style/partLabels.ts
+追,На,game/style/partLabels.ts
+穿,Пр,game/style/partLabels.ts
+爆,Вз,game/style/partLabels.ts
+裂,Рс,game/style/partLabels.ts
+冻,Зм,game/style/partLabels.ts
+电,Дг,game/style/partLabels.ts
+灼,Го,game/style/partLabels.ts
+溢,Пп,game/style/partLabels.ts
+弹,Рк,game/style/partLabels.ts
+开,Вкл,game/ui/ArcMenu.ts
+关,Выкл,game/ui/ArcMenu.ts
+调整,Настроить,game/ui/ArcMenu.ts
+确认,Подтвердить,game/ui/ArcMenu.ts
+已有,Есть,game/ui/ChoiceCards.ts
+机器广播,Машинная связь,game/ui/CommLines.ts
+回火 · 日志,Темпер · Журнал,game/ui/CommLines.ts
+人类军炮塔,Турель людей,game/ui/CommLines.ts
+合成,Слить,game/ui/ConnectionGraph.ts
+强悍怪掉落,Добыча с громилы,game/ui/LevelFx.ts
+精英掉落,Добыча с элиты,game/ui/LevelFx.ts
+里程碑奖励,Награда за веху,game/ui/LevelFx.ts
+保底掉落,Гарантированная добыча,game/ui/LevelFx.ts
+里程碑 {n} / {total},Веха {n} / {total},game/ui/LevelHud.ts
+奖励掉落,Награда выпала,game/ui/LevelHud.ts
+目标达成！,Цель достигнута!,game/ui/LevelHud.ts
+里程碑 {n} / {total} · 奖励掉落,Веха {n} / {total} · Награда выпала,game/ui/LevelHud.ts
+首领正在逼近,Босс приближается,game/ui/LevelHud.ts
+精英正在逼近,Приближается элита,game/ui/LevelHud.ts
+大批敌人正在逼近,Приближается орда,game/ui/LevelHud.ts
+警报！,Тревога!,game/ui/LevelHud.ts
+狂暴！,Ярость!,game/ui/LevelHud.ts
+怪物发狂了，撑到最后,Враги в ярости. Продержитесь до конца,game/ui/LevelHud.ts
+撑住了！,Выстояли!,game/ui/LevelHud.ts
+剩余的怪物全部消散,Все оставшиеся враги исчезают,game/ui/LevelHud.ts
+时间到,Время вышло,game/ui/LevelHud.ts
+达成 {n} / {total} 个里程碑,Вех достигнуто: {n} / {total},game/ui/LevelHud.ts
+战线已夺回！,Линия фронта отвоёвана!,game/ui/LevelHud.ts
+击败 {name}！,Побеждён: {name}!,game/ui/LevelHud.ts
+电磁干扰,Помехи,game/ui/LevelHud.ts
+插件断开一半，武器照常,"Половина модулей отключена, оружие работает",game/ui/LevelHud.ts
+插件断开，武器照常,"Модули отключены, оружие работает",game/ui/LevelHud.ts
+干扰解除,Помехи сняты,game/ui/LevelHud.ts
+插件恢复,Модули снова в сети,game/ui/LevelHud.ts
+清场！,Зачищено!,game/ui/LevelHud.ts
+丢到地上,Бросить,game/ui/PrepareView.ts
+拆解,Разобрать,game/ui/PrepareView.ts
+确认奖励,Подтвердить награды,game/ui/PrepareView.ts
+战斗已暂停：只能调整槽位,Бой на паузе: можно менять только слоты,game/ui/PrepareView.ts
+"绿圈是能放的位置
+拖到外面松开：取消","Зелёные круги — куда можно поставить
+Отпустите снаружи: отмена",game/ui/PrepareView.ts
+不能放入,Нельзя поставить,game/ui/PrepareView.ts
+合成完成：保留强化「{names}」,Слияние завершено: сохранены усиления «{names}»,game/ui/PrepareView.ts
+」「,"», «",game/ui/PrepareView.ts
+合成完成：{name} {tier} 级,"Слияние завершено: {name}, ранг {tier}",game/ui/PrepareView.ts
+已丢到地上，关闭整备界面后可以重新拾取,"Брошено на землю. Закройте снаряжение, чтобы подобрать снова",game/ui/PrepareView.ts
+拆解 +{xp} 经验,Разобрать +{xp} оп.,game/ui/PrepareView.ts
+确认奖励后才能拆,Сначала подтвердите награды,game/ui/PrepareView.ts
+再点一次确认,Нажмите ещё раз,game/ui/PrepareView.ts
+现在不能拆解,Сейчас разобрать нельзя,game/ui/PrepareView.ts
+拆解了{name}：+{xp} 经验,"Разобрано: {name}, +{xp} опыта",game/ui/PrepareView.ts
+确认奖励：{n} 个部件已拥有，地上其余部件已消失,"Награды подтверждены. Деталей получено: {n}, остальные на земле исчезли",game/ui/PrepareView.ts
+确认奖励：{n} 个部件已拥有,Награды подтверждены. Деталей получено: {n},game/ui/PrepareView.ts
+损毁,Разрушено,game/ui/PushHud.ts
+被攻击,Под атакой,game/ui/PushHud.ts
+没通电,Нет питания,game/ui/PushHud.ts
+充能中,Зарядка,game/ui/PushHud.ts
+开火中,Ведёт огонь,game/ui/PushHud.ts
+带走 {n} 件,Забрать: {n},game/ui/PushHud.ts
+干扰中 · 断开 {n} 个插件,Помехи · отключено модулей: {n},game/ui/PushHud.ts
+干扰中,Помехи,game/ui/PushHud.ts
+死亡回放 · 死前 {n} 秒（倒放）,Повтор смерти · последние {n} с (назад),game/ui/ReplayWindow.ts
+◀◀ 倒放,◀◀ НАЗАД,game/ui/ReplayWindow.ts
+−{n} 秒,−{n} с,game/ui/ReplayWindow.ts
+生命归零,Здоровье 0,game/ui/ReplayWindow.ts
+死前 {s} 秒,−{s} с,game/ui/ReplayWindow.ts
+/ {total} 关,/ {total},game/ui/ResultScreen.ts
+用时,Время,game/ui/ResultScreen.ts
+击败敌人,Убито врагов,game/ui/ResultScreen.ts
+无,Нет,game/ui/ResultScreen.ts
+还没有强化,Усилений пока нет,game/ui/ResultScreen.ts
+再来一局,Ещё забег,game/ui/ResultScreen.ts
+瞄准,Прицел,game/ui/run/PrepareHud.ts
+热量环,Кольцо тепла,game/ui/run/TutorialHud.ts
+放弃本局,Бросить забег,game/ui/run/ResultFlow.ts
+按失败结算,Засчитается поражение,game/ui/run/pauseMenu.ts
+放弃后按失败结算。,После отказа засчитывается поражение.,game/ui/run/pauseMenu.ts
+这一关从头打,Этап начнётся заново,game/ui/run/pauseMenu.ts
+本局不保留,Забег не сохранится,game/ui/run/pauseMenu.ts
+"回到主菜单以后可以继续，
+这一关从头打。","Продолжить можно из главного меню,
+но этап начнётся заново.",game/ui/run/pauseMenu.ts
+本局不保留，直接回到主菜单。,Забег не сохранится. Возврат в главное меню.,game/ui/run/pauseMenu.ts
+暂停@标题,Пауза,game/ui/run/pauseMenu.ts
+留下处理,Остаться,game/ui/run/pauseMenu.ts
+直接离开,Всё равно уйти,game/ui/run/pauseMenu.ts
+部件会消失,Детали пропадут,game/ui/run/pauseMenu.ts
+确认并前往,Подтвердить и идти,game/ui/run/pauseMenu.ts
+带走手上的 {n} 件,"Забрать то, что в руках: {n}",game/ui/run/pauseMenu.ts
+还有部件未处理,Остались детали,game/ui/run/pauseMenu.ts
+"地上 {ground} 个，手上未确认 {hand} 个。
+离开后它们会消失，本局不能找回。","На земле: {ground}, в руках не подтверждено: {hand}.
+После ухода они пропадут, в этом забеге их не вернуть.",game/ui/run/pauseMenu.ts
+选择 1 个新强化,Выберите новое усиление,game/ui/mergeOption.ts
+合成完成：新增「{name}」,Слияние завершено: добавлено «{name}»,game/ui/run/ChoiceFlow.ts
+升到 {n} 级,Уровень {n},game/ui/run/ChoiceFlow.ts
+升级,Новый уровень,game/ui/run/ChoiceFlow.ts
+选择 1 个本体强化,Выберите улучшение корпуса,game/ui/run/ChoiceFlow.ts
+{name}：{desc},{name}: {desc},game/ui/run/ChoiceFlow.ts
+获得本体强化：{name},Получено улучшение корпуса: {name},game/ui/run/ChoiceFlow.ts
+教学,Обучение,game/ui/TipCard.ts
+确认奖励（还能带走 {n} 件）,Подтвердить награды (можно взять ещё: {n}),game/ui/confirmLabel.ts
+确认奖励：带走 {take} 件（之后还能再带 {rest} 件）,Подтвердить награды: взять {take} (потом ещё: {rest}),game/ui/confirmLabel.ts
+确认奖励：带走 {take} 件（带满了）,Подтвердить награды: взять {take} (лимит),game/ui/confirmLabel.ts
+确认奖励：带走 {take} 件，地上其余 {lost} 件会消失,"Подтвердить награды: взять {take}, остальные на земле ({lost}) исчезнут",game/ui/confirmLabel.ts
+左,Л,game/ui/graphData.ts
+右,П,game/ui/graphData.ts
+击杀 {n},Убито: {n},game/ui/levelHud/Captions.ts
+最终首领,Финальный босс,game/ui/levelHud/FoeBar.ts
+{rank} · 第 {n} 阶段,{rank} · Фаза {n},game/ui/levelHud/FoeBar.ts
+连杀 ×{n},Серия ×{n},game/ui/levelHud/HordeCount.ts
+连杀,Серия,game/ui/StreakMeter.ts
+剩余,Осталось,game/ui/levelHud/ObjectiveTrack.ts
+坚持住,Держитесь,game/ui/levelHud/modeArcs.ts
+最后一波,Последняя волна,game/ui/levelHud/modeArcs.ts
+第 {n} 波,Волна {n},game/ui/levelHud/modeArcs.ts
+普通,Штурм,game/ui/levelShared.ts
+割草,Орда,game/ui/levelShared.ts
+限时生存,Выживание,game/ui/levelShared.ts
+抢战线,Линия фронта,game/ui/levelShared.ts
+Boss,Босс,game/ui/levelShared.ts
+消灭全部 {n} 波敌人,Уничтожьте все волны врагов: {n},game/ui/levelShared.ts
+{sec} 秒内击杀 {n} 只,Убейте {n} врагов за {sec} с,game/ui/levelShared.ts
+坚持 {sec} 秒,Продержитесь {sec} с,game/ui/levelShared.ts
+把车推进占领圈，守住倒计时,Втолкните тележку в зону захвата и продержитесь до конца отсчёта,game/ui/levelShared.ts
+击败 {name},Победите: {name},game/ui/levelShared.ts
+第 {n} / {total} 关,Этап {n} / {total},game/ui/levelShared.ts
+测试,Тест,game/ui/levelShared.ts
+已拥有,Есть,game/ui/partText.ts
+新部件：确认奖励后才算拥有,Новая деталь: она ваша только после подтверждения наград,game/ui/partText.ts
+剩余关卡,Осталось этапов,game/ui/partText.ts
+关@单位,эт.,game/ui/partText.ts
+开火间隔,Интервал огня,game/ui/mergeOption.ts
+每发热量,Тепло за выстрел,game/ui/mergeOption.ts
+强化,Усиления,game/ui/partText.ts
+本体强化 · {n} 个,Улучшения корпуса · {n},game/ui/prepare/BodyCards.ts
+还没有本体强化：升级时四选一获得,Улучшений корпуса пока нет,game/ui/prepare/BodyCards.ts
+这一关的收获,Добыча этапа,game/ui/prepare/LootTray.ts
+已带走 {n} / 上限 {max},Взято {n} / лимит {max},game/ui/prepare/LootTray.ts
+{tier} 级@短,Р{tier},game/ui/prepare/LootTray.ts
+在{slot},В слоте: {slot},game/ui/prepare/LootTray.ts
+已装上：{slot},Установлено: {slot},game/ui/prepare/LootTray.ts
+手上没有新部件,Новых деталей нет,game/ui/prepare/LootTray.ts
+这一关不掉部件,На этом этапе детали не выпадают,game/ui/prepare/LootTray.ts
+已经拿满，地上还有 {n} 件捡不了,"Лимит достигнут, на земле остались неподобранные: {n}",game/ui/prepare/LootTray.ts
+地上还有 {n} 件没捡,На земле осталось: {n},game/ui/prepare/LootTray.ts
+点击一个部件，把它拿起来看,"Нажмите на деталь, чтобы осмотреть её",game/ui/prepare/detailBlocks.ts
+"空槽位
+这个槽位只连着插件，不连武器：
+放在这里的插件只影响相连的插件","Пустой слот
+Этот слот связан только с модулями, не с оружием:
+модуль здесь влияет только на связанные модули",game/ui/prepare/detailBlocks.ts
+空槽位,Пустой слот,game/ui/prepare/detailBlocks.ts
+在背包,В рюкзаке,game/ui/prepare/detailBlocks.ts
+对{name}无效：{reason},Не действует на {name}: {reason},game/ui/prepare/detailBlocks.ts
+对它无效：{reason},Не действует на него: {reason},game/ui/prepare/detailBlocks.ts
+受到的影响,Что влияет,game/ui/prepare/detailBlocks.ts
+没有插件影响它,"Модулей, влияющих на него, нет",game/ui/prepare/detailBlocks.ts
+搭档武器不产热，这把武器可能无法开火,Парное оружие не производит тепло: это оружие может не стрелять,game/ui/prepare/detailBlocks.ts
+搭档充热较慢，过载约需 {n} 秒,Парное оружие греется медленно: перегрузка примерно через {n} с,game/ui/prepare/detailBlocks.ts
+{tier} 级已是最高品级，不能再合成,"Ранг {tier} уже максимальный, слить нельзя",game/ui/prepare/dragPreview.ts
+需要 2 个同类 {tier} 级{kind}才能合成,Для слияния нужны 2 однотипные детали ранга {tier}: {kind},game/ui/prepare/dragPreview.ts
+换下来的{name}会去背包槽位（不生效）,{name} уйдёт в слот рюкзака (не действует),game/ui/prepare/dragPreview.ts
+换下来的{name}会去{slot},{name} уйдёт в слот: {slot},game/ui/prepare/dragPreview.ts
+预览 // {what},Предпросмотр // {what},game/ui/prepare/dragPreview.ts
+不能合成,Слить нельзя,game/ui/prepare/dragPreview.ts
+合成：{from} 级 → {to} 级,Слияние: ранг {from} → ранг {to},game/ui/prepare/dragPreview.ts
+生命周期：回满,Ресурс: полностью восстановлен,game/ui/prepare/dragPreview.ts
+效果变化,Изменение эффекта,game/ui/prepare/dragPreview.ts
+{name} 不能放进{slot},{name} нельзя поместить в слот: {slot},game/ui/prepare/dragPreview.ts
+不能互换,Обмен невозможен,game/ui/prepare/dragPreview.ts
+武器对比,Сравнение оружия,game/ui/prepare/dragPreview.ts
+互换,Обмен,game/ui/prepare/dragPreview.ts
+放入,Поместить,game/ui/prepare/dragPreview.ts
+放进背包槽位：不生效，不消耗生命周期,"В слот рюкзака: не действует, ресурс не тратится",game/ui/prepare/dragPreview.ts
+放下去以后连着,Связи после установки,game/ui/prepare/dragPreview.ts
+放下去以后受到的影响,Что повлияет после установки,game/ui/prepare/dragPreview.ts
+离开原位后不再连着,"Связи, которые пропадут после перемещения",game/ui/prepare/dragPreview.ts
+离开原位后失去,Потеряется после перемещения,game/ui/prepare/dragPreview.ts
+每秒伤害,Урон/с,game/ui/prepare/dragPreview.ts
+每秒产热,Тепло/с,game/ui/prepare/dragPreview.ts
+当前,Сейчас,game/ui/prepare/infoBlock.ts
+换上,Новое,game/ui/prepare/infoBlock.ts
+收获,Добыча,game/ui/prepare/layout.ts
+装配,Сборка,game/ui/prepare/layout.ts
+制导只作用于弹丸和手雷,Наведение действует только на снаряды и гранаты,game/ui/prepare/linkInfo.ts
+反弹只作用于弹丸和光束,Рикошет действует только на снаряды и лучи,game/ui/prepare/linkInfo.ts
+分裂对光环无效,Раскол не действует на импульсы,game/ui/prepare/linkInfo.ts
+只作用于武器，对插件无效,"Действует только на оружие, на модули не действует",game/ui/prepare/linkInfo.ts
+分裂要连着一把能分裂的武器，才有小弹,"Раскол нужно связать с оружием, которое умеет раскалываться, иначе малых снарядов не будет",game/ui/prepare/linkInfo.ts
+它不对命中起反应，分裂的小弹触发不了,"Он не реагирует на попадания, осколки раскола его не запускают",game/ui/prepare/linkInfo.ts
+它不造成伤害，没有可响应或加成的伤害,"Он не наносит урон, так что реагировать и усиливать нечего",game/ui/prepare/linkInfo.ts
+背包槽位 1,Слот рюкзака 1,game/ui/prepare/slotInfo.ts
+背包槽位 2,Слот рюкзака 2,game/ui/prepare/slotInfo.ts
+背包槽位 3,Слот рюкзака 3,game/ui/prepare/slotInfo.ts
+背包槽位 4,Слот рюкзака 4,game/ui/prepare/slotInfo.ts
+插件槽,Слот модуля,game/ui/prepare/slotInfo.ts
+回到战斗,Вернуться в бой,game/ui/prepare/stage.ts
+背包槽位,Слоты рюкзака,game/ui/prepare/stage.ts
+靠近车才会走,Держитесь рядом с тележкой,game/ui/pushShared.ts
+清掉车旁的敌人,Уничтожьте врагов у тележки,game/ui/pushShared.ts
+打碎路障,Разбейте заграждение,game/ui/pushShared.ts
+战线已夺回,Линия отвоёвана,game/ui/pushShared.ts
+炮塔充能,Турель заряжается,game/ui/pushShared.ts
+守住,Держать,game/ui/pushShared.ts
+车停了：{why},Тележка встала: {why},game/ui/pushShared.ts
+推车前进,Толкайте тележку,game/ui/pushShared.ts
+炮塔 {n},Турель {n},game/ui/pushShared.ts
+音效,Звуки,game/ui/settingsPage.ts
+全屏,Полный экран,game/ui/settingsPage.ts
+语言,Язык,game/ui/settingsPage.ts
+（翻译中）,(перевод в процессе),game/ui/settingsPage.ts
+灼×{n},Гор.×{n},game/view/TargetView.ts
+总伤害 {n},Всего {n},game/view/TargetView.ts
+初步测试,Ранний тест,game/view/menu/MenuDial.ts
+吐酸球,Кислотный плевок,core/enemy/monsters/elite/sanzi.ts
+你离她够远（放风筝）,Игрок достаточно далеко (кайт),core/enemy/monsters/elite/sanzi.ts
+连环掘地,Цепной подкоп,core/enemy/monsters/elite/sanzi.ts
+生命低到能用连环掘地,Здоровья мало для цепного подкопа,core/enemy/monsters/elite/sanzi.ts
+选择新强化（第 {n} 个，共 {total} 个）,Выберите новое улучшение ({n} из {total}),game/ui/mergeOption.ts
+已有的强化,Имеющиеся улучшения,game/ui/ChoiceCards.ts
+常驻,Всегда,game/ui/OwnedPanel.ts
+还有 {n} 项,ещё {n},game/ui/OwnedPanel.ts
+{name}也会触发这一组,{name} тоже их запускает,game/ui/OwnedPanel.ts
+新,Новое,game/ui/OwnedPanel.ts
+会触发这张,Запускает эту карту,game/ui/OwnedPanel.ts
+回到选牌,Вернуться к выбору,game/ui/OwnedPanel.ts
+相连的插件,Подключённые модули,game/ui/ChoiceCards.ts
+暂无演示,Демо пока нет,game/ui/ChoiceCards.ts
+选完才完成合成，不能取消,Слияние завершится после выбора. Отменить нельзя.,game/ui/ChoiceCards.ts
+点射,,game/ui/partText.ts
+点一下开一枪，按住不会连发,,game/ui/partText.ts
+按住蓄力，松开才投出,,game/ui/partText.ts
+重看教学,,game/ui/settingsPage.ts
+"看过的教学提示会从头再出一遍，
+下一关起生效。",,game/ui/settingsPage.ts
+重看,,game/ui/settingsPage.ts
+教学还没走完：照左边的提示做完，门才会开,,game/run/RunController.ts
+先把两把同种的武器合成，门才会开,,game/run/RunController.ts
+仅能在过载模式下开火,Стреляет только при перегрузке,game/ui/partText.ts
+升级@合成,Усиление,game/ui/prepare/dragPreview.ts
+特殊武器强化二选一 ×{n},Особое усиление оружия: 1 из 2 ×{n},game/ui/prepare/dragPreview.ts
+特殊武器强化二选一,Особое усиление оружия: 1 из 2,game/ui/prepare/dragPreview.ts
+强化已齐，不用再选,Все усиления уже есть; выбирать нечего,game/ui/prepare/dragPreview.ts
+目前在背包槽位中，不生效,"Сейчас в слоте рюкзака, не действует",game/ui/prepare/detailBlocks.ts
+开火,Огонь,game/ui/run/PrepareHud.ts
+左侧武器,Левое оружие,game/ui/prepare/slotInfo.ts
+右侧武器,Правое оружие,game/ui/prepare/slotInfo.ts
+特殊武器,Особое оружие,core/character/slots.ts
+"空槽位
+只放特殊武器（游隼、杜鹃、雷鸟），用右键开火","Пустой слот
+Только особое оружие (Сапсан, Кукушка, Громовая птица). Огонь — ПКМ",game/ui/prepare/detailBlocks.ts
+特殊武器槽,Слот особого оружия,game/ui/prepare/slotInfo.ts
+减少闪烁,Меньше вспышек,game/ui/settingsPage.ts
+使命完成,Задание выполнено,game/ui/ResultScreen.ts
+特殊武器槽打通第 {n} 关才解锁,Слот особого оружия открывается после {n}-го уровня,core/run/Inventory.ts
+读取资源 {n}%,Загрузка {n}%,game/scenes/MenuScene.ts
+产卵,Кладка яиц,core/enemy/monsters/elite/sanzi.ts
+短扑,Короткий бросок,core/enemy/monsters/elite/sanzi.ts
+拄刀,Вонзённый клинок,core/enemy/monsters/elite/seep.ts
+号令,Приказ,core/enemy/monsters/elite/seep.ts
+一文字,Итимондзи,core/enemy/monsters/elite/seep.ts
+本阵前移,Наступление ставки,core/enemy/monsters/elite/seep.ts
+步法,Работа ног,core/enemy/monsters/elite/seep.ts
+三连斩,Тройной разрез,core/enemy/monsters/elite/seep.ts
+乱突,Шквал уколов,core/enemy/monsters/elite/seep.ts
+影斩,Теневой разрез,core/enemy/monsters/elite/seep.ts
+飞燕,Летящая ласточка,core/enemy/monsters/elite/seep.ts
+该往前压了,Пора наступать,core/enemy/monsters/elite/seep.ts
+你露在开阔处,Вы на открытом месте,core/enemy/monsters/elite/seep.ts
+你离得远或躲着,Вы далеко или в укрытии,core/enemy/monsters/elite/seep.ts
+换接口,Смена порта,core/enemy/monsters/boss/closedai.ts
+放射甩货,Залп грузом,core/enemy/monsters/boss/closedai.ts
+合围甩货,Грузовые клещи,core/enemy/monsters/boss/closedai.ts
+组装线,Сборочная линия,core/enemy/monsters/boss/closedai.ts
+吸冷,Отсос охлаждения,core/enemy/monsters/boss/closedai.ts
+断冷,Отключение охлаждения,core/enemy/monsters/boss/closedai.ts
+刃环外放,Выброс кольца лезвий,core/enemy/monsters/boss/closedai.ts
+夺塔,Захват турели,core/enemy/monsters/boss/closedai.ts
+桩间电弧,Дуга между пилонами,core/enemy/monsters/boss/closedai.ts
+该换接口了,Пора сменить порт,core/enemy/monsters/boss/closedai.ts
+组装体不多,Мало сборщиков,core/enemy/monsters/boss/closedai.ts
+有能吸的冷区,Есть холодная зона для отсоса,core/enemy/monsters/boss/closedai.ts
+有能换的冷区,Есть холодная зона для переключения,core/enemy/monsters/boss/closedai.ts
+有能夺的炮塔,Есть турель для захвата,core/enemy/monsters/boss/closedai.ts

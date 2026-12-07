@@ -1,0 +1,532 @@
+﻿zh,ar,Note
+string,string,string
+中文原文：代码里 t(…)、L(…) 写的字，一字不差；{名字} 是代码填进去的数或名字,"ar 译文：{名字}、{P1%} 原样保留，位置可以挪；按数量变的写 {n, plural, one {…} other {…}}；空着时按退回顺序显示（多数语言先退英文）",在哪出现（文件名，npm run lang 自动填），给翻译和审校的人看
+武器 1,سلاح 1,core/character/slots.ts
+武器 2,سلاح 2,core/character/slots.ts
+插件 A,إضافة A,core/character/slots.ts
+插件 B,إضافة B,core/character/slots.ts
+插件 C,إضافة C,core/character/slots.ts
+插件 D,إضافة D,core/character/slots.ts
+插件 E,إضافة E,core/character/slots.ts
+插件 F,إضافة F,core/character/slots.ts
+闪避,مراوغة,game/style/partIcons.ts
+背包 1,حقيبة 1,core/character/slots.ts
+背包 2,حقيبة 2,core/character/slots.ts
+插件 G,إضافة G,core/character/slots.ts
+背包 3,حقيبة 3,core/character/slots.ts
+背包 4,حقيبة 4,core/character/slots.ts
+选择,اختيار,game/ui/ArcMenu.ts
+秒,ث,game/ui/partText.ts
+你在冷区里,أنت في منطقة باردة,core/enemy/commander/Commander.ts
+按权重,حسب الأوزان,core/enemy/commander/Commander.ts
+轮射永远能用,الرمي بالتناوب متاح دائما,core/enemy/commander/Commander.ts
+抢点喷口,الاستيلاء على الفتحة,core/enemy/monsters/boss/closedai.ts
+清零,تصفير,core/enemy/monsters/boss/closedai.ts
+该清零了,حان وقت التصفير,core/enemy/monsters/boss/closedai.ts
+你站在喷口上,أنت تقف على فتحة,core/enemy/monsters/boss/closedai.ts
+抛卵,قذف البيض,core/enemy/monsters/device/husk.ts
+压爪,سحق المخلب,core/enemy/monsters/elite/hrok.ts
+探爪,مخلب ممتد,core/enemy/monsters/elite/hrok.ts
+切割光,شعاع قاطع,core/enemy/monsters/elite/hrok.ts
+抓货投掷,رمي الشحنة,core/enemy/monsters/elite/hrok.ts
+破城冲锋,هجمة اقتحام,core/enemy/monsters/elite/hrok.ts
+再冲一次,هجمة أخرى,core/enemy/monsters/elite/hrok.ts
+震地,زلزلة الأرض,core/enemy/monsters/elite/hrok.ts
+碎片风暴,عاصفة الشظايا,core/enemy/monsters/elite/hrok.ts
+甲壳横扫,اكتساح الصدفة,core/enemy/monsters/elite/sanzi.ts
+酸液喷吐,بصق الحمض,core/enemy/monsters/elite/sanzi.ts
+掘地突袭,هجوم من تحت الأرض,core/enemy/monsters/elite/sanzi.ts
+在喷酸射程内（一阶段射程打折）,في مدى بصق الحمض (مدى أقصر في الطور 1),core/enemy/monsters/elite/sanzi.ts
+找巢床,البحث عن مهد عش,core/enemy/monsters/elite/sanzi.ts
+点火圈,إشعال حلقة النار,core/enemy/monsters/elite/sanzi.ts
+还有空的巢床,يوجد مهد عش شاغر,core/enemy/monsters/elite/sanzi.ts
+有能点的火圈,يوجد جزء من حلقة النار قابل للإشعال,core/enemy/monsters/elite/sanzi.ts
+移动,تحرك,game/ui/run/PrepareHud.ts
+纵劈,شق عمودي,core/enemy/monsters/elite/seep.ts
+居合,استلال خاطف,core/enemy/monsters/elite/seep.ts
+连闪,خطوات خاطفة,core/enemy/monsters/elite/seep.ts
+跃斩,ضربة قافزة,core/enemy/monsters/elite/seep.ts
+见切,رد ميكيري,core/enemy/monsters/elite/seep.ts
+踏地,دوس,core/enemy/monsters/elite/seep.ts
+贴身太久,التصاق طويل,core/enemy/monsters/elite/seep.ts
+热浪,موجة حر,core/enemy/monsters/normal/ember.ts
+滚火桶,برميل متدحرج,core/enemy/monsters/normal/ember.ts
+游,سباحة,core/enemy/monsters/elite/whale.ts
+甩尾,ضربة ذيل,core/enemy/monsters/elite/whale.ts
+扑岸,اندفاع إلى اليابسة,core/enemy/monsters/elite/whale.ts
+喷汽,نفث البخار,core/enemy/monsters/elite/whale.ts
+沸潮,مد مغلي,core/enemy/monsters/elite/whale.ts
+你在它甩尾的范围里,أنت في مدى ذيله,core/enemy/monsters/elite/whale.ts
+扑得到你,يستطيع الوصول إليك,core/enemy/monsters/elite/whale.ts
+热潮,المد الحار,core/enemy/monsters/elite/whale.ts
+间歇泉,الينابيع الفوّارة,core/enemy/monsters/elite/whale.ts
+鲸跃,قفزة الحوت,core/enemy/monsters/elite/whale.ts
+在池里等一下,ينتظر في الحوض,core/enemy/monsters/elite/whale.ts
+引得它鲸跃,يمكن استدراجه إلى قفزة الحوت,core/enemy/monsters/elite/whale.ts
+你离它够远,أنت بعيد عنه بما يكفي,core/enemy/monsters/elite/whale.ts
+上一招不是间歇泉,الحركة السابقة ليست الينابيع الفوّارة,core/enemy/monsters/elite/whale.ts
+上一招不是热潮,الحركة السابقة ليست المد الحار,core/enemy/monsters/elite/whale.ts
+你在干地上,أنت على أرض جافة,core/enemy/monsters/elite/whale.ts
+潜咬,عضة من الأعماق,core/enemy/monsters/elite/whale.ts
+你在水里,أنت في الماء,core/enemy/monsters/elite/whale.ts
+自爆,تدمير ذاتي,core/enemy/monsters/normal/assembler.ts
+醒了,استيقاظ,core/enemy/monsters/normal/assembler.ts
+吸附,التصاق,core/enemy/monsters/normal/barnacle.ts
+爬到了亮着的冷却装置边上,وصل إلى جهاز تبريد مضاء,core/enemy/monsters/normal/barnacle.ts
+酸液抛射,قذف الحمض,core/enemy/monsters/normal/spitter.ts
+啃咬,عضة,core/enemy/monsters/normal/scrap.ts
+冲撞,صدمة,core/enemy/monsters/normal/piper.ts
+盾击,ضربة الدرع,core/enemy/monsters/tough/lidguard.ts
+射击,إطلاق نار,core/enemy/monsters/normal/gunner.ts
+横闪,تفادٍ جانبي,core/enemy/monsters/tough/brood.ts
+孵化,فقس,core/enemy/monsters/tough/brood.ts
+甩囊,ضربة الكيس,core/enemy/monsters/tough/brood.ts
+跑开,فرار,core/enemy/monsters/tough/brood.ts
+侧闪,خطوة جانبية,core/enemy/monsters/tough/fisheye.ts
+冷枪·大弹,طلقة غادرة: رصاصة ثقيلة,core/enemy/monsters/tough/fisheye.ts
+冷枪·三连,طلقة غادرة: رشقة ثلاثية,core/enemy/monsters/tough/fisheye.ts
+冷血大弹,رصاصة بدم بارد,core/enemy/monsters/tough/fisheye.ts
+换位置,تغيير الموقع,core/enemy/monsters/tough/fisheye.ts
+火焰喷射,قذف اللهب,core/enemy/monsters/tough/welder.ts
+盾冲,اندفاع الدرع,core/enemy/monsters/tough/lidguard.ts
+双爪,مخلبان,core/enemy/monsters/tough/lidguard.ts
+扑咬,انقضاض وعض,core/enemy/monsters/tough/lidguard.ts
+突刺,طعنة,core/enemy/monsters/tough/mantis.ts
+连扑两次,انقضاضتان,core/enemy/monsters/tough/mantis.ts
+爪击,ضربة مخلب,core/enemy/monsters/tough/mantis.ts
+往后跳开,قفزة للخلف,core/enemy/monsters/tough/mantis.ts
+护符,تميمة حماية,core/enemy/monsters/tough/onmyoji.ts
+缚阵,ختم التقييد,core/enemy/monsters/tough/onmyoji.ts
+瞬身,وميض ورقي,core/enemy/monsters/tough/onmyoji.ts
+献身符,تميمة الفداء,core/enemy/monsters/tough/onmyoji.ts
+符纸齐发,سرب الطلاسم,core/enemy/monsters/tough/onmyoji.ts
+身边有没贴护符的强悍怪,عدو شرس بلا تميمة في الجوار,core/enemy/monsters/tough/onmyoji.ts
+正在献身,يضحي بنفسه,core/enemy/monsters/tough/onmyoji.ts
+还没放符纸齐发,لم يطلق سرب الطلاسم بعد,core/enemy/monsters/tough/onmyoji.ts
+拍击,سحقة,core/enemy/monsters/tough/presser.ts
+蓄力冲刺,اندفاع مشحون,core/enemy/monsters/tough/presser.ts
+冲刺＋旋转,اندفاع دوار,core/enemy/monsters/tough/presser.ts
+夹缝齐射,رشقة الفجوات,core/enemy/monsters/tough/rivet.ts
+预判连射,رشق استباقي,core/enemy/monsters/tough/rivet.ts
+锁定连射,رشق مقفل,core/enemy/monsters/tough/rivet.ts
+大弹,رصاصة ثقيلة,core/enemy/monsters/tough/rivet.ts
+横移换角度,تغيير الزاوية,core/enemy/monsters/tough/rivet.ts
+冲斩,ضربة اندفاعية,core/enemy/monsters/tough/samurai.ts
+二连斩,ضربتان متتاليتان,core/enemy/monsters/tough/samurai.ts
+回身斩,ضربة استدارة,core/enemy/monsters/tough/samurai.ts
+贴炸药,زرع عبوة,core/enemy/monsters/tough/sapper.ts
+扑,انقضاض,core/enemy/monsters/tough/sapper.ts
+抱雷,عناق ناسف,core/enemy/monsters/tough/sapper.ts
+还有没坏的炮塔,يوجد برج مدفعي سليم,core/enemy/monsters/tough/sapper.ts
+漏罐炸开,انفجار خزان مسرب,core/enemy/monsters/tough/welder.ts
+带火冲,اندفاع مشتعل,core/enemy/monsters/tough/welder.ts
+武器,سلاح,game/ui/ResultScreen.ts
+{name} {tier} 级,{name} ر{tier},core/run/Inventory.ts
+这个槽位是空的,هذه الخانة فارغة,core/run/Inventory.ts
+只能升级武器和插件,يمكن ترقية الأسلحة والإضافات فقط,core/run/Inventory.ts
+固定品级部件不能升级,لا يمكن ترقية القطع ذات الرتبة الثابتة,core/run/Inventory.ts
+已是最高品级,الرتبة القصوى بالفعل,core/run/Inventory.ts
+没有这个掉落物,هذه الغنيمة غير موجودة,core/run/Inventory.ts
+已达到可带走的数量，先丢下一个再捡,بلغت حد الأخذ. ألق قطعة أولا,core/run/Inventory.ts
+槽位已满，先丢下一个部件,الخانات ممتلئة. ألق قطعة أولا,core/run/Inventory.ts
+新部件要先确认奖励才能拆解,أكد المكافآت قبل تفكيك القطع الجديدة,core/run/Inventory.ts
+没有可移动的部件,لا توجد قطعة لنقلها,core/run/Inventory.ts
+类型不符，不能放进这个槽位,النوع غير مناسب لهذه الخانة,core/run/Inventory.ts
+对方部件类型不符，不能互换,نوع القطعة الأخرى غير مناسب. لا يمكن التبديل,core/run/Inventory.ts
+需要两个部件,يلزم قطعتان,core/run/Inventory.ts
+新部件要先确认奖励才能合成,أكد المكافآت قبل دمج القطع الجديدة,core/run/Inventory.ts
+只有同一种部件、同品级才能合成,يمكن دمج القطع المتطابقة من الرتبة نفسها فقط,core/run/Inventory.ts
+固定品级部件不能合成,لا يمكن دمج القطع ذات الرتبة الثابتة,core/run/Inventory.ts
+这个强化不能加到这把武器上,لا يمكن تركيب هذه الترقية على هذا السلاح,core/run/Inventory.ts
+{names}已到期,انتهت مدة {names},core/run/RunState.ts
+回复了 {n} 点生命,استعدت {n} من الصحة,core/run/RunState.ts
+恢复了 {n} 点生命,استرجعت {n} من الصحة,core/run/growth.ts
+{name} 升到了 {tier} 级,{name}: ترقية إلى الرتبة {tier},core/run/growth.ts
+战斗中不能拾取,لا يمكن الالتقاط أثناء القتال,core/run/RunState.ts
+只能在整备阶段丢弃,الإلقاء متاح في التجهيز فقط,core/run/RunState.ts
+只能在整备阶段调整,إعادة الترتيب متاحة في التجهيز فقط,core/run/RunState.ts
+只能在整备阶段合成,الدمج متاح في التجهيز فقط,core/run/RunState.ts
+现在没有可选的强化,لا توجد ترقية للاختيار الآن,core/run/RunState.ts
+只能在整备阶段拆解,التفكيك متاح في التجهيز فقط,core/run/RunState.ts
+蓄力,الشحن,game/ui/partText.ts
+{tier} 级,الرتبة {tier},game/ui/mergeOption.ts
+插件,إضافة,game/style/partIcons.ts
+炮塔,الأبراج,game/ui/pushShared.ts
+左键,LMB,game/ui/prepare/infoBlock.ts
+右键,RMB,game/ui/prepare/infoBlock.ts
+部件,قطعة,game/ui/PrepareView.ts
+本体强化,ترقيات الهيكل,game/ui/ResultScreen.ts
+测试场,ميدان الاختبار,game/maps/testArena.ts
+精英,نخبة,game/ui/LevelHud.ts
+返回主菜单,القائمة الرئيسية,game/ui/ResultScreen.ts
+不限,بلا حد,game/ui/prepare/dragPreview.ts
+伤害,الضرر,game/ui/mergeOption.ts
+热量,حرارة,game/style/partIcons.ts
+通用,عام,game/style/partIcons.ts
+音乐,الموسيقى,game/ui/settingsPage.ts
+{n} 秒,{n} ث,game/ui/prepare/dragPreview.ts
+预览,معاينة,game/ui/PrepareView.ts
+暂停,إيقاف مؤقت,game/ui/ChoiceCards.ts
+继续,استئناف,game/ui/run/pauseMenu.ts
+关卡编辑器,محرر المراحل,game/scenes/MenuScene.ts
+行为树编辑器,محرر شجرة السلوك,game/scenes/MenuScene.ts
+特效编辑器,محرر المؤثرات,game/scenes/MenuScene.ts
+取消,إلغاء,game/scenes/MenuScene.ts
+知道了,حسنا,game/scenes/MenuScene.ts
+致命一击,الضربة القاضية,game/feedback/DeathFx.ts
+测试靶,هدف تدريب,game/run/RunController.ts
+战斗中,قتال,game/run/RunController.ts
+领奖,المكافآت,game/run/RunController.ts
+整备,التجهيز,game/run/RunController.ts
+离开,مغادرة,game/run/RunController.ts
+胜利,النصر,game/run/RunController.ts
+失败,الهزيمة,game/run/RunController.ts
+第 {n} / {total} 关  {name}（{mode}关）,المرحلة {n} / {total}  {name} (مرحلة {mode}),game/run/RunController.ts
+带走 {n} / {max},أخذ {n} / {max},game/run/RunController.ts
+{name}  已拥有,{name}  (لديك),game/run/RunController.ts
+拾取,التقاط,game/run/RunController.ts
+{mode}关,مرحلة {mode},game/run/RunController.ts
+战斗结束后才能拾取,الالتقاط بعد انتهاء القتال,game/run/RunController.ts
+拾取：{name},التقطت: {name},core/run/growth.ts
+读取配置,جار التحميل,game/scenes/BootScene.ts
+配置有错误，修正 CSV 并保存后自动继续,في التهيئة أخطاء. صحح ملف CSV واحفظه للمتابعة تلقائيا,game/scenes/BootScene.ts
+{key} 显示信息,{key} عرض المعلومات,game/scenes/HudScene.ts
+F1 调试  ·  {info} 信息栏  ·  F3 刷怪  ·  {clean} 干净画面,F1 تصحيح  ·  {info} المعلومات  ·  F3 استدعاء أعداء  ·  {clean} شاشة نظيفة,game/scenes/HudScene.ts
+干净画面：开发内容已隐藏，按 {key} 恢复,شاشة نظيفة: عناصر التطوير مخفية، اضغط {key} لإظهارها,game/scenes/HudScene.ts
+干净画面已关闭,الشاشة النظيفة: إيقاف,game/scenes/HudScene.ts
+信息栏（{key} 隐藏/显示）,المعلومات ({key} إخفاء/إظهار),game/scenes/HudScene.ts
+{theme} · 最终首领,{theme} · الزعيم الأخير,game/scenes/HudScene.ts
+{theme} · 精英,{theme} · نخبة,game/scenes/HudScene.ts
+返回,رجوع,game/scenes/MenuScene.ts
+继续@存档,متابعة,game/scenes/MenuScene.ts
+重新开始,جولة جديدة,game/scenes/MenuScene.ts
+开始游戏,بدء اللعب,game/scenes/MenuScene.ts
+开启教学,الدليل التعليمي,game/scenes/MenuScene.ts
+设置,الإعدادات,game/scenes/MenuScene.ts
+编辑器,المحررات,game/scenes/MenuScene.ts
+退出,خروج,game/scenes/MenuScene.ts
+"浏览器版本不能由页面关闭窗口，
+请直接关闭这个标签页。","لا يمكن لنسخة المتصفح إغلاق نافذتها بنفسها.
+يرجى إغلاق هذا التبويب مباشرة.",game/scenes/MenuScene.ts
+存档作废,الحفظ ملغى,game/scenes/MenuScene.ts
+"游戏内容改过，上次的存档对不上了，
+只能重新开始。","تغيرت اللعبة منذ آخر حفظ.
+يرجى بدء جولة جديدة.",game/scenes/MenuScene.ts
+存档里的这一局会被放弃。,سيتم التخلي عن الجولة المحفوظة.,game/scenes/MenuScene.ts
+关闭,إغلاق,game/scenes/MenuScene.ts
+场景读取失败：{error},فشل تحميل المشهد: {error},game/scenes/SandboxScene.ts
+配置已更新：{file},تم تحديث التهيئة: {file},game/scenes/SandboxScene.ts
+配置已重新读取,أعيد تحميل التهيئة,game/scenes/SandboxScene.ts
+配置有 {n} 处错误，未生效，见左上角列表,أخطاء التهيئة: {n}، لم تطبق. راجع القائمة أعلى اليسار,game/scenes/SandboxScene.ts
+测试场没有整备,لا تجهيز في ميدان الاختبار,game/scenes/SandboxScene.ts
+掩体后的测试靶,هدف تدريب خلف ساتر,game/scenes/sandbox/TestDummies.ts
+击退靶（普通小怪）,هدف دفع للخلف (تابع),game/scenes/sandbox/TestDummies.ts
+战斗结束：{name}  用时 {sec} 秒,انتهى القتال: {name}  الوقت {sec} ث,game/scenes/sandbox/battleEvents.ts
+战斗结束：场上怪物已清空,انتهى القتال: تم القضاء على كل الأعداء,game/scenes/sandbox/battleEvents.ts
+第 {n} / {total} 波,موجة {n} / {total},game/scenes/sandbox/battleEvents.ts
+Boss 进入第 {n} 阶段,الزعيم يدخل الطور {n},game/scenes/sandbox/battleEvents.ts
+生命归零（测试场自动回满）,نفدت الصحة (تمتلئ تلقائيا في ميدان الاختبار),game/scenes/sandbox/battleEvents.ts
+无法开火,تعذر الإطلاق,game/ui/graphData.ts
+用时 {time},الوقت {time},game/ui/levelHud/Captions.ts
+过载,فرط الحرارة,game/ui/Crosshair.ts
+无敌,مناعة,game/ui/levelHud/FoeBar.ts
+击杀,قتل,game/style/partIcons.ts
+受伤,إصابة,game/style/partIcons.ts
+护盾,درع,game/style/partIcons.ts
+伤,ضر,game/style/partLabels.ts
+追,تو,game/style/partLabels.ts
+穿,خت,game/style/partLabels.ts
+爆,تف,game/style/partLabels.ts
+裂,شط,game/style/partLabels.ts
+冻,جم,game/style/partLabels.ts
+电,قو,game/style/partLabels.ts
+灼,حر,game/style/partLabels.ts
+溢,في,game/style/partLabels.ts
+弹,رت,game/style/partLabels.ts
+开,تشغيل,game/ui/ArcMenu.ts
+关,إيقاف,game/ui/ArcMenu.ts
+调整,ضبط,game/ui/ArcMenu.ts
+确认,تأكيد,game/ui/ArcMenu.ts
+已有,لديك,game/ui/ChoiceCards.ts
+机器广播,بث آلي,game/ui/CommLines.ts
+回火 · 日志,تمبر · سجل,game/ui/CommLines.ts
+人类军炮塔,برج مدفعي بشري,game/ui/CommLines.ts
+合成,دمج,game/ui/ConnectionGraph.ts
+强悍怪掉落,غنيمة عدو شرس,game/ui/LevelFx.ts
+精英掉落,غنيمة نخبة,game/ui/LevelFx.ts
+里程碑奖励,مكافأة إنجاز,game/ui/LevelFx.ts
+保底掉落,غنيمة مضمونة,game/ui/LevelFx.ts
+里程碑 {n} / {total},إنجاز {n} / {total},game/ui/LevelHud.ts
+奖励掉落,سقطت مكافأة,game/ui/LevelHud.ts
+目标达成！,تحقق الهدف!,game/ui/LevelHud.ts
+里程碑 {n} / {total} · 奖励掉落,إنجاز {n} / {total} · سقطت مكافأة,game/ui/LevelHud.ts
+首领正在逼近,الزعيم يقترب,game/ui/LevelHud.ts
+精英正在逼近,نخبة تقترب,game/ui/LevelHud.ts
+大批敌人正在逼近,حشد من الأعداء يقترب,game/ui/LevelHud.ts
+警报！,تحذير!,game/ui/LevelHud.ts
+狂暴！,جنون!,game/ui/LevelHud.ts
+怪物发狂了，撑到最后,الأعداء في حالة جنون. اصمد حتى النهاية,game/ui/LevelHud.ts
+撑住了！,صمدت!,game/ui/LevelHud.ts
+剩余的怪物全部消散,تلاشى كل الأعداء المتبقين,game/ui/LevelHud.ts
+时间到,انتهى الوقت,game/ui/LevelHud.ts
+达成 {n} / {total} 个里程碑,الإنجازات المحققة: {n} / {total},game/ui/LevelHud.ts
+战线已夺回！,استعدت الجبهة!,game/ui/LevelHud.ts
+击败 {name}！,هزمت {name}!,game/ui/LevelHud.ts
+电磁干扰,تشويش,game/ui/LevelHud.ts
+插件断开一半，武器照常,نصف الإضافات معطل. الأسلحة تعمل.,game/ui/LevelHud.ts
+插件断开，武器照常,الإضافات معطلة. الأسلحة تعمل.,game/ui/LevelHud.ts
+干扰解除,زال التشويش,game/ui/LevelHud.ts
+插件恢复,عادت الإضافات للعمل,game/ui/LevelHud.ts
+清场！,المنطقة نظيفة!,game/ui/LevelHud.ts
+丢到地上,إلقاء,game/ui/PrepareView.ts
+拆解,تفكيك,game/ui/PrepareView.ts
+确认奖励,تأكيد المكافآت,game/ui/PrepareView.ts
+战斗已暂停：只能调整槽位,القتال متوقف: يمكنك إعادة ترتيب الخانات فقط,game/ui/PrepareView.ts
+"绿圈是能放的位置
+拖到外面松开：取消","الدوائر الخضراء أماكن صالحة
+أفلت في الخارج للإلغاء",game/ui/PrepareView.ts
+不能放入,لا يمكن الوضع,game/ui/PrepareView.ts
+合成完成：保留强化「{names}」,تم الدمج، واحتفظت بالترقيات «{names}»,game/ui/PrepareView.ts
+」「,»، «,game/ui/PrepareView.ts
+合成完成：{name} {tier} 级,تم الدمج: {name} الرتبة {tier},game/ui/PrepareView.ts
+已丢到地上，关闭整备界面后可以重新拾取,تم الإلقاء. أغلق التجهيز لالتقاطها مجددا,game/ui/PrepareView.ts
+拆解 +{xp} 经验,تفكيك +{xp} خبرة,game/ui/PrepareView.ts
+确认奖励后才能拆,أكد المكافآت أولا,game/ui/PrepareView.ts
+再点一次确认,انقر مجددا للتأكيد,game/ui/PrepareView.ts
+现在不能拆解,لا يمكن التفكيك الآن,game/ui/PrepareView.ts
+拆解了{name}：+{xp} 经验,فككت {name}: +{xp} خبرة,game/ui/PrepareView.ts
+确认奖励：{n} 个部件已拥有，地上其余部件已消失,تم تأكيد المكافآت: قطع جديدة ×{n}، واختفت البقية من الأرض,game/ui/PrepareView.ts
+确认奖励：{n} 个部件已拥有,تم تأكيد المكافآت: قطع جديدة ×{n},game/ui/PrepareView.ts
+损毁,مدمر,game/ui/PushHud.ts
+被攻击,تحت الهجوم,game/ui/PushHud.ts
+没通电,بلا طاقة,game/ui/PushHud.ts
+充能中,جار الشحن,game/ui/PushHud.ts
+开火中,يطلق النار,game/ui/PushHud.ts
+带走 {n} 件,أخذ {n},game/ui/PushHud.ts
+干扰中 · 断开 {n} 个插件,تشويش · إضافات معطلة: {n},game/ui/PushHud.ts
+干扰中,تشويش,game/ui/PushHud.ts
+死亡回放 · 死前 {n} 秒（倒放）,إعادة الموت · آخر {n} ث (ترجيع),game/ui/ReplayWindow.ts
+◀◀ 倒放,◀◀ ترجيع,game/ui/ReplayWindow.ts
+−{n} 秒,−{n} ث,game/ui/ReplayWindow.ts
+生命归零,نفدت الصحة,game/ui/ReplayWindow.ts
+死前 {s} 秒,{s} ث قبل الموت,game/ui/ReplayWindow.ts
+/ {total} 关,/ {total},game/ui/ResultScreen.ts
+用时,الوقت,game/ui/ResultScreen.ts
+击败敌人,القتلى,game/ui/ResultScreen.ts
+无,لا شيء,game/ui/ResultScreen.ts
+还没有强化,لا ترقيات بعد,game/ui/ResultScreen.ts
+再来一局,جولة جديدة,game/ui/ResultScreen.ts
+瞄准,التصويب,game/ui/run/PrepareHud.ts
+热量环,حلقة الحرارة,game/ui/run/TutorialHud.ts
+放弃本局,التخلي عن الجولة,game/ui/run/ResultFlow.ts
+按失败结算,تحتسب خسارة,game/ui/run/pauseMenu.ts
+放弃后按失败结算。,التخلي عن الجولة يحتسب خسارة.,game/ui/run/pauseMenu.ts
+这一关从头打,تعاد المرحلة من البداية,game/ui/run/pauseMenu.ts
+本局不保留,لن تحفظ الجولة,game/ui/run/pauseMenu.ts
+"回到主菜单以后可以继续，
+这一关从头打。","يمكنك المتابعة من القائمة الرئيسية،
+وستعاد هذه المرحلة من البداية.",game/ui/run/pauseMenu.ts
+本局不保留，直接回到主菜单。,لن تحفظ هذه الجولة، وستعود مباشرة إلى القائمة الرئيسية.,game/ui/run/pauseMenu.ts
+暂停@标题,إيقاف مؤقت,game/ui/run/pauseMenu.ts
+留下处理,البقاء,game/ui/run/pauseMenu.ts
+直接离开,المغادرة على أي حال,game/ui/run/pauseMenu.ts
+部件会消失,ستضيع القطع,game/ui/run/pauseMenu.ts
+确认并前往,تأكيد والانطلاق,game/ui/run/pauseMenu.ts
+带走手上的 {n} 件,أخذ ما في يدك: {n},game/ui/run/pauseMenu.ts
+还有部件未处理,بقيت قطع لم تؤخذ,game/ui/run/pauseMenu.ts
+"地上 {ground} 个，手上未确认 {hand} 个。
+离开后它们会消失，本局不能找回。","على الأرض: {ground}، وفي يدك دون تأكيد: {hand}.
+إن غادرت فستضيع ولن تستعيدها في هذه الجولة.",game/ui/run/pauseMenu.ts
+选择 1 个新强化,اختر ترقية جديدة واحدة,game/ui/mergeOption.ts
+合成完成：新增「{name}」,اكتمل الدمج: أضيف «{name}»,game/ui/run/ChoiceFlow.ts
+升到 {n} 级,المستوى {n},game/ui/run/ChoiceFlow.ts
+升级,رفع المستوى,game/ui/run/ChoiceFlow.ts
+选择 1 个本体强化,اختر ترقية هيكل واحدة,game/ui/run/ChoiceFlow.ts
+{name}：{desc},{name}: {desc},game/ui/run/ChoiceFlow.ts
+获得本体强化：{name},ترقية هيكل جديدة: {name},game/ui/run/ChoiceFlow.ts
+教学,الدليل التعليمي,game/ui/TipCard.ts
+确认奖励（还能带走 {n} 件）,تأكيد المكافآت (يمكنك أخذ {n} أخرى),game/ui/confirmLabel.ts
+确认奖励：带走 {take} 件（之后还能再带 {rest} 件）,تأكيد المكافآت: أخذ {take} ({rest} أخرى لاحقا),game/ui/confirmLabel.ts
+确认奖励：带走 {take} 件（带满了）,تأكيد المكافآت: أخذ {take} (بلغت الحد),game/ui/confirmLabel.ts
+确认奖励：带走 {take} 件，地上其余 {lost} 件会消失,تأكيد المكافآت: أخذ {take}، وستختفي {lost} باقية على الأرض,game/ui/confirmLabel.ts
+左,L,game/ui/graphData.ts
+右,R,game/ui/graphData.ts
+击杀 {n},القتلى {n},game/ui/levelHud/Captions.ts
+最终首领,الزعيم الأخير,game/ui/levelHud/FoeBar.ts
+{rank} · 第 {n} 阶段,{rank} · الطور {n},game/ui/levelHud/FoeBar.ts
+连杀 ×{n},سلسلة قتل ×{n},game/ui/levelHud/HordeCount.ts
+连杀,سلسلة قتل,game/ui/StreakMeter.ts
+剩余,الوقت المتبقي,game/ui/levelHud/ObjectiveTrack.ts
+坚持住,اصمد,game/ui/levelHud/modeArcs.ts
+最后一波,الموجة الأخيرة,game/ui/levelHud/modeArcs.ts
+第 {n} 波,الموجة {n},game/ui/levelHud/modeArcs.ts
+普通,عادي,game/ui/levelShared.ts
+割草,جحافل,game/ui/levelShared.ts
+限时生存,النجاة,game/ui/levelShared.ts
+抢战线,دفع الجبهة,game/ui/levelShared.ts
+Boss,زعيم,game/ui/levelShared.ts
+消灭全部 {n} 波敌人,اقض على جميع الموجات ({n}),game/ui/levelShared.ts
+{sec} 秒内击杀 {n} 只,اقض على {n} من الأعداء خلال {sec} ث,game/ui/levelShared.ts
+坚持 {sec} 秒,اصمد {sec} ث,game/ui/levelShared.ts
+把车推进占领圈，守住倒计时,ادفع العربة إلى دائرة الاستيلاء واصمد حتى نهاية العد,game/ui/levelShared.ts
+击败 {name},اهزم {name},game/ui/levelShared.ts
+第 {n} / {total} 关,المرحلة {n} / {total},game/ui/levelShared.ts
+测试,اختبار,game/ui/levelShared.ts
+已拥有,بحوزتك,game/ui/partText.ts
+新部件：确认奖励后才算拥有,قطعة جديدة: تصبح لك بعد تأكيد المكافآت,game/ui/partText.ts
+剩余关卡,المراحل المتبقية,game/ui/partText.ts
+关@单位,مراحل,game/ui/partText.ts
+开火间隔,الفاصل بين الطلقات,game/ui/mergeOption.ts
+每发热量,حرارة / طلقة,game/ui/mergeOption.ts
+强化,الترقيات,game/ui/partText.ts
+本体强化 · {n} 个,ترقيات الهيكل · {n},game/ui/prepare/BodyCards.ts
+还没有本体强化：升级时四选一获得,لا ترقيات هيكل بعد: اختر 1 من 4 عند رفع المستوى,game/ui/prepare/BodyCards.ts
+这一关的收获,غنائم هذه المرحلة,game/ui/prepare/LootTray.ts
+已带走 {n} / 上限 {max},المأخوذ {n} / {max},game/ui/prepare/LootTray.ts
+{tier} 级@短,ر{tier},game/ui/prepare/LootTray.ts
+在{slot},في {slot},game/ui/prepare/LootTray.ts
+已装上：{slot},مركبة: {slot},game/ui/prepare/LootTray.ts
+手上没有新部件,لا قطع جديدة في يدك,game/ui/prepare/LootTray.ts
+这一关不掉部件,لا تسقط قطع في هذه المرحلة,game/ui/prepare/LootTray.ts
+已经拿满，地上还有 {n} 件捡不了,بلغت الحد: لا يمكن التقاط {n} على الأرض,game/ui/prepare/LootTray.ts
+地上还有 {n} 件没捡,بقي على الأرض: {n},game/ui/prepare/LootTray.ts
+点击一个部件，把它拿起来看,انقر قطعة لفحصها,game/ui/prepare/detailBlocks.ts
+"空槽位
+这个槽位只连着插件，不连武器：
+放在这里的插件只影响相连的插件","خانة فارغة
+هذه الخانة متصلة بالإضافات فقط لا بالأسلحة:
+الإضافة هنا تؤثر فقط في الإضافات المتصلة بها",game/ui/prepare/detailBlocks.ts
+空槽位,خانة فارغة,game/ui/prepare/detailBlocks.ts
+在背包,في الحقيبة,game/ui/prepare/detailBlocks.ts
+对{name}无效：{reason},لا أثر على {name}: {reason},game/ui/prepare/detailBlocks.ts
+对它无效：{reason},لا أثر عليه: {reason},game/ui/prepare/detailBlocks.ts
+受到的影响,مصادر التأثير,game/ui/prepare/detailBlocks.ts
+没有插件影响它,لا تؤثر فيه أي إضافة,game/ui/prepare/detailBlocks.ts
+搭档武器不产热，这把武器可能无法开火,السلاح الشريك لا يولد حرارة؛ قد لا يطلق هذا السلاح النار,game/ui/prepare/detailBlocks.ts
+搭档充热较慢，过载约需 {n} 秒,الشريك يراكم الحرارة ببطء: يتطلب فرط الحرارة نحو {n} ث,game/ui/prepare/detailBlocks.ts
+{tier} 级已是最高品级，不能再合成,الرتبة {tier} هي الأعلى، ولا يمكن الدمج بعدها,game/ui/prepare/dragPreview.ts
+需要 2 个同类 {tier} 级{kind}才能合成,يتطلب الدمج 2 من {kind} من النوع نفسه بالرتبة {tier},game/ui/prepare/dragPreview.ts
+换下来的{name}会去背包槽位（不生效）,سينقل {name} إلى خانة الحقيبة (غير مفعل),game/ui/prepare/dragPreview.ts
+换下来的{name}会去{slot},سينقل {name} إلى {slot},game/ui/prepare/dragPreview.ts
+预览 // {what},معاينة // {what},game/ui/prepare/dragPreview.ts
+不能合成,لا يمكن الدمج,game/ui/prepare/dragPreview.ts
+合成：{from} 级 → {to} 级,دمج: الرتبة {from} ← الرتبة {to},game/ui/prepare/dragPreview.ts
+生命周期：回满,العمر: استعيد بالكامل,game/ui/prepare/dragPreview.ts
+效果变化,تغير التأثير,game/ui/prepare/dragPreview.ts
+{name} 不能放进{slot},لا يمكن وضع {name} في {slot},game/ui/prepare/dragPreview.ts
+不能互换,لا يمكن التبديل,game/ui/prepare/dragPreview.ts
+武器对比,مقارنة الأسلحة,game/ui/prepare/dragPreview.ts
+互换,تبديل,game/ui/prepare/dragPreview.ts
+放入,وضع,game/ui/prepare/dragPreview.ts
+放进背包槽位：不生效，不消耗生命周期,إلى خانة الحقيبة: غير مفعلة، ولا يستهلك عمرها,game/ui/prepare/dragPreview.ts
+放下去以后连着,الاتصالات بعد الوضع,game/ui/prepare/dragPreview.ts
+放下去以后受到的影响,مصادر التأثير بعد الوضع,game/ui/prepare/dragPreview.ts
+离开原位后不再连着,اتصالات تنقطع بعد النقل,game/ui/prepare/dragPreview.ts
+离开原位后失去,ما يفقده بعد النقل,game/ui/prepare/dragPreview.ts
+每秒伤害,ضرر/ث,game/ui/prepare/dragPreview.ts
+每秒产热,حرارة / ث,game/ui/prepare/dragPreview.ts
+当前,الحالي,game/ui/prepare/infoBlock.ts
+换上,الجديد,game/ui/prepare/infoBlock.ts
+收获,الغنائم,game/ui/prepare/layout.ts
+装配,التركيب,game/ui/prepare/layout.ts
+制导只作用于弹丸和手雷,التوجيه يعمل على المقذوفات والقنابل فقط,game/ui/prepare/linkInfo.ts
+反弹只作用于弹丸和光束,الارتداد يعمل على المقذوفات والأشعة فقط,game/ui/prepare/linkInfo.ts
+分裂对光环无效,الانشطار لا يؤثر في الهالات,game/ui/prepare/linkInfo.ts
+只作用于武器，对插件无效,يعمل على الأسلحة فقط (لا أثر له على الإضافات),game/ui/prepare/linkInfo.ts
+分裂要连着一把能分裂的武器，才有小弹,يحتاج الانشطار إلى سلاح متصل قابل للانشطار لإنتاج طلقات صغيرة,game/ui/prepare/linkInfo.ts
+它不对命中起反应，分裂的小弹触发不了,لا يتفاعل مع الإصابات، فلا تفعله الطلقات المنشطرة,game/ui/prepare/linkInfo.ts
+它不造成伤害，没有可响应或加成的伤害,لا يسبب ضررا، فلا ضرر يتفاعل معه أو يعززه,game/ui/prepare/linkInfo.ts
+背包槽位 1,خانة الحقيبة 1,game/ui/prepare/slotInfo.ts
+背包槽位 2,خانة الحقيبة 2,game/ui/prepare/slotInfo.ts
+背包槽位 3,خانة الحقيبة 3,game/ui/prepare/slotInfo.ts
+背包槽位 4,خانة الحقيبة 4,game/ui/prepare/slotInfo.ts
+插件槽,خانة إضافة,game/ui/prepare/slotInfo.ts
+回到战斗,العودة إلى القتال,game/ui/prepare/stage.ts
+背包槽位,خانات الحقيبة,game/ui/prepare/stage.ts
+靠近车才会走,ابق قرب العربة لتتحرك,game/ui/pushShared.ts
+清掉车旁的敌人,اقض على الأعداء قرب العربة,game/ui/pushShared.ts
+打碎路障,حطم الحاجز,game/ui/pushShared.ts
+战线已夺回,استعيدت الجبهة,game/ui/pushShared.ts
+炮塔充能,شحن البرج,game/ui/pushShared.ts
+守住,اصمد,game/ui/pushShared.ts
+车停了：{why},توقفت العربة: {why},game/ui/pushShared.ts
+推车前进,ادفع العربة,game/ui/pushShared.ts
+炮塔 {n},البرج {n},game/ui/pushShared.ts
+音效,المؤثرات الصوتية,game/ui/settingsPage.ts
+全屏,ملء الشاشة,game/ui/settingsPage.ts
+语言,اللغة,game/ui/settingsPage.ts
+（翻译中）,(قيد الترجمة),game/ui/settingsPage.ts
+灼×{n},حرق×{n},game/view/TargetView.ts
+总伤害 {n},إجمالي الضرر {n},game/view/TargetView.ts
+初步测试,اختبار أولي,game/view/menu/MenuDial.ts
+吐酸球,بصق الحمض,core/enemy/monsters/elite/sanzi.ts
+你离她够远（放风筝）,اللاعب بعيد بما يكفي (المراوغة),core/enemy/monsters/elite/sanzi.ts
+连环掘地,الحفر المتتالي,core/enemy/monsters/elite/sanzi.ts
+生命低到能用连环掘地,الصحة منخفضة بما يكفي للحفر المتتالي,core/enemy/monsters/elite/sanzi.ts
+选择新强化（第 {n} 个，共 {total} 个）,اختر ترقية جديدة ({n} من {total}),game/ui/mergeOption.ts
+已有的强化,الترقيات الحالية,game/ui/ChoiceCards.ts
+常驻,دائم,game/ui/OwnedPanel.ts
+还有 {n} 项,{n} أخرى,game/ui/OwnedPanel.ts
+{name}也会触发这一组,{name} يفعّل هذه أيضًا,game/ui/OwnedPanel.ts
+新,جديد,game/ui/OwnedPanel.ts
+会触发这张,يفعّل هذه البطاقة,game/ui/OwnedPanel.ts
+回到选牌,العودة إلى الاختيار,game/ui/OwnedPanel.ts
+相连的插件,الإضافات المتصلة,game/ui/ChoiceCards.ts
+暂无演示,لا يوجد عرض,game/ui/ChoiceCards.ts
+选完才完成合成，不能取消,يكتمل الدمج بعد الاختيار ولا يمكن التراجع,game/ui/ChoiceCards.ts
+点射,طلقة مفردة,game/ui/partText.ts
+点一下开一枪，按住不会连发,طلقة واحدة لكل نقرة؛ الضغط المستمر لا يكرر الإطلاق,game/ui/partText.ts
+按住蓄力，松开才投出,اضغط مطولاً للشحن، ثم أفلت للرمي,game/ui/partText.ts
+重看教学,إعادة الدليل التعليمي,game/ui/settingsPage.ts
+"看过的教学提示会从头再出一遍，
+下一关起生效。","ستظهر تلميحات الدليل التعليمي التي شاهدتها من جديد،
+ابتداءً من المرحلة التالية.",game/ui/settingsPage.ts
+重看,إعادة,game/ui/settingsPage.ts
+教学还没走完：照左边的提示做完，门才会开,لم ينتهِ الدليل التعليمي: اتبع التلميحات على اليسار لفتح البوابة,game/run/RunController.ts
+先把两把同种的武器合成，门才会开,ادمج السلاحين المتطابقين أولاً لفتح البوابة,game/run/RunController.ts
+仅能在过载模式下开火,يطلق فقط أثناء فرط الحرارة,game/ui/partText.ts
+升级@合成,ترقية,game/ui/prepare/dragPreview.ts
+特殊武器强化二选一 ×{n},اختر 1 من 2 ترقية سلاح خاصة ×{n},game/ui/prepare/dragPreview.ts
+特殊武器强化二选一,اختر 1 من 2 ترقية سلاح خاصة,game/ui/prepare/dragPreview.ts
+强化已齐，不用再选,كل الترقيات موجودة؛ لا شيء للاختيار,game/ui/prepare/dragPreview.ts
+目前在背包槽位中，不生效,حاليًا في خانة الحقيبة، غير مفعلة,game/ui/prepare/detailBlocks.ts
+开火,إطلاق النار,game/ui/run/PrepareHud.ts
+左侧武器,السلاح الأيسر,game/ui/prepare/slotInfo.ts
+右侧武器,السلاح الأيمن,game/ui/prepare/slotInfo.ts
+特殊武器,سلاح خاص,core/character/slots.ts
+"空槽位
+只放特殊武器（游隼、杜鹃、雷鸟），用右键开火","خانة فارغة
+للأسلحة الخاصة فقط (شاهين، وقواق، طائر الرعد). أطلق بـ RMB",game/ui/prepare/detailBlocks.ts
+特殊武器槽,خانة السلاح الخاص,game/ui/prepare/slotInfo.ts
+减少闪烁,تقليل الوميض,game/ui/settingsPage.ts
+使命完成,اكتملت المهمة,game/ui/ResultScreen.ts
+特殊武器槽打通第 {n} 关才解锁,تُفتح خانة السلاح الخاص بعد اجتياز المستوى {n},core/run/Inventory.ts
+读取资源 {n}%,جار التحميل {n}%,game/scenes/MenuScene.ts
+产卵,وضع البيض,core/enemy/monsters/elite/sanzi.ts
+短扑,انقضاض قصير,core/enemy/monsters/elite/sanzi.ts
+拄刀,سيف مغروس,core/enemy/monsters/elite/seep.ts
+号令,أمر,core/enemy/monsters/elite/seep.ts
+一文字,إيتشيمونجي,core/enemy/monsters/elite/seep.ts
+本阵前移,تقدم المعسكر,core/enemy/monsters/elite/seep.ts
+步法,حركة القدمين,core/enemy/monsters/elite/seep.ts
+三连斩,ضربة ثلاثية,core/enemy/monsters/elite/seep.ts
+乱突,وابل طعنات,core/enemy/monsters/elite/seep.ts
+影斩,ضربة الظل,core/enemy/monsters/elite/seep.ts
+飞燕,السنونو الطائر,core/enemy/monsters/elite/seep.ts
+该往前压了,حان وقت التقدم,core/enemy/monsters/elite/seep.ts
+你露在开阔处,أنت مكشوف,core/enemy/monsters/elite/seep.ts
+你离得远或躲着,أنت بعيد أو مختبئ,core/enemy/monsters/elite/seep.ts
+换接口,تبديل المنفذ,core/enemy/monsters/boss/closedai.ts
+放射甩货,انفجار الشحنات,core/enemy/monsters/boss/closedai.ts
+合围甩货,كماشة الشحنات,core/enemy/monsters/boss/closedai.ts
+组装线,خط التجميع,core/enemy/monsters/boss/closedai.ts
+吸冷,سحب التبريد,core/enemy/monsters/boss/closedai.ts
+断冷,قطع التبريد,core/enemy/monsters/boss/closedai.ts
+刃环外放,إطلاق حلقة الشفرات,core/enemy/monsters/boss/closedai.ts
+夺塔,الاستيلاء على البرج,core/enemy/monsters/boss/closedai.ts
+桩间电弧,قوس بين الأعمدة,core/enemy/monsters/boss/closedai.ts
+该换接口了,حان وقت تبديل المنفذ,core/enemy/monsters/boss/closedai.ts
+组装体不多,قلة المُجمِّعات,core/enemy/monsters/boss/closedai.ts
+有能吸的冷区,توجد منطقة باردة للسحب,core/enemy/monsters/boss/closedai.ts
+有能换的冷区,توجد منطقة باردة للتبديل,core/enemy/monsters/boss/closedai.ts
+有能夺的炮塔,يوجد برج للاستيلاء,core/enemy/monsters/boss/closedai.ts

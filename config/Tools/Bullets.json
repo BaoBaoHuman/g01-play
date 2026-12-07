@@ -1,0 +1,76 @@
+{
+  "说明": "子弹工具数据（H5 草稿，格式待技术负责在《技术方案》和《工具设计》中确认）。单位为米、秒、度。数值来自《武器和插件设计》第 2 节；弹丸的 radius 文档未定义，是 H5 暂定的判定和表现尺寸。projectile 的 range 填 0 表示没有射程上限，飞到碰墙或碰到敌人为止（游隼，D136）。thrown 是蓄力迫击手雷（雷鸟）：chargeTime 蓄满秒数，minDamage、minRadius 是蓄力为 0 时伤害和爆炸半径相对满蓄力的倍数。mine 是地雷（杜鹃）：radius 触发半径，blastRadius 爆炸半径，arm 放下后多久生效，maxActive 场上最多几颗。pulse 是扩散光环（孔雀）：radius 最大半径，speed 扩散速度。flame 是扇形火焰（火烈鸟，D365）：radius 半径，angle 总夹角（度）；每个品级一条，Part.csv 的 Param4 按品级列出。",
+  "bullets": {
+    "bullet_pistol": {
+      "kind": "projectile",
+      "speed": 20,
+      "range": 8,
+      "radius": 0.1
+    },
+    "bullet_mg": {
+      "kind": "projectile",
+      "speed": 32,
+      "range": 16,
+      "radius": 0.08
+    },
+    "bullet_rifle": {
+      "kind": "projectile",
+      "speed": 60,
+      "range": 0,
+      "radius": 0.12
+    },
+    "beam_laser": {
+      "kind": "beam",
+      "range": 13,
+      "width": 0.24
+    },
+    "slash_katana": {
+      "kind": "slash",
+      "radius": 3.2,
+      "angle": 120
+    },
+    "throw_grenade": {
+      "kind": "thrown",
+      "speed": 25,
+      "range": 12,
+      "fuse": 0.65,
+      "blastRadius": 2.8,
+      "chargeTime": 1.0,
+      "minDamage": 0.3,
+      "minRadius": 0.6
+    },
+    "mine_cuckoo": {
+      "kind": "mine",
+      "radius": 1.2,
+      "blastRadius": 2.4,
+      "arm": 0.6,
+      "maxActive": 6
+    },
+    "pulse_peacock": {
+      "kind": "pulse",
+      "radius": 3.3,
+      "speed": 16
+    },
+    "bullet_woodpecker": {
+      "kind": "projectile",
+      "speed": 36,
+      "range": 14,
+      "radius": 0.09
+    },
+    "flame_flamingo_1": {
+      "kind": "flame",
+      "radius": 3.4,
+      "angle": 40
+    },
+    "flame_flamingo_2": {
+      "kind": "flame",
+      "radius": 4.2,
+      "angle": 55
+    },
+    "flame_flamingo_3": {
+      "kind": "flame",
+      "radius": 5,
+      "angle": 70
+    }
+  }
+}

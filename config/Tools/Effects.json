@@ -1,0 +1,419 @@
+{
+  "说明": {
+    "这是什么": "一次性特效（火花、碎片、烟、光、环、裂纹）长什么样。只给画面用，不影响规则。改了保存就生效（开发版热更新），主菜单“编辑器”里的“特效编辑器”能边改边看。",
+    "怎么组成": "每个特效有 title（编辑器里显示的中文名，不写就显示代号）、group（编辑器的清单里分在哪一组，不写归“其他”）、note（说明）、layers（一层或几层粒子，叠在一起）、preview（编辑器预览时用的调用参数）。title 和 group 只给人看，代码放特效用的仍是代号。每层只有 draw 必填，其余都有默认值。",
+    "倍数规则": "表里的 count、life、speed、size、sizeEnd、width、widthEnd 乘上调用处给的同名值（不给就是 1）。基础特效（sparks、shards、debris、smoke、halo、ring、flash、streak、cracks、impact、muzzle、shock，见 core/config/effects.ts 的 REQUIRED_EFFECTS）由代码给数量、速度、时长、大小，所以表里写的是倍数；新写的特效一般不给，表里写的就是像素、秒。",
+    "[小, 大]": "数字写成 [小, 大] 时，每颗粒子在里面随机取一个。",
+    "随时间变化": "color、alpha 写成数组时随一生均匀渐变；要指定时刻就写成 [时刻, 值]，时刻是 0～1。",
+    "颜色": "\"#rrggbb\"；\"$\" 是调用处给的颜色，\"$2\" 是第二个颜色（残片冷却后的颜色）。",
+    "draw": "画法：glow 柔光、dot 圆点、spark 火花条（按速度拉长）、smoke 烟团、shard 碎片、debris 落地的残片、flare 星芒、impact 命中星芒（三种随机）、muzzle 枪口火舌（三种随机，朝飞的方向）、shock 柔边冲击环、ring 环、halo 技能光环、line 线、crack 地面裂纹",
+    "on": "画在哪一层：ground 地面（怪物从上面走过）、top 空中、add 发光叠加（越叠越亮，默认）",
+    "count": "数量",
+    "delay": "晚多少秒才出现",
+    "life": "存在几秒",
+    "speed": "飞出去的速度，像素/秒",
+    "rise": "往上飘的初速度，像素/秒",
+    "spread": "飞散的扇形宽度，度；360 是四面八方（默认）。调用处给了方向时以方向为中心",
+    "angle": "在调用处给的方向上再转多少度",
+    "radius": "出生位置离中心多远（乘大小）",
+    "size": "大小，像素；环是半径",
+    "sizeEnd": "一生结束时的大小；不写就不变",
+    "sizeEase": "大小怎么变：linear 匀速、out 先快后慢、in 先慢后快",
+    "base": "size 乘调用处的起始大小（start，默认）还是结束大小（end）",
+    "width": "线宽，像素（火花、环、线、裂纹）",
+    "widthEnd": "结束时的线宽；不写就不变",
+    "stretch": "火花拉多长：速度 × stretch",
+    "stretchMax": "火花最长多少像素",
+    "drag": "每秒保留多少速度：1 不减速（默认），越小停得越快",
+    "gravity": "向下的加速度，像素/秒²；负数往上飘",
+    "spin": "旋转速度，度/秒",
+    "spinDrag": "停下时旋转也停（true/false）",
+    "rotate": "初始朝向：random 随机（默认）、velocity 朝飞的方向",
+    "color": "颜色，见上面“颜色”和“随时间变化”",
+    "alpha": "不透明度 0～1，见“随时间变化”；不写时按画法用默认的淡出方式",
+    "preview": "编辑器预览参数：color、color2、count、speed、life、size、sizeEnd、w（线宽）、alpha、dir（方向，度）、spread（度）"
+  },
+  "effects": {
+    "sparks": {
+      "title": "火花",
+      "group": "基础",
+      "note": "迸出的火花条（命中、撞击、拆开的连线）。代码给颜色、数量、速度、时长，可能给方向和扇形",
+      "layers": [
+        { "draw": "spark", "speed": [0.4, 1.2], "life": [0.6, 1.2], "width": 2, "stretch": 0.03, "stretchMax": 26, "drag": 0.04 }
+      ],
+      "preview": { "color": "#ffd27a", "count": 12, "speed": 420, "life": 0.35 }
+    },
+    "shards": {
+      "title": "碎片",
+      "group": "基础",
+      "note": "飞散的碎片（本体颜色的三角片）。代码给颜色、数量、速度、大小、时长，可能给方向",
+      "layers": [
+        { "draw": "shard", "speed": [0.5, 1.3], "life": [0.7, 1.3], "size": [0.6, 1.4], "drag": 0.02, "spin": [-520, 520], "rotate": "velocity" }
+      ],
+      "preview": { "color": "#c8d4e6", "count": 8, "speed": 300, "size": 9, "life": 0.55 }
+    },
+    "debris": {
+      "title": "落地残片",
+      "group": "基础",
+      "note": "击杀后落到地上的残片：滑出去停住，从发亮的颜色冷却成暗色，最后淡掉。代码给热色（$）、冷色（$2）、数量、速度、大小、时长、方向",
+      "layers": [
+        { "draw": "debris", "speed": [0.4, 1.6], "drag": 0.005, "life": [0.8, 1.2], "size": [0.6, 1.4], "spin": [-860, 860], "spinDrag": true, "color": [[0, "$"], [0.3, "$2"]] }
+      ],
+      "preview": { "color": "#ffb066", "color2": "#3a3f4a", "count": 12, "speed": 320, "size": 6, "life": 2, "dir": 0, "spread": 120 }
+    },
+    "smoke": {
+      "title": "烟",
+      "group": "基础",
+      "note": "一团烟：上浮、变大、淡出。代码给大小、时长、颜色、不透明度",
+      "layers": [
+        { "draw": "smoke", "radius": [0, 0.5], "speed": [0, 10], "rise": [30, 55], "drag": 0.3, "size": 0.5, "sizeEnd": 1.4, "alpha": [[0, 0.31], [0.2, 0.7], [0.4, 0.58], [0.6, 0.22], [0.75, 0]] }
+      ],
+      "preview": { "size": 46, "life": 0.9, "color": "#6a7080", "alpha": 0.5 }
+    },
+    "halo": {
+      "title": "技能光环",
+      "group": "基础",
+      "note": "技能的扩散光环（震地、脉冲、号令、热浪、崩塌）：一圈发亮的色环从起始半径扩到结束半径，起始处一团光。代码给两个半径、颜色、时长、线宽",
+      "layers": [
+        { "draw": "halo", "life": 1.3, "size": 1, "sizeEnd": 1, "width": 1.4, "widthEnd": 0.63 },
+        { "draw": "glow", "base": "end", "life": 0.5, "size": 0.35, "sizeEnd": 0.2, "alpha": [0.9, 0] }
+      ],
+      "preview": { "color": "#ff4fd8", "size": 12, "sizeEnd": 170, "life": 0.6, "w": 6 }
+    },
+    "ring": {
+      "title": "扩散的环",
+      "group": "基础",
+      "note": "扩散的环（出现、失衡、护盾碎裂）。代码给两个半径、颜色、时长、线宽",
+      "layers": [
+        { "draw": "ring", "size": 1, "sizeEnd": 1, "width": 1, "widthEnd": 0 }
+      ],
+      "preview": { "color": "#8fe9ff", "size": 10, "sizeEnd": 90, "life": 0.4, "w": 4 }
+    },
+    "steam": {
+      "title": "蒸汽",
+      "group": "基础",
+      "note": "一团蒸汽（喘息、漏汽、击破后冒汽）：比烟白、扩得快、散得快，不会糊成一片灰（制作人 11-23 嫌原来的蒸汽太差）。代码给大小、时长、不透明度，颜色在表里",
+      "layers": [
+        { "draw": "smoke", "radius": [0, 0.4], "speed": [0, 12], "rise": [45, 75], "drag": 0.3, "size": 0.4, "sizeEnd": 1.15, "color": "#f4f8fc", "alpha": [[0, 0], [0.08, 0.7], [0.35, 0.32], [1, 0]] }
+      ],
+      "preview": { "size": 40, "life": 0.6 }
+    },
+    "flash": {
+      "title": "柔光一闪",
+      "group": "基础",
+      "note": "一闪的柔光。代码给半径、颜色、时长",
+      "layers": [
+        { "draw": "glow", "size": 1, "sizeEnd": 0.6 }
+      ],
+      "preview": { "color": "#ffffff", "size": 40, "life": 0.2 }
+    },
+    "impact": {
+      "title": "命中星芒",
+      "group": "基础",
+      "note": "命中的一闪（老八，特效第一轮）：随机挑一种星芒、随机转个角度，底下一团柔光。代码给大小（最长的刺多长，像素）、颜色、时长、不透明度",
+      "layers": [
+        { "draw": "impact", "size": 1, "sizeEnd": 0.7, "sizeEase": "out" },
+        { "draw": "glow", "size": 0.7, "sizeEnd": 0.35, "alpha": [0.7, 0] }
+      ],
+      "preview": { "color": "#ffffff", "size": 30, "life": 0.1 }
+    },
+    "muzzle": {
+      "title": "枪口火舌",
+      "group": "基础",
+      "note": "枪口火舌（老八，特效第一轮）：随机挑一种火舌形状，朝开火方向（dir）伸出；外层是调用处给的颜色（$），里面一层亮色（$2），根部一点白。代码给长度（size，像素）、方向、两种颜色、时长",
+      "layers": [
+        { "draw": "muzzle", "size": 1, "sizeEnd": 0.6, "spread": 0, "rotate": "velocity", "color": "$" },
+        { "draw": "muzzle", "size": 0.62, "sizeEnd": 0.36, "spread": 0, "rotate": "velocity", "color": "$2" },
+        { "draw": "glow", "size": 0.2, "sizeEnd": 0.08, "color": "#ffffff" }
+      ],
+      "preview": { "color": "#8fe9ff", "color2": "#ffffff", "size": 40, "life": 0.08, "dir": 0 }
+    },
+    "shock": {
+      "title": "冲击环",
+      "group": "基础",
+      "note": "柔边冲击环（老八，特效第一轮；重武器的命中、枪口气浪）：一圈柔的亮带从起始半径扩到结束半径，先快后慢。代码给两个半径（像素）、颜色、时长、不透明度",
+      "layers": [
+        { "draw": "shock", "size": 1, "sizeEnd": 1, "sizeEase": "out" }
+      ],
+      "preview": { "color": "#ffffff", "size": 6, "sizeEnd": 40, "life": 0.18 }
+    },
+    "streak": {
+      "title": "淡出的线",
+      "group": "基础",
+      "note": "一道淡出的线（射线闪光、断开的连线）。代码给起点、终点、颜色、线宽、时长",
+      "layers": [
+        { "draw": "line", "width": 1, "widthEnd": 0 }
+      ],
+      "preview": { "color": "#8fe9ff", "w": 3, "life": 0.25 }
+    },
+    "cracks": {
+      "title": "地面裂纹",
+      "group": "基础",
+      "note": "地面裂纹：从中心放射的折线，先迅速长出再慢慢淡出。代码给长度、条数、颜色、时长、线宽",
+      "layers": [
+        { "draw": "crack" }
+      ],
+      "preview": { "color": "#5a6070", "size": 80, "count": 6, "life": 1.6, "w": 3 }
+    },
+    "explosion": {
+      "title": "爆炸",
+      "group": "武器",
+      "note": "武器的通用爆炸和爆燃桶（按 3 米的爆炸做的，代码按实际半径等比缩放；冲击环用调用处给的颜色：玩家的爆炸是青色，爆燃桶是琥珀色）。一闪的星芒和白热的核心、翻滚的火球、冲击环、四溅的火星、飞出的碎片、地上的焦痕，最后留下慢慢升起的烟。地上的焦痕原来是放射裂纹线，11-27 换成一团贴地的暗色焦斑（制作人：“线条真的巨丑”）",
+      "layers": [
+        { "draw": "flare", "size": 170, "sizeEnd": 60, "life": 0.12, "color": "#ffffff", "alpha": [1, 0] },
+        { "draw": "glow", "size": 110, "sizeEnd": 180, "life": 0.25, "color": ["#ffffff", "#ffe2a0"], "alpha": [1, 0] },
+        { "draw": "glow", "count": [7, 9], "speed": [60, 200], "drag": 0.04, "radius": [0, 18], "size": [44, 64], "sizeEnd": [90, 130], "life": [0.4, 0.7], "color": ["#fff4d0", "#ffb347", "#ff5a1f", "#4a1206"], "alpha": [1, 0.9, 0] },
+        { "draw": "ring", "size": 30, "sizeEnd": 230, "sizeEase": "out", "life": 0.35, "width": 9, "widthEnd": 0, "color": ["#ffffff", "$"], "alpha": [0.9, 0] },
+        { "draw": "spark", "count": [24, 32], "speed": [400, 1000], "life": [0.3, 0.6], "width": 3, "stretch": 0.04, "stretchMax": 46, "drag": 0.04, "gravity": 300, "color": ["#ffffff", "#ffd27a", "#ff7a30"] },
+        { "draw": "shard", "on": "top", "count": [6, 9], "speed": [260, 560], "drag": 0.02, "size": [9, 15], "life": [0.45, 0.8], "spin": [-600, 600], "rotate": "velocity", "color": ["#ffb066", [0.4, "#3a3f4a"]] },
+        { "draw": "smoke", "on": "ground", "count": [3, 4], "radius": [0, 24], "speed": [0, 20], "drag": 0.5, "size": [56, 76], "sizeEnd": [80, 110], "life": [1.6, 2.2], "color": "#10131a", "alpha": [[0, 0], [0.08, 0.45], [1, 0]] },
+        { "draw": "smoke", "on": "top", "count": [5, 7], "delay": [0.08, 0.25], "radius": [0, 36], "speed": [20, 80], "rise": [25, 55], "drag": 0.4, "size": [44, 64], "sizeEnd": [110, 150], "life": [1.2, 1.8], "color": "#5a606c", "alpha": [[0, 0], [0.15, 0.7], [0.5, 0.4], [1, 0]] }
+      ],
+      "preview": { "color": "#9ff6ff" }
+    },
+    "muzzle_flash": {
+      "title": "枪口星芒",
+      "group": "武器",
+      "note": "没有专属枪口的武器（渡鸦、游隼、啄木鸟等）开火时的星芒、柔光和火星，叠在枪口火舌上。按 27 像素长、0.08 秒的枪口火光做的，代码按实际火光的长度和时长缩放；颜色是玩家色（$）",
+      "layers": [
+        { "draw": "flare", "size": 20, "sizeEnd": 6, "life": 0.08, "color": ["#ffffff", "$"] },
+        { "draw": "glow", "size": 30, "sizeEnd": 14, "life": 0.1, "color": "$", "alpha": [0.8, 0] },
+        { "draw": "spark", "count": [3, 5], "spread": 26, "speed": [320, 640], "life": [0.08, 0.14], "width": 1.5, "drag": 0.05, "color": ["#ffffff", "$"] }
+      ],
+      "preview": { "color": "#ffd27a", "dir": 0 }
+    },
+    "heat_vent": {
+      "title": "过载排热",
+      "group": "角色",
+      "note": "进入过载时角色两肩往斜上方喷出的两股排热白汽（避开头顶的“过载”大字），底下一团橙色的余热",
+      "layers": [
+        { "draw": "glow", "size": 40, "sizeEnd": 70, "life": 0.6, "color": ["#ffd27a", "#ff5a1f"], "alpha": [0.8, 0] },
+        { "draw": "smoke", "count": [6, 8], "angle": -135, "spread": 26, "speed": [160, 280], "drag": 0.2, "radius": [0, 8], "size": [16, 24], "sizeEnd": [70, 105], "life": [0.8, 1.3], "color": "#eef1f5", "alpha": [[0, 0], [0.1, 0.65], [0.5, 0.3], [1, 0]] },
+        { "draw": "smoke", "count": [6, 8], "angle": -45, "spread": 26, "speed": [160, 280], "drag": 0.2, "radius": [0, 8], "size": [16, 24], "sizeEnd": [70, 105], "life": [0.8, 1.3], "color": "#eef1f5", "alpha": [[0, 0], [0.1, 0.65], [0.5, 0.3], [1, 0]] },
+        { "draw": "spark", "count": [6, 9], "angle": -90, "spread": 140, "speed": [200, 420], "life": [0.2, 0.35], "width": 1.6, "drag": 0.05, "color": ["#ffffff", "#ffb347"] }
+      ],
+      "preview": {}
+    },
+    "enemy_stomp": {
+      "title": "怪物砸地",
+      "group": "怪物",
+      "note": "怪物砸到地上（重锤拍击、Seep 纵劈、大肥鱼掀浪、扑落、破土、撞墙、CLOSEDAI 下来……）的通用落点：照 Hrok 震地（hrok_quake，老八 D380）的画法，一圈贴地的尘土环往外推、一道淡的冲击环、碎石崩出去，不画裂纹（11-27 制作人：“有些震地技能还在用那个线条，真的巨丑”，进爷换的，占位，老八可以直接改）。按半径约 100 像素做的，代码按怪物大小和招式轻重缩放",
+      "layers": [
+        { "draw": "shock", "on": "ground", "size": 80, "sizeEnd": 560, "sizeEase": "out", "life": 0.45, "color": "#e8dcc8", "alpha": [0.4, 0] },
+        { "draw": "smoke", "on": "ground", "count": [22, 26], "radius": [90, 110], "speed": [500, 820], "drag": 0.18, "size": [30, 40], "sizeEnd": [80, 115], "sizeEase": "out", "life": [0.9, 1.3], "spin": [-40, 40], "color": "#8a8272", "alpha": [[0, 0], [0.08, 0.5], [1, 0]] },
+        { "draw": "dot", "on": "top", "count": [18, 22], "radius": [60, 100], "speed": [300, 700], "drag": 0.1, "gravity": 900, "size": [2, 4.5], "life": [0.4, 0.8], "color": ["#a8a090", "#4a463e"] },
+        { "draw": "shard", "on": "top", "count": [5, 7], "radius": [60, 90], "speed": [250, 520], "drag": 0.04, "size": [7, 12], "life": [0.5, 0.9], "spin": [-700, 700], "rotate": "velocity", "color": "#4a463e" }
+      ],
+      "preview": {}
+    },
+    "steam_burst": {
+      "title": "白汽喷发",
+      "group": "怪物",
+      "note": "一阵短促喷出的白汽（重锤、螳螂被打进残血的击破）：十来股细汽从身子边上朝四面喷出去、很快扩开、不到一秒散掉，不把怪盖成一团灰雾（制作人 11-23 嫌原来的蒸汽太差）；放在身上，代码只给位置",
+      "layers": [
+        { "draw": "smoke", "count": [12, 14], "radius": [6, 14], "speed": [260, 420], "drag": 0.3, "rise": [10, 25], "size": [6, 10], "sizeEnd": [26, 40], "life": [0.55, 0.9], "color": "#f4f8fc", "alpha": [[0, 0], [0.06, 0.6], [0.35, 0.28], [1, 0]] }
+      ],
+      "preview": {}
+    },
+    "electric_burst": {
+      "title": "电弧爆点",
+      "group": "武器",
+      "note": "电弧插件打到每个目标时爆的一下（代码缩到一半）：一闪的青白星芒、细碎的电火花和一圈很快扩散的环",
+      "layers": [
+        { "draw": "flare", "size": 46, "sizeEnd": 12, "life": 0.14, "color": ["#ffffff", "#7fe7ff"] },
+        { "draw": "glow", "size": 60, "sizeEnd": 30, "life": 0.25, "color": "#3fc8ff", "alpha": [0.7, 0] },
+        { "draw": "spark", "count": [14, 18], "speed": [400, 900], "life": [0.1, 0.22], "width": 1.4, "stretch": 0.05, "stretchMax": 40, "drag": 0.01, "color": ["#ffffff", "#7fe7ff"] },
+        { "draw": "ring", "size": 8, "sizeEnd": 110, "life": 0.22, "width": 3, "widthEnd": 0, "color": "#bff4ff" }
+      ],
+      "preview": {}
+    },
+    "pickup_heal": {
+      "title": "捡到生命",
+      "group": "角色",
+      "note": "捡到生命值道具时角色身上一圈柔和的绿光、一道扩散的环，十几颗光点往上飘",
+      "layers": [
+        { "draw": "glow", "size": 44, "sizeEnd": 100, "life": 0.45, "color": "#7dffb0", "alpha": [0.85, 0] },
+        { "draw": "ring", "size": 18, "sizeEnd": 90, "life": 0.4, "width": 4, "widthEnd": 0, "color": ["#ffffff", "#9effc4"] },
+        { "draw": "dot", "count": [12, 16], "radius": [6, 34], "rise": [80, 160], "drag": 0.4, "size": [2.5, 4.5], "sizeEnd": 0.6, "life": [0.7, 1.1], "color": ["#ffffff", "#7dffb0"] }
+      ],
+      "preview": {}
+    },
+    "pipe_burst": {
+      "title": "高压管爆裂",
+      "group": "Hrok",
+      "note": "高压管爆裂（Hrok 的主梁液压管、吊车头冷却管被打断的那一下，老八 D296）：一股急的蒸汽顺着断口方向冲出去，外面一层很淡的散汽，四溅的水珠和几片管壁碎片。D374 改成 0.4 秒左右散掉；D375 改成正常混合（画在空中层）、半透明的灰白，叠多了也不发白发光，像真的蒸汽，不再是加色的一团白光；喷口处是透明的、出来一段才变白（真的蒸汽在喷口看不见，遇冷才凝成白汽），不会在断口堆成一个白球。按 Hrok（半径约 100 像素）做的，代码给断口朝外的方向，按怪物大小缩放",
+      "layers": [
+        { "draw": "smoke", "on": "top", "count": [5, 6], "spread": 14, "radius": [0, 4], "speed": [600, 950], "drag": 0.06, "size": [7, 11], "sizeEnd": [40, 64], "sizeEase": "out", "life": [0.35, 0.55], "spin": [-90, 90], "color": ["#eef2f5", "#d0d7dc"], "alpha": [[0, 0], [0.18, 0.3], [0.5, 0.15], [1, 0]] },
+        { "draw": "smoke", "on": "top", "count": [4, 5], "spread": 10, "delay": [0.04, 0.3], "radius": [0, 4], "speed": [600, 900], "drag": 0.06, "size": [6, 9], "sizeEnd": [34, 52], "sizeEase": "out", "life": [0.3, 0.45], "spin": [-90, 90], "color": ["#eef2f5", "#d0d7dc"], "alpha": [[0, 0], [0.2, 0.22], [0.5, 0.1], [1, 0]] },
+        {
+          "draw": "smoke",
+          "on": "top",
+          "count": [3, 4],
+          "spread": 50,
+          "delay": [0.05, 0.2],
+          "radius": [0, 6],
+          "speed": [150, 300],
+          "rise": [20, 40],
+          "drag": 0.2,
+          "size": [14, 20],
+          "sizeEnd": [60, 90],
+          "sizeEase": "out",
+          "life": [0.6, 0.9],
+          "spin": [-40, 40],
+          "color": "#dde3e8",
+          "alpha": [[0, 0], [0.1, 0.15], [0.5, 0.07], [1, 0]]
+        },
+        { "draw": "dot", "on": "top", "count": [6, 9], "spread": 30, "speed": [500, 900], "drag": 0.3, "gravity": 500, "size": [1.2, 2.2], "life": [0.3, 0.55], "color": ["#e4ecf2", "#9fb0c0"], "alpha": [0.6, 0] },
+        { "draw": "shard", "on": "top", "count": [3, 5], "spread": 70, "speed": [300, 600], "drag": 0.03, "size": [5, 9], "life": [0.4, 0.7], "spin": [-700, 700], "rotate": "velocity", "color": ["#d9dee4", [0.5, "#4a5058"]] }
+      ],
+      "preview": { "dir": 0 }
+    },
+    "steam_leak": {
+      "title": "断口漏汽",
+      "group": "Hrok",
+      "note": "断口一直漏的一小股蒸汽（Hrok 主梁、吊车头坏了以后，老八 D296）：两三团细汽顺着断口方向喷出去、变大、散掉；代码按时间不停地放，给方向和大小。D375 改成正常混合、半透明的灰白（原来加色，几团叠在一起就发白发亮）",
+      "layers": [
+        { "draw": "smoke", "on": "top", "count": [2, 3], "spread": 18, "radius": [0, 2], "speed": [180, 300], "drag": 0.12, "size": [4, 7], "sizeEnd": [26, 44], "sizeEase": "out", "life": [0.5, 0.8], "spin": [-60, 60], "color": ["#eef2f5", "#d3dadf"], "alpha": [[0, 0], [0.2, 0.24], [0.55, 0.11], [1, 0]] }
+      ],
+      "preview": { "dir": 0 }
+    },
+    "hrok_steam": {
+      "title": "Hrok 喷汽",
+      "group": "Hrok",
+      "note": "Hrok 关节、背盖喷的一小股蒸汽（变身时腿锁上、背盖打开，老八 D375）：正常混合、半透明的灰白，喷出来很快胀大、散掉，带一点打旋。代码给大小、时长、不透明度，可能给方向（不给就四面散开）",
+      "layers": [
+        {
+          "draw": "smoke",
+          "on": "top",
+          "count": [1, 2],
+          "spread": 40,
+          "radius": [0, 0.2],
+          "speed": [90, 170],
+          "rise": [15, 35],
+          "drag": 0.2,
+          "size": [0.35, 0.5],
+          "sizeEnd": [1.3, 1.8],
+          "sizeEase": "out",
+          "life": [0.75, 1.05],
+          "spin": [-50, 50],
+          "color": ["#eef2f5", "#cfd6db"],
+          "alpha": [[0, 0], [0.3, 0.22], [0.6, 0.1], [1, 0]]
+        }
+      ],
+      "preview": { "size": 40, "life": 0.8 }
+    },
+    "hrok_smoke": {
+      "title": "Hrok 烟",
+      "group": "Hrok",
+      "note": "Hrok 身上冒的烟（着火、快坏的部件、坏掉的粉碎机、脱轨的残骸，老八 D375）：和基础的烟一样上浮、变大、淡出，但用正常混合（画在空中层）：深色的烟真的压暗后面，不再是加色的亮雾。代码给大小、时长、颜色、不透明度",
+      "layers": [
+        { "draw": "smoke", "on": "top", "radius": [0, 0.5], "speed": [0, 10], "rise": [30, 55], "drag": 0.3, "size": 0.5, "sizeEnd": 1.5, "sizeEase": "out", "spin": [-30, 30], "alpha": [[0, 0], [0.15, 0.6], [0.45, 0.45], [0.75, 0.15], [1, 0]] }
+      ],
+      "preview": { "size": 46, "life": 1.2, "color": "#3a3e46", "alpha": 0.5 }
+    },
+    "hrok_quake": {
+      "title": "Hrok 震地",
+      "group": "Hrok",
+      "note": "Hrok 二阶段震地砸下去（老八 D380）：一圈贴地的尘土环往外推（画在地面层，正常混合，不发光），一道淡的冲击环，碎石往外崩、落地。和落点的冲击（head_land）一起放。按 Hrok（半径约 100 像素）做的，代码按怪物大小缩放",
+      "layers": [
+        { "draw": "shock", "on": "ground", "size": 80, "sizeEnd": 560, "sizeEase": "out", "life": 0.45, "color": "#e8dcc8", "alpha": [0.4, 0] },
+        { "draw": "smoke", "on": "ground", "count": [22, 26], "radius": [90, 110], "speed": [500, 820], "drag": 0.18, "size": [30, 40], "sizeEnd": [80, 115], "sizeEase": "out", "life": [0.9, 1.3], "spin": [-40, 40], "color": "#8a8272", "alpha": [[0, 0], [0.08, 0.5], [1, 0]] },
+        { "draw": "dot", "on": "top", "count": [18, 22], "radius": [60, 100], "speed": [300, 700], "drag": 0.1, "gravity": 900, "size": [2, 4.5], "life": [0.4, 0.8], "color": ["#a8a090", "#4a463e"] },
+        { "draw": "shard", "on": "top", "count": [5, 7], "radius": [60, 90], "speed": [250, 520], "drag": 0.04, "size": [7, 12], "life": [0.5, 0.9], "spin": [-700, 700], "rotate": "velocity", "color": "#4a463e" }
+      ],
+      "preview": {}
+    },
+    "motor_blast": {
+      "title": "电机爆炸",
+      "group": "Hrok",
+      "note": "电机爆炸（Hrok 端车的轮毂电机、吊车头镜头腔炸开，老八 D296）：先一闪青白的电光和一圈电弧环、细碎的电火花，紧跟着一团不大的火球，四溅的铜线圈碎片和熔化的铜珠，最后冒起偏黑的油烟。和油桶的爆炸区分开：先电后火、碎片是铜色。按 Hrok 做的，代码按怪物大小缩放",
+      "layers": [
+        { "draw": "flare", "size": 130, "sizeEnd": 30, "life": 0.12, "color": ["#e8fbff", "#5fd0ff"] },
+        { "draw": "glow", "size": 110, "sizeEnd": 160, "life": 0.25, "color": "#3fb8ff", "alpha": [1, 0] },
+        { "draw": "spark", "count": [26, 32], "speed": [500, 1100], "life": [0.12, 0.3], "width": 1.6, "stretch": 0.05, "stretchMax": 50, "drag": 0.01, "color": ["#ffffff", "#5fd8ff", "#2a8cff"] },
+        { "draw": "ring", "size": 20, "sizeEnd": 150, "sizeEase": "out", "life": 0.3, "width": 6, "widthEnd": 0, "color": ["#bff4ff", "#3fb8ff"], "alpha": [0.9, 0] },
+        { "draw": "glow", "count": [7, 9], "delay": [0.06, 0.1], "speed": [40, 140], "drag": 0.05, "radius": [0, 12], "size": [36, 52], "sizeEnd": [70, 110], "life": [0.45, 0.75], "color": ["#ffd890", "#ffb347", "#ff5a1f", "#3a0e04"], "alpha": [1, 0.9, 0] },
+        { "draw": "shard", "on": "top", "count": [6, 8], "delay": [0.03, 0.06], "speed": [250, 520], "drag": 0.02, "size": [6, 11], "life": [0.5, 0.85], "spin": [-600, 600], "rotate": "velocity", "color": ["#ffcf8a", [0.3, "#c8742e"], [1, "#5a3418"]] },
+        { "draw": "dot", "count": [12, 16], "delay": [0.03, 0.06], "speed": [200, 500], "drag": 0.2, "gravity": 700, "size": [1.5, 3], "life": [0.4, 0.8], "color": ["#ffffff", "#ffcf6a", "#ff6a1f"] },
+        { "draw": "smoke", "on": "top", "count": [5, 7], "delay": [0.1, 0.3], "radius": [0, 24], "speed": [15, 60], "rise": [30, 60], "drag": 0.4, "size": [30, 44], "sizeEnd": [90, 130], "life": [1.4, 2], "color": "#4a4e56", "alpha": [[0, 0], [0.15, 0.7], [0.5, 0.45], [1, 0]] }
+      ],
+      "preview": {}
+    },
+    "panel_rip": {
+      "title": "警示板撕落",
+      "group": "Hrok",
+      "note": "警示板被撕掉（Hrok 二阶段身侧的黄黑警示板，老八 D315）：几片黄黑碎漆和螺栓（两大块板子 D374 起由代码画成落地的大件），露出来的线路冒一闪蓝白电火花，一团灰尘。按 Hrok 做的，代码按怪物大小缩放",
+      "layers": [
+        { "draw": "flare", "size": 80, "sizeEnd": 20, "life": 0.1, "color": ["#ffffff", "#9fe2ff"] },
+        { "draw": "shard", "on": "top", "count": [8, 10], "spread": 70, "speed": [300, 700], "drag": 0.03, "size": [7, 13], "life": [0.45, 0.8], "spin": [-900, 900], "rotate": "velocity", "color": ["#d8a21c", "#1b1c20"] },
+        { "draw": "dot", "count": [5, 7], "spread": 70, "speed": [250, 500], "drag": 0.1, "gravity": 600, "size": [2, 3.5], "life": [0.35, 0.6], "color": ["#c0c6ce", "#5a606b"] },
+        { "draw": "spark", "count": [18, 22], "spread": 90, "delay": [0.02, 0.12], "speed": [300, 900], "life": [0.1, 0.28], "width": 1.6, "stretch": 0.04, "stretchMax": 36, "drag": 0.02, "color": ["#ffffff", "#9fe2ff", "#3a9cff"] },
+        { "draw": "smoke", "on": "top", "count": [5, 6], "spread": 60, "radius": [0, 30], "speed": [60, 180], "drag": 0.3, "size": [18, 26], "sizeEnd": [60, 90], "life": [0.8, 1.2], "color": "#8a9099", "alpha": [[0, 0], [0.15, 0.55], [1, 0]] }
+      ],
+      "preview": { "dir": 0 }
+    },
+    "hydraulic_burst": {
+      "title": "液压管爆开",
+      "group": "Hrok",
+      "note": "液压管爆开（Hrok 二阶段的前腿，老八 D315）：一股琥珀色的液压油顺着断口喷出去、持续半秒多，带一层黄褐的油雾，几截黑色的软管碎片，地上溅一串油滩（留几秒再淡掉）。和蒸汽（白、往上散）区分开：油是深琥珀色、落在地上。按 Hrok 做的，代码按怪物大小缩放",
+      "layers": [
+        { "draw": "flare", "size": 60, "sizeEnd": 12, "life": 0.08, "color": "#ffe2a0" },
+        { "draw": "smoke", "count": [6, 8], "spread": 22, "speed": [500, 850], "drag": 0.08, "size": [10, 14], "sizeEnd": [44, 64], "life": [0.4, 0.6], "color": "#b88a3e", "alpha": [[0, 0], [0.08, 0.85], [1, 0]] },
+        { "draw": "dot", "count": [44, 54], "spread": 22, "delay": [0, 0.55], "speed": [500, 950], "drag": 0.06, "gravity": 350, "size": [3, 6], "sizeEnd": [2, 4], "life": [0.3, 0.55], "color": ["#ffd27a", [0.25, "#c98a2a"], [1, "#3a2810"]] },
+        { "draw": "smoke", "count": [12, 14], "spread": 28, "delay": [0.03, 0.55], "speed": [300, 650], "drag": 0.1, "size": [8, 12], "sizeEnd": [40, 64], "life": [0.5, 0.8], "color": "#a8803c", "alpha": [[0, 0], [0.1, 0.65], [1, 0]] },
+        { "draw": "shard", "on": "top", "count": [3, 4], "spread": 60, "speed": [250, 450], "drag": 0.04, "size": [7, 10], "life": [0.5, 0.8], "spin": [-700, 700], "rotate": "velocity", "color": "#22252a" },
+        { "draw": "dot", "on": "ground", "count": [9, 12], "spread": 30, "delay": [0.05, 0.5], "radius": [10, 30], "speed": [150, 420], "drag": 0.002, "size": [5, 9], "sizeEnd": [9, 15], "sizeEase": "out", "life": [3.5, 4.5], "color": ["#3a2a10", "#1c1508"], "alpha": [[0, 0.95], [0.75, 0.85], [1, 0]] }
+      ],
+      "preview": { "dir": 0 }
+    },
+    "oil_drip": {
+      "title": "滴油",
+      "group": "Hrok",
+      "note": "漏下来的一滴液压油（Hrok 二阶段坏掉的前腿，老八 D315）：一小滴落在地上摊开成一小滩，留几秒再淡掉；代码按时间不停地放",
+      "layers": [
+        { "draw": "dot", "on": "ground", "count": 1, "radius": [0, 6], "speed": [0, 20], "drag": 0.01, "size": [2, 3], "sizeEnd": [5, 8], "sizeEase": "out", "life": [2.5, 3.5], "color": ["#3a2a10", "#1c1508"], "alpha": [[0, 0.9], [0.7, 0.8], [1, 0]] }
+      ],
+      "preview": {}
+    },
+    "crusher_break": {
+      "title": "粉碎机崩齿",
+      "group": "Hrok",
+      "note": "粉碎机崩齿（Hrok 二阶段背上的转盘，老八 D315）：一闪白热的光，一圈火花四面甩出去，一两块烧红的大齿片飞走，一圈橘色热浪，冒灰烟。和电机爆炸（先蓝后火球）区分开：没有火球，全是甩出去的火花和烧红的钢。按 Hrok 做的，代码按怪物大小缩放",
+      "layers": [
+        { "draw": "flare", "size": 120, "sizeEnd": 30, "life": 0.1, "color": ["#ffffff", "#ffd27a"] },
+        { "draw": "glow", "size": 90, "sizeEnd": 140, "life": 0.3, "color": "#ff8a2a", "alpha": [0.8, 0] },
+        { "draw": "ring", "size": 30, "sizeEnd": 140, "sizeEase": "out", "life": 0.28, "width": 5, "widthEnd": 0, "color": ["#ffe2a0", "#ff7a2a"], "alpha": [0.8, 0] },
+        { "draw": "spark", "count": [44, 52], "delay": [0, 0.2], "radius": [30, 50], "speed": [600, 1300], "life": [0.18, 0.45], "width": 1.8, "stretch": 0.05, "stretchMax": 60, "drag": 0.02, "color": ["#ffffff", "#ffd27a", "#ff7a2a"] },
+        { "draw": "shard", "on": "top", "count": [2, 3], "radius": [30, 50], "speed": [450, 750], "drag": 0.02, "size": [12, 18], "life": [0.6, 0.9], "spin": [-800, 800], "rotate": "velocity", "color": ["#fff0d2", [0.3, "#ff9a3a"], [1, "#5a3418"]] },
+        { "draw": "dot", "count": [10, 14], "speed": [200, 500], "drag": 0.15, "gravity": 500, "size": [1.5, 3], "life": [0.4, 0.7], "color": ["#ffffff", "#ffcf6a", "#ff6a1f"] },
+        { "draw": "smoke", "on": "top", "count": [4, 6], "delay": [0.05, 0.2], "radius": [0, 20], "speed": [20, 70], "rise": [30, 60], "drag": 0.4, "size": [26, 36], "sizeEnd": [80, 110], "life": [1.2, 1.7], "color": "#5a5e66", "alpha": [[0, 0], [0.15, 0.6], [1, 0]] }
+      ],
+      "preview": {}
+    },
+    "gantry_collapse": {
+      "title": "龙门塌落",
+      "group": "Hrok",
+      "note": "龙门塌下来砸在地上（Hrok 变身演出，老八 D317）：贴地铺开一片灰黄尘土、慢慢散（画在地面层，不挡怪），几块黄黑的漆片和钢片崩飞，零星火花。地上的裂纹 11-27 去掉（制作人：“线条真的巨丑”）。在三截主梁和两台端车落地的地方各放一次。按 Hrok 做的，代码按怪物大小缩放",
+      "layers": [
+        { "draw": "smoke", "on": "ground", "count": [7, 9], "radius": [10, 80], "speed": [80, 240], "drag": 0.25, "size": [34, 50], "sizeEnd": [100, 140], "life": [1.2, 1.8], "color": "#8a8272", "alpha": [[0, 0], [0.1, 0.6], [0.6, 0.3], [1, 0]] },
+        { "draw": "shard", "on": "top", "count": [3, 4], "radius": [10, 50], "speed": [250, 520], "drag": 0.03, "size": [9, 15], "life": [0.6, 1], "spin": [-700, 700], "rotate": "velocity", "color": ["#d8a21c", "#1b1c20", "#6a7078"] },
+        { "draw": "dot", "count": [8, 10], "radius": [10, 60], "speed": [200, 480], "drag": 0.1, "gravity": 600, "size": [2, 4], "life": [0.4, 0.8], "color": ["#a8a090", "#5a564e"] },
+        { "draw": "spark", "count": [6, 8], "radius": [10, 60], "speed": [300, 800], "life": [0.12, 0.3], "width": 1.6, "stretch": 0.04, "stretchMax": 36, "drag": 0.03, "color": ["#ffffff", "#ffd49a", "#ff8a3a"] }
+      ],
+      "preview": {}
+    },
+    "head_land": {
+      "title": "吊车头落地",
+      "group": "Hrok",
+      "note": "吊车头掉到地上（Hrok 变身演出，老八 D317）：一圈很快的贴地冲击环、身子外面一圈贴地扬起的尘土（画在地面层，不挡它展开），碎石和土块往外溅。地上的裂纹 11-27 去掉（制作人：“线条真的巨丑”）。和龙门砸地（大片铺开的尘土）区分开：这一下是一个点、更脆。按 Hrok 做的，代码按怪物大小缩放",
+      "layers": [
+        { "draw": "flare", "size": 70, "sizeEnd": 20, "life": 0.08, "color": "#ffffff" },
+        { "draw": "shock", "size": 60, "sizeEnd": 220, "sizeEase": "out", "life": 0.3, "color": "#ffffff", "alpha": [0.6, 0] },
+        { "draw": "smoke", "on": "ground", "count": [10, 12], "radius": [70, 90], "speed": [180, 340], "drag": 0.15, "size": [24, 32], "sizeEnd": [70, 95], "life": [0.7, 1.1], "color": "#8a8272", "alpha": [[0, 0], [0.08, 0.65], [1, 0]] },
+        { "draw": "dot", "count": [16, 20], "radius": [50, 70], "speed": [220, 520], "drag": 0.12, "gravity": 700, "size": [2, 4.5], "life": [0.35, 0.7], "color": ["#a8a090", "#4a463e"] },
+        { "draw": "shard", "on": "top", "count": [4, 6], "radius": [50, 70], "speed": [200, 420], "drag": 0.04, "size": [7, 11], "life": [0.5, 0.8], "spin": [-700, 700], "rotate": "velocity", "color": "#4a463e" }
+      ],
+      "preview": {}
+    }
+  }
+}

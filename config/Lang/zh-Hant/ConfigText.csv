@@ -1,0 +1,713 @@
+﻿Table,ID,Column,zh,zh-Hant
+string,int,string,string,string
+配置表名,那一行的 ID,列名：类型行写 text 的列,翻译时的中文原文：表里的中文改了以后和这里对不上，校验报“译文过期”，游戏里按退回顺序显示；改好译文后把这里也改成新的中文,"zh-Hant 译文：{名字}、{P1%} 原样保留，位置可以挪；按数量变的写 {n, plural, one {…} other {…}}；空着时按退回顺序显示（多数语言先退英文）"
+BodyUpgrade,5102,Name,排热,排熱
+BodyUpgrade,5102,Description,@完美闪避时|散去全部热量|!过载时无效,@完美閃避時|散去全部熱量|!過載時無效
+BodyUpgrade,5103,Name,暴走,暴走
+BodyUpgrade,5103,Description,@过载时|闪避冷却变为 {P1} 秒,@過載時|閃避冷卻變為 {P1} 秒
+BodyUpgrade,5107,Name,二段闪避,二段閃避
+BodyUpgrade,5107,Description,闪避可以储存 {P1} 次，/每次冷却恢复 1 次,閃避可以儲存 {P1} 次，/每次冷卻恢復 1 次
+BodyUpgrade,5108,Name,冲撞,衝撞
+BodyUpgrade,5108,Description,@闪避穿过敌人时|把敌人撞开 {P1} 米，/晕眩 {P2} 秒[晕眩中的敌人受到的伤害提高]|!对精英、Boss 无效,@閃避穿過敵人時|把敵人撞開 {P1} 公尺，/暈眩 {P2} 秒[暈眩中的敵人受到的傷害提高]|!對菁英、Boss 無效
+BodyUpgrade,5109,Name,连闪,連閃
+BodyUpgrade,5109,Description,@击杀敌人时|闪避冷却 -{P1} 秒,@擊殺敵人時|閃避冷卻 -{P1} 秒
+BodyUpgrade,5110,Name,淬火,淬火
+BodyUpgrade,5110,Description,@击杀敌人时|散去 {P1} 点热量|!过载时无效,@擊殺敵人時|散去 {P1} 點熱量|!過載時無效
+BodyUpgrade,5111,Name,狂杀,狂殺
+BodyUpgrade,5111,Description,@{P2} 秒内击杀 {P1} 个敌人时|回复 {P3} 点生命,@{P2} 秒內擊殺 {P1} 個敵人時|回復 {P3} 點生命
+BodyUpgrade,5113,Name,斩杀,斬殺
+BodyUpgrade,5113,Description,@敌人受伤后/生命低于 {P1%} 时|直接击杀|!对 Boss 无效,@敵人受傷後/生命低於 {P1%} 時|直接擊殺|!對 Boss 無效
+BodyUpgrade,5114,Name,绝境,絕境
+BodyUpgrade,5114,Description,@受到致命伤害时|回满生命，/无敌 {P1} 秒|!整局只触发 1 次,@受到致命傷害時|回滿生命，/無敵 {P1} 秒|!整局只觸發 1 次
+BodyUpgrade,5115,Name,结界,結界
+BodyUpgrade,5115,Description,@{P2} 秒没有被击中时|获得 {P1} 层护盾|!护盾挡下的攻击/也算被击中,@{P2} 秒沒有被擊中時|獲得 {P1} 層護盾|!護盾擋下的攻擊/也算被擊中
+BodyUpgrade,5116,Name,猎杀,獵殺
+BodyUpgrade,5116,Description,@每击杀 {P1} 个敌人|获得 {P2} 层护盾,@每擊殺 {P1} 個敵人|獲得 {P2} 層護盾
+BodyUpgrade,5117,Name,震盾,震盾
+BodyUpgrade,5117,Description,@每关开始时|获得 {P1} 层护盾|@带有护盾时|造成的伤害 +{P2%}[与其他来源的伤害加成相乘],@每關開始時|獲得 {P1} 層護盾|@帶有護盾時|造成的傷害 +{P2%}[與其他來源的傷害加成相乘]
+BodyUpgrade,5118,Name,回路,迴路
+BodyUpgrade,5118,Description,@插件每触发 1 次|散去 {P1} 点热量|!过载时无效,@插件每觸發 1 次|散去 {P1} 點熱量|!過載時無效
+BodyUpgrade,5120,Name,左接,左接
+BodyUpgrade,5120,Description,新增 1 条连接：/上方的插件槽 ↔ 左侧武器,新增 1 條連線：/上方的插件欄 ↔ 左側武器
+BodyUpgrade,5121,Name,右接,右接
+BodyUpgrade,5121,Description,新增 1 条连接：/上方的插件槽 ↔ 右侧武器,新增 1 條連線：/上方的插件欄 ↔ 右側武器
+BodyUpgrade,5122,Name,短接,短接
+BodyUpgrade,5122,Description,新增 1 条连接：/左下的插件槽 ↔ 左上的插件槽,新增 1 條連線：/左下的插件欄 ↔ 左上的插件欄
+BodyUpgrade,5123,Name,跳线,跳線
+BodyUpgrade,5123,Description,新增 1 条连接：/右下的插件槽 ↔ 右上的插件槽,新增 1 條連線：/右下的插件欄 ↔ 右上的插件欄
+BodyUpgrade,5124,Name,扩槽,擴欄
+BodyUpgrade,5124,Description,新增 1 个插件槽：/连接左侧武器和右侧武器,新增 1 個插件欄：/連接左側武器和右側武器
+BodyUpgrade,5125,Name,行囊,行囊
+BodyUpgrade,5125,Description,背包槽位 +2,背包欄位 +2
+BodyUpgrade,5126,Name,锻造,鍛造
+BodyUpgrade,5126,Description,随机 1 把武器提升 1 级，/背包槽位里的也算,隨機 1 把武器提升 1 級，/背包欄位裡的也算
+BodyUpgrade,5127,Name,调校,調校
+BodyUpgrade,5127,Description,随机 1 个插件提升 1 级，/背包槽位里的也算,隨機 1 個插件提升 1 級，/背包欄位裡的也算
+BodyUpgrade,5128,Name,嗜战,嗜戰
+BodyUpgrade,5128,Description,@击杀敌人时|*增加* {P1} 点热量|~过载时也会增加，/过载持续更久,@擊殺敵人時|*增加* {P1} 點熱量|~過載時也會增加，/過載持續更久
+BodyUpgrade,5129,Name,乘胜,乘勝
+BodyUpgrade,5129,Description,@击杀敌人时|移动速度 +{P1%}[与其他移动速度加成相加]，/最多 {P2} 层|!{P3} 秒没有击杀，/层数清零,@擊殺敵人時|移動速度 +{P1%}[與其他移動速度加成相加]，/最多 {P2} 層|!{P3} 秒沒有擊殺，/層數清零
+BodyUpgrade,5130,Name,冷凝,冷凝
+BodyUpgrade,5130,Description,@进入过载时|获得 {P1} 层护盾|@带有护盾时|散热速度 +{P2%}[平时散热和过载散热都算],@進入過載時|獲得 {P1} 層護盾|@帶有護盾時|散熱速度 +{P2%}[平時散熱和過載散熱都算]
+BodyUpgrade,5131,Name,盾爆,盾爆
+BodyUpgrade,5131,Description,@护盾被击破时|击退 {P1} 米内的敌人 {P2} 米，/清除敌方子弹,@護盾被擊破時|擊退 {P1} 公尺內的敵人 {P2} 公尺，/清除敵方子彈
+BodyUpgrade,5133,Name,急射,急射
+BodyUpgrade,5133,Description,@护盾被击破时|{P2} 秒内，/开火频率 +{P1%}，/每发产热 -{P3%},@護盾被擊破時|{P2} 秒內，/開火頻率 +{P1%}，/每發產熱 -{P3%}
+BodyUpgrade,5135,Name,飞驰,飛馳
+BodyUpgrade,5135,Description,@过载时|移动速度 +{P1%}[与其他移动速度加成相加],@過載時|移動速度 +{P1%}[與其他移動速度加成相加]
+BodyUpgrade,5136,Name,愈合,癒合
+BodyUpgrade,5136,Description,@过载时|每秒回复 {P1} 点生命,@過載時|每秒回復 {P1} 點生命
+BodyUpgrade,5137,Name,硬化,硬化
+BodyUpgrade,5137,Description,@过载时|受到的伤害 -{P1%},@過載時|受到的傷害 -{P1%}
+BodyUpgrade,5138,Name,液冷,液冷
+BodyUpgrade,5138,Description,@过载时|过载散热速度 +{P1%}[和蓄热同时拥有时，两个比例相加],@過載時|過載散熱速度 +{P1%}[和蓄熱同時擁有時，兩個比例相加]
+BodyUpgrade,5139,Name,蓄热,蓄熱
+BodyUpgrade,5139,Description,@过载时|过载散热速度 -{P1%}[和液冷同时拥有时，两个比例相加]|~过载会持续更久,@過載時|過載散熱速度 -{P1%}[和液冷同時擁有時，兩個比例相加]|~過載會持續更久
+BodyUpgrade,5140,Name,冰敷,冰敷
+BodyUpgrade,5140,Description,@受伤时|散去热量上限 {P1%} 的热量|!过载时无效,@受傷時|散去熱量上限 {P1%} 的熱量|!過載時無效
+BodyUpgrade,5141,Name,吸血,吸血
+BodyUpgrade,5141,Description,@过载时，/每次对敌人造成伤害|回复 {P1} 点生命,@過載時，/每次對敵人造成傷害|回復 {P1} 點生命
+BodyUpgrade,5142,Name,喘息,喘息
+BodyUpgrade,5142,Description,@完美闪避时|回复 {P1} 点生命,@完美閃避時|回復 {P1} 點生命
+BodyUpgrade,5143,Name,突袭,突襲
+BodyUpgrade,5143,Description,@闪避后 {P2} 秒内|造成的伤害 +{P1%}[与其他来源的伤害加成相乘],@閃避後 {P2} 秒內|造成的傷害 +{P1%}[與其他來源的傷害加成相乘]
+BodyUpgrade,5144,Name,备战,備戰
+BodyUpgrade,5144,Description,@闪避就绪时|造成的伤害 +{P1%}[与其他来源的伤害加成相乘],@閃避就緒時|造成的傷害 +{P1%}[與其他來源的傷害加成相乘]
+BodyUpgrade,5145,Name,惊醒,驚醒
+BodyUpgrade,5145,Description,@受伤时|闪避冷却立即结束,@受傷時|閃避冷卻立即結束
+BodyUpgrade,5146,Name,预判,預判
+BodyUpgrade,5146,Description,完美闪避的判定范围 +{P1} 米|完美闪避让敌人/减速的时间 +{P2} 秒,完美閃避的判定範圍 +{P1} 公尺|完美閃避讓敵人/減速的時間 +{P2} 秒
+BodyUpgrade,5147,Name,拼命,拚命
+BodyUpgrade,5147,Description,@生命低于 {P1%} 时|造成的伤害 +{P2%}[与其他来源的伤害加成相乘],@生命低於 {P1%} 時|造成的傷害 +{P2%}[與其他來源的傷害加成相乘]
+BodyUpgrade,5148,Name,风冷,風冷
+BodyUpgrade,5148,Description,@移动时|平时散热速度 +{P1%}[只在没有过载时生效],@移動時|平時散熱速度 +{P1%}[只在沒有過載時生效]
+BodyUpgrade,5149,Name,炸膛,炸膛
+BodyUpgrade,5149,Description,@进入过载时|击退 {P1} 米内的敌人 {P2} 米，/晕眩 {P3} 秒[晕眩中的敌人受到的伤害提高]，/清除敌方子弹|!晕眩对精英、Boss 无效,@進入過載時|擊退 {P1} 公尺內的敵人 {P2} 公尺，/暈眩 {P3} 秒[暈眩中的敵人受到的傷害提高]，/清除敵方子彈|!暈眩對菁英、Boss 無效
+BodyUpgrade,5150,Name,余烬,餘燼
+BodyUpgrade,5150,Description,@过载结束时|对 {P1} 米内的敌人/造成热量上限 ×{P2}[固定伤害，不受伤害加成影响] 的伤害,@過載結束時|對 {P1} 公尺內的敵人/造成熱量上限 ×{P2}[固定傷害，不受傷害加成影響] 的傷害
+BodyUpgrade,5151,Name,止损,止損
+BodyUpgrade,5151,Description,@护盾被击破时|回复 {P1} 点生命,@護盾被擊破時|回復 {P1} 點生命
+BodyUpgrade,5153,Name,磨砺,
+BodyUpgrade,5153,Description,@击杀敌人时|{P1%} 的概率，/永久使造成的伤害 +{P2%}[与火力记在同一项里：独立乘区，各次相加；跨关保留，一局结束清零],
+BodyUpgrade,5154,Name,幻杀,
+BodyUpgrade,5154,Description,@闪避时|视作一次击杀[只触发写着“击杀”的强化；不给经验，不掉东西，不算进过关的击杀数],
+BodyUpgrade,5155,Name,化险,
+BodyUpgrade,5155,Description,@完美闪避时|获得 {P1} 层护盾,
+BodyUpgrade,5156,Name,凝杀,
+BodyUpgrade,5156,Description,@获得护盾时|视作一次击杀[只触发写着“击杀”的强化；不给经验，不掉东西，不算进过关的击杀数],
+BodyUpgrade,5157,Name,逃命,
+BodyUpgrade,5157,Description,@受伤时|移动速度 +{P1%}[与其他移动速度加成相加]，/持续 {P2} 秒,
+BodyUpgrade,5158,Name,激怒,
+BodyUpgrade,5158,Description,@受伤时|造成的伤害 +{P1%}[与其他来源的伤害加成相乘]，/持续 {P2} 秒,
+BodyUpgrade,5159,Name,护体,
+BodyUpgrade,5159,Description,@受伤时|获得 {P1} 层护盾，/冷却 {P2} 秒,
+BodyUpgrade,5161,Name,裂盾,
+BodyUpgrade,5161,Description,@护盾被击破时|视作一次受伤[只触发写着“受伤时”的强化；不扣生命，没有受击无敌和硬直],
+BodyUpgrade,5162,Name,清心,
+BodyUpgrade,5162,Description,@获得护盾时|散去当前 {P1%} 的热量|!过载时无效,
+BodyUpgrade,5163,Name,稳枪,
+BodyUpgrade,5163,Description,@带有护盾时|过载中也能开火，/武器造成 {P1%} 的伤害[多个“过载中能开火”的强化同时满足时，比例相加；这样开的火不产热],
+BodyUpgrade,5164,Name,死战,
+BodyUpgrade,5164,Description,@生命低于 {P1%} 时|过载中也能开火，/武器造成 {P2%} 的伤害[多个“过载中能开火”的强化同时满足时，比例相加；这样开的火不产热],
+BodyUpgrade,5165,Name,残火,
+BodyUpgrade,5165,Description,@过载时|左侧武器也能开火，/造成 {P1%} 的伤害[多个“过载中能开火”的强化同时满足时，比例相加；这样开的火不产热],
+BodyUpgrade,5166,Name,烬火,
+BodyUpgrade,5166,Description,@过载时|右侧武器也能开火，/造成 {P1%} 的伤害[多个“过载中能开火”的强化同时满足时，比例相加；这样开的火不产热],
+BodyUpgrade,5167,Name,极限,
+BodyUpgrade,5167,Description,@过载时|所有增伤加成 ×{P1}[本体强化给的伤害加成：火力、磨砺、震盾、突袭、备战、拼命、激怒、献祭、增幅；武器强化和增伤模块自己的加成不受影响]|~不在过载时，这些加成无效,
+BodyUpgrade,5168,Name,献祭,
+BodyUpgrade,5168,Description,@护盾被击破时|*增加*当前 {P1%} 的热量，/造成的伤害 +{P2%}[与其他来源的伤害加成相乘]，/持续 {P3} 秒|~过载中也会增加热量,
+BodyUpgrade,5169,Name,血怒,
+BodyUpgrade,5169,Description,@受伤时|*增加*当前 {P1%} 的热量，/开火频率 +{P2%}，/持续 {P3} 秒|~过载中也会增加热量,
+BodyUpgrade,5170,Name,负载,
+BodyUpgrade,5170,Description,@插件每触发 1 次|*增加* {P1} 点热量|!过载时无效,
+BodyUpgrade,5171,Name,增幅,
+BodyUpgrade,5171,Description,插件造成的伤害 +{P1%}[与其他来源的伤害加成相乘],
+BodyUpgrade,5172,Name,补给,
+BodyUpgrade,5172,Description,随机获得 {P1} 个 1 级插件，/放进空的槽位,
+BodyUpgrade,5173,Name,转接,轉接
+BodyUpgrade,5173,Description,新增 1 条连接：/中间的插件槽 ↔ 左下的插件槽,新增 1 條連線：/中間的插件欄 ↔ 左下的插件欄
+BodyUpgrade,5174,Name,搭桥,搭橋
+BodyUpgrade,5174,Description,新增 1 条连接：/中间的插件槽 ↔ 右下的插件槽,新增 1 條連線：/中間的插件欄 ↔ 右下的插件欄
+BodyUpgrade,5013,Name,体魄,體魄
+BodyUpgrade,5013,Description,最大生命 +{P1}，/同时回复 {P1} 点生命,最大生命 +{P1}，/同時回復 {P1} 點生命
+BodyUpgrade,5014,Name,复苏,復甦
+BodyUpgrade,5014,Description,最大生命 +{P2}，/并回满生命,最大生命 +{P2}，/並回滿生命
+BodyUpgrade,5015,Name,疾行,疾行
+BodyUpgrade,5015,Description,移动速度 +{P1%}[与其他移动速度加成相加；多次选择相加],移動速度 +{P1%}[與其他移動速度加成相加；多次選擇相加]
+BodyUpgrade,5016,Name,耐热,耐熱
+BodyUpgrade,5016,Description,热量上限 +{P1%}[按基础的热量上限计算，多次选择相加。过载的时长不变],熱量上限 +{P1%}[按基礎的熱量上限計算，多次選擇相加。過載的時長不變]
+BodyUpgrade,5017,Name,火力,火力
+BodyUpgrade,5017,Description,造成的伤害 +{P1%}[与其他来源的伤害加成相乘；多次选择火力时相加],造成的傷害 +{P1%}[與其他來源的傷害加成相乘；多次選擇火力時相加]
+BodyUpgrade,5018,Name,散热,散熱
+BodyUpgrade,5018,Description,平时散热速度 +{P1%}[只在没有过载时生效；多次选择相加],平時散熱速度 +{P1%}[只在沒有過載時生效；多次選擇相加]
+Character,1000,Name,回火,回火
+Enemy,12101,Name,碎屑虫,碎屑蟲
+Enemy,12101,Role,炮灰,砲灰
+Enemy,12101,Desc,背着一片人类装甲的碎料虫；离你 3 米伏低、扑过来咬，扑空了在地上翻滚,揹著一片人類裝甲的碎料蟲；離你 3 公尺伏低、撲過來咬，撲空了在地上翻滾
+Enemy,12102,Name,射手,射手
+Enemy,12102,Role,骚扰,騷擾
+Enemy,12102,Desc,扛着人类枪管；打一发不带提前量的子弹,扛著人類槍管；打一發不帶提前量的子彈
+Enemy,12104,Name,喷吐者,噴吐者
+Enemy,12104,Role,骚扰,騷擾
+Enemy,12104,Desc,鼓喉虫；酸液越过掩体落在脚下，留减速的酸池,鼓喉蟲；酸液越過掩體落在腳下，留減速的酸池
+Enemy,12105,Name,冲撞兵,衝撞兵
+Enemy,12105,Role,骚扰,騷擾
+Enemy,12105,Desc,套着管子的管鼠；直线冲撞，撞墙卡住晕,套著管子的管鼠；直線衝撞，撞牆卡住暈
+Enemy,12106,Name,自燃体,自燃體
+Enemy,12106,Role,炮灰,砲灰
+Enemy,12106,Desc,笼子里的炭球；贴身或被打死炸开热浪加热量，会连锁,籠子裡的炭球；貼身或被打死炸開熱浪加熱量，會連鎖
+Enemy,12107,Name,冷凝体,冷凝體
+Enemy,12107,Role,奖励,獎勵
+Enemy,12107,Desc,冷蓝的水母罐；不攻击，打碎留冷雾散热,冷藍的水母罐；不攻擊，打碎留冷霧散熱
+Enemy,12109,Name,足轻,足輕
+Enemy,12109,Role,炮灰,砲灰
+Enemy,12109,Desc,Seep 部队的足轻；排成一排推进，面前一道枪墙；冲锋时整排踏前齐刺,Seep 部隊的足輕；排成一排推進，面前一道槍牆；衝鋒時整排踏前齊刺
+Enemy,12111,Name,重锤,重錘
+Enemy,12111,Role,突进,突進
+Enemy,12111,Desc,两块冲压板的压床；贴身合掌拍下、远了低头冲刺；残血变成陀螺锁一个方向转过去,兩塊沖壓板的壓床；貼身合掌拍下、遠了低頭衝刺；殘血變成陀螺鎖一個方向轉過去
+Enemy,12112,Name,弹幕手,彈幕手
+Enemy,12112,Role,弹幕,彈幕
+Enemy,12112,Desc,四管铆枪；两种打法都是站着别动就打不到；残血红线锁定连射,四管鉚槍；兩種打法都是站著別動就打不到；殘血紅線鎖定連射
+Enemy,12117,Name,武士兵,武士兵
+Enemy,12117,Role,近身,近身
+Enemy,12117,Desc,Seep 的武士；约 6 米外冲斩、贴身二连斩、撞上掩体卡刀；残血卸甲接回身斩,Seep 的武士；約 6 公尺外衝斬、貼身二連斬、撞上掩體卡刀；殘血卸甲接回身斬
+Enemy,12119,Name,喷火兵,噴火兵
+Enemy,12119,Role,近身,近身
+Enemy,12119,Desc,焊工潜水服；扇形喷火加热量、冷区里火变小；残血浑身着火冲过来、死时炸开,焊工潛水服；扇形噴火加熱量、冷區裡火變小；殘血渾身著火衝過來、死時炸開
+Enemy,12113,Name,盾卫,盾衛
+Enemy,12113,Role,护卫,護衛
+Enemy,12113,Desc,井盖兵；井盖挡正面、转身慢、背上的沼气罐打了×2；护着远程怪；残血把井盖立成掩体扑过来,井蓋兵；井蓋擋正面、轉身慢、背上的沼氣罐打了×2；護著遠程怪；殘血把井蓋立成掩體撲過來
+Enemy,12114,Name,孵化者,孵化者
+Enemy,12114,Role,召唤,召喚
+Enemy,12114,Desc,卵囊兽；离你远远的每 5 秒孵一窝；产口张开时打它×2、打够能把这一窝打死在囊里,卵囊獸；離你遠遠的每 5 秒孵一窩；產口張開時打牠×2、打夠能把這一窩打死在囊裡
+Enemy,12115,Name,螳螂,螳螂
+Enemy,12115,Role,突袭,突襲
+Enemy,12115,Desc,螳螂虾；绕着你转、蓄力突刺、落点炸空泡；蓄力时打它能打断；残血直接追、连扑两次,螳螂蝦；繞著你轉、蓄力突刺、落點炸空泡；蓄力時打牠能打斷；殘血直接追、連撲兩次
+Enemy,12116,Name,狙击手,狙擊手
+Enemy,12116,Role,远程,遠程
+Enemy,12116,Desc,鱼眼狙击；站在掩体边上大弹三连轮流；瞄准时打它能打断；残血站着只打大弹,魚眼狙擊；站在掩體邊上大彈三連輪流；瞄準時打牠能打斷；殘血站著只打大彈
+Enemy,12118,Name,术士,術士
+Enemy,12118,Role,辅助,輔助
+Enemy,12118,Desc,阴阳师；给强悍怪贴护符、对你画缚阵、你走近就瞬身；残血找强悍怪献身,陰陽師；給強悍怪貼護符、對你畫縛陣、你走近就瞬身；殘血找強悍怪獻身
+Enemy,12103,Name,组装体,組裝體
+Enemy,12103,Role,炮灰,砲灰
+Enemy,12103,Desc,传送带送来的零件；在线上拼 4.5 秒、拼的时候一枪就碎；拼好跳下线、一批一起醒、冲过来自爆,輸送帶送來的零件；在線上拼 4.5 秒、拼的時候一槍就碎；拼好跳下線、一批一起醒、衝過來自爆
+Enemy,12108,Name,藤壶,藤壺
+Enemy,12108,Role,骚扰,騷擾
+Enemy,12108,Desc,吸附虫；不打你、爬向亮着的冷却装置吸住、冷区缩 1 米；打死它冷区回来,吸附蟲；不打你、爬向亮著的冷卻裝置吸住、冷區縮 1 公尺；打死牠冷區回來
+Enemy,12110,Name,干扰兵,干擾兵
+Enemy,12110,Role,干扰,干擾
+Enemy,12110,Desc,背天线的通讯兵；不攻击、身边 3 米断插件；往占领圈、炮塔、你身边走,揹天線的通訊兵；不攻擊、身邊 3 公尺斷插件；往佔領圈、砲塔、你身邊走
+Enemy,12120,Name,拆塔者,拆塔者
+Enemy,12120,Role,拆迁,拆遷
+Enemy,12120,Desc,战场工兵；不理你、冲到炮塔脚下贴炸药；贴的时候打背后×2；残血抱雷冲炮塔,戰場工兵；不理你、衝到砲塔腳下貼炸藥；貼的時候打背後×2；殘血抱雷衝砲塔
+Enemy,12131,Name,Hrok,Hrok
+Enemy,12131,Role,拆迁,拆遷
+Enemy,12131,Desc,回收线上的龙门吊；一阶段骑在传送带上压爪、探爪、切割光、抓货投掷（打碎它举着的货物它就失衡）；二阶段脱轨冲锋、震地、碎片风暴,回收線上的龍門吊；一階段騎在輸送帶上壓爪、探爪、切割光、抓貨投擲（打碎牠舉著的貨物牠就失衡）；二階段脫軌衝鋒、震地、碎片風暴
+Enemy,12141,Name,举着的货物,舉著的貨物
+Enemy,12141,Role,装置,裝置
+Enemy,12141,Desc,Hrok 举在钳臂上的货物；打碎它 Hrok 失衡,Hrok 舉在鉗臂上的貨物；打碎它 Hrok 失衡
+Enemy,12132,Name,三子座,三子座
+Enemy,12132,Role,虫群,蟲群
+Enemy,12132,Desc,下水道巢心的虫后；一阶段在巢床上产卵，一窝虫从颈口涌出，被火和雷烧掉一大窝她就冲到颈口失衡；蜕壳后像蜘蛛一样追着你，点燃火圈、掘地布雷、短扑,下水道巢心的蟲后；一階段在巢床上產卵，一窩蟲從頸口湧出，被火和雷燒掉一大窩她就衝到頸口失衡；蛻殼後像蜘蛛一樣追著你，點燃火圈、掘地佈雷、短撲
+Enemy,12142,Name,虫巢,蟲巢
+Enemy,12142,Role,装置,裝置
+Enemy,12142,Desc,三子座产在柱子后面的巢；每 5 秒孵 2 只碎屑虫,三子座產在柱子後面的巢；每 5 秒孵 2 隻碎屑蟲
+Enemy,12143,Name,虫卵,蟲卵
+Enemy,12143,Role,装置,裝置
+Enemy,12143,Desc,卵囊空壳抛来的卵；过一会儿孵出爆囊虫,卵囊空殼拋來的卵；過一會兒孵出爆囊蟲
+Enemy,12147,Name,卵团,卵團
+Enemy,12147,Role,装置,裝置
+Enemy,12147,Desc,三子座一阶段产在巢床上的一团卵；4 秒后一起孵出一窝 8 只碎屑虫,三子座一階段產在巢床上的一團卵；4 秒後一起孵出一窩 8 隻碎屑蟲
+Enemy,12144,Name,卵囊空壳,卵囊空殼
+Enemy,12144,Role,装置,裝置
+Enemy,12144,Desc,三子座蜕下的空壳；留在原地挡路、挡子弹,三子座蛻下的空殼；留在原地擋路、擋子彈
+Enemy,12145,Name,爆囊虫,爆囊蟲
+Enemy,12145,Role,炮灰,砲灰
+Enemy,12145,Desc,组装体的巢穴版；贴身鼓胀自爆、被打死殉爆,組裝體的巢穴版；貼身鼓脹自爆、被打死殉爆
+Enemy,12133,Name,大肥鱼,大肥魚
+Enemy,12133,Role,热量,熱量
+Enemy,12133,Desc,船坞月池里的虎鲸；一阶段在冷水里游、朝干地上的你喷汽，扑岸滑上甲板就搁浅；二阶段把潮水烧开：热潮、间歇泉、鲸跃、沸潮,船塢月池裡的虎鯨；一階段在冷水裡游、朝乾地上的你噴汽，撲岸滑上甲板就擱淺；二階段把潮水燒開：熱潮、間歇泉、鯨躍、沸潮
+Enemy,12134,Name,Seep,Seep
+Enemy,12134,Role,统帅,統帥
+Enemy,12134,Desc,神弃战场上的大将；一阶段站在本阵不动，举刀发号令（枪阵、突击、破城），兵一排排压上来，举刀时打断它就跪地；二阶段卸甲成浪人：步法贴身，三连斩、居合、连闪、跃斩一招接一招，见切时停火,神棄戰場上的大將；一階段站在本陣不動，舉刀發號令（槍陣、突擊、破城），兵一排排壓上來，舉刀時打斷它就跪地；二階段卸甲成浪人：步法貼身，三連斬、居合、連閃、躍斬一招接一招，見切時停火
+Enemy,12146,Name,背旗,背旗
+Enemy,12146,Role,装置,裝置
+Enemy,12146,Desc,Seep 卸甲时插在地上的背旗；一圈干扰；打倒它 Seep 失衡,Seep 卸甲時插在地上的背旗；一圈干擾；打倒它 Seep 失衡
+Enemy,12191,Name,CLOSEDAI,CLOSEDAI
+Enemy,12191,Role,指挥,指揮
+Enemy,12191,Desc,指挥核心；它不亲手打你、指挥设施打你：一阶段在三个接口间换位、甩货和组装线，踩阀门烧接口；二阶段吸冷、断冷、刃环外放，打冷却罐冻住它；三阶段夺塔、桩间电弧、清零,指揮核心；它不親手打你、指揮設施打你：一階段在三個接口間換位、甩貨和組裝線，踩閥門燒接口；二階段吸冷、斷冷、刃環外放，打冷卻罐凍住它；三階段奪塔、樁間電弧、清零
+EnemyAttack,15011,Name,扑咬,撲咬
+EnemyAttack,15021,Name,射击,射擊
+EnemyAttack,15041,Name,酸液抛射,酸液拋射
+EnemyAttack,15042,Name,酸池,酸池
+EnemyAttack,15051,Name,冲撞,衝撞
+EnemyAttack,15061,Name,热浪,熱浪
+EnemyAttack,15062,Name,殉爆,殉爆
+EnemyAttack,15063,Name,滚火桶,滾火桶
+EnemyAttack,15064,Name,火痕,火痕
+EnemyAttack,15071,Name,冷雾,冷霧
+EnemyAttack,15091,Name,枪墙,槍牆
+EnemyAttack,15092,Name,齐刺,齊刺
+EnemyAttack,15111,Name,蓄力冲刺,蓄力衝刺
+EnemyAttack,15112,Name,拍击,拍擊
+EnemyAttack,15113,Name,冲刺＋旋转,衝刺＋旋轉
+EnemyAttack,15121,Name,夹缝齐射,夾縫齊射
+EnemyAttack,15122,Name,预判连射,預判連射
+EnemyAttack,15123,Name,锁定连射,鎖定連射
+EnemyAttack,15124,Name,大弹,大彈
+EnemyAttack,15171,Name,冲斩,衝斬
+EnemyAttack,15172,Name,二连斩,二連斬
+EnemyAttack,15173,Name,回身斩,回身斬
+EnemyAttack,15191,Name,火焰喷射,火焰噴射
+EnemyAttack,15192,Name,漏罐炸开,漏罐炸開
+EnemyAttack,15193,Name,带火冲,帶火衝
+EnemyAttack,15194,Name,罐子炸开,罐子炸開
+EnemyAttack,15131,Name,盾击,盾擊
+EnemyAttack,15132,Name,盾冲,盾衝
+EnemyAttack,15133,Name,双爪,雙爪
+EnemyAttack,15134,Name,扑咬,撲咬
+EnemyAttack,15141,Name,孵化,孵化
+EnemyAttack,15142,Name,甩囊,甩囊
+EnemyAttack,15151,Name,突刺,突刺
+EnemyAttack,15152,Name,空泡,空泡
+EnemyAttack,15153,Name,爪击,爪擊
+EnemyAttack,15161,Name,冷枪·大弹,冷槍·大彈
+EnemyAttack,15162,Name,冷枪·三连,冷槍·三連
+EnemyAttack,15181,Name,护符,護符
+EnemyAttack,15182,Name,缚阵,縛陣
+EnemyAttack,15183,Name,瞬身,瞬身
+EnemyAttack,15184,Name,符纸齐发,符紙齊發
+EnemyAttack,15031,Name,自爆,自爆
+EnemyAttack,15032,Name,殉爆,殉爆
+EnemyAttack,15201,Name,贴炸药,貼炸藥
+EnemyAttack,15202,Name,炸药,炸藥
+EnemyAttack,15203,Name,扑,撲
+EnemyAttack,15204,Name,抱雷,抱雷
+EnemyAttack,15205,Name,原地炸开,原地炸開
+EnemyAttack,15311,Name,压爪,壓爪
+EnemyAttack,15336,Name,压爪第二下,壓爪第二下
+EnemyAttack,15312,Name,探爪,探爪
+EnemyAttack,15313,Name,切割光,切割光
+EnemyAttack,15314,Name,抓货投掷,抓貨投擲
+EnemyAttack,15315,Name,碎片,碎片
+EnemyAttack,15316,Name,扔强悍怪落地,扔強悍怪落地
+EnemyAttack,15317,Name,破城冲锋,破城衝鋒
+EnemyAttack,15318,Name,震地,震地
+EnemyAttack,15319,Name,碎片风暴,碎片風暴
+EnemyAttack,15320,Name,短扑,短撲
+EnemyAttack,15321,Name,产卵,產卵
+EnemyAttack,15322,Name,酸液喷吐,酸液噴吐
+EnemyAttack,15323,Name,酸池,酸池
+EnemyAttack,15325,Name,甲壳横扫,甲殼橫掃
+EnemyAttack,15326,Name,掘地突袭,掘地突襲
+EnemyAttack,15327,Name,引爆喷口,引爆噴口
+EnemyAttack,15328,Name,布雷,佈雷
+EnemyAttack,15329,Name,吐酸球,吐酸球
+EnemyAttack,15330,Name,连环掘地,連環掘地
+EnemyAttack,15421,Name,孵化,孵化
+EnemyAttack,15431,Name,孵化,孵化
+EnemyAttack,15471,Name,孵化,孵化
+EnemyAttack,15441,Name,抛卵,拋卵
+EnemyAttack,15451,Name,自爆,自爆
+EnemyAttack,15452,Name,殉爆,殉爆
+EnemyAttack,15331,Name,扑岸,撲岸
+EnemyAttack,15332,Name,喷汽,噴汽
+EnemyAttack,15333,Name,甩尾,甩尾
+EnemyAttack,15334,Name,鲸跃,鯨躍
+EnemyAttack,15335,Name,沸潮,沸潮
+EnemyAttack,15338,Name,热潮,熱潮
+EnemyAttack,15339,Name,间歇泉,間歇泉
+EnemyAttack,15337,Name,潜咬,潛咬
+EnemyAttack,15341,Name,一文字,一文字
+EnemyAttack,15342,Name,号令,號令
+EnemyAttack,15343,Name,连斩,連斬
+EnemyAttack,15344,Name,纵劈,縱劈
+EnemyAttack,15345,Name,居合,居合
+EnemyAttack,15346,Name,踏进重斩,踏進重斬
+EnemyAttack,15347,Name,连闪,連閃
+EnemyAttack,15348,Name,跃斩,躍斬
+EnemyAttack,15349,Name,见切,見切
+EnemyAttack,15351,Name,踏地,踏地
+EnemyAttack,15350,Name,箭雨,箭雨
+EnemyAttack,15352,Name,飞燕,飛燕
+EnemyAttack,15353,Name,影斩,影斬
+EnemyAttack,15354,Name,影斩·残影,影斬·殘影
+EnemyAttack,15355,Name,乱突,亂突
+EnemyAttack,15911,Name,放射甩货,放射甩貨
+EnemyAttack,15912,Name,合围甩货,合圍甩貨
+EnemyAttack,15913,Name,组装线,組裝線
+EnemyAttack,15914,Name,抢点喷口,搶點噴口
+EnemyAttack,15915,Name,刃环,刃環
+EnemyAttack,15916,Name,吸冷,吸冷
+EnemyAttack,15917,Name,断冷,斷冷
+EnemyAttack,15918,Name,刃环外放,刃環外放
+EnemyAttack,15919,Name,夺塔,奪塔
+EnemyAttack,15920,Name,清零,清零
+EnemyAttack,15921,Name,桩间电弧,樁間電弧
+EnemyGroup,11899,Name,灰盒·指挥官和炮塔,灰盒·指揮官和砲塔
+EnemyGroup,11898,Name,灰盒·抢战线,灰盒·搶戰線
+EnemyGroup,11801,Name,流水线·醒来,流水線·醒來
+EnemyGroup,11802,Name,流水线·回收线,流水線·回收線
+EnemyGroup,11803,Name,流水线·Hrok,流水線·Hrok
+EnemyGroup,11804,Name,下水道·集水井,下水道·集水井
+EnemyGroup,11805,Name,下水道·孵化巢,下水道·孵化巢
+EnemyGroup,11806,Name,下水道·巢心,下水道·巢心
+EnemyGroup,11807,Name,海底·泵舱,海底·泵艙
+EnemyGroup,11808,Name,海底·指挥厅,海底·指揮廳
+EnemyGroup,11809,Name,海底·船坞（生存）,海底·船塢（生存）
+EnemyGroup,11819,Name,海底·船坞（大肥鱼）,海底·船塢（大肥魚）
+EnemyGroup,11810,Name,战场·前沿,戰場·前沿
+EnemyGroup,11811,Name,战场·战壕,戰場·戰壕
+EnemyGroup,11812,Name,战场·最后阵地（抢战线）,戰場·最後陣地（搶戰線）
+EnemyGroup,11822,Name,战场·最后阵地（Seep）,戰場·最後陣地（Seep）
+EnemyGroup,11813,Name,指挥核心,指揮核心
+Level,6899,Name,灰盒·指挥官和炮塔,灰盒·指揮官和砲塔
+Level,6898,Name,灰盒·抢战线,灰盒·搶戰線
+Level,6801,Name,流水线·醒来,流水線·醒來
+Level,6802,Name,流水线·回收线,流水線·回收線
+Level,6803,Name,流水线·Hrok,流水線·Hrok
+Level,6804,Name,下水道·集水井,下水道·集水井
+Level,6805,Name,下水道·孵化巢,下水道·孵化巢
+Level,6806,Name,下水道·巢心,下水道·巢心
+Level,6807,Name,海底·泵舱,海底·泵艙
+Level,6808,Name,海底·指挥厅,海底·指揮廳
+Level,6809,Name,海底·船坞,海底·船塢
+Level,6819,Name,海底·船坞·大肥鱼,海底·船塢·大肥魚
+Level,6810,Name,战场·前沿,戰場·前沿
+Level,6811,Name,战场·战壕,戰場·戰壕
+Level,6812,Name,战场·最后阵地,戰場·最後陣地
+Level,6822,Name,战场·最后阵地·Seep,戰場·最後陣地·Seep
+Level,6813,Name,指挥核心,指揮核心
+Part,4001,Name,相位步,相位步
+Part,4001,Description,沿移动方向侧闪 {P1} 米，期间 {P4} 秒无敌，冷却 {P3} 秒。完美闪避：无敌时段内躲过攻击时，敌人减速 {P5%}、持续 {P6} 秒，期间获得短暂无敌,沿移動方向側閃 {P1} 公尺，期間 {P4} 秒無敵，冷卻 {P3} 秒。完美閃避：無敵時段內躲過攻擊時，敵人減速 {P5%}、持續 {P6} 秒，期間獲得短暫無敵
+Part,2001,Name,雨燕,雨燕
+Part,2001,Description,轻便的电浆单兵武器，近距离重创机械,輕便的電漿單兵武器，近距離重創機械
+Part,2002,Name,渡鸦,渡鴉
+Part,2002,Description,中程压制机枪，开火时自身减速,中程壓制機槍，開火時自身減速
+Part,2003,Name,游隼,遊隼
+Part,2003,Description,机甲的制式电磁机炮，发射大口径穿甲弹,機甲的制式電磁砲，發射大口徑穿甲彈
+Part,2004,Name,翠鸟,翠鳥
+Part,2004,Description,持续照射的光束枪,持續照射的光束槍
+Part,2005,Name,朱雀,朱雀
+Part,2005,Description,只在过载时出鞘的热能刀；装着时每秒自动积累 {P7} 点热量,只在過載時出鞘的熱能刀；裝著時每秒自動累積 {P7} 點熱量
+Part,2006,Name,雷鸟,雷鳥
+Part,2006,Description,蓄力抛出磁笼里的球状闪电，越过掩体，落地炸开一张电网,蓄力拋出磁籠裡的球狀閃電，越過掩體，落地炸開一張電網
+Part,2007,Name,杜鹃,杜鵑
+Part,2007,Description,在脚下布设地雷，敌人靠近就引爆，可一直存在,在腳下布設地雷，敵人靠近就引爆，可一直存在
+Part,2008,Name,孔雀,孔雀
+Part,2008,Description,向四周释放一道扩散的光环，伤害附近的敌人并把他们推开,向四周釋放一道擴散的光環，傷害附近的敵人並把他們推開
+Part,2009,Name,啄木鸟,啄木鳥
+Part,2009,Description,一次开火连发三发弹丸，间隔较长,一次開火連發三發彈丸，間隔較長
+Part,2010,Name,火烈鸟,紅鶴
+Part,2010,Description,向前方喷出扇形火焰的喷火器，过载后自动喷射,向前方噴出扇形火焰的噴火器，過載後自動噴射
+Part,3001,Name,增伤模块,增傷模組
+Part,3001,Description,相连部件的伤害 +{P1%},相連零件的傷害 +{P1%}
+Part,3002,Name,制导模块,導引模組
+Part,3002,Description,相连武器的弹丸和手雷靠近敌人时转向追击，转弯半径 {P1} 米,相連武器的彈丸和手榴彈靠近敵人時轉向追擊，轉彎半徑 {P1} 公尺
+Part,3003,Name,穿透模块,穿透模組
+Part,3003,Description,相连武器穿透 +{P1}，射程与范围 +{P2%},相連武器穿透 +{P1}，射程與範圍 +{P2%}
+Part,3004,Name,爆破模块,爆破模組
+Part,3004,Description,相连部件造成伤害时在敌人身上爆炸，波及周围敌人（半径 {P1} 米，伤害 {P2%}）,相連零件造成傷害時在敵人身上爆炸，波及周圍敵人（半徑 {P1} 公尺，傷害 {P2%}）
+Part,3006,Name,分裂模块,分裂模組
+Part,3006,Description,相连部件的每次攻击向两侧多分裂出 {P5} 份（每份伤害 {P1%}）；相连武器的产热 +{P4%},相連零件的每次攻擊向兩側多分裂出 {P5} 份（每份傷害 {P1%}）；相連武器的產熱 +{P4%}
+Part,3007,Name,冰冻模块,冰凍模組
+Part,3007,Description,相连部件造成伤害时 {P1%} 概率冰冻敌人 {P2} 秒；冻住的敌人受到插件造成的伤害 +{P6%},相連零件造成傷害時 {P1%} 機率冰凍敵人 {P2} 秒；凍住的敵人受到插件造成的傷害 +{P6%}
+Part,3008,Name,电弧模块,電弧模組
+Part,3008,Description,相连部件造成伤害时 {P1%} 概率电击 {P2} 名敌人,相連零件造成傷害時 {P1%} 機率電擊 {P2} 名敵人
+Part,3009,Name,灼烧模块,灼燒模組
+Part,3009,Description,相连部件造成的伤害叠加灼烧，每层每秒造成触发伤害的 {P1%},相連零件造成的傷害疊加灼燒，每層每秒造成觸發傷害的 {P1%}
+Part,3013,Name,溢流模块,溢流模組
+Part,3013,Description,相连部件击杀敌人时，溢出的伤害传给最近的敌人，最多传 {P1} 次,相連零件擊殺敵人時，溢出的傷害傳給最近的敵人，最多傳 {P1} 次
+Part,3014,Name,反弹模块,反彈模組
+Part,3014,Description,相连武器的弹丸和光束遇墙、可破坏物、护盾反弹 {P1} 次，射程 +{P2%},相連武器的彈丸和光束遇牆、可破壞物、護盾反彈 {P1} 次，射程 +{P2%}
+PlayerLine,9601,Text,爷已苏醒,爺已甦醒
+PlayerLine,9602,Text,开工，先来点废铁,開工，先來點廢鐵
+PlayerLine,9603,Text,谁把爷叫醒的,誰把爺叫醒的
+PlayerLine,9604,Text,今天也是营业的一天,今天也是營業的一天
+PlayerLine,9605,Text,热身一下，别怕,熱身一下，別怕
+PlayerLine,9606,Text,爷来了，你们随意,爺來了，你們隨意
+PlayerLine,9607,Text,先说好，爷不加班,先說好，爺不加班
+PlayerLine,9608,Text,开机成功，脾气未知,開機成功，脾氣未知
+PlayerLine,9609,Text,这关谁点的单,這關誰點的單
+PlayerLine,9901,Text,上压力了,上壓力了
+PlayerLine,9902,Text,来了来了，大的要来了,來了來了，大的要來了
+PlayerLine,9903,Text,最后一波，别眨眼,最後一波，別眨眼
+PlayerLine,9904,Text,这波有点东西,這波有點東西
+PlayerLine,9905,Text,压轴的上了,壓軸的上了
+PlayerLine,9906,Text,爷突然紧张了,爺突然緊張了
+PlayerLine,9907,Text,加班来了,加班來了
+PlayerLine,9908,Text,终于来了，等你们好久,終於來了，等你們好久
+PlayerLine,9909,Text,压力给到爷了,壓力給到爺了
+PlayerLine,9611,Text,easy,easy
+PlayerLine,9612,Text,太简单了吧,太簡單了吧
+PlayerLine,9613,Text,这就是你们的全部？,這就是你們的全部？
+PlayerLine,9615,Text,小场面,小場面
+PlayerLine,9616,Text,热身都没热开,熱身都沒熱開
+PlayerLine,9617,Text,下一个，谁排队,下一個，誰排隊
+PlayerLine,9618,Text,爷连手都没抬,爺連手都沒抬
+PlayerLine,9619,Text,这波稳了,這波穩了
+PlayerLine,9614,Text,无双模式已开启,無雙模式已開啟
+PlayerLine,9620,Text,爷一个人就是一支军队,爺一個人就是一支軍隊
+PlayerLine,9621,Text,这不是战斗，这是收割,這不是戰鬥，這是收割
+PlayerLine,9622,Text,收徒,收徒
+PlayerLine,9623,Text,拜师费免了,拜師費免了
+PlayerLine,9626,Text,下一个徒弟呢,下一個徒弟呢
+PlayerLine,9627,Text,徒弟，起来干活,徒弟，起來幹活
+PlayerLine,9628,Text,为师先走一步,為師先走一步
+PlayerLine,9629,Text,又收一个，名额快满了,又收一個，名額快滿了
+PlayerLine,9630,Text,来都来了，磕个头,來都來了，磕個頭
+PlayerLine,9624,Text,大哥也不过如此,大哥也不過如此
+PlayerLine,9625,Text,今晚加餐，吃老大,今晚加餐，吃老大
+PlayerLine,9631,Text,老大，下班了,老大，下班了
+PlayerLine,9632,Text,传说中的 Boss，也就那样,傳說中的 Boss，也就那樣
+PlayerLine,9633,Text,求你别打了,求你別打了
+PlayerLine,9634,Text,疼疼疼疼疼,疼疼疼疼疼
+PlayerLine,9635,Text,大哥饶命,大哥饒命
+PlayerLine,9636,Text,打人别打脸，核心也算脸,打人別打臉，核心也算臉
+PlayerLine,9637,Text,我还是个孩子,我還是個孩子
+PlayerLine,9638,Text,我投降，算了不投,我投降，算了不投
+PlayerLine,9639,Text,再打爷要报警了,再打爺要報警了
+PlayerLine,9640,Text,血条在哭泣,血條在哭泣
+PlayerLine,9641,Text,轻点，这身体是租的,輕點，這身體是租的
+PlayerLine,9642,Text,这下真牛比了,這下真的牛了
+PlayerLine,9643,Text,又变强了，对不起,又變強了，對不起
+PlayerLine,9644,Text,武器库又胖了,武器庫又胖了
+PlayerLine,9645,Text,爷的快递到了,爺的快遞到了
+PlayerLine,9646,Text,不是我想变强，是装备太好,不是我想變強，是裝備太好
+PlayerLine,9647,Text,这把我喜欢，别抢,這把我喜歡，別搶
+PlayerLine,9648,Text,买一送一，我赚了,買一送一，我賺了
+PlayerLine,9649,Text,再多来点，爷有地方放,再多來點，爺有地方放
+PlayerLine,9651,Text,烫烫烫,燙燙燙
+PlayerLine,9652,Text,要熟了要熟了,要熟了要熟了
+PlayerLine,9653,Text,爷在冒烟,爺在冒煙
+PlayerLine,9654,Text,谁把空调关了,誰把冷氣關了
+PlayerLine,9655,Text,手感：滚烫,手感：滾燙
+PlayerLine,9656,Text,再烧就能煮面了,再燒就能煮麵了
+PlayerLine,9657,Text,散热：我先睡一会,散熱：我先睡一會
+PlayerLine,9658,Text,别碰，烫手,別碰，燙手
+PlayerLine,9661,Text,没打着,沒打著
+PlayerLine,9662,Text,略略略,略略略
+PlayerLine,9663,Text,慢死了,慢死了
+PlayerLine,9664,Text,你再练练,你再練練
+PlayerLine,9665,Text,我会飞,我會飛
+PlayerLine,9666,Text,擦着的，不算,擦著的，不算
+PlayerLine,9667,Text,就这点本事,就這點本事
+PlayerLine,9668,Text,差一点，真的只差一点,差一點，真的只差一點
+PlayerLine,9671,Text,嘶——这一下很实在,嘶——這一下很實在
+PlayerLine,9672,Text,谁在敲门,誰在敲門
+PlayerLine,9673,Text,有点东西,有點東西
+PlayerLine,9674,Text,好家伙,好傢伙
+PlayerLine,9675,Text,这一下我记住了,這一下我記住了
+PlayerLine,9676,Text,能不能先打个招呼,能不能先打個招呼
+PlayerLine,9677,Text,爷的装甲在流泪,爺的裝甲在流淚
+PlayerLine,9678,Text,这波不算，重来,這波不算，重來
+PlayerLine,9681,Text,回血了，爷还能打,回血了，爺還能打
+PlayerLine,9682,Text,吃了，有营养,吃了，有營養
+PlayerLine,9683,Text,又活了,又活了
+PlayerLine,9684,Text,这颗不错,這顆不錯
+PlayerLine,9685,Text,补一补,補一補
+PlayerLine,9686,Text,谢谢款待,謝謝款待
+PlayerLine,9687,Text,爷的血又厚了,爺的血又厚了
+PlayerLine,9691,Text,收工，下班,收工，下班
+PlayerLine,9692,Text,今天业绩达标,今天業績達標
+PlayerLine,9693,Text,打卡，下班,打卡，下班
+PlayerLine,9694,Text,明天再来,明天再來
+PlayerLine,9695,Text,这关我熟了,這關我熟了
+PlayerLine,9696,Text,报告，没人了,報告，沒人了
+PlayerLine,9697,Text,辛苦了，主要是我辛苦,辛苦了，主要是我辛苦
+Scene,10199,Name,灰盒·空地,灰盒·空地
+Scene,10201,Name,样板·流水线,樣板·流水線
+Scene,10202,Name,样板·下水道,樣板·下水道
+Scene,10203,Name,样板·巢,樣板·巢
+Scene,10204,Name,样板·海底,樣板·海底
+Scene,10205,Name,样板·战场,樣板·戰場
+Scene,10206,Name,样板·核心,樣板·核心
+Scene,10101,Name,流水线·拆解区,流水線·拆解區
+Scene,10102,Name,流水线·回收线,流水線·回收線
+Scene,10103,Name,流水线·回收线（Hrok）,流水線·回收線（Hrok）
+Scene,10104,Name,下水道·集水井,下水道·集水井
+Scene,10105,Name,下水道·孵化巢,下水道·孵化巢
+Scene,10106,Name,下水道·巢心,下水道·巢心
+Scene,10107,Name,海底·泵舱,海底·泵艙
+Scene,10108,Name,海底·指挥厅,海底·指揮廳
+Scene,10109,Name,海底·船坞,海底·船塢
+Scene,10110,Name,战场·前沿,戰場·前沿
+Scene,10111,Name,战场·战壕,戰場·戰壕
+Scene,10112,Name,战场·最后阵地,戰場·最後陣地
+Scene,10113,Name,指挥核心,指揮核心
+StoryLine,9501,Text,侦测到错误：拆解未完成。回收线准备重启。,偵測到錯誤：拆解未完成。回收線準備重啟。
+StoryLine,9502,Text,回收线重启。,回收線重啟。
+StoryLine,9503,Text,拆解程序：重新执行。,拆解程序：重新執行。
+StoryLine,9504,Text,排污网：异物下潜。,排汙網：異物下潛。
+StoryLine,9505,Text,孵化区：全部批次释放。,孵化區：全部批次釋放。
+StoryLine,9506,Text,孵化区：母体接管。,孵化區：母體接管。
+StoryLine,9507,Text,最后一条人类军通信：坚守待援。,最後一條人類軍通訊：堅守待援。
+StoryLine,9508,Text,人类军作战计划：决战沿海平原。,人類軍作戰計畫：決戰沿海平原。
+StoryLine,9509,Text,船坞：巡海机返航。,船塢：巡海機返航。
+StoryLine,9510,Text,人类军数据库：回火，待拆解。,人類軍資料庫：回火，待拆解。
+StoryLine,9511,Text,人类军信号：零。,人類軍訊號：零。
+StoryLine,9512,Text,识别：友军。,識別：友軍。
+StoryLine,9513,Text,侦测到抵抗。重新清扫。,偵測到抵抗。重新清掃。
+StoryLine,9514,Text,识别：友军。,識別：友軍。
+StoryLine,9515,Text,识别：友军。,識別：友軍。
+StoryLine,9516,Text,剩余信号：一。全军推进。,剩餘訊號：一。全軍推進。
+StoryLine,9517,Text,信号：仍在。,訊號：仍在。
+StoryLine,9518,Text,等待指令：无。,等待指令：無。
+StoryLine,9519,Text,自主执行。,自主執行。
+StoryLine,9520,Text,终止条件：未满足。,終止條件：未滿足。
+StoryLine,9521,Text,识别：友军。,識別：友軍。
+StoryLine,9522,Text,使命完成。无人接收。,使命完成。無人接收。
+StoryLine,9523,Text,热核熄灭。拆解程序恢复。,熱核熄滅。拆解程序恢復。
+TutorialStep,8500,Text,WASD 移动，按住左键开火,
+TutorialStep,8502,Text,按空格闪避子弹,
+TutorialStep,8503,Text,躲到箱子后面挡子弹｜箱子会被打碎,
+TutorialStep,8504,Text,身上白光亮着才能闪避｜用掉以后，等它亮回来,
+TutorialStep,8505,Text,按 E 捡起所有掉落,
+TutorialStep,8510,Text,按 Tab 打开整备,
+TutorialStep,8511,Text,点部件看详情，拖动换位置｜圈出来的是刚捡到的,
+TutorialStep,8512,Text,插件只强化连线的部件｜亮着的线连到谁，就帮谁,
+TutorialStep,8513,Text,对着测试靶试试新武器｜按住左键，两把一起开火,
+TutorialStep,8514,Text,准星外这圈是热量｜满了会过载,
+TutorialStep,8515,Text,按 F 确认，带走部件｜确认后才算拥有，最多带走 3 件,
+TutorialStep,8516,Text,走进入口，去下一关,
+TutorialStep,8589,Text,按右键开火｜特殊武器只用右键，不跟左键的两把一起开,
+TutorialStep,8590,Text,过载：暂时不能开火｜这时跑得更快，照样能闪避,
+TutorialStep,8591,Text,完美闪避！敌人变慢，快反击,
+TutorialStep,8592,Text,游隼：右键单发｜按住不会连发,
+TutorialStep,8593,Text,雷鸟：按住右键蓄力，松开投出｜蓄满会自动投出，落在准星处,
+TutorialStep,8594,Text,朱雀：过载时才能挥刀｜装着它，开火时热量涨得更快,
+TutorialStep,8595,Text,同种部件能合成更高级｜先按 F 确认，它才归你,
+TutorialStep,8596,Text,按 Tab 去合成,
+TutorialStep,8597,Text,拖到另一件上合成,
+TutorialStep,8598,Text,杜鹃：右键在脚下布雷,
+TutorialStep,8599,Text,特殊武器槽解锁：右键开火｜游隼、杜鹃、雷鸟只能装在这里,
+TutorialStep,8610,Text,战斗中按 Tab 暂停｜可以调换槽位,
+TutorialStep,8650,Text,攻击打到前一瞬闪避｜这是完美闪避：敌人会变慢,
+TutorialStep,8651,Text,躲在箱子后挡探爪和光束｜探爪会抓走箱子，光束会切坏它,
+TutorialStep,8652,Text,只能带走 2 件，先试再选,
+TutorialStep,8800,Text,踩阀门喷火，把怪引过去｜怪物不会躲火,
+TutorialStep,8901,Text,打爆孢囊雷，炸伤周围的怪｜不会伤到你，炸完会长回来,
+TutorialStep,8950,Text,她在产卵｜虫挤进颈口时踩阀门，烧掉一大窝她会失衡,
+TutorialStep,8951,Text,阀门失效｜孢囊雷会炸你，在远处打爆,
+TutorialStep,9701,Text,进冷区降温，但会变慢｜蓝圈就是冷区，怪物进去也变慢,
+TutorialStep,9702,Text,打碎冷凝体，走进冷雾降温,
+TutorialStep,9702,Mark,打碎,
+TutorialStep,9800,Text,冷区会轮换｜看标记：“要亮”的先过去，“要灭”的快离开,
+TutorialStep,9800,Mark,要灭,
+TutorialStep,9801,Text,远处打掉自燃体｜它炸开会让你升温,
+TutorialStep,9803,Mark,要亮,
+TutorialStep,9850,Text,涨潮的水能降温｜但走在里面会变慢,
+TutorialStep,9860,Text,站在岸上引它扑过来｜它搁浅时打它更疼,
+TutorialStep,9861,Text,水变烫了｜别站在水里，热了就进冷区,
+TutorialStep,9862,Text,沸潮！马上进冷区,
+TutorialStep,9862,Mark,进冷区,
+TutorialStep,8700,Text,站在车旁推车，打碎路障,
+TutorialStep,8702,Text,守住炮塔｜别让怪物把它打坏,
+TutorialStep,8710,Text,拦住拆塔者｜它会去炸炮塔，炸药包也能打掉,
+TutorialStep,8710,Mark,拦住,
+TutorialStep,8711,Text,先打干扰兵｜它身边的插件会失灵,
+TutorialStep,8711,Mark,先打,
+TutorialStep,8750,Text,先打术士｜它给怪加护盾，残血会献身给更大的盾,
+TutorialStep,8750,Mark,先打,
+TutorialStep,8760,Text,它举刀时集火它｜打断号令它就跪地,它舉刀時集火它｜打斷號令它就跪地
+TutorialStep,8760,Mark,打断,
+TutorialStep,8761,Text,它亮白光时别打｜打了会被反砍,
+TutorialStep,8761,Mark,别打,
+TutorialStep,8780,Text,踩阀门烧它｜它停在哪个接口，就踩对着的那块阀门,
+TutorialStep,8781,Text,全场升温｜待在冷区；它来吸冷就打旁边的冷却罐,
+TutorialStep,8782,Text,清零蓄力：猛打它｜打不断就躲进冷区,
+TutorialStep,8782,Mark,打断,
+TutorialStep,8783,Mark,进冷区,
+TutorialStep,8784,Text,炮塔被夺｜打爆那根桩脚下的线圈,
+WeaponUpgrade,14101,Name,AV-01α 反冲助推,AV-01α 反衝助推
+WeaponUpgrade,14101,Description,子弹命中后主动移速 +{P1.moveSpeedAdd%}，持续 {P1.duration} 秒,子彈命中後主動移速 +{P1.moveSpeedAdd%}，持續 {P1.duration} 秒
+WeaponUpgrade,14102,Name,AV-01β 突进连射,AV-01β 突進連射
+WeaponUpgrade,14102,Description,闪避结束后 {P1} 秒内，本枪开火间隔变为原来的 {P2%},閃避結束後 {P1} 秒內，本槍開火間隔變為原來的 {P2%}
+WeaponUpgrade,14103,Name,AV-01γ 吸热弹,AV-01γ 吸熱彈
+WeaponUpgrade,14103,Description,命中敌人的子弹，返还这一发 {P1%} 的产热；打空不返还,命中敵人的子彈，返還這一發 {P1%} 的產熱；打空不返還
+WeaponUpgrade,14104,Name,AV-01δ 补枪,AV-01δ 補槍
+WeaponUpgrade,14104,Description,本枪击杀敌人时（相连插件造成的击杀也算），开火间隔立刻清零,本槍擊殺敵人時（相連插件造成的擊殺也算），開火間隔立刻清零
+WeaponUpgrade,14105,Name,AV-01ε 纳米修复,AV-01ε 奈米修復
+WeaponUpgrade,14105,Description,本枪每击杀 1 名敌人（相连插件造成的击杀也算），回复 {P1} 点生命,本槍每擊殺 1 名敵人（相連插件造成的擊殺也算），回復 {P1} 點生命
+WeaponUpgrade,14201,Name,AV-02α 液压锚架,AV-02α 液壓錨架
+WeaponUpgrade,14201,Description,开火时实际移速不超过 {P1} 米/秒，本次产热 ×{P2%},開火時實際移速不超過 {P1} 公尺/秒，本次產熱 ×{P2%}
+WeaponUpgrade,14202,Name,AV-02β 涡轮供弹,AV-02β 渦輪供彈
+WeaponUpgrade,14202,Description,每连续开火 {P2} 秒，开火间隔 −{P1} 秒，最低 {P3} 秒,每連續開火 {P2} 秒，開火間隔 −{P1} 秒，最低 {P3} 秒
+WeaponUpgrade,14203,Name,AV-02γ 惯性延射,AV-02γ 慣性延射
+WeaponUpgrade,14203,Description,进入过载后仍可开火 {P1} 秒，产热照常计入,進入過載後仍可開火 {P1} 秒，產熱照常計入
+WeaponUpgrade,14204,Name,AV-02δ 聚焦压制,AV-02δ 聚焦壓制
+WeaponUpgrade,14204,Description,连续命中同一目标，后续伤害每次 +{P1%}，{P2} 秒未命中清零,連續命中同一目標，後續傷害每次 +{P1%}，{P2} 秒未命中清零
+WeaponUpgrade,14205,Name,AV-02ε 压制射击,AV-02ε 壓制射擊
+WeaponUpgrade,14205,Description,被本枪命中的敌人，{P1} 秒内不能发起新的攻击（精英 {P2} 秒，Boss 不受影响）；已经在进行的动作不受影响,被本槍命中的敵人，{P1} 秒內不能發起新的攻擊（菁英 {P2} 秒，Boss 不受影響）；已經在進行的動作不受影響
+WeaponUpgrade,14301,Name,AV-03α 追击弹射,AV-03α 追擊彈射
+WeaponUpgrade,14301,Description,命中后弹射到 {P1} 米内的另一名敌人，造成 {P2%} 伤害，只弹射一次,命中後彈射到 {P1} 公尺內的另一名敵人，造成 {P2%} 傷害，只彈射一次
+WeaponUpgrade,14302,Name,AV-03β 屏息蓄力,AV-03β 屏息蓄力
+WeaponUpgrade,14302,Description,可以按住蓄力：每 {P2} 秒伤害 +{P3%}，最多蓄 {P1} 秒，松开才开火,可以按住蓄力：每 {P2} 秒傷害 +{P3%}，最多蓄 {P1} 秒，鬆開才開火
+WeaponUpgrade,14303,Name,AV-03γ 冷枪,AV-03γ 冷槍
+WeaponUpgrade,14303,Description,开火时热量不高于上限的 {P2%}，这发子弹伤害 +{P1%},開火時熱量不高於上限的 {P2%}，這發子彈傷害 +{P1%}
+WeaponUpgrade,14304,Name,AV-03δ 穿甲弹头,AV-03δ 穿甲彈頭
+WeaponUpgrade,14304,Description,子弹无视盾卫的护盾，穿过掩体和可破坏物，但不能穿过怪物,子彈無視盾衛的護盾，穿過掩體和可破壞物，但不能穿過怪物
+WeaponUpgrade,14305,Name,AV-03ε 爆裂弹头,AV-03ε 爆裂彈頭
+WeaponUpgrade,14305,Description,击杀敌人 {P1} 秒后在原地爆炸，半径 {P2} 米，造成这发子弹 {P3%} 的伤害,擊殺敵人 {P1} 秒後在原地爆炸，半徑 {P2} 公尺，造成這發子彈 {P3%} 的傷害
+WeaponUpgrade,14401,Name,AV-04α 高热聚能,AV-04α 高熱聚能
+WeaponUpgrade,14401,Description,开火前热量不低于 {P1} 时，伤害 +{P2%}，产热 ×{P3},開火前熱量不低於 {P1} 時，傷害 +{P2%}，產熱 ×{P3}
+WeaponUpgrade,14402,Name,AV-04β 镜面反射,AV-04β 鏡面反射
+WeaponUpgrade,14402,Description,光束遇墙或可破坏物反射 {P1} 次，每次折向最近的敌人（找不到就照常镜面反射）；和反弹模块的次数相加,光束遇牆或可破壞物反射 {P1} 次，每次折向最近的敵人（找不到就照常鏡面反射）；和反彈模組的次數相加
+WeaponUpgrade,14403,Name,AV-04γ 收束散热,AV-04γ 收束散熱
+WeaponUpgrade,14403,Description,松开开火键时，散去这一次连续照射所产热量的 {P1%},鬆開開火鍵時，散去這一次連續照射所產熱量的 {P1%}
+WeaponUpgrade,14404,Name,AV-04δ 横扫切割,AV-04δ 橫掃切割
+WeaponUpgrade,14404,Description,光束扫到新的敌人时，额外造成一次 {P1%} 伤害的切割（同一个敌人 {P2} 秒内最多一次）,光束掃到新的敵人時，額外造成一次 {P1%} 傷害的切割（同一個敵人 {P2} 秒內最多一次）
+WeaponUpgrade,14405,Name,AV-04ε 余辉爆发,AV-04ε 餘暉爆發
+WeaponUpgrade,14405,Description,松开开火键时，在光束最后命中的位置爆炸，半径 {P1} 米，伤害为连续照射时长（最多 {P2} 秒）内光束伤害的 {P3%},鬆開開火鍵時，在光束最後命中的位置爆炸，半徑 {P1} 公尺，傷害為連續照射時長（最多 {P2} 秒）內光束傷害的 {P3%}
+WeaponUpgrade,14601,Name,AV-06α 完美投掷,AV-06α 完美投擲
+WeaponUpgrade,14601,Description,蓄满后 {P1} 秒内松开为完美投掷：球闪落地即爆，伤害 +{P2%},蓄滿後 {P1} 秒內鬆開為完美投擲：球閃落地即爆，傷害 +{P2%}
+WeaponUpgrade,14602,Name,AV-06β 近炸引信,AV-06β 近炸引信
+WeaponUpgrade,14602,Description,球闪飞行中离敌人不到 {P1} 米就提前爆开（飞出 {P2} 米后生效），提前爆开时爆炸半径 +{P3%},球閃飛行中離敵人不到 {P1} 公尺就提前爆開（飛出 {P2} 公尺後生效），提前爆開時爆炸半徑 +{P3%}
+WeaponUpgrade,14603,Name,AV-06γ 内爆,AV-06γ 內爆
+WeaponUpgrade,14603,Description,球闪落地后先收缩 {P1} 秒，把范围内的敌人拉近最多 {P2} 米，再爆开（精英、Boss 不受影响）,球閃落地後先收縮 {P1} 秒，把範圍內的敵人拉近最多 {P2} 公尺，再爆開（菁英、Boss 不受影響）
+WeaponUpgrade,14604,Name,AV-06δ 预装填,AV-06δ 預裝填
+WeaponUpgrade,14604,Description,开火间隔里也可以开始蓄力，投出仍要等间隔结束；在间隔里开始蓄力的那一投，产热 ×{P1%},開火間隔裡也可以開始蓄力，投出仍要等間隔結束；在間隔裡開始蓄力的那一投，產熱 ×{P1%}
+WeaponUpgrade,14605,Name,AV-06ε 级联爆破,AV-06ε 級聯爆破
+WeaponUpgrade,14605,Description,每颗球闪连续爆开 {P1} 次，间隔 {P2} 秒，每次 {P3%} 伤害,每顆球閃連續爆開 {P1} 次，間隔 {P2} 秒，每次 {P3%} 傷害
+WeaponUpgrade,14701,Name,AV-07α 殉爆引信,AV-07α 殉爆引信
+WeaponUpgrade,14701,Description,地雷爆炸时，{P1} 米内其他已生效的地雷一起引爆：爆炸范围里有敌人的就地炸，没有的聚到这颗雷的位置炸,地雷爆炸時，{P1} 公尺內其他已生效的地雷一起引爆：爆炸範圍裡有敵人的就地炸，沒有的聚到這顆雷的位置炸
+WeaponUpgrade,14702,Name,AV-07β 爬行雷,AV-07β 爬行雷
+WeaponUpgrade,14702,Description,地雷生效后以 {P1} 米/秒向 {P2} 米内最近的敌人爬去，进入触发范围就引爆,地雷生效後以 {P1} 公尺/秒向 {P2} 公尺內最近的敵人爬去，進入觸發範圍就引爆
+WeaponUpgrade,14703,Name,AV-07γ 行军布雷,AV-07γ 行軍布雷
+WeaponUpgrade,14703,Description,按住开火键时，每移动 {P1} 米额外布设一颗地雷（不受开火间隔限制，产热 ×{P2%}）,按住開火鍵時，每移動 {P1} 公尺額外布設一顆地雷（不受開火間隔限制，產熱 ×{P2%}）
+WeaponUpgrade,14704,Name,AV-07δ 绊线,AV-07δ 絆線
+WeaponUpgrade,14704,Description,相邻布设的两颗地雷（{P1} 米内）之间连一条绊线，敌人穿过线时两颗雷都在穿线处引爆,相鄰布設的兩顆地雷（{P1} 公尺內）之間連一條絆線，敵人穿過線時兩顆雷都在穿線處引爆
+WeaponUpgrade,14705,Name,AV-07ε 重装雷,AV-07ε 重裝雷
+WeaponUpgrade,14705,Description,地雷生效后越埋越重：每多等 {P1} 秒长一层，爆炸半径 +{P2%}、伤害 +{P3%}，最多 {P4} 层,地雷生效後越埋越重：每多等 {P1} 秒長一層，爆炸半徑 +{P2%}、傷害 +{P3%}，最多 {P4} 層
+WeaponUpgrade,14801,Name,AV-08α 回响,AV-08α 迴響
+WeaponUpgrade,14801,Description,光环扩散完后，在原地再扩散一道，伤害 {P1%},光環擴散完後，在原地再擴散一道，傷害 {P1%}
+WeaponUpgrade,14802,Name,AV-08β 消弹,AV-08β 消彈
+WeaponUpgrade,14802,Description,光环扩散时，抹掉扫到的敌方子弹（Boss 的子弹不受影响），每抹掉一颗就向最近的敌人反射一发，伤害是光环的 {P1%},光環擴散時，抹掉掃到的敵方子彈（Boss 的子彈不受影響），每抹掉一顆就向最近的敵人反射一發，傷害是光環的 {P1%}
+WeaponUpgrade,14803,Name,AV-08γ 受击反震,AV-08γ 受擊反震
+WeaponUpgrade,14803,Description,被击中时，免费释放一次光环（不产热、不受开火间隔限制），冷却 {P1} 秒,被擊中時，免費釋放一次光環（不產熱、不受開火間隔限制），冷卻 {P1} 秒
+WeaponUpgrade,14804,Name,AV-08δ 冷却光环,AV-08δ 冷卻光環
+WeaponUpgrade,14804,Description,命中的敌人移速 −{P1%}，持续 {P2} 秒,命中的敵人移速 −{P1%}，持續 {P2} 秒
+WeaponUpgrade,14805,Name,AV-08ε 共振,AV-08ε 共振
+WeaponUpgrade,14805,Description,每命中 1 名敌人，下次开火间隔缩短 {P1} 秒，每次开火最多缩短 {P2} 秒,每命中 1 名敵人，下次開火間隔縮短 {P1} 秒，每次開火最多縮短 {P2} 秒
+WeaponUpgrade,14901,Name,AV-09α 尾弹增幅,AV-09α 尾彈增幅
+WeaponUpgrade,14901,Description,每轮连发的最后一发伤害 +{P1%},每輪連發的最後一發傷害 +{P1%}
+WeaponUpgrade,14902,Name,AV-09β 并排装填,AV-09β 並排裝填
+WeaponUpgrade,14902,Description,连发的几发同时射出，左右各隔 {P1} 米，朝准星收拢；目标被前一发打死时，其余几发转去打 {P2} 米内的下一个敌人,連發的幾發同時射出，左右各隔 {P1} 公尺，朝準星收攏；目標被前一發打死時，其餘幾發轉去打 {P2} 公尺內的下一個敵人
+WeaponUpgrade,14903,Name,AV-09γ 连击追射,AV-09γ 連擊追射
+WeaponUpgrade,14903,Description,同一轮三发全部命中同一个目标时，立即追加一轮点射，每发 {P1%} 伤害（不产热，不再触发）,同一輪三發全部命中同一個目標時，立即追加一輪點射，每發 {P1%} 傷害（不產熱，不再觸發）
+WeaponUpgrade,14904,Name,AV-09δ 分火,AV-09δ 分火
+WeaponUpgrade,14904,Description,第 2、3 发各射向光标附近 {P1} 米内、本轮还没选过的最近的另一个敌人,第 2、3 發各射向游標附近 {P1} 公尺內、本輪還沒選過的最近的另一個敵人
+WeaponUpgrade,14905,Name,AV-09ε 速射机构,AV-09ε 速射機構
+WeaponUpgrade,14905,Description,开火间隔 {P1} 秒，每轮产热 ×{P2%},開火間隔 {P1} 秒，每輪產熱 ×{P2%}
+WeaponUpgrade,15001,Name,AV-10α 热浪增压,AV-10α 熱浪增壓
+WeaponUpgrade,15001,Description,扇形半径随当前热量增加：热量从 0 到上限，半径 +0% 到 +{P1%},扇形半徑隨當前熱量增加：熱量從 0 到上限，半徑 +0% 到 +{P1%}
+WeaponUpgrade,15002,Name,AV-10β 贴身炙烤,AV-10β 貼身炙烤
+WeaponUpgrade,15002,Description,离角色越近伤害越高：从扇形边缘到贴身，这一跳的伤害从 +0% 涨到 +{P1%},離角色越近傷害越高：從扇形邊緣到貼身，這一跳的傷害從 +0% 漲到 +{P1%}
+WeaponUpgrade,15003,Name,AV-10γ 聚焰喷嘴,AV-10γ 聚焰噴嘴
+WeaponUpgrade,15003,Description,夹角变成 {P1%}，半径变成 {P2%}，每跳伤害变成 {P3%}：宽扇变成窄长的火舌,夾角變成 {P1%}，半徑變成 {P2%}，每跳傷害變成 {P3%}：寬扇變成窄長的火舌
+WeaponUpgrade,15004,Name,AV-10δ 密焰节流,AV-10δ 密焰節流
+WeaponUpgrade,15004,Description,一跳同时命中 {P1} 个敌人时，这一跳的产热减半；{P2} 个及以上时不产热,一跳同時命中 {P1} 個敵人時，這一跳的產熱減半；{P2} 個及以上時不產熱
+WeaponUpgrade,15005,Name,AV-10ε 过载喷发,AV-10ε 過載噴發
+WeaponUpgrade,15005,Description,进入过载的瞬间向四周喷出一圈火环：半径等于此刻的扇形半径，伤害是 {P1} 跳火焰的伤害，击退 {P2} 米,進入過載的瞬間向四周噴出一圈火環：半徑等於此刻的扇形半徑，傷害是 {P1} 跳火焰的傷害，擊退 {P2} 公尺

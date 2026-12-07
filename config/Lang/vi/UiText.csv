@@ -1,0 +1,532 @@
+﻿zh,vi,Note
+string,string,string
+中文原文：代码里 t(…)、L(…) 写的字，一字不差；{名字} 是代码填进去的数或名字,"vi 译文：{名字}、{P1%} 原样保留，位置可以挪；按数量变的写 {n, plural, one {…} other {…}}；空着时按退回顺序显示（多数语言先退英文）",在哪出现（文件名，npm run lang 自动填），给翻译和审校的人看
+武器 1,Vũ khí 1,core/character/slots.ts
+武器 2,Vũ khí 2,core/character/slots.ts
+插件 A,Mô-đun A,core/character/slots.ts
+插件 B,Mô-đun B,core/character/slots.ts
+插件 C,Mô-đun C,core/character/slots.ts
+插件 D,Mô-đun D,core/character/slots.ts
+插件 E,Mô-đun E,core/character/slots.ts
+插件 F,Mô-đun F,core/character/slots.ts
+闪避,Né,game/style/partIcons.ts
+背包 1,Túi 1,core/character/slots.ts
+背包 2,Túi 2,core/character/slots.ts
+插件 G,Mô-đun G,core/character/slots.ts
+背包 3,Túi 3,core/character/slots.ts
+背包 4,Túi 4,core/character/slots.ts
+选择,Chọn,game/ui/ArcMenu.ts
+秒,giây,game/ui/partText.ts
+你在冷区里,Bạn đang ở vùng lạnh,core/enemy/commander/Commander.ts
+按权重,theo trọng số,core/enemy/commander/Commander.ts
+轮射永远能用,Bắn luân phiên luôn dùng được,core/enemy/commander/Commander.ts
+抢点喷口,Ống phun chiếm điểm,core/enemy/monsters/boss/closedai.ts
+清零,Xả về 0,core/enemy/monsters/boss/closedai.ts
+该清零了,Đến lúc xả về 0,core/enemy/monsters/boss/closedai.ts
+你站在喷口上,Bạn đang đứng trên ống phun,core/enemy/monsters/boss/closedai.ts
+抛卵,Ném trứng,core/enemy/monsters/device/husk.ts
+压爪,Đập vuốt,core/enemy/monsters/elite/hrok.ts
+探爪,Vuốt vươn,core/enemy/monsters/elite/hrok.ts
+切割光,Tia cắt,core/enemy/monsters/elite/hrok.ts
+抓货投掷,Chộp hàng ném,core/enemy/monsters/elite/hrok.ts
+破城冲锋,Xung phong phá thành,core/enemy/monsters/elite/hrok.ts
+再冲一次,Xung phong lần nữa,core/enemy/monsters/elite/hrok.ts
+震地,Đập đất,core/enemy/monsters/elite/hrok.ts
+碎片风暴,Bão mảnh vụn,core/enemy/monsters/elite/hrok.ts
+甲壳横扫,Quét mai giáp,core/enemy/monsters/elite/sanzi.ts
+酸液喷吐,Phun axit,core/enemy/monsters/elite/sanzi.ts
+掘地突袭,Đào đất tập kích,core/enemy/monsters/elite/sanzi.ts
+在喷酸射程内（一阶段射程打折）,Trong tầm phun axit (Giai đoạn 1 tầm ngắn hơn),core/enemy/monsters/elite/sanzi.ts
+找巢床,Tìm giường tổ,core/enemy/monsters/elite/sanzi.ts
+点火圈,Châm vòng lửa,core/enemy/monsters/elite/sanzi.ts
+还有空的巢床,Còn giường tổ trống,core/enemy/monsters/elite/sanzi.ts
+有能点的火圈,Có vòng lửa để châm,core/enemy/monsters/elite/sanzi.ts
+移动,Di chuyển,game/ui/run/PrepareHud.ts
+纵劈,Bổ dọc,core/enemy/monsters/elite/seep.ts
+居合,Rút kiếm Iai,core/enemy/monsters/elite/seep.ts
+连闪,Chớp bước liên hoàn,core/enemy/monsters/elite/seep.ts
+跃斩,Nhảy chém,core/enemy/monsters/elite/seep.ts
+见切,Phản đòn Mikiri,core/enemy/monsters/elite/seep.ts
+踏地,Dậm đất,core/enemy/monsters/elite/seep.ts
+贴身太久,Áp sát quá lâu,core/enemy/monsters/elite/seep.ts
+热浪,Sóng nhiệt,core/enemy/monsters/normal/ember.ts
+滚火桶,Thùng lửa lăn,core/enemy/monsters/normal/ember.ts
+游,Bơi,core/enemy/monsters/elite/whale.ts
+甩尾,Quật đuôi,core/enemy/monsters/elite/whale.ts
+扑岸,Lao lên bờ,core/enemy/monsters/elite/whale.ts
+喷汽,Phun hơi,core/enemy/monsters/elite/whale.ts
+沸潮,Triều sôi,core/enemy/monsters/elite/whale.ts
+你在它甩尾的范围里,Bạn nằm trong tầm quật đuôi của nó,core/enemy/monsters/elite/whale.ts
+扑得到你,Vồ tới được bạn,core/enemy/monsters/elite/whale.ts
+热潮,Triều nóng,core/enemy/monsters/elite/whale.ts
+间歇泉,Mạch nước phun,core/enemy/monsters/elite/whale.ts
+鲸跃,Cá voi vọt,core/enemy/monsters/elite/whale.ts
+在池里等一下,Chờ trong hồ,core/enemy/monsters/elite/whale.ts
+引得它鲸跃,Dụ được Cá voi vọt,core/enemy/monsters/elite/whale.ts
+你离它够远,Bạn ở đủ xa,core/enemy/monsters/elite/whale.ts
+上一招不是间歇泉,Chiêu trước không phải Mạch nước phun,core/enemy/monsters/elite/whale.ts
+上一招不是热潮,Chiêu trước không phải Triều nóng,core/enemy/monsters/elite/whale.ts
+你在干地上,Bạn đang trên sàn khô,core/enemy/monsters/elite/whale.ts
+潜咬,Cắn ngầm,core/enemy/monsters/elite/whale.ts
+你在水里,Bạn đang ở dưới nước,core/enemy/monsters/elite/whale.ts
+自爆,Tự nổ,core/enemy/monsters/normal/assembler.ts
+醒了,Đã tỉnh,core/enemy/monsters/normal/assembler.ts
+吸附,Bám dính,core/enemy/monsters/normal/barnacle.ts
+爬到了亮着的冷却装置边上,Đã bò đến cạnh bộ làm mát đang sáng,core/enemy/monsters/normal/barnacle.ts
+酸液抛射,Ném axit,core/enemy/monsters/normal/spitter.ts
+啃咬,Cắn,core/enemy/monsters/normal/scrap.ts
+冲撞,Húc,core/enemy/monsters/normal/piper.ts
+盾击,Đập khiên,core/enemy/monsters/tough/lidguard.ts
+射击,Bắn,core/enemy/monsters/normal/gunner.ts
+横闪,Né ngang,core/enemy/monsters/tough/brood.ts
+孵化,Nở,core/enemy/monsters/tough/brood.ts
+甩囊,Vung túi,core/enemy/monsters/tough/brood.ts
+跑开,Chạy đi,core/enemy/monsters/tough/brood.ts
+侧闪,Né sang bên,core/enemy/monsters/tough/fisheye.ts
+冷枪·大弹,Phát bắn lạnh: đạn lớn,core/enemy/monsters/tough/fisheye.ts
+冷枪·三连,Phát bắn lạnh: loạt ba,core/enemy/monsters/tough/fisheye.ts
+冷血大弹,Đạn lớn máu lạnh,core/enemy/monsters/tough/fisheye.ts
+换位置,Đổi vị trí,core/enemy/monsters/tough/fisheye.ts
+火焰喷射,Súng phun lửa,core/enemy/monsters/tough/welder.ts
+盾冲,Lao khiên,core/enemy/monsters/tough/lidguard.ts
+双爪,Song vuốt,core/enemy/monsters/tough/lidguard.ts
+扑咬,Vồ cắn,core/enemy/monsters/tough/lidguard.ts
+突刺,Đâm,core/enemy/monsters/tough/mantis.ts
+连扑两次,Vồ hai lần,core/enemy/monsters/tough/mantis.ts
+爪击,Cào vuốt,core/enemy/monsters/tough/mantis.ts
+往后跳开,Nhảy lùi,core/enemy/monsters/tough/mantis.ts
+护符,Bùa hộ mệnh,core/enemy/monsters/tough/onmyoji.ts
+缚阵,Phong ấn trói,core/enemy/monsters/tough/onmyoji.ts
+瞬身,Dịch chuyển tức thì,core/enemy/monsters/tough/onmyoji.ts
+献身符,Bùa hiến thân,core/enemy/monsters/tough/onmyoji.ts
+符纸齐发,Bùa giấy đồng loạt,core/enemy/monsters/tough/onmyoji.ts
+身边有没贴护符的强悍怪,Quanh đây có quái mạnh chưa dán bùa,core/enemy/monsters/tough/onmyoji.ts
+正在献身,Đang hiến thân,core/enemy/monsters/tough/onmyoji.ts
+还没放符纸齐发,Chưa dùng bùa giấy đồng loạt,core/enemy/monsters/tough/onmyoji.ts
+拍击,Vỗ,core/enemy/monsters/tough/presser.ts
+蓄力冲刺,Lao tới dồn lực,core/enemy/monsters/tough/presser.ts
+冲刺＋旋转,Lao + xoay,core/enemy/monsters/tough/presser.ts
+夹缝齐射,Loạt bắn kẽ hở,core/enemy/monsters/tough/rivet.ts
+预判连射,Loạt bắn đón đầu,core/enemy/monsters/tough/rivet.ts
+锁定连射,Loạt bắn khóa mục tiêu,core/enemy/monsters/tough/rivet.ts
+大弹,Đạn lớn,core/enemy/monsters/tough/rivet.ts
+横移换角度,Di chuyển ngang đổi góc,core/enemy/monsters/tough/rivet.ts
+冲斩,Lao chém,core/enemy/monsters/tough/samurai.ts
+二连斩,Chém hai nhát,core/enemy/monsters/tough/samurai.ts
+回身斩,Chém quay người,core/enemy/monsters/tough/samurai.ts
+贴炸药,Gắn thuốc nổ,core/enemy/monsters/tough/sapper.ts
+扑,Vồ,core/enemy/monsters/tough/sapper.ts
+抱雷,Ôm mìn,core/enemy/monsters/tough/sapper.ts
+还有没坏的炮塔,Vẫn còn tháp pháo chưa hỏng,core/enemy/monsters/tough/sapper.ts
+漏罐炸开,Bình rò nổ tung,core/enemy/monsters/tough/welder.ts
+带火冲,Lao có lửa,core/enemy/monsters/tough/welder.ts
+武器,Vũ khí,game/ui/ResultScreen.ts
+{name} {tier} 级,{name} B{tier},core/run/Inventory.ts
+这个槽位是空的,Ô này đang trống,core/run/Inventory.ts
+只能升级武器和插件,Chỉ có thể nâng cấp vũ khí và mô-đun,core/run/Inventory.ts
+固定品级部件不能升级,Linh kiện bậc cố định không thể nâng cấp,core/run/Inventory.ts
+已是最高品级,Đã đạt bậc tối đa,core/run/Inventory.ts
+没有这个掉落物,Không có vật rơi này,core/run/Inventory.ts
+已达到可带走的数量，先丢下一个再捡,Đã đủ số lượng mang đi. Hãy vứt một món trước khi nhặt,core/run/Inventory.ts
+槽位已满，先丢下一个部件,Các ô đã đầy. Hãy vứt một linh kiện trước,core/run/Inventory.ts
+新部件要先确认奖励才能拆解,Linh kiện mới phải xác nhận phần thưởng rồi mới tháo rã được,core/run/Inventory.ts
+没有可移动的部件,Không có linh kiện để di chuyển,core/run/Inventory.ts
+类型不符，不能放进这个槽位,"Sai loại, không đặt vào ô này được",core/run/Inventory.ts
+对方部件类型不符，不能互换,"Linh kiện bên kia sai loại, không hoán đổi được",core/run/Inventory.ts
+需要两个部件,Cần hai linh kiện,core/run/Inventory.ts
+新部件要先确认奖励才能合成,Linh kiện mới phải xác nhận phần thưởng rồi mới hợp nhất được,core/run/Inventory.ts
+只有同一种部件、同品级才能合成,Chỉ hợp nhất được cùng một linh kiện cùng bậc,core/run/Inventory.ts
+固定品级部件不能合成,Linh kiện bậc cố định không thể hợp nhất,core/run/Inventory.ts
+这个强化不能加到这把武器上,Nâng cấp này không gắn được vào vũ khí này,core/run/Inventory.ts
+{names}已到期,{names} đã hết hạn,core/run/RunState.ts
+回复了 {n} 点生命,Hồi {n} máu,core/run/RunState.ts
+恢复了 {n} 点生命,Hồi phục {n} máu,core/run/growth.ts
+{name} 升到了 {tier} 级,{name} đã lên bậc {tier},core/run/growth.ts
+战斗中不能拾取,Không thể nhặt trong lúc chiến đấu,core/run/RunState.ts
+只能在整备阶段丢弃,Chỉ có thể vứt ở giai đoạn Trang bị,core/run/RunState.ts
+只能在整备阶段调整,Chỉ có thể sắp xếp ở giai đoạn Trang bị,core/run/RunState.ts
+只能在整备阶段合成,Chỉ có thể hợp nhất ở giai đoạn Trang bị,core/run/RunState.ts
+现在没有可选的强化,Hiện chưa có nâng cấp nào để chọn,core/run/RunState.ts
+只能在整备阶段拆解,Chỉ có thể tháo rã ở giai đoạn Trang bị,core/run/RunState.ts
+蓄力,Dồn lực,game/ui/partText.ts
+{tier} 级,Bậc {tier},game/ui/mergeOption.ts
+插件,Mô-đun,game/style/partIcons.ts
+炮塔,Tháp pháo,game/ui/pushShared.ts
+左键,Chuột trái,game/ui/prepare/infoBlock.ts
+右键,Chuột phải,game/ui/prepare/infoBlock.ts
+部件,Linh kiện,game/ui/PrepareView.ts
+本体强化,Nâng cấp lõi,game/ui/ResultScreen.ts
+测试场,Bãi thử,game/maps/testArena.ts
+精英,Tinh anh,game/ui/LevelHud.ts
+返回主菜单,Về menu chính,game/ui/ResultScreen.ts
+不限,Không giới hạn,game/ui/prepare/dragPreview.ts
+伤害,Sát thương,game/ui/mergeOption.ts
+热量,Nhiệt,game/style/partIcons.ts
+通用,Chung,game/style/partIcons.ts
+音乐,Nhạc,game/ui/settingsPage.ts
+{n} 秒,{n} giây,game/ui/prepare/dragPreview.ts
+预览,Xem trước,game/ui/PrepareView.ts
+暂停,Tạm dừng,game/ui/ChoiceCards.ts
+继续,Tiếp tục,game/ui/run/pauseMenu.ts
+关卡编辑器,Trình chỉnh màn chơi,game/scenes/MenuScene.ts
+行为树编辑器,Trình chỉnh cây hành vi,game/scenes/MenuScene.ts
+特效编辑器,Trình chỉnh hiệu ứng,game/scenes/MenuScene.ts
+取消,Hủy,game/scenes/MenuScene.ts
+知道了,Đã hiểu,game/scenes/MenuScene.ts
+致命一击,Đòn kết liễu,game/feedback/DeathFx.ts
+测试靶,Bia tập bắn,game/run/RunController.ts
+战斗中,Đang chiến đấu,game/run/RunController.ts
+领奖,Nhận thưởng,game/run/RunController.ts
+整备,Trang bị,game/run/RunController.ts
+离开,Rời đi,game/run/RunController.ts
+胜利,Chiến thắng,game/run/RunController.ts
+失败,Thất bại,game/run/RunController.ts
+第 {n} / {total} 关  {name}（{mode}关）,Màn {n} / {total}  {name} (màn {mode}),game/run/RunController.ts
+带走 {n} / {max},Mang đi {n} / {max},game/run/RunController.ts
+{name}  已拥有,{name}  (Đã có),game/run/RunController.ts
+拾取,Nhặt,game/run/RunController.ts
+{mode}关,Màn {mode},game/run/RunController.ts
+战斗结束后才能拾取,Chỉ nhặt được sau khi trận đánh kết thúc,game/run/RunController.ts
+拾取：{name},Đã nhặt: {name},core/run/growth.ts
+读取配置,Đang tải,game/scenes/BootScene.ts
+配置有错误，修正 CSV 并保存后自动继续,Cấu hình có lỗi. Sửa CSV và lưu để tự động tiếp tục,game/scenes/BootScene.ts
+{key} 显示信息,{key} Hiện thông tin,game/scenes/HudScene.ts
+F1 调试  ·  {info} 信息栏  ·  F3 刷怪  ·  {clean} 干净画面,F1 Debug  ·  {info} Thông tin  ·  F3 Triệu hồi  ·  {clean} Màn hình sạch,game/scenes/HudScene.ts
+干净画面：开发内容已隐藏，按 {key} 恢复,"Màn hình sạch: đã ẩn nội dung phát triển, nhấn {key} để khôi phục",game/scenes/HudScene.ts
+干净画面已关闭,Đã tắt màn hình sạch,game/scenes/HudScene.ts
+信息栏（{key} 隐藏/显示）,Thanh thông tin ({key} ẩn/hiện),game/scenes/HudScene.ts
+{theme} · 最终首领,{theme} · Trùm cuối,game/scenes/HudScene.ts
+{theme} · 精英,{theme} · Tinh anh,game/scenes/HudScene.ts
+返回,Quay lại,game/scenes/MenuScene.ts
+继续@存档,Tiếp tục,game/scenes/MenuScene.ts
+重新开始,Ván mới,game/scenes/MenuScene.ts
+开始游戏,Bắt đầu,game/scenes/MenuScene.ts
+开启教学,Bật hướng dẫn,game/scenes/MenuScene.ts
+设置,Cài đặt,game/scenes/MenuScene.ts
+编辑器,Trình chỉnh sửa,game/scenes/MenuScene.ts
+退出,Thoát,game/scenes/MenuScene.ts
+"浏览器版本不能由页面关闭窗口，
+请直接关闭这个标签页。","Bản trình duyệt không thể tự đóng cửa sổ.
+Hãy đóng thẳng thẻ này.",game/scenes/MenuScene.ts
+存档作废,Bản lưu bị hủy,game/scenes/MenuScene.ts
+"游戏内容改过，上次的存档对不上了，
+只能重新开始。","Nội dung game đã thay đổi, bản lưu lần trước không còn khớp.
+Bạn chỉ có thể chơi lại từ đầu.",game/scenes/MenuScene.ts
+存档里的这一局会被放弃。,Ván đang lưu sẽ bị bỏ.,game/scenes/MenuScene.ts
+关闭,Đóng,game/scenes/MenuScene.ts
+场景读取失败：{error},Tải cảnh thất bại: {error},game/scenes/SandboxScene.ts
+配置已更新：{file},Đã cập nhật cấu hình: {file},game/scenes/SandboxScene.ts
+配置已重新读取,Đã đọc lại cấu hình,game/scenes/SandboxScene.ts
+配置有 {n} 处错误，未生效，见左上角列表,"Cấu hình có {n} lỗi, chưa có hiệu lực, xem danh sách ở góc trên bên trái",game/scenes/SandboxScene.ts
+测试场没有整备,Bãi thử không có giai đoạn Trang bị,game/scenes/SandboxScene.ts
+掩体后的测试靶,Bia tập sau vật che,game/scenes/sandbox/TestDummies.ts
+击退靶（普通小怪）,Bia đẩy lùi (quái nhỏ thường),game/scenes/sandbox/TestDummies.ts
+战斗结束：{name}  用时 {sec} 秒,Trận đánh kết thúc: {name}  Thời gian {sec} giây,game/scenes/sandbox/battleEvents.ts
+战斗结束：场上怪物已清空,Trận đánh kết thúc: đã dọn sạch quái trên sân,game/scenes/sandbox/battleEvents.ts
+第 {n} / {total} 波,Đợt {n} / {total},game/scenes/sandbox/battleEvents.ts
+Boss 进入第 {n} 阶段,Boss vào giai đoạn {n},game/scenes/sandbox/battleEvents.ts
+生命归零（测试场自动回满）,Máu về 0 (Bãi thử tự hồi đầy),game/scenes/sandbox/battleEvents.ts
+无法开火,Không thể khai hỏa,game/ui/graphData.ts
+用时 {time},Thời gian {time},game/ui/levelHud/Captions.ts
+过载,Quá tải,game/ui/Crosshair.ts
+无敌,Bất tử,game/ui/levelHud/FoeBar.ts
+击杀,Hạ gục,game/style/partIcons.ts
+受伤,Bị thương,game/style/partIcons.ts
+护盾,Khiên,game/style/partIcons.ts
+伤,ST,game/style/partLabels.ts
+追,Dẫn,game/style/partLabels.ts
+穿,Xu,game/style/partLabels.ts
+爆,Nổ,game/style/partLabels.ts
+裂,Tán,game/style/partLabels.ts
+冻,Băng,game/style/partLabels.ts
+电,Đi,game/style/partLabels.ts
+灼,Bo,game/style/partLabels.ts
+溢,Tr,game/style/partLabels.ts
+弹,Nảy,game/style/partLabels.ts
+开,Bật,game/ui/ArcMenu.ts
+关,Tắt,game/ui/ArcMenu.ts
+调整,Điều chỉnh,game/ui/ArcMenu.ts
+确认,Xác nhận,game/ui/ArcMenu.ts
+已有,Đã có,game/ui/ChoiceCards.ts
+机器广播,Phát thanh máy móc,game/ui/CommLines.ts
+回火 · 日志,Ram nhiệt · Nhật ký,game/ui/CommLines.ts
+人类军炮塔,Tháp pháo quân nhân loại,game/ui/CommLines.ts
+合成,Hợp nhất,game/ui/ConnectionGraph.ts
+强悍怪掉落,Vật rơi từ quái mạnh,game/ui/LevelFx.ts
+精英掉落,Vật rơi từ tinh anh,game/ui/LevelFx.ts
+里程碑奖励,Phần thưởng cột mốc,game/ui/LevelFx.ts
+保底掉落,Vật rơi đảm bảo,game/ui/LevelFx.ts
+里程碑 {n} / {total},Cột mốc {n} / {total},game/ui/LevelHud.ts
+奖励掉落,Phần thưởng đã rơi,game/ui/LevelHud.ts
+目标达成！,Đạt mục tiêu!,game/ui/LevelHud.ts
+里程碑 {n} / {total} · 奖励掉落,Cột mốc {n} / {total} · Phần thưởng đã rơi,game/ui/LevelHud.ts
+首领正在逼近,Trùm đang tiến đến gần,game/ui/LevelHud.ts
+精英正在逼近,Tinh anh đang tiến đến gần,game/ui/LevelHud.ts
+大批敌人正在逼近,Một đám đông địch đang tiến đến gần,game/ui/LevelHud.ts
+警报！,Cảnh báo!,game/ui/LevelHud.ts
+狂暴！,Cuồng bạo!,game/ui/LevelHud.ts
+怪物发狂了，撑到最后,"Quái đã phát cuồng, hãy cầm cự đến cuối",game/ui/LevelHud.ts
+撑住了！,Đã trụ được!,game/ui/LevelHud.ts
+剩余的怪物全部消散,Toàn bộ quái còn lại tan biến,game/ui/LevelHud.ts
+时间到,Hết giờ,game/ui/LevelHud.ts
+达成 {n} / {total} 个里程碑,Đạt {n} / {total} cột mốc,game/ui/LevelHud.ts
+战线已夺回！,Đã giành lại chiến tuyến!,game/ui/LevelHud.ts
+击败 {name}！,Đã hạ {name}!,game/ui/LevelHud.ts
+电磁干扰,Nhiễu điện từ,game/ui/LevelHud.ts
+插件断开一半，武器照常,"Một nửa mô-đun mất kết nối, vũ khí vẫn dùng bình thường",game/ui/LevelHud.ts
+插件断开，武器照常,"Mô-đun mất kết nối, vũ khí vẫn dùng bình thường",game/ui/LevelHud.ts
+干扰解除,Hết nhiễu,game/ui/LevelHud.ts
+插件恢复,Mô-đun hoạt động trở lại,game/ui/LevelHud.ts
+清场！,Dọn sạch!,game/ui/LevelHud.ts
+丢到地上,Vứt xuống đất,game/ui/PrepareView.ts
+拆解,Tháo rã,game/ui/PrepareView.ts
+确认奖励,Xác nhận phần thưởng,game/ui/PrepareView.ts
+战斗已暂停：只能调整槽位,Chiến đấu đã tạm dừng: chỉ có thể sắp xếp các ô,game/ui/PrepareView.ts
+"绿圈是能放的位置
+拖到外面松开：取消","Vòng xanh là chỗ đặt được
+Thả ra ngoài: hủy",game/ui/PrepareView.ts
+不能放入,Không đặt được,game/ui/PrepareView.ts
+合成完成：保留强化「{names}」,"Hợp nhất xong: giữ lại nâng cấp ""{names}""",game/ui/PrepareView.ts
+」「,""", """,game/ui/PrepareView.ts
+合成完成：{name} {tier} 级,Hợp nhất xong: {name} bậc {tier},game/ui/PrepareView.ts
+已丢到地上，关闭整备界面后可以重新拾取,"Đã vứt xuống đất, đóng màn Trang bị rồi có thể nhặt lại",game/ui/PrepareView.ts
+拆解 +{xp} 经验,Tháo rã +{xp} kinh nghiệm,game/ui/PrepareView.ts
+确认奖励后才能拆,Xác nhận thưởng trước,game/ui/PrepareView.ts
+再点一次确认,Nhấn lần nữa để xác nhận,game/ui/PrepareView.ts
+现在不能拆解,Hiện không thể tháo rã,game/ui/PrepareView.ts
+拆解了{name}：+{xp} 经验,Đã tháo rã {name}: +{xp} kinh nghiệm,game/ui/PrepareView.ts
+确认奖励：{n} 个部件已拥有，地上其余部件已消失,"Xác nhận phần thưởng: đã sở hữu {n} linh kiện, số còn lại trên đất đã biến mất",game/ui/PrepareView.ts
+确认奖励：{n} 个部件已拥有,Xác nhận phần thưởng: đã sở hữu {n} linh kiện,game/ui/PrepareView.ts
+损毁,Đã hỏng,game/ui/PushHud.ts
+被攻击,Đang bị tấn công,game/ui/PushHud.ts
+没通电,Mất điện,game/ui/PushHud.ts
+充能中,Đang nạp,game/ui/PushHud.ts
+开火中,Đang khai hỏa,game/ui/PushHud.ts
+带走 {n} 件,Mang đi {n} món,game/ui/PushHud.ts
+干扰中 · 断开 {n} 个插件,Đang bị nhiễu · {n} mô-đun mất kết nối,game/ui/PushHud.ts
+干扰中,Đang bị nhiễu,game/ui/PushHud.ts
+死亡回放 · 死前 {n} 秒（倒放）,Phát lại cái chết · {n} giây cuối (tua ngược),game/ui/ReplayWindow.ts
+◀◀ 倒放,◀◀ TUA NGƯỢC,game/ui/ReplayWindow.ts
+−{n} 秒,−{n} giây,game/ui/ReplayWindow.ts
+生命归零,Hết máu,game/ui/ReplayWindow.ts
+死前 {s} 秒,{s} giây trước khi chết,game/ui/ReplayWindow.ts
+/ {total} 关,/ {total} màn,game/ui/ResultScreen.ts
+用时,Thời gian,game/ui/ResultScreen.ts
+击败敌人,Hạ gục,game/ui/ResultScreen.ts
+无,Không có,game/ui/ResultScreen.ts
+还没有强化,Chưa có nâng cấp nào,game/ui/ResultScreen.ts
+再来一局,Chơi lại,game/ui/ResultScreen.ts
+瞄准,Ngắm,game/ui/run/PrepareHud.ts
+热量环,Vòng nhiệt,game/ui/run/TutorialHud.ts
+放弃本局,Bỏ ván này,game/ui/run/ResultFlow.ts
+按失败结算,Tính là thất bại,game/ui/run/pauseMenu.ts
+放弃后按失败结算。,Bỏ ván sẽ tính là thất bại.,game/ui/run/pauseMenu.ts
+这一关从头打,Màn này chơi lại từ đầu,game/ui/run/pauseMenu.ts
+本局不保留,Ván không được lưu,game/ui/run/pauseMenu.ts
+"回到主菜单以后可以继续，
+这一关从头打。","Bạn có thể tiếp tục từ menu chính;
+màn này sẽ chơi lại từ đầu.",game/ui/run/pauseMenu.ts
+本局不保留，直接回到主菜单。,Ván này sẽ không được lưu. Quay về menu chính.,game/ui/run/pauseMenu.ts
+暂停@标题,Tạm dừng,game/ui/run/pauseMenu.ts
+留下处理,Ở lại xử lý,game/ui/run/pauseMenu.ts
+直接离开,Cứ rời đi,game/ui/run/pauseMenu.ts
+部件会消失,Linh kiện sẽ mất,game/ui/run/pauseMenu.ts
+确认并前往,Xác nhận và đi,game/ui/run/pauseMenu.ts
+带走手上的 {n} 件,Mang theo {n} món đang cầm,game/ui/run/pauseMenu.ts
+还有部件未处理,Còn linh kiện chưa xử lý,game/ui/run/pauseMenu.ts
+"地上 {ground} 个，手上未确认 {hand} 个。
+离开后它们会消失，本局不能找回。","{ground} món trên đất, {hand} món đang cầm chưa xác nhận.
+Nếu rời đi, chúng sẽ mất trong suốt ván này.",game/ui/run/pauseMenu.ts
+选择 1 个新强化,Chọn 1 nâng cấp mới,game/ui/mergeOption.ts
+合成完成：新增「{name}」,"Hợp nhất xong: thêm ""{name}""",game/ui/run/ChoiceFlow.ts
+升到 {n} 级,Lên cấp {n},game/ui/run/ChoiceFlow.ts
+升级,Lên cấp,game/ui/run/ChoiceFlow.ts
+选择 1 个本体强化,Chọn 1 nâng cấp lõi,game/ui/run/ChoiceFlow.ts
+{name}：{desc},{name}: {desc},game/ui/run/ChoiceFlow.ts
+获得本体强化：{name},Nhận nâng cấp lõi: {name},game/ui/run/ChoiceFlow.ts
+教学,Hướng dẫn,game/ui/TipCard.ts
+确认奖励（还能带走 {n} 件）,Xác nhận phần thưởng (còn mang thêm được {n} món),game/ui/confirmLabel.ts
+确认奖励：带走 {take} 件（之后还能再带 {rest} 件）,Xác nhận phần thưởng: mang đi {take} món (sau đó còn mang thêm được {rest} món),game/ui/confirmLabel.ts
+确认奖励：带走 {take} 件（带满了）,Xác nhận phần thưởng: mang đi {take} món (đã đầy),game/ui/confirmLabel.ts
+确认奖励：带走 {take} 件，地上其余 {lost} 件会消失,"Xác nhận phần thưởng: mang đi {take} món, {lost} món còn lại trên đất sẽ biến mất",game/ui/confirmLabel.ts
+左,T,game/ui/graphData.ts
+右,P,game/ui/graphData.ts
+击杀 {n},Hạ gục {n},game/ui/levelHud/Captions.ts
+最终首领,Trùm cuối,game/ui/levelHud/FoeBar.ts
+{rank} · 第 {n} 阶段,{rank} · Giai đoạn {n},game/ui/levelHud/FoeBar.ts
+连杀 ×{n},Chuỗi hạ gục ×{n},game/ui/levelHud/HordeCount.ts
+连杀,Chuỗi hạ gục,game/ui/StreakMeter.ts
+剩余,Còn lại,game/ui/levelHud/ObjectiveTrack.ts
+坚持住,Cố lên,game/ui/levelHud/modeArcs.ts
+最后一波,Đợt cuối,game/ui/levelHud/modeArcs.ts
+第 {n} 波,Đợt {n},game/ui/levelHud/modeArcs.ts
+普通,Thường,game/ui/levelShared.ts
+割草,Dọn bầy,game/ui/levelShared.ts
+限时生存,Sinh tồn,game/ui/levelShared.ts
+抢战线,Giành chiến tuyến,game/ui/levelShared.ts
+Boss,Boss,game/ui/levelShared.ts
+消灭全部 {n} 波敌人,Tiêu diệt toàn bộ {n} đợt địch,game/ui/levelShared.ts
+{sec} 秒内击杀 {n} 只,Hạ {n} con trong {sec} giây,game/ui/levelShared.ts
+坚持 {sec} 秒,Cầm cự {sec} giây,game/ui/levelShared.ts
+把车推进占领圈，守住倒计时,"Đẩy xe vào vòng chiếm giữ, giữ vững đến hết giờ",game/ui/levelShared.ts
+击败 {name},Đánh bại {name},game/ui/levelShared.ts
+第 {n} / {total} 关,Màn {n} / {total},game/ui/levelShared.ts
+测试,Thử,game/ui/levelShared.ts
+已拥有,Đã có,game/ui/partText.ts
+新部件：确认奖励后才算拥有,Linh kiện mới: chỉ tính là đã sở hữu sau khi xác nhận phần thưởng,game/ui/partText.ts
+剩余关卡,Số màn còn lại,game/ui/partText.ts
+关@单位,màn,game/ui/partText.ts
+开火间隔,Nhịp bắn,game/ui/mergeOption.ts
+每发热量,Nhiệt/phát,game/ui/mergeOption.ts
+强化,Nâng cấp,game/ui/partText.ts
+本体强化 · {n} 个,Nâng cấp lõi · {n},game/ui/prepare/BodyCards.ts
+还没有本体强化：升级时四选一获得,Chưa có nâng cấp lõi: chọn 1 trong 4 khi lên cấp,game/ui/prepare/BodyCards.ts
+这一关的收获,Thu hoạch của màn này,game/ui/prepare/LootTray.ts
+已带走 {n} / 上限 {max},Đã mang đi {n} / tối đa {max},game/ui/prepare/LootTray.ts
+{tier} 级@短,B{tier},game/ui/prepare/LootTray.ts
+在{slot},Ở {slot},game/ui/prepare/LootTray.ts
+已装上：{slot},Đã lắp: {slot},game/ui/prepare/LootTray.ts
+手上没有新部件,Trên tay không có linh kiện mới,game/ui/prepare/LootTray.ts
+这一关不掉部件,Màn này không rơi linh kiện,game/ui/prepare/LootTray.ts
+已经拿满，地上还有 {n} 件捡不了,"Đã đầy, còn {n} món trên đất không nhặt được",game/ui/prepare/LootTray.ts
+地上还有 {n} 件没捡,Còn {n} món chưa nhặt trên đất,game/ui/prepare/LootTray.ts
+点击一个部件，把它拿起来看,Nhấp vào một linh kiện để cầm lên xem,game/ui/prepare/detailBlocks.ts
+"空槽位
+这个槽位只连着插件，不连武器：
+放在这里的插件只影响相连的插件","Ô trống
+Ô này chỉ nối với mô-đun, không nối với vũ khí:
+mô-đun đặt ở đây chỉ ảnh hưởng đến các mô-đun được nối",game/ui/prepare/detailBlocks.ts
+空槽位,Ô trống,game/ui/prepare/detailBlocks.ts
+在背包,Trong túi,game/ui/prepare/detailBlocks.ts
+对{name}无效：{reason},Không có tác dụng với {name}: {reason},game/ui/prepare/detailBlocks.ts
+对它无效：{reason},Không có tác dụng với nó: {reason},game/ui/prepare/detailBlocks.ts
+受到的影响,Chịu ảnh hưởng từ,game/ui/prepare/detailBlocks.ts
+没有插件影响它,Không có mô-đun nào ảnh hưởng đến nó,game/ui/prepare/detailBlocks.ts
+搭档武器不产热，这把武器可能无法开火,"Vũ khí đồng đội không sinh nhiệt, vũ khí này có thể không khai hỏa được",game/ui/prepare/detailBlocks.ts
+搭档充热较慢，过载约需 {n} 秒,Đồng đội tích nhiệt chậm: Quá tải mất khoảng {n} giây,game/ui/prepare/detailBlocks.ts
+{tier} 级已是最高品级，不能再合成,"Bậc {tier} là bậc tối đa, không thể hợp nhất thêm",game/ui/prepare/dragPreview.ts
+需要 2 个同类 {tier} 级{kind}才能合成,Cần 2 {kind} bậc {tier} cùng loại mới hợp nhất được,game/ui/prepare/dragPreview.ts
+换下来的{name}会去背包槽位（不生效）,{name} bị thay ra sẽ được chuyển vào ô túi (không hoạt động),game/ui/prepare/dragPreview.ts
+换下来的{name}会去{slot},{name} bị thay ra sẽ được chuyển vào {slot},game/ui/prepare/dragPreview.ts
+预览 // {what},Xem trước // {what},game/ui/prepare/dragPreview.ts
+不能合成,Không hợp nhất được,game/ui/prepare/dragPreview.ts
+合成：{from} 级 → {to} 级,Hợp nhất: Bậc {from} → Bậc {to},game/ui/prepare/dragPreview.ts
+生命周期：回满,Vòng đời: hồi đầy,game/ui/prepare/dragPreview.ts
+效果变化,Thay đổi hiệu quả,game/ui/prepare/dragPreview.ts
+{name} 不能放进{slot},{name} không đặt được vào {slot},game/ui/prepare/dragPreview.ts
+不能互换,Không hoán đổi được,game/ui/prepare/dragPreview.ts
+武器对比,So sánh vũ khí,game/ui/prepare/dragPreview.ts
+互换,Hoán đổi,game/ui/prepare/dragPreview.ts
+放入,Đặt vào,game/ui/prepare/dragPreview.ts
+放进背包槽位：不生效，不消耗生命周期,"Vào ô túi: không hoạt động, không tiêu hao vòng đời",game/ui/prepare/dragPreview.ts
+放下去以后连着,Nối khi đặt,game/ui/prepare/dragPreview.ts
+放下去以后受到的影响,Chịu ảnh hưởng khi đặt,game/ui/prepare/dragPreview.ts
+离开原位后不再连着,Hết nối khi rời chỗ,game/ui/prepare/dragPreview.ts
+离开原位后失去,Mất khi rời chỗ,game/ui/prepare/dragPreview.ts
+每秒伤害,ST/giây,game/ui/prepare/dragPreview.ts
+每秒产热,Nhiệt/giây,game/ui/prepare/dragPreview.ts
+当前,Hiện tại,game/ui/prepare/infoBlock.ts
+换上,Thay bằng,game/ui/prepare/infoBlock.ts
+收获,Thu hoạch,game/ui/prepare/layout.ts
+装配,Lắp ráp,game/ui/prepare/layout.ts
+制导只作用于弹丸和手雷,Dẫn hướng chỉ tác dụng với đạn và lựu đạn,game/ui/prepare/linkInfo.ts
+反弹只作用于弹丸和光束,Phản xạ chỉ tác dụng với đạn và chùm tia,game/ui/prepare/linkInfo.ts
+分裂对光环无效,Tách không có tác dụng với xung,game/ui/prepare/linkInfo.ts
+只作用于武器，对插件无效,"Chỉ tác dụng với vũ khí, không có tác dụng với mô-đun",game/ui/prepare/linkInfo.ts
+分裂要连着一把能分裂的武器，才有小弹,Tách phải nối với một vũ khí có thể tách thì mới có đạn nhỏ,game/ui/prepare/linkInfo.ts
+它不对命中起反应，分裂的小弹触发不了,"Nó không phản ứng với đòn trúng, đạn nhỏ tách ra không kích hoạt được",game/ui/prepare/linkInfo.ts
+它不造成伤害，没有可响应或加成的伤害,Nó không gây sát thương nên không có sát thương nào để phản ứng hay tăng cường,game/ui/prepare/linkInfo.ts
+背包槽位 1,Ô túi 1,game/ui/prepare/slotInfo.ts
+背包槽位 2,Ô túi 2,game/ui/prepare/slotInfo.ts
+背包槽位 3,Ô túi 3,game/ui/prepare/slotInfo.ts
+背包槽位 4,Ô túi 4,game/ui/prepare/slotInfo.ts
+插件槽,Ô mô-đun,game/ui/prepare/slotInfo.ts
+回到战斗,Quay lại chiến đấu,game/ui/prepare/stage.ts
+背包槽位,Ô túi,game/ui/prepare/stage.ts
+靠近车才会走,Phải đứng gần xe thì xe mới đi,game/ui/pushShared.ts
+清掉车旁的敌人,Dọn địch quanh xe,game/ui/pushShared.ts
+打碎路障,Phá chướng ngại,game/ui/pushShared.ts
+战线已夺回,Đã giành lại chiến tuyến,game/ui/pushShared.ts
+炮塔充能,Tháp pháo nạp điện,game/ui/pushShared.ts
+守住,Giữ vững,game/ui/pushShared.ts
+车停了：{why},Xe dừng lại: {why},game/ui/pushShared.ts
+推车前进,Đẩy xe tiến lên,game/ui/pushShared.ts
+炮塔 {n},Tháp pháo {n},game/ui/pushShared.ts
+音效,Âm thanh,game/ui/settingsPage.ts
+全屏,Toàn màn hình,game/ui/settingsPage.ts
+语言,Ngôn ngữ,game/ui/settingsPage.ts
+（翻译中）,(đang dịch),game/ui/settingsPage.ts
+灼×{n},Bỏng×{n},game/view/TargetView.ts
+总伤害 {n},Tổng sát thương {n},game/view/TargetView.ts
+初步测试,Thử nghiệm sơ bộ,game/view/menu/MenuDial.ts
+吐酸球,Phun cầu axit,core/enemy/monsters/elite/sanzi.ts
+你离她够远（放风筝）,Người chơi đủ xa (thả diều),core/enemy/monsters/elite/sanzi.ts
+连环掘地,Đào đất liên hoàn,core/enemy/monsters/elite/sanzi.ts
+生命低到能用连环掘地,Máu đủ thấp để Đào đất liên hoàn,core/enemy/monsters/elite/sanzi.ts
+选择新强化（第 {n} 个，共 {total} 个）,Chọn cường hóa mới ({n}/{total}),game/ui/mergeOption.ts
+已有的强化,Cường hóa đã có,game/ui/ChoiceCards.ts
+常驻,Luôn có,game/ui/OwnedPanel.ts
+还有 {n} 项,Còn {n} mục,game/ui/OwnedPanel.ts
+{name}也会触发这一组,{name} cũng kích hoạt nhóm này,game/ui/OwnedPanel.ts
+新,Mới,game/ui/OwnedPanel.ts
+会触发这张,Kích hoạt thẻ này,game/ui/OwnedPanel.ts
+回到选牌,Quay lại chọn,game/ui/OwnedPanel.ts
+相连的插件,Plugin đang nối,game/ui/ChoiceCards.ts
+暂无演示,Chưa có bản minh họa,game/ui/ChoiceCards.ts
+选完才完成合成，不能取消,"Chọn xong là hợp thành hoàn tất, không thể hủy",game/ui/ChoiceCards.ts
+点射,Bắn từng phát,game/ui/partText.ts
+点一下开一枪，按住不会连发,Mỗi lần bấm bắn một phát; giữ nút không bắn liên tục,game/ui/partText.ts
+按住蓄力，松开才投出,"Giữ để dồn lực, thả ra để ném",game/ui/partText.ts
+重看教学,Xem lại hướng dẫn,game/ui/settingsPage.ts
+"看过的教学提示会从头再出一遍，
+下一关起生效。","Các gợi ý hướng dẫn đã xem sẽ hiện lại từ đầu,
+bắt đầu từ màn kế tiếp.",game/ui/settingsPage.ts
+重看,Xem lại,game/ui/settingsPage.ts
+教学还没走完：照左边的提示做完，门才会开,Chưa xong hướng dẫn: làm theo gợi ý bên trái để mở cổng,game/run/RunController.ts
+先把两把同种的武器合成，门才会开,Hãy hợp nhất hai vũ khí giống nhau trước để mở cổng,game/run/RunController.ts
+仅能在过载模式下开火,Chỉ bắn được khi Quá tải,game/ui/partText.ts
+升级@合成,Nâng cấp,game/ui/prepare/dragPreview.ts
+特殊武器强化二选一 ×{n},Chọn 1 trong 2 nâng cấp vũ khí đặc biệt ×{n},game/ui/prepare/dragPreview.ts
+特殊武器强化二选一,Chọn 1 trong 2 nâng cấp vũ khí đặc biệt,game/ui/prepare/dragPreview.ts
+强化已齐，不用再选,Đã có đủ nâng cấp; không cần chọn,game/ui/prepare/dragPreview.ts
+目前在背包槽位中，不生效,"Đang ở ô túi, không hoạt động",game/ui/prepare/detailBlocks.ts
+开火,Bắn,game/ui/run/PrepareHud.ts
+左侧武器,Vũ khí bên trái,game/ui/prepare/slotInfo.ts
+右侧武器,Vũ khí bên phải,game/ui/prepare/slotInfo.ts
+特殊武器,Vũ khí đặc biệt,core/character/slots.ts
+"空槽位
+只放特殊武器（游隼、杜鹃、雷鸟），用右键开火","Ô trống
+Chỉ dành cho vũ khí đặc biệt (Chim cắt, Cu cu, Chim sấm). Bắn bằng chuột phải",game/ui/prepare/detailBlocks.ts
+特殊武器槽,Ô vũ khí đặc biệt,game/ui/prepare/slotInfo.ts
+减少闪烁,Giảm nhấp nháy,game/ui/settingsPage.ts
+使命完成,Nhiệm vụ hoàn thành,game/ui/ResultScreen.ts
+特殊武器槽打通第 {n} 关才解锁,Ô vũ khí đặc biệt mở khóa sau khi qua màn {n},core/run/Inventory.ts
+读取资源 {n}%,Đang tải {n}%,game/scenes/MenuScene.ts
+产卵,Đẻ trứng,core/enemy/monsters/elite/sanzi.ts
+短扑,Vồ ngắn,core/enemy/monsters/elite/sanzi.ts
+拄刀,Cắm kiếm,core/enemy/monsters/elite/seep.ts
+号令,Hiệu lệnh,core/enemy/monsters/elite/seep.ts
+一文字,Nhất tự trảm,core/enemy/monsters/elite/seep.ts
+本阵前移,Tiến bản doanh,core/enemy/monsters/elite/seep.ts
+步法,Bộ pháp,core/enemy/monsters/elite/seep.ts
+三连斩,Tam liên trảm,core/enemy/monsters/elite/seep.ts
+乱突,Loạn đâm,core/enemy/monsters/elite/seep.ts
+影斩,Ảnh trảm,core/enemy/monsters/elite/seep.ts
+飞燕,Phi yến,core/enemy/monsters/elite/seep.ts
+该往前压了,Đến lúc tiến lên,core/enemy/monsters/elite/seep.ts
+你露在开阔处,Bạn đang ở chỗ trống,core/enemy/monsters/elite/seep.ts
+你离得远或躲着,Bạn ở xa hoặc đang nấp,core/enemy/monsters/elite/seep.ts
+换接口,Đổi cổng,core/enemy/monsters/boss/closedai.ts
+放射甩货,Phóng hàng tỏa tia,core/enemy/monsters/boss/closedai.ts
+合围甩货,Hàng vây hợp,core/enemy/monsters/boss/closedai.ts
+组装线,Dây chuyền lắp ráp,core/enemy/monsters/boss/closedai.ts
+吸冷,Hút làm mát,core/enemy/monsters/boss/closedai.ts
+断冷,Cắt làm mát,core/enemy/monsters/boss/closedai.ts
+刃环外放,Phóng vòng lưỡi,core/enemy/monsters/boss/closedai.ts
+夺塔,Chiếm tháp pháo,core/enemy/monsters/boss/closedai.ts
+桩间电弧,Hồ quang giữa cọc,core/enemy/monsters/boss/closedai.ts
+该换接口了,Đến lúc đổi cổng,core/enemy/monsters/boss/closedai.ts
+组装体不多,Ít khối lắp ráp,core/enemy/monsters/boss/closedai.ts
+有能吸的冷区,Có vùng lạnh để hút,core/enemy/monsters/boss/closedai.ts
+有能换的冷区,Có vùng lạnh để đổi,core/enemy/monsters/boss/closedai.ts
+有能夺的炮塔,Có tháp pháo để chiếm,core/enemy/monsters/boss/closedai.ts

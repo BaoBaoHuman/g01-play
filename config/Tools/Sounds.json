@@ -1,0 +1,628 @@
+{
+  "说明": "H5 音效与音乐。【武器的音效】武器在什么时候响哪个音效（开火、命中、爆炸、冷却结束、光束的持续音、投掷的蓄力和落地）写在 H5/src/game/view/weapons/<武器>.ts 开头的 SOUNDS 里，这里只定义音效本身；测试检查那里写到的名字在这里（或音效文件里）都有。【音效文件】Assets/Game/Art/Audio/SFX 下文件名为“音效名称.扩展名”或“音效名称_编号.扩展名”（wav、ogg、mp3）的文件会代替同名音效的合成音，多个编号是变体、每次随机播一个，同频限制和随机变调照样生效；fileVol 为播放文件时的音量倍数（默认 1，第一批按“和原合成音响度相同”估算，试听后再调）；maxVoices 为播放文件时这个音效最多同时响几个（不写为不限），超出时最早的一个在 stealFade 秒内淡出，防止连射糊成一片；useFiles 设为 false 可以临时全部退回合成音做对比；没有文件的音效和全部音乐仍按下面的数据实时合成（WebAudio）。【音效 sounds】每个音效由若干层组成：wave 为 sine/square/sawtooth/triangle/noise；freq 为起止频率（Hz）；dur 为时长（秒）；vol 为音量；attack 为起音时间；filter 为滤波的截止（或中心）频率；filterType 为滤波类型，lowpass 低通（不写就是它）、highpass 高通、bandpass 带通；q 为滤波的品质因数（带通越大越窄）；delay 为这一层推迟几秒；jitter 为每次随机变调比例；gap 为同一音效的最短间隔（同频限制，秒）。【音乐文件 musicFiles】Assets/Game/Art/Audio/Music 下的“曲子名称.扩展名”（完整文件，任何强度都播）或“曲子名称_层.扩展名”（层为 calm、combat、peak、final，按强度叠加；final 只在 Boss 第三阶段）会代替同名的合成曲子；bpm、beatsPerBar（每小节几拍，按四分音符算，7/8 拍写 3.5）、bars 用来算小节线，强度在小节线上切换；vol 为音量倍数；fallback 为没有文件、也没有同名合成曲子时改放的合成曲子（主菜单用；只有文件、没有合成版的场景曲子也要写，场景才能绑定它，例如新五站的 bgm_factory）。sections 为分段循环（只对完整文件生效）：按强度写 [起始小节, 结束小节]（从 1 数、两头都含），这一档只在这一段里循环，强度变化时在下一条小节线上交叉淡化到另一段的开头；没写的强度往下找（final → peak → combat → calm），都没写就整首循环。网页版 Gemini 只能交一个完整混音，所以从仓库起按“整备、战斗、高潮”三段写成一首，用它代替分轨。【音乐 music】battle、prepare 是旧格式的单小节循环（测试场用）：bass、lead 为 16 步音符（MIDI 编号，0 为休止），kick、hat 为 16 步节奏（1 为触发），pad 为整小节和弦。以 bgm_ 开头的是场景音乐，一个场景绑定一首：name 为编辑器里显示的名字，note 为意图说明；bpm 为速度；steps 为每小节几步，beat 为每拍几步（4 为十六分音符，3 为三连音）；swing 为奇数步推后的比例；root 为主音的 MIDI 编号（36 为 C2，48 为 C3）；scale 为调式音阶（相对主音的半音数），mode 只是写给人看的调式名；sections 为段落，chords 是每小节一个和弦（写音阶的第几级，和弦按音阶隔一个音叠成，所以一定在调内）；form 为段落的播放顺序，整首循环；bright 为三种强度下整首的低通截止频率（Hz，越大越亮）。voices 为声部：from 为从哪个强度开始出声（calm 整备、combat 战斗、peak 高潮；强度变化在下一小节生效，声部淡入淡出）；pitch 为 chord 时节奏型里的数字是和弦音（1 根音、2 三音、3 五音、4 高八度根音，依此类推），为 scale 时是音阶级数（1 主音、8 高八度主音），不写为打击乐；octave 为相对 root 的八度；wave 为波形或 noise；freq、sweep 为打击乐的起止频率和滑音时间；partials 为同时发的倍频（金属感、钟声）；unison、detune 为齐奏的振荡器数和总失谐（音分）；attack、decay、sustain、release 为包络（秒；sustain 为保持比例，0 表示打击式）；gate 为音符实际长度占写出长度的比例；filter、filterType、q 为滤波，filterEnv 为起音时截止频率的倍数；pan 为声像（-1 左到 1 右）；vol 为声部总音量（和弦、齐奏在声部内分摊）。pattern 为节奏型，每小节一串，用空格分隔每一步，多串时按小节轮流：. 休止，- 延长前一个音，x/X/o 为打击乐的普通、重音、轻音，数字用 + 连起来同时发，数字后加 ! 为重音、? 为轻音；sections 里可以按段落换节奏型，空字符串为整小节休止。测试会把所有声部按包络叠加，整首里的最大值不能超过 1.0（旧的 battle 约 0.82），调大音量后跑 npm run verify 检查。",
+  "volume": { "sfx": 0.55, "music": 0.32 },
+  "useFiles": true,
+  "stealFade": 0.012,
+  "musicFiles": {
+    "bgm_menu": { "bpm": 120, "beatsPerBar": 4, "bars": 48, "vol": 1, "fallback": "prepare" },
+    "bgm_warehouse": { "bpm": 128, "beatsPerBar": 4, "bars": 64, "vol": 1, "sections": { "calm": [1, 16], "combat": [17, 48], "peak": [49, 64] } },
+    "bgm_furnace": { "bpm": 150, "beatsPerBar": 4, "bars": 112, "vol": 1, "sections": { "calm": [1, 16], "combat": [17, 48], "peak": [49, 80], "final": [81, 104] } },
+    "bgm_factory": { "bpm": 126, "beatsPerBar": 4, "bars": 64, "vol": 1, "fallback": "bgm_warehouse", "sections": { "calm": [1, 16], "combat": [17, 48], "peak": [49, 64] } },
+    "bgm_sewer": { "bpm": 120, "beatsPerBar": 4, "bars": 80, "vol": 1, "fallback": "bgm_hatchery", "sections": { "calm": [9, 16], "combat": [17, 31], "peak": [33, 47] } },
+    "bgm_seabase": { "bpm": 95, "beatsPerBar": 4, "bars": 62, "vol": 1, "fallback": "bgm_workshop", "sections": { "calm": [1, 16], "combat": [17, 48], "peak": [49, 62] } },
+    "bgm_battlefield": { "bpm": 120, "beatsPerBar": 4, "bars": 64, "vol": 1, "fallback": "bgm_warehouse", "sections": { "calm": [1, 16], "combat": [17, 48], "peak": [49, 64] } }
+  },
+  "sounds": {
+    "fire_pistol": { "fileVol": 0.32, "maxVoices": 2, "gap": 0.04, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0,  0], "dur": 0.035, "vol": 0.2, "filter": 7000 }, { "wave": "square", "freq": [820,  200], "dur": 0.08, "vol": 0.2, "filter": 3800 }, { "wave": "sine", "freq": [170,  60], "dur": 0.1, "vol": 0.26 }] },
+    "fire_mg": { "fileVol": 0.19, "maxVoices": 2, "gap": 0.03, "jitter": 0.04, "layers": [{ "wave": "noise", "freq": [0,  0], "dur": 0.04, "vol": 0.17, "filter": 5200 }, { "wave": "sawtooth", "freq": [460,  120], "dur": 0.07, "vol": 0.16, "filter": 2400 }, { "wave": "sine", "freq": [130,  55], "dur": 0.09, "vol": 0.24 }] },
+    "fire_rifle": { "fileVol": 0.3, "gap": 0.05, "jitter": 0.03, "layers": [{ "wave": "noise", "freq": [0,  0], "dur": 0.05, "vol": 0.3, "filter": 8000 }, { "wave": "sawtooth", "freq": [260,  45], "dur": 0.34, "vol": 0.3, "filter": 1800 }, { "wave": "noise", "freq": [0,  0], "dur": 0.3, "vol": 0.2, "filter": 2200, "delay": 0.02 }, { "wave": "sine", "freq": [110,  34], "dur": 0.4, "vol": 0.4 }] },
+    "fire_laser": { "fileVol": 0.05, "maxVoices": 2, "gap": 0.11, "jitter": 0.02, "layers": [{ "wave": "sine", "freq": [1250, 1180], "dur": 0.12, "vol": 0.12 }, { "wave": "sawtooth", "freq": [625, 590], "dur": 0.12, "vol": 0.05, "filter": 3000 }] },
+    "swing_zhuque": { "fileVol": 0.14, "maxVoices": 2, "gap": 0.05, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.3, "vol": 0.3, "filter": 2400, "filterType": "bandpass", "q": 0.8, "attack": 0.08 }, { "wave": "sine", "freq": [3000, 2400], "dur": 0.12, "vol": 0.05, "delay": 0.12 }] },
+    "hit_zhuque": { "fileVol": 0.1, "maxVoices": 3, "gap": 0.03, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.05, "vol": 0.15, "filter": 3000, "filterType": "highpass" }, { "wave": "noise", "freq": [0, 0], "dur": 0.25, "vol": 0.12, "filter": 1500, "delay": 0.02 }] },
+    "unsheath_zhuque": { "fileVol": 0.25, "gap": 0.5, "jitter": 0, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.6, "vol": 0.15, "filter": 900, "attack": 0.2 }, { "wave": "sine", "freq": [1100, 1100], "dur": 0.5, "vol": 0.06 }] },
+    "sheath_zhuque": { "fileVol": 0.19, "gap": 0.5, "jitter": 0, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.35, "vol": 0.1, "filter": 1500, "attack": 0.02 }] },
+    "throw_thunderbird": { "fileVol": 0.1, "maxVoices": 2, "gap": 0.05, "jitter": 0.05, "layers": [{ "wave": "sawtooth", "freq": [600, 300], "dur": 0.4, "vol": 0.06, "filter": 2500 }] },
+    "charge_thunderbird": { "fileVol": 0.2, "gap": 0.2, "jitter": 0, "layers": [{ "wave": "triangle", "freq": [90, 234], "dur": 1, "vol": 0.1 }] },
+    "charge_hold_thunderbird": { "fileVol": 0.14, "gap": 0, "jitter": 0, "layers": [{ "wave": "triangle", "freq": [234, 234], "dur": 0.3, "vol": 0.05 }] },
+    "fuse_thunderbird": { "fileVol": 0.2, "gap": 0.05, "jitter": 0.03, "layers": [{ "wave": "sawtooth", "freq": [110, 160], "dur": 0.6, "vol": 0.06, "filter": 1400 }] },
+    "burst_thunderbird": { "fileVol": 0.4, "maxVoices": 3, "gap": 0.06, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.4, "vol": 0.3, "filter": 600 }, { "wave": "sawtooth", "freq": [100, 100], "dur": 0.8, "vol": 0.06, "filter": 2500 }] },
+    "fire_burst": {"fileVol": 0.3, "maxVoices": 3, "gap": 0.04, "jitter": 0.05, "layers": [{"wave": "noise", "freq": [0, 0], "dur": 0.03, "vol": 0.2, "filter": 6000}, {"wave": "square", "freq": [700, 220], "dur": 0.07, "vol": 0.2, "filter": 3400}, {"wave": "sine", "freq": [150, 60], "dur": 0.09, "vol": 0.24}]},
+    "fire_woodpecker": { "fileVol": 0.2, "maxVoices": 3, "gap": 0.04, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.06, "vol": 0.15, "filter": 700 }, { "wave": "noise", "freq": [0, 0], "dur": 0.03, "vol": 0.1, "filter": 1500, "filterType": "highpass", "delay": 0.018 }] },
+    "hit_woodpecker": { "fileVol": 0.14, "maxVoices": 3, "gap": 0.03, "jitter": 0.05, "layers": [{ "wave": "sine", "freq": [1350, 1300], "dur": 0.05, "vol": 0.1 }] },
+    "confirm_woodpecker": { "fileVol": 0.16, "gap": 0.1, "jitter": 0, "layers": [{ "wave": "square", "freq": [2200, 2200], "dur": 0.04, "vol": 0.04, "filter": 4000 }, { "wave": "square", "freq": [2200, 2200], "dur": 0.04, "vol": 0.04, "filter": 4000, "delay": 0.07 }] },
+    "plate_woodpecker": { "fileVol": 0.16, "gap": 0.05, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.02, "vol": 0.06, "filter": 3500, "filterType": "highpass" }] },
+    "fire_pulse": {"fileVol": 0.3, "gap": 0.1, "jitter": 0.03, "layers": [{"wave": "sine", "freq": [120, 420], "dur": 0.35, "vol": 0.3}, {"wave": "triangle", "freq": [500, 1200], "dur": 0.28, "vol": 0.12}, {"wave": "noise", "freq": [0, 0], "dur": 0.25, "vol": 0.12, "filter": 2500}]},
+    "fire_peacock": { "fileVol": 0.25, "maxVoices": 2, "gap": 0.1, "jitter": 0.03, "layers": [{ "wave": "sine", "freq": [55, 34], "dur": 0.45, "vol": 0.25 }, { "wave": "noise", "freq": [0, 0], "dur": 0.2, "vol": 0.08, "filter": 3000, "filterType": "highpass" }] },
+    "hit_peacock": { "fileVol": 0.13, "maxVoices": 4, "gap": 0.03, "jitter": 0.05, "layers": [{ "wave": "sine", "freq": [90, 70], "dur": 0.08, "vol": 0.12 }, { "wave": "noise", "freq": [0, 0], "dur": 0.12, "vol": 0.08, "filter": 1200, "delay": 0.25 }] },
+    "tick_peacock": { "fileVol": 0.25, "gap": 0.03, "jitter": 0, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.015, "vol": 0.04, "filter": 4000, "filterType": "highpass" }] },
+    "ready_peacock": { "fileVol": 0.2, "gap": 0.2, "jitter": 0, "layers": [{ "wave": "sine", "freq": [1047, 1047], "dur": 0.3, "vol": 0.04 }, { "wave": "sine", "freq": [1319, 1319], "dur": 0.3, "vol": 0.04, "delay": 0.025 }, { "wave": "sine", "freq": [1568, 1568], "dur": 0.3, "vol": 0.04, "delay": 0.05 }] },
+    "fire_mine": {"fileVol": 0.25, "gap": 0.1, "jitter": 0.04, "layers": [{"wave": "square", "freq": [900, 900], "dur": 0.03, "vol": 0.12, "filter": 3000}, {"wave": "sine", "freq": [110, 55], "dur": 0.14, "vol": 0.3}]},
+    "lay_cuckoo": { "fileVol": 0.2, "gap": 0.1, "jitter": 0.04, "layers": [{ "wave": "sine", "freq": [120, 60], "dur": 0.1, "vol": 0.15 }, { "wave": "noise", "freq": [0, 0], "dur": 0.03, "vol": 0.08, "filter": 3500, "filterType": "highpass", "delay": 0.2 }] },
+    "arm_cuckoo": { "fileVol": 0.2, "gap": 0.05, "jitter": 0.02, "layers": [{ "wave": "sine", "freq": [2000, 2000], "dur": 0.05, "vol": 0.05 }] },
+    "pop_cuckoo": { "fileVol": 0.32, "maxVoices": 3, "gap": 0.05, "jitter": 0.04, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.07, "vol": 0.2, "filter": 900, "filterType": "bandpass", "q": 0.8 }, { "wave": "sine", "freq": [1320, 1110], "dur": 0.12, "vol": 0.05, "delay": 0.02 }] },
+    "chain_cuckoo": { "fileVol": 0.4, "maxVoices": 3, "gap": 0.06, "jitter": 0.03, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.25, "vol": 0.3, "filter": 1200 }, { "wave": "noise", "freq": [0, 0], "dur": 0.4, "vol": 0.15, "filter": 600, "delay": 0.2 }] },
+    "ready_cuckoo": { "fileVol": 0.2, "gap": 0.2, "jitter": 0, "layers": [{ "wave": "sine", "freq": [660, 660], "dur": 0.09, "vol": 0.05 }, { "wave": "sine", "freq": [530, 530], "dur": 0.11, "vol": 0.05, "delay": 0.11 }] },
+    "charge": {"fileVol": 0.15, "gap": 0.2, "jitter": 0, "layers": [{"wave": "triangle", "freq": [180, 720], "dur": 1.0, "vol": 0.1}]},
+    "zap": { "fileVol": 0.13, "maxVoices": 2, "gap": 0.06, "jitter": 0.2, "layers": [{ "wave": "square", "freq": [2400, 1800], "dur": 0.06, "vol": 0.08, "filter": 7000 }, { "wave": "noise", "freq": [0, 0], "dur": 0.05, "vol": 0.08, "filter": 9000 }] },
+    "bolt": { "fileVol": 0.1, "gap": 0.1, "jitter": 0.04, "layers": [{ "wave": "square", "freq": [1500,  900], "dur": 0.03, "vol": 0.09, "filter": 5000 }, { "wave": "noise", "freq": [0,  0], "dur": 0.04, "vol": 0.08, "filter": 4200 }, { "wave": "square", "freq": [1100,  1700], "dur": 0.03, "vol": 0.1, "filter": 5000, "delay": 0.13 }, { "wave": "noise", "freq": [0,  0], "dur": 0.03, "vol": 0.08, "filter": 6000, "delay": 0.13 }] },
+    "weapon_ready": { "fileVol": 0.1, "gap": 0.1, "jitter": 0.03, "layers": [{ "wave": "triangle", "freq": [700,  1050], "dur": 0.06, "vol": 0.1 }] },
+    "explosion": { "fileVol": 0.22, "maxVoices": 4, "gap": 0.06, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.55, "vol": 0.45, "filter": 1400 }, { "wave": "sine", "freq": [140, 35], "dur": 0.5, "vol": 0.45 }] },
+    "hit": { "fileVol": 0.12, "maxVoices": 4, "gap": 0.045, "jitter": 0.06, "layers": [{ "wave": "square", "freq": [1600,  900], "dur": 0.04, "vol": 0.1, "filter": 5000 }, { "wave": "triangle", "freq": [320,  140], "dur": 0.06, "vol": 0.1 }] },
+    "hit_swift": { "fileVol": 0.18, "maxVoices": 3, "gap": 0.05, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.03, "vol": 0.12, "filter": 900, "filterType": "bandpass", "q": 0.9 }, { "wave": "noise", "freq": [0, 0], "dur": 0.3, "vol": 0.06, "filter": 4500, "filterType": "highpass", "delay": 0.02 }] },
+    "hit_raven": { "fileVol": 0.12, "maxVoices": 4, "gap": 0.045, "jitter": 0.06, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.03, "vol": 0.14, "filter": 3200, "filterType": "bandpass", "q": 1.2 }, { "wave": "triangle", "freq": [260, 120], "dur": 0.06, "vol": 0.1 }] },
+    "hit_peregrine": { "fileVol": 0.15, "maxVoices": 3, "gap": 0.06, "jitter": 0.05, "layers": [{ "wave": "square", "freq": [420, 120], "dur": 0.1, "vol": 0.16, "filter": 2000 }, { "wave": "noise", "freq": [0, 0], "dur": 0.2, "vol": 0.1, "filter": 3000 }] },
+    "ready_peregrine": { "fileVol": 0.1, "maxVoices": 2, "gap": 0.1, "jitter": 0.04, "layers": [{ "wave": "square", "freq": [1500, 1100], "dur": 0.03, "vol": 0.08, "filter": 5000 }, { "wave": "noise", "freq": [0, 0], "dur": 0.04, "vol": 0.06, "filter": 4200 }] },
+    "ricochet_raven": { "fileVol": 0.1, "maxVoices": 2, "gap": 0.08, "jitter": 0.08, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.2, "vol": 0.08, "filter": 4000, "filterType": "highpass" }] },
+    "hit_heavy": { "fileVol": 0.15, "maxVoices": 3, "gap": 0.06, "jitter": 0.06, "layers": [{ "wave": "square", "freq": [420, 160], "dur": 0.08, "vol": 0.16, "filter": 2400 }, { "wave": "noise", "freq": [0, 0], "dur": 0.05, "vol": 0.1, "filter": 3000 }] },
+    "hit_beam": { "fileVol": 0.05, "maxVoices": 3, "gap": 0.25, "jitter": 0.05, "layers": [{ "wave": "sine", "freq": [1800, 1500], "dur": 0.06, "vol": 0.07 }] },
+    "kingfisher_ignite": { "fileVol": 0.12, "gap": 0.05, "jitter": 0.02, "layers": [{ "wave": "sine", "freq": [1300, 600], "dur": 0.12, "vol": 0.1 }] },
+    "kingfisher_loop": { "fileVol": 0.12, "gap": 0, "jitter": 0, "layers": [{ "wave": "sine", "freq": [600, 600], "dur": 0.09, "vol": 0.08 }] },
+    "kingfisher_stop": { "fileVol": 0.12, "gap": 0.05, "jitter": 0.02, "layers": [{ "wave": "sine", "freq": [600, 300], "dur": 0.2, "vol": 0.08 }] },
+    "kingfisher_burn_ignite": { "fileVol": 0.14, "gap": 0.1, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.25, "vol": 0.06, "filter": 3500, "filterType": "highpass" }] },
+    "kingfisher_burn_loop": { "fileVol": 0.14, "gap": 0, "jitter": 0, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.2, "vol": 0.04, "filter": 4000, "filterType": "highpass" }] },
+    "kingfisher_burn_stop": { "fileVol": 0.14, "gap": 0.1, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.5, "vol": 0.04, "filter": 4000, "filterType": "highpass" }] },
+    "kill": { "fileVol": 0.16, "maxVoices": 4, "gap": 0.04, "jitter": 0.06, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.16, "vol": 0.18, "filter": 3800 }, { "wave": "triangle", "freq": [700, 200], "dur": 0.14, "vol": 0.14 }] },
+    "kill_elite": { "fileVol": 0.23, "gap": 0.1, "jitter": 0.03, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.45, "vol": 0.35, "filter": 2400 }, { "wave": "sawtooth", "freq": [320, 60], "dur": 0.45, "vol": 0.25, "filter": 1600 }, { "wave": "sine", "freq": [90, 40], "dur": 0.5, "vol": 0.4 }] },
+    "kill_boss": { "fileVol": 0.25, "gap": 0.5, "jitter": 0, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 1.6, "vol": 0.45, "filter": 1200 }, { "wave": "sine", "freq": [110, 25], "dur": 1.8, "vol": 0.55 }, { "wave": "sawtooth", "freq": [440, 55], "dur": 1.2, "vol": 0.18, "filter": 1400 }] },
+    "plugin": { "fileVol": 0.08, "maxVoices": 2, "gap": 0.12, "jitter": 0.15, "layers": [{ "wave": "sine", "freq": [1900, 2300], "dur": 0.05, "vol": 0.05 }] },
+    "hurt": { "fileVol": 0.14, "gap": 0.1, "jitter": 0.05, "layers": [{ "wave": "sawtooth", "freq": [300, 120], "dur": 0.16, "vol": 0.22, "filter": 1800 }, { "wave": "noise", "freq": [0, 0], "dur": 0.1, "vol": 0.12, "filter": 2200 }] },
+    "hurt_big": { "fileVol": 0.2, "gap": 0.15, "jitter": 0.03, "layers": [{ "wave": "sawtooth", "freq": [220, 50], "dur": 0.38, "vol": 0.3, "filter": 1400 }, { "wave": "noise", "freq": [0, 0], "dur": 0.25, "vol": 0.22, "filter": 1800 }, { "wave": "sine", "freq": [80, 40], "dur": 0.35, "vol": 0.35 }] },
+    "overload_enter": { "fileVol": 0.16, "gap": 0.5, "jitter": 0, "layers": [{ "wave": "square", "freq": [440, 440], "dur": 0.12, "vol": 0.12, "filter": 3000 }, { "wave": "square", "freq": [660, 660], "dur": 0.12, "vol": 0.12, "filter": 3000, "delay": 0.14 }, { "wave": "sawtooth", "freq": [180, 60], "dur": 0.6, "vol": 0.2, "filter": 1200 }] },
+    "overload_exit": { "fileVol": 0.13, "gap": 0.5, "jitter": 0, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.6, "vol": 0.18, "filter": 3500, "attack": 0.1 }, { "wave": "sine", "freq": [300, 700], "dur": 0.3, "vol": 0.1 }] },
+    "dash": { "fileVol": 0.08, "gap": 0.08, "jitter": 0.06, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.18, "vol": 0.16, "filter": 2600, "attack": 0.03 }, { "wave": "sine", "freq": [400, 900], "dur": 0.12, "vol": 0.06 }] },
+    "dash_scorch": { "fileVol": 0.1, "gap": 0.12, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.45, "vol": 0.22, "filter": 900, "attack": 0.03 }, { "wave": "sine", "freq": [95, 55], "dur": 0.4, "vol": 0.2 }, { "wave": "noise", "freq": [0, 0], "dur": 0.05, "vol": 0.16, "filter": 5000, "delay": 0.12 }, { "wave": "noise", "freq": [0, 0], "dur": 0.04, "vol": 0.14, "filter": 6000, "delay": 0.22 }] },
+    "weapon_break": { "fileVol": 0.16, "gap": 0.2, "jitter": 0, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.35, "vol": 0.3, "filter": 4500 }, { "wave": "square", "freq": [1200, 200], "dur": 0.3, "vol": 0.12, "filter": 3000 }] },
+    "enemy_blast": { "fileVol": 0.2, "maxVoices": 3, "gap": 0.06, "jitter": 0.06, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.4, "vol": 0.35, "filter": 1600 }, { "wave": "sine", "freq": [120, 40], "dur": 0.35, "vol": 0.35 }] },
+    "turret_fire": { "fileVol": 0.22, "maxVoices": 3, "gap": 0.2, "jitter": 0.04, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.06, "vol": 0.32, "filter": 5000 }, { "wave": "sawtooth", "freq": [160, 30], "dur": 0.32, "vol": 0.28, "filter": 1100 }, { "wave": "sine", "freq": [72, 24], "dur": 0.65, "vol": 0.62 }, { "wave": "noise", "freq": [0, 0], "dur": 0.9, "vol": 0.2, "filter": 650, "delay": 0.03 }, { "wave": "triangle", "freq": [900, 860], "dur": 0.16, "vol": 0.035, "delay": 0.012 }] },
+    "enemy_spawn": { "fileVol": 0.11, "maxVoices": 3, "gap": 0.2, "jitter": 0.1, "layers": [{ "wave": "sine", "freq": [200, 500], "dur": 0.2, "vol": 0.05, "attack": 0.08 }] },
+    "prop_break": { "fileVol": 0.1, "maxVoices": 3, "gap": 0.08, "jitter": 0.1, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.3, "vol": 0.25, "filter": 2000 }, { "wave": "triangle", "freq": [220, 80], "dur": 0.2, "vol": 0.12 }] },
+    "boss_phase": { "fileVol": 0.2, "gap": 0.5, "jitter": 0, "layers": [{ "wave": "sawtooth", "freq": [80, 160], "dur": 0.9, "vol": 0.3, "filter": 900, "attack": 0.2 }, { "wave": "noise", "freq": [0, 0], "dur": 0.8, "vol": 0.15, "filter": 1200, "attack": 0.3 }] },
+    "wave": { "fileVol": 0.05, "gap": 0.5, "jitter": 0, "layers": [{ "wave": "triangle", "freq": [330, 330], "dur": 0.1, "vol": 0.1 }, { "wave": "triangle", "freq": [440, 440], "dur": 0.14, "vol": 0.1, "delay": 0.11 }] },
+    "body": { "fileVol": 0.09, "gap": 0.2, "jitter": 0, "layers": [{ "wave": "sine", "freq": [600, 1200], "dur": 0.25, "vol": 0.12 }, { "wave": "noise", "freq": [0, 0], "dur": 0.3, "vol": 0.1, "filter": 4000 }] },
+    "perfect_dodge": { "fileVol": 0.12, "gap": 0.5, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.05, "vol": 0.28, "filter": 2500, "filterType": "highpass", "attack": 0.001 }, { "wave": "noise", "freq": [0, 0], "dur": 0.09, "vol": 0.26, "filter": 6000, "filterType": "bandpass", "q": 1.5, "attack": 0.001 }, { "wave": "noise", "freq": [0, 0], "dur": 0.2, "vol": 0.16, "filter": 1800, "filterType": "bandpass", "q": 0.9, "attack": 0.002 }, { "wave": "noise", "freq": [0, 0], "dur": 0.5, "vol": 0.2, "filter": 3500, "filterType": "highpass", "attack": 0.004 }, { "wave": "noise", "freq": [0, 0], "dur": 0.7, "vol": 0.1, "filter": 8000, "filterType": "bandpass", "q": 0.7, "attack": 0.02, "delay": 0.03 }, { "wave": "sine", "freq": [150, 46], "dur": 0.22, "vol": 0.3 }, { "wave": "sine", "freq": [2637, 2584], "dur": 0.3, "vol": 0.05 }, { "wave": "sine", "freq": [3136, 3073], "dur": 0.26, "vol": 0.05, "delay": 0.015 }, { "wave": "sine", "freq": [4186, 4102], "dur": 0.22, "vol": 0.05, "delay": 0.03 }, { "wave": "sine", "freq": [5274, 5169], "dur": 0.2, "vol": 0.05, "delay": 0.05 }, { "wave": "sine", "freq": [3520, 3450], "dur": 0.28, "vol": 0.045, "delay": 0.075 }, { "wave": "sine", "freq": [6645, 6512], "dur": 0.16, "vol": 0.045, "delay": 0.095 }, { "wave": "sine", "freq": [4699, 4605], "dur": 0.24, "vol": 0.045, "delay": 0.12 }, { "wave": "sine", "freq": [7459, 7310], "dur": 0.14, "vol": 0.04, "delay": 0.15 }, { "wave": "sine", "freq": [3951, 3872], "dur": 0.26, "vol": 0.04, "delay": 0.18 }, { "wave": "sine", "freq": [5920, 5802], "dur": 0.18, "vol": 0.04, "delay": 0.215 }, { "wave": "sine", "freq": [8372, 8205], "dur": 0.12, "vol": 0.035, "delay": 0.25 }, { "wave": "sine", "freq": [4978, 4878], "dur": 0.22, "vol": 0.035, "delay": 0.29 }, { "wave": "sine", "freq": [6272, 6147], "dur": 0.16, "vol": 0.03, "delay": 0.335 }, { "wave": "sine", "freq": [3136, 3073], "dur": 0.24, "vol": 0.03, "delay": 0.385 }, { "wave": "sine", "freq": [7040, 6899], "dur": 0.12, "vol": 0.028, "delay": 0.44 }, { "wave": "sine", "freq": [5588, 5476], "dur": 0.18, "vol": 0.025, "delay": 0.5 }] },
+    "clear": { "fileVol": 0.08, "gap": 1, "jitter": 0, "layers": [{ "wave": "triangle", "freq": [523, 523], "dur": 0.15, "vol": 0.12 }, { "wave": "triangle", "freq": [659, 659], "dur": 0.15, "vol": 0.12, "delay": 0.12 }, { "wave": "triangle", "freq": [784, 784], "dur": 0.3, "vol": 0.12, "delay": 0.24 }] },
+    "pickup": { "fileVol": 0.12, "gap": 0.05, "jitter": 0, "layers": [{ "wave": "sine", "freq": [700, 1400], "dur": 0.12, "vol": 0.12 }] },
+    "confirm": { "fileVol": 0.1, "gap": 0.2, "jitter": 0, "layers": [{ "wave": "triangle", "freq": [660, 660], "dur": 0.1, "vol": 0.12 }, { "wave": "triangle", "freq": [990, 990], "dur": 0.2, "vol": 0.12, "delay": 0.09 }] },
+    "click": { "fileVol": 0.11, "gap": 0.03, "jitter": 0, "layers": [{ "wave": "square", "freq": [1100, 900], "dur": 0.03, "vol": 0.06, "filter": 4000 }] },
+    "level": { "gap": 0.5, "jitter": 0, "layers": [{ "wave": "sine", "freq": [220, 440], "dur": 0.5, "vol": 0.12, "attack": 0.15 }] },
+    "victory": { "fileVol": 0.08, "gap": 1, "jitter": 0, "layers": [{ "wave": "triangle", "freq": [523, 523], "dur": 0.2, "vol": 0.14 }, { "wave": "triangle", "freq": [659, 659], "dur": 0.2, "vol": 0.14, "delay": 0.18 }, { "wave": "triangle", "freq": [784, 784], "dur": 0.2, "vol": 0.14, "delay": 0.36 }, { "wave": "triangle", "freq": [1046, 1046], "dur": 0.6, "vol": 0.14, "delay": 0.54 }] },
+    "defeat": { "fileVol": 0.09, "gap": 1, "jitter": 0, "layers": [{"wave": "sine", "freq": [64, 50], "dur": 0.13, "vol": 0.3, "attack": 0.01, "delay": 0}, {"wave": "sine", "freq": [58, 44], "dur": 0.16, "vol": 0.2, "attack": 0.01, "delay": 0.2}, {"wave": "sine", "freq": [64, 50], "dur": 0.13, "vol": 0.28, "attack": 0.01, "delay": 0.85}, {"wave": "sine", "freq": [58, 44], "dur": 0.16, "vol": 0.18, "attack": 0.01, "delay": 1.05}, {"wave": "sine", "freq": [64, 50], "dur": 0.13, "vol": 0.22, "attack": 0.01, "delay": 1.85}, {"wave": "sine", "freq": [58, 44], "dur": 0.16, "vol": 0.14, "attack": 0.01, "delay": 2.05}] },
+    "death_hit": { "fileVol": 0.2, "gap": 1, "jitter": 0, "layers": [{"wave": "sine", "freq": [150, 40], "dur": 0.45, "vol": 0.5, "attack": 0.003}, {"wave": "noise", "freq": [0, 0], "dur": 0.12, "vol": 0.3, "filter": 4000, "attack": 0.001}] },
+    "tinnitus": { "fileVol": 0.1, "gap": 1, "jitter": 0, "layers": [{"wave": "sine", "freq": [3200, 3200], "dur": 1.5, "vol": 0.03, "attack": 0.4}] },
+    "heartbeat": { "fileVol": 0.15, "gap": 0.5, "jitter": 0, "layers": [{"wave": "sine", "freq": [64, 50], "dur": 0.13, "vol": 0.35, "attack": 0.01, "delay": 0}, {"wave": "sine", "freq": [58, 44], "dur": 0.16, "vol": 0.25, "attack": 0.01, "delay": 0.2}] },
+    "death_pull": { "fileVol": 0.1, "gap": 1, "jitter": 0, "layers": [{"wave": "noise", "freq": [0, 0], "dur": 0.9, "vol": 0.07, "filter": 1200, "filterType": "bandpass", "q": 1.5, "attack": 0.5}, {"wave": "sine", "freq": [110, 60], "dur": 1.1, "vol": 0.08, "attack": 0.3}] },
+    "death_whoosh": { "fileVol": 0.1, "gap": 1, "jitter": 0, "layers": [{"wave": "noise", "freq": [0, 0], "dur": 0.7, "vol": 0.06, "filter": 900, "filterType": "bandpass", "q": 1.2, "attack": 0.1}] },
+    "crt_off": { "fileVol": 0.15, "gap": 1, "jitter": 0, "layers": [{"wave": "sawtooth", "freq": [1100, 50], "dur": 0.5, "vol": 0.09, "filter": 2500}, {"wave": "noise", "freq": [0, 0], "dur": 0.3, "vol": 0.05, "filter": 3000, "filterType": "bandpass", "q": 2}, {"wave": "sine", "freq": [7000, 6500], "dur": 0.25, "vol": 0.035, "delay": 0.45}, {"wave": "noise", "freq": [0, 0], "dur": 0.07, "vol": 0.25, "filter": 600, "delay": 0.65}, {"wave": "sine", "freq": [60, 40], "dur": 0.16, "vol": 0.2, "delay": 0.65}] },
+    "kill_tick": { "fileVol": 0.14, "maxVoices": 3, "gap": 0.02, "jitter": 0, "layers": [{ "wave": "square", "freq": [1046, 1046], "dur": 0.035, "vol": 0.045, "filter": 6000 }, { "wave": "sine", "freq": [2093, 2093], "dur": 0.03, "vol": 0.03 }] },
+    "milestone": { "fileVol": 0.12, "gap": 0.5, "jitter": 0, "layers": [{ "wave": "sine", "freq": [130, 65], "dur": 0.25, "vol": 0.16 }, { "wave": "triangle", "freq": [523, 523], "dur": 0.18, "vol": 0.12 }, { "wave": "triangle", "freq": [659, 659], "dur": 0.18, "vol": 0.12, "delay": 0.08 }, { "wave": "triangle", "freq": [784, 784], "dur": 0.2, "vol": 0.12, "delay": 0.16 }, { "wave": "triangle", "freq": [1046, 1046], "dur": 0.55, "vol": 0.13, "delay": 0.24 }, { "wave": "square", "freq": [1046, 1046], "dur": 0.45, "vol": 0.04, "filter": 3000, "delay": 0.24 }, { "wave": "sine", "freq": [2093, 2093], "dur": 0.45, "vol": 0.04, "delay": 0.32 }, { "wave": "noise", "freq": [0, 0], "dur": 0.35, "vol": 0.05, "attack": 0.05, "filter": 9000, "delay": 0.24 }] },
+    "timer_tick": { "fileVol": 0.15, "gap": 0.3, "jitter": 0, "layers": [{ "wave": "sine", "freq": [1500, 1400], "dur": 0.05, "vol": 0.1 }, { "wave": "square", "freq": [750, 750], "dur": 0.03, "vol": 0.04, "filter": 2000 }] },
+    "time_up": { "fileVol": 0.13, "gap": 1, "jitter": 0, "layers": [{ "wave": "square", "freq": [440, 220], "dur": 0.5, "vol": 0.12, "filter": 1800 }, { "wave": "sawtooth", "freq": [330, 165], "dur": 0.5, "vol": 0.09, "filter": 1500 }, { "wave": "noise", "freq": [0, 0], "dur": 0.3, "vol": 0.08, "filter": 2000 }] },
+    "survive_clear": { "fileVol": 0.1, "gap": 1, "jitter": 0, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.8, "vol": 0.18, "attack": 0.25, "filter": 4000 }, { "wave": "sine", "freq": [200, 1600], "dur": 0.6, "vol": 0.08, "attack": 0.1 }, { "wave": "triangle", "freq": [659, 659], "dur": 0.5, "vol": 0.1, "delay": 0.45 }, { "wave": "triangle", "freq": [988, 988], "dur": 0.6, "vol": 0.08, "delay": 0.45 }] },
+    "objective": { "fileVol": 0.08, "gap": 1, "jitter": 0, "layers": [{ "wave": "triangle", "freq": [392, 392], "dur": 0.18, "vol": 0.12 }, { "wave": "triangle", "freq": [523, 523], "dur": 0.35, "vol": 0.12, "delay": 0.15 }, { "wave": "sawtooth", "freq": [196, 196], "dur": 0.5, "vol": 0.05, "attack": 0.05, "filter": 900 }] },
+    "alert": { "fileVol": 0.12, "gap": 2, "jitter": 0, "layers": [{ "wave": "square", "freq": [660, 660], "dur": 0.2, "vol": 0.1, "filter": 2600 }, { "wave": "square", "freq": [440, 440], "dur": 0.2, "vol": 0.1, "filter": 2600, "delay": 0.24 }, { "wave": "square", "freq": [660, 660], "dur": 0.2, "vol": 0.1, "filter": 2600, "delay": 0.48 }, { "wave": "square", "freq": [440, 440], "dur": 0.2, "vol": 0.1, "filter": 2600, "delay": 0.72 }, { "wave": "sine", "freq": [70, 50], "dur": 1.0, "vol": 0.22, "attack": 0.1 }] },
+    "elite_intro": { "fileVol": 0.17, "gap": 1, "jitter": 0, "layers": [{ "wave": "sine", "freq": [55, 40], "dur": 1.0, "vol": 0.3 }, { "wave": "sawtooth", "freq": [110, 55], "dur": 1.0, "vol": 0.2, "filter": 900 }, { "wave": "sawtooth", "freq": [220, 220], "dur": 0.7, "vol": 0.05, "filter": 1600, "delay": 0.05 }, { "wave": "sawtooth", "freq": [233, 233], "dur": 0.7, "vol": 0.05, "filter": 1600, "delay": 0.05 }, { "wave": "noise", "freq": [0, 0], "dur": 0.6, "vol": 0.12, "attack": 0.3, "filter": 1200 }] },
+    "boss_intro": { "fileVol": 0.19, "gap": 2, "jitter": 0, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 1.8, "vol": 0.2, "attack": 0.6, "filter": 900 }, { "wave": "sine", "freq": [65, 30], "dur": 2.0, "vol": 0.3, "attack": 0.4 }, { "wave": "sawtooth", "freq": [65, 65], "dur": 1.8, "vol": 0.12, "attack": 0.3, "filter": 600 }, { "wave": "sawtooth", "freq": [98, 98], "dur": 1.8, "vol": 0.09, "attack": 0.3, "filter": 700 }, { "wave": "square", "freq": [131, 123], "dur": 1.6, "vol": 0.05, "filter": 1200, "delay": 0.2 }, { "wave": "sine", "freq": [120, 35], "dur": 0.8, "vol": 0.35, "delay": 1.0 }, { "wave": "noise", "freq": [0, 0], "dur": 0.6, "vol": 0.25, "filter": 1500, "delay": 1.0 }] },
+    "drop": { "fileVol": 0.14, "gap": 0.15, "jitter": 0.05, "layers": [{ "wave": "triangle", "freq": [600, 200], "dur": 0.12, "vol": 0.12 }, { "wave": "sine", "freq": [1200, 1800], "dur": 0.15, "vol": 0.07, "delay": 0.08 }, { "wave": "noise", "freq": [0, 0], "dur": 0.06, "vol": 0.06, "filter": 3000 }] },
+    "plate": { "fileVol": 0.11, "gap": 0.2, "jitter": 0.05, "layers": [{ "wave": "square", "freq": [300, 180], "dur": 0.06, "vol": 0.12, "filter": 1500 }, { "wave": "sine", "freq": [900, 900], "dur": 0.08, "vol": 0.06, "delay": 0.05 }, { "wave": "noise", "freq": [0, 0], "dur": 0.04, "vol": 0.06, "filter": 2500 }] },
+    "burner": { "fileVol": 0.17, "gap": 0.4, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.7, "vol": 0.25, "attack": 0.08, "filter": 1200 }, { "wave": "sine", "freq": [70, 120], "dur": 0.5, "vol": 0.2, "attack": 0.05 }, { "wave": "sawtooth", "freq": [90, 160], "dur": 0.6, "vol": 0.06, "attack": 0.1, "filter": 700 }] },
+    "steam": { "fileVol": 0.12, "gap": 0.3, "jitter": 0.08, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.9, "vol": 0.2, "attack": 0.05, "filter": 7000 }, { "wave": "noise", "freq": [0, 0], "dur": 0.5, "vol": 0.08, "attack": 0.02, "filter": 2000 }] },
+    "exit_open": { "gap": 0.5, "jitter": 0, "layers": [{ "wave": "sawtooth", "freq": [70, 120], "dur": 0.9, "vol": 0.1, "attack": 0.08, "filter": 700 }, { "wave": "square", "freq": [180, 180], "dur": 0.05, "vol": 0.06, "filter": 1500, "delay": 0.32 }, { "wave": "square", "freq": [160, 160], "dur": 0.05, "vol": 0.06, "filter": 1500, "delay": 1.05 }] },
+    "exit_sink": { "gap": 0.5, "jitter": 0, "layers": [{ "wave": "sine", "freq": [140, 45], "dur": 0.25, "vol": 0.22 }, { "wave": "noise", "freq": [0, 0], "dur": 0.08, "vol": 0.1, "filter": 1800 }, { "wave": "sawtooth", "freq": [110, 60], "dur": 0.6, "vol": 0.07, "attack": 0.1, "filter": 500, "delay": 0.05 }] },
+    "pipe_burst": { "gap": 0.15, "jitter": 0.06, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.12, "vol": 0.4, "filter": 3000 }, { "wave": "sine", "freq": [160, 50], "dur": 0.25, "vol": 0.3 }, { "wave": "triangle", "freq": [1400, 900], "dur": 0.35, "vol": 0.07 }, { "wave": "noise", "freq": [0, 0], "dur": 1.6, "vol": 0.32, "attack": 0.02, "filter": 3500, "filterType": "highpass", "delay": 0.03 }, { "wave": "noise", "freq": [0, 0], "dur": 1.1, "vol": 0.16, "attack": 0.05, "filter": 2600, "filterType": "bandpass", "q": 6, "delay": 0.05 }] },
+    "motor_blast": { "gap": 0.2, "jitter": 0.05, "layers": [{ "wave": "square", "freq": [1800, 120], "dur": 0.18, "vol": 0.1, "filter": 5000 }, { "wave": "noise", "freq": [0, 0], "dur": 0.15, "vol": 0.2, "filter": 4000, "filterType": "bandpass", "q": 2 }, { "wave": "sawtooth", "freq": [100, 55], "dur": 0.25, "vol": 0.07, "filter": 600 }, { "wave": "noise", "freq": [0, 0], "dur": 0.8, "vol": 0.5, "filter": 1000, "delay": 0.05 }, { "wave": "sine", "freq": [110, 28], "dur": 0.7, "vol": 0.5, "delay": 0.05 }, { "wave": "triangle", "freq": [520, 260], "dur": 0.3, "vol": 0.08, "delay": 0.18 }] },
+    "panel_rip": { "gap": 0.15, "jitter": 0.06, "layers": [{ "wave": "sawtooth", "freq": [900, 280], "dur": 0.35, "vol": 0.12, "filter": 1500, "filterType": "bandpass", "q": 3 }, { "wave": "noise", "freq": [0, 0], "dur": 0.25, "vol": 0.25, "filter": 3000, "filterType": "bandpass", "q": 1.5 }, { "wave": "triangle", "freq": [2200, 1800], "dur": 0.3, "vol": 0.06, "delay": 0.05 }, { "wave": "noise", "freq": [0, 0], "dur": 0.15, "vol": 0.12, "filter": 5000, "filterType": "highpass", "delay": 0.08 }, { "wave": "noise", "freq": [0, 0], "dur": 0.12, "vol": 0.2, "filter": 2000, "delay": 0.28 }] },
+    "hydraulic_burst": { "gap": 0.15, "jitter": 0.06, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.08, "vol": 0.4, "filter": 2500 }, { "wave": "sine", "freq": [120, 45], "dur": 0.2, "vol": 0.3 }, { "wave": "noise", "freq": [0, 0], "dur": 0.9, "vol": 0.26, "attack": 0.02, "filter": 1200, "filterType": "bandpass", "q": 1.5, "delay": 0.03 }, { "wave": "noise", "freq": [0, 0], "dur": 0.6, "vol": 0.14, "attack": 0.04, "filter": 500, "delay": 0.05 }, { "wave": "sine", "freq": [260, 160], "dur": 0.3, "vol": 0.05, "delay": 0.1 }] },
+    "crusher_break": { "gap": 0.2, "jitter": 0.05, "layers": [{ "wave": "sawtooth", "freq": [1500, 2300], "dur": 0.25, "vol": 0.08, "filter": 2000, "filterType": "bandpass", "q": 4 }, { "wave": "square", "freq": [2400, 1200], "dur": 0.3, "vol": 0.05, "filter": 3000, "filterType": "bandpass", "q": 6, "delay": 0.05 }, { "wave": "noise", "freq": [0, 0], "dur": 0.12, "vol": 0.35, "filter": 4000 }, { "wave": "sine", "freq": [90, 35], "dur": 0.4, "vol": 0.35 }, { "wave": "triangle", "freq": [700, 350], "dur": 0.35, "vol": 0.1, "delay": 0.12 }, { "wave": "triangle", "freq": [1100, 600], "dur": 0.3, "vol": 0.06, "delay": 0.22 }] },
+    "hrok_tear": { "gap": 0.5, "jitter": 0.03, "layers": [{ "wave": "sawtooth", "freq": [80, 50], "dur": 0.9, "vol": 0.16, "attack": 0.1, "filter": 500 }, { "wave": "sawtooth", "freq": [1000, 1800], "dur": 0.75, "vol": 0.07, "attack": 0.2, "filter": 1800, "filterType": "bandpass", "q": 6 }, { "wave": "noise", "freq": [0, 0], "dur": 0.85, "vol": 0.16, "attack": 0.3, "filter": 3500, "filterType": "bandpass", "q": 2 }, { "wave": "triangle", "freq": [2600, 2100], "dur": 0.3, "vol": 0.04, "delay": 0.28 }, { "wave": "triangle", "freq": [2900, 2300], "dur": 0.3, "vol": 0.05, "delay": 0.56 }] },
+    "hrok_collapse": { "gap": 0.5, "jitter": 0.02, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.08, "vol": 0.35, "filter": 5000 }, { "wave": "square", "freq": [900, 180], "dur": 0.12, "vol": 0.07, "filter": 2500 }, { "wave": "sine", "freq": [75, 24], "dur": 1.0, "vol": 0.55, "delay": 0.22 }, { "wave": "noise", "freq": [0, 0], "dur": 1.1, "vol": 0.45, "filter": 900, "delay": 0.22 }, { "wave": "triangle", "freq": [480, 300], "dur": 0.3, "vol": 0.09, "delay": 0.3 }, { "wave": "triangle", "freq": [720, 430], "dur": 0.25, "vol": 0.07, "delay": 0.42 }, { "wave": "triangle", "freq": [350, 240], "dur": 0.3, "vol": 0.07, "delay": 0.56 }] },
+    "hrok_unfold": { "gap": 0.5, "jitter": 0.03, "layers": [{ "wave": "sine", "freq": [95, 30], "dur": 0.4, "vol": 0.45 }, { "wave": "noise", "freq": [0, 0], "dur": 0.2, "vol": 0.3, "filter": 1200 }, { "wave": "sawtooth", "freq": [160, 320], "dur": 0.6, "vol": 0.06, "attack": 0.05, "filter": 700, "delay": 0.06 }, { "wave": "noise", "freq": [0, 0], "dur": 0.6, "vol": 0.14, "attack": 0.03, "filter": 2600, "filterType": "bandpass", "q": 1.2, "delay": 0.08 }, { "wave": "square", "freq": [320, 290], "dur": 0.07, "vol": 0.08, "filter": 2000, "delay": 0.47 }, { "wave": "noise", "freq": [0, 0], "dur": 0.15, "vol": 0.12, "filter": 4000, "filterType": "highpass", "delay": 0.48 }, { "wave": "square", "freq": [260, 240], "dur": 0.07, "vol": 0.08, "filter": 2000, "delay": 0.65 }, { "wave": "noise", "freq": [0, 0], "dur": 0.15, "vol": 0.12, "filter": 4000, "filterType": "highpass", "delay": 0.66 }] },
+    "crusher_spinup": { "gap": 0.5, "jitter": 0.02, "layers": [{ "wave": "sawtooth", "freq": [70, 420], "dur": 0.9, "vol": 0.1, "attack": 0.15, "filter": 1400 }, { "wave": "square", "freq": [140, 840], "dur": 0.85, "vol": 0.03, "attack": 0.25, "filter": 2500, "filterType": "bandpass", "q": 3 }, { "wave": "noise", "freq": [0, 0], "dur": 0.9, "vol": 0.12, "attack": 0.65, "filter": 2200, "filterType": "bandpass", "q": 1.5 }] },
+    "tower_hit": { "fileVol": 0.1, "gap": 0.15, "jitter": 0.04, "layers": [{ "wave": "square", "freq": [520, 500], "dur": 0.35, "vol": 0.08, "filter": 3000 }, { "wave": "triangle", "freq": [763, 750], "dur": 0.4, "vol": 0.08 }, { "wave": "noise", "freq": [0, 0], "dur": 0.1, "vol": 0.12, "filter": 2500 }, { "wave": "sine", "freq": [110, 60], "dur": 0.2, "vol": 0.15 }] },
+    "tower_down": { "fileVol": 0.15, "gap": 0.5, "jitter": 0, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 1.2, "vol": 0.3, "filter": 1000 }, { "wave": "sine", "freq": [80, 30], "dur": 1.0, "vol": 0.35 }, { "wave": "square", "freq": [400, 90], "dur": 0.7, "vol": 0.06, "filter": 1500 }, { "wave": "triangle", "freq": [300, 280], "dur": 0.8, "vol": 0.06, "delay": 0.15 }] },
+    "enemy_shoot": { "fileVol": 0.06, "maxVoices": 4, "gap": 0.06, "jitter": 0.1, "layers": [{ "wave": "triangle", "freq": [700, 350], "dur": 0.08, "vol": 0.07 }, { "wave": "noise", "freq": [0, 0], "dur": 0.03, "vol": 0.03, "filter": 2500 }] },
+    "enemy_lob": { "fileVol": 0.09, "gap": 0.1, "jitter": 0.08, "layers": [{ "wave": "sine", "freq": [180, 420], "dur": 0.14, "vol": 0.12 }, { "wave": "noise", "freq": [0, 0], "dur": 0.1, "vol": 0.06, "filter": 900 }] },
+    "enemy_charge": { "fileVol": 0.1, "gap": 0.15, "jitter": 0.05, "layers": [{ "wave": "sawtooth", "freq": [80, 220], "dur": 0.35, "vol": 0.12, "attack": 0.05, "filter": 800 }, { "wave": "noise", "freq": [0, 0], "dur": 0.35, "vol": 0.1, "attack": 0.1, "filter": 1800 }] },
+    "enemy_slam": { "fileVol": 0.19, "gap": 0.08, "jitter": 0.05, "layers": [{ "wave": "sine", "freq": [110, 35], "dur": 0.4, "vol": 0.35 }, { "wave": "noise", "freq": [0, 0], "dur": 0.3, "vol": 0.2, "filter": 900 }, { "wave": "triangle", "freq": [220, 80], "dur": 0.15, "vol": 0.08 }] },
+    "enemy_beam": { "fileVol": 0.05, "gap": 0.2, "jitter": 0.03, "layers": [{ "wave": "sawtooth", "freq": [220, 240], "dur": 0.6, "vol": 0.08, "attack": 0.03, "filter": 2200 }, { "wave": "sine", "freq": [880, 900], "dur": 0.6, "vol": 0.06 }, { "wave": "noise", "freq": [0, 0], "dur": 0.3, "vol": 0.05, "filter": 5000 }] },
+    "enemy_flame": { "fileVol": 0.1, "gap": 0.3, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.6, "vol": 0.2, "attack": 0.08, "filter": 1600 }, { "wave": "sawtooth", "freq": [60, 75], "dur": 0.6, "vol": 0.08, "attack": 0.1, "filter": 400 }] },
+    "enemy_stun": { "fileVol": 0.07, "gap": 0.15, "jitter": 0.05, "layers": [{ "wave": "square", "freq": [300, 150], "dur": 0.1, "vol": 0.12, "filter": 1500 }, { "wave": "noise", "freq": [0, 0], "dur": 0.08, "vol": 0.1, "filter": 2000 }, { "wave": "sine", "freq": [1200, 900], "dur": 0.25, "vol": 0.05, "delay": 0.1 }, { "wave": "sine", "freq": [1500, 1100], "dur": 0.25, "vol": 0.04, "delay": 0.22 }] },
+    "enemy_vent": { "fileVol": 0.12, "gap": 0.3, "jitter": 0, "layers": [{ "wave": "triangle", "freq": [660, 660], "dur": 0.12, "vol": 0.1 }, { "wave": "triangle", "freq": [990, 990], "dur": 0.25, "vol": 0.1, "delay": 0.1 }, { "wave": "noise", "freq": [0, 0], "dur": 0.3, "vol": 0.05, "attack": 0.05, "filter": 4000 }] },
+    "enemy_shield": { "fileVol": 0.07, "gap": 0.07, "jitter": 0.1, "layers": [{ "wave": "square", "freq": [2200, 1800], "dur": 0.05, "vol": 0.06, "filter": 7000 }, { "wave": "triangle", "freq": [1400, 1300], "dur": 0.12, "vol": 0.06 }] },
+    "enemy_heal": { "fileVol": 0.07, "gap": 0.3, "jitter": 0.03, "layers": [{ "wave": "sine", "freq": [500, 900], "dur": 0.35, "vol": 0.06, "attack": 0.08 }, { "wave": "sine", "freq": [750, 1350], "dur": 0.35, "vol": 0.04, "attack": 0.08, "delay": 0.05 }] },
+    "enemy_summon": { "fileVol": 0.1, "gap": 0.25, "jitter": 0.05, "layers": [{ "wave": "sine", "freq": [200, 600], "dur": 0.4, "vol": 0.08, "attack": 0.1 }, { "wave": "sawtooth", "freq": [150, 450], "dur": 0.4, "vol": 0.04, "attack": 0.1, "filter": 1200 }, { "wave": "noise", "freq": [0, 0], "dur": 0.4, "vol": 0.05, "attack": 0.2, "filter": 2000 }] },
+    "enemy_burrow": { "fileVol": 0.13, "gap": 0.2, "jitter": 0.08, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.5, "vol": 0.2, "attack": 0.03, "filter": 700 }, { "wave": "sine", "freq": [90, 40], "dur": 0.4, "vol": 0.15 }] },
+    "enemy_wave": { "fileVol": 0.14, "gap": 0.12, "jitter": 0.04, "layers": [{ "wave": "sine", "freq": [160, 50], "dur": 0.5, "vol": 0.25 }, { "wave": "noise", "freq": [0, 0], "dur": 0.45, "vol": 0.15, "attack": 0.02, "filter": 1800 }, { "wave": "triangle", "freq": [400, 200], "dur": 0.3, "vol": 0.06 }] },
+    "collapse_warn": { "fileVol": 0.14, "gap": 2, "jitter": 0, "layers": [{ "wave": "sawtooth", "freq": [55, 220], "dur": 4.0, "vol": 0.12, "attack": 3.5, "filter": 1200 }, { "wave": "sine", "freq": [110, 440], "dur": 4.0, "vol": 0.1, "attack": 3.5 }, { "wave": "noise", "freq": [0, 0], "dur": 4.0, "vol": 0.1, "attack": 3.6, "filter": 2500 }] },
+    "heat_warn": { "fileVol": 0.13, "gap": 1, "jitter": 0, "layers": [{ "wave": "sawtooth", "freq": [70, 180], "dur": 2.0, "vol": 0.1, "attack": 1.7, "filter": 900 }, { "wave": "noise", "freq": [0, 0], "dur": 2.0, "vol": 0.12, "attack": 1.8, "filter": 3000 }] },
+    "collapse_break": { "fileVol": 0.09, "gap": 1, "jitter": 0, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.6, "vol": 0.25, "filter": 5000 }, { "wave": "square", "freq": [1200, 300], "dur": 0.3, "vol": 0.06, "filter": 4000 }, { "wave": "triangle", "freq": [523, 523], "dur": 0.4, "vol": 0.1, "delay": 0.1 }, { "wave": "triangle", "freq": [659, 659], "dur": 0.4, "vol": 0.1, "delay": 0.1 }, { "wave": "triangle", "freq": [784, 784], "dur": 0.6, "vol": 0.1, "delay": 0.1 }, { "wave": "triangle", "freq": [1046, 1046], "dur": 0.6, "vol": 0.1, "delay": 0.25 }] },
+    "heat_wave": { "fileVol": 0.12, "gap": 0.5, "jitter": 0, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 1.0, "vol": 0.28, "attack": 0.05, "filter": 1400 }, { "wave": "sine", "freq": [90, 45], "dur": 0.8, "vol": 0.3 }, { "wave": "sawtooth", "freq": [120, 60], "dur": 0.9, "vol": 0.1, "filter": 600 }] },
+    "whale_call": { "gap": 1.2, "jitter": 0.03, "layers": [{ "wave": "sawtooth", "freq": [72, 52], "dur": 1.8, "vol": 0.24, "attack": 0.35, "filter": 650 }, { "wave": "sine", "freq": [145, 108], "dur": 1.7, "vol": 0.16, "attack": 0.3 }, { "wave": "triangle", "freq": [580, 530], "dur": 1.3, "vol": 0.035, "attack": 0.2, "delay": 0.12 }, { "wave": "triangle", "freq": [870, 800], "dur": 1.1, "vol": 0.025, "attack": 0.2, "delay": 0.18 }, { "wave": "noise", "freq": [0, 0], "dur": 1.5, "vol": 0.08, "attack": 0.5, "filter": 600 }] },
+    "whale_charge": { "gap": 0.5, "jitter": 0.03, "layers": [{ "wave": "sine", "freq": [55, 210], "dur": 1.0, "vol": 0.26, "attack": 0.75 }, { "wave": "noise", "freq": [0, 0], "dur": 1.0, "vol": 0.14, "attack": 0.7, "filter": 420, "filterType": "bandpass", "q": 2 }, { "wave": "triangle", "freq": [110, 320], "dur": 0.95, "vol": 0.05, "attack": 0.7 }] },
+    "whale_breach": { "gap": 0.25, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.5, "vol": 0.34, "filter": 2600 }, { "wave": "sine", "freq": [140, 45], "dur": 0.35, "vol": 0.36 }, { "wave": "noise", "freq": [0, 0], "dur": 0.9, "vol": 0.2, "attack": 0.03, "filter": 1200, "filterType": "bandpass", "q": 1, "delay": 0.05 }, { "wave": "noise", "freq": [0, 0], "dur": 0.6, "vol": 0.08, "filter": 5000, "filterType": "highpass", "delay": 0.12 }] },
+    "whale_scrape": { "gap": 0.4, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.7, "vol": 0.2, "attack": 0.03, "filter": 2800, "filterType": "bandpass", "q": 3 }, { "wave": "sawtooth", "freq": [180, 120], "dur": 0.7, "vol": 0.06, "filter": 1200 }, { "wave": "square", "freq": [2200, 1900], "dur": 0.6, "vol": 0.025, "filter": 4000, "filterType": "bandpass", "q": 6 }] },
+    "whale_strand": { "gap": 0.5, "jitter": 0.03, "layers": [{ "wave": "sine", "freq": [100, 30], "dur": 0.5, "vol": 0.5 }, { "wave": "noise", "freq": [0, 0], "dur": 0.4, "vol": 0.3, "filter": 800 }, { "wave": "triangle", "freq": [220, 70], "dur": 0.2, "vol": 0.1 }, { "wave": "sawtooth", "freq": [420, 240], "dur": 0.8, "vol": 0.06, "attack": 0.1, "filter": 1200, "delay": 0.25 }, { "wave": "sine", "freq": [840, 470], "dur": 0.7, "vol": 0.03, "attack": 0.1, "delay": 0.3 }] },
+    "whale_dive": { "gap": 0.12, "jitter": 0.08, "layers": [{ "wave": "sine", "freq": [300, 90], "dur": 0.15, "vol": 0.25 }, { "wave": "sine", "freq": [420, 120], "dur": 0.12, "vol": 0.2, "delay": 0.12 }, { "wave": "noise", "freq": [0, 0], "dur": 0.35, "vol": 0.12, "filter": 500, "filterType": "bandpass", "q": 3 }] },
+    "whale_bite": { "gap": 0.2, "jitter": 0.04, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.04, "vol": 0.3, "filter": 3000, "filterType": "highpass" }, { "wave": "square", "freq": [1800, 900], "dur": 0.06, "vol": 0.12, "filter": 5000 }, { "wave": "triangle", "freq": [2600, 2500], "dur": 0.25, "vol": 0.05, "delay": 0.01 }, { "wave": "sine", "freq": [160, 60], "dur": 0.2, "vol": 0.3 }, { "wave": "noise", "freq": [0, 0], "dur": 0.5, "vol": 0.15, "filter": 1500, "delay": 0.03 }] },
+    "whale_inhale": { "gap": 0.4, "jitter": 0.03, "layers": [{ "wave": "sine", "freq": [300, 1400], "dur": 0.7, "vol": 0.06, "attack": 0.55 }, { "wave": "noise", "freq": [0, 0], "dur": 0.7, "vol": 0.12, "attack": 0.6, "filter": 3000, "filterType": "highpass" }, { "wave": "noise", "freq": [0, 0], "dur": 0.6, "vol": 0.08, "attack": 0.45, "filter": 1800, "filterType": "bandpass", "q": 2 }] },
+    "whale_slap": { "gap": 0.2, "jitter": 0.05, "layers": [{ "wave": "sine", "freq": [120, 40], "dur": 0.3, "vol": 0.4 }, { "wave": "noise", "freq": [0, 0], "dur": 0.08, "vol": 0.35, "filter": 3000 }, { "wave": "noise", "freq": [0, 0], "dur": 0.7, "vol": 0.22, "attack": 0.02, "filter": 1000, "filterType": "bandpass", "q": 0.8, "delay": 0.03 }, { "wave": "noise", "freq": [0, 0], "dur": 0.5, "vol": 0.08, "filter": 4500, "filterType": "highpass", "delay": 0.1 }] },
+    "whale_swish": { "gap": 0.3, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.45, "vol": 0.22, "attack": 0.25, "filter": 900, "filterType": "bandpass", "q": 1.2 }, { "wave": "noise", "freq": [0, 0], "dur": 0.35, "vol": 0.08, "attack": 0.2, "filter": 2200, "filterType": "bandpass", "q": 2, "delay": 0.05 }] },
+    "whale_geyser": { "gap": 0.1, "jitter": 0, "layers": [{ "wave": "sine", "freq": [180, 55], "dur": 0.3, "vol": 0.4 }, { "wave": "noise", "freq": [0, 0], "dur": 0.25, "vol": 0.25, "filter": 1200 }, { "wave": "noise", "freq": [0, 0], "dur": 0.6, "vol": 0.12, "attack": 0.04, "filter": 4000, "filterType": "highpass", "delay": 0.04 }] },
+    "whale_boil": { "gap": 1.2, "jitter": 0.06, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 2.0, "vol": 0.18, "attack": 0.5, "filter": 300 }, { "wave": "sine", "freq": [55, 50], "dur": 2.0, "vol": 0.08, "attack": 0.6 }, { "wave": "noise", "freq": [0, 0], "dur": 1.8, "vol": 0.06, "attack": 0.4, "filter": 700, "filterType": "bandpass", "q": 4, "delay": 0.2 }] },
+    "whale_vent": { "gap": 1, "jitter": 0, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 2.0, "vol": 0.2, "attack": 0.03, "filter": 3500, "filterType": "highpass" }, { "wave": "noise", "freq": [0, 0], "dur": 1.6, "vol": 0.12, "filter": 2500, "filterType": "bandpass", "q": 1 }, { "wave": "sine", "freq": [900, 200], "dur": 1.6, "vol": 0.04 }] },
+    "seep_horn": { "gap": 2, "jitter": 0, "layers": [{ "wave": "sawtooth", "freq": [98, 104], "dur": 1.8, "vol": 0.18, "attack": 0.3, "filter": 700 }, { "wave": "sawtooth", "freq": [147, 156], "dur": 1.7, "vol": 0.08, "attack": 0.35, "filter": 900 }, { "wave": "noise", "freq": [0, 0], "dur": 1.6, "vol": 0.05, "attack": 0.4, "filter": 500, "filterType": "bandpass", "q": 2 }] },
+    "seep_drums": { "gap": 1, "jitter": 0, "layers": [{ "wave": "sine", "freq": [90, 42], "dur": 0.35, "vol": 0.42 }, { "wave": "noise", "freq": [0, 0], "dur": 0.12, "vol": 0.18, "filter": 900 }, { "wave": "sine", "freq": [90, 42], "dur": 0.35, "vol": 0.42, "delay": 0.4 }, { "wave": "noise", "freq": [0, 0], "dur": 0.12, "vol": 0.18, "filter": 900, "delay": 0.4 }, { "wave": "sine", "freq": [100, 40], "dur": 0.5, "vol": 0.55, "delay": 0.8 }, { "wave": "noise", "freq": [0, 0], "dur": 0.18, "vol": 0.24, "filter": 1100, "delay": 0.8 }] },
+    "seep_warcry": { "gap": 0.8, "jitter": 0.04, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.6, "vol": 0.2, "attack": 0.04, "filter": 650, "filterType": "bandpass", "q": 1.5 }, { "wave": "sawtooth", "freq": [190, 160], "dur": 0.55, "vol": 0.07, "attack": 0.03, "filter": 900 }, { "wave": "sawtooth", "freq": [240, 205], "dur": 0.5, "vol": 0.05, "attack": 0.05, "filter": 1100 }] },
+    "seep_ichimonji": { "gap": 0.5, "jitter": 0.03, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.9, "vol": 0.28, "attack": 0.02, "filter": 2400, "filterType": "bandpass", "q": 1.2 }, { "wave": "triangle", "freq": [1500, 900], "dur": 0.7, "vol": 0.05 }, { "wave": "sine", "freq": [140, 60], "dur": 0.3, "vol": 0.25 }] },
+    "seep_clang": { "gap": 0.3, "jitter": 0.04, "layers": [{ "wave": "square", "freq": [320, 140], "dur": 0.25, "vol": 0.14, "filter": 2500 }, { "wave": "triangle", "freq": [1250, 1180], "dur": 0.9, "vol": 0.07 }, { "wave": "noise", "freq": [0, 0], "dur": 0.2, "vol": 0.25, "filter": 4000 }, { "wave": "sine", "freq": [110, 50], "dur": 0.4, "vol": 0.3 }] },
+    "seep_armor": { "gap": 0.15, "jitter": 0.08, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.3, "vol": 0.28, "filter": 4500, "filterType": "highpass" }, { "wave": "square", "freq": [900, 260], "dur": 0.18, "vol": 0.08, "filter": 3000 }, { "wave": "triangle", "freq": [1700, 1600], "dur": 0.5, "vol": 0.05, "delay": 0.02 }] },
+    "seep_click": { "gap": 0.2, "jitter": 0.02, "layers": [{ "wave": "square", "freq": [2600, 1800], "dur": 0.03, "vol": 0.16, "filter": 6000 }, { "wave": "triangle", "freq": [3200, 3100], "dur": 0.18, "vol": 0.05, "delay": 0.01 }] },
+    "seep_iai": { "gap": 0.15, "jitter": 0.04, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.3, "vol": 0.3, "attack": 0.01, "filter": 5000, "filterType": "highpass" }, { "wave": "triangle", "freq": [2200, 1400], "dur": 0.45, "vol": 0.06, "delay": 0.05 }, { "wave": "noise", "freq": [0, 0], "dur": 0.25, "vol": 0.12, "filter": 1800, "filterType": "bandpass", "q": 2, "delay": 0.08 }] },
+    "seep_swish": { "gap": 0.1, "jitter": 0.08, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.18, "vol": 0.22, "attack": 0.05, "filter": 3000, "filterType": "bandpass", "q": 1.5 }, { "wave": "triangle", "freq": [1800, 1200], "dur": 0.15, "vol": 0.03 }] },
+    "seep_step": { "gap": 0.15, "jitter": 0.1, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.12, "vol": 0.14, "filter": 900 }, { "wave": "sine", "freq": [120, 70], "dur": 0.1, "vol": 0.12 }] },
+    "seep_ring": { "gap": 0.5, "jitter": 0, "layers": [{ "wave": "triangle", "freq": [1760, 1760], "dur": 1.1, "vol": 0.07, "attack": 0.02 }, { "wave": "triangle", "freq": [2640, 2640], "dur": 0.9, "vol": 0.04, "attack": 0.02 }, { "wave": "sine", "freq": [3520, 3520], "dur": 0.6, "vol": 0.02, "attack": 0.02 }] },
+    "seep_guard": { "gap": 0.2, "jitter": 0.06, "layers": [{ "wave": "square", "freq": [190, 120], "dur": 0.12, "vol": 0.1, "filter": 900 }, { "wave": "triangle", "freq": [640, 610], "dur": 0.35, "vol": 0.035 }, { "wave": "noise", "freq": [0, 0], "dur": 0.06, "vol": 0.12, "filter": 1500 }, { "wave": "sine", "freq": [95, 55], "dur": 0.22, "vol": 0.2 }] },
+    "seep_breath": { "gap": 0.5, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.7, "vol": 0.16, "attack": 0.15, "filter": 900, "filterType": "bandpass", "q": 0.8 }, { "wave": "noise", "freq": [0, 0], "dur": 0.6, "vol": 0.08, "attack": 0.2, "filter": 500 }] },
+    "seep_tear": { "gap": 0.5, "jitter": 0.04, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.35, "vol": 0.22, "attack": 0.01, "filter": 2500, "filterType": "highpass" }, { "wave": "noise", "freq": [0, 0], "dur": 0.25, "vol": 0.1, "filter": 1200, "filterType": "bandpass", "q": 3, "delay": 0.05 }, { "wave": "sine", "freq": [120, 60], "dur": 0.2, "vol": 0.15, "delay": 0.25 }] },
+    "seep_sheathe": { "gap": 0.5, "jitter": 0.02, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.18, "vol": 0.16, "attack": 0.03, "filter": 3500, "filterType": "bandpass", "q": 1.5 }, { "wave": "square", "freq": [2400, 1700], "dur": 0.03, "vol": 0.18, "filter": 6000, "delay": 0.18 }, { "wave": "triangle", "freq": [3000, 2900], "dur": 0.25, "vol": 0.05, "delay": 0.19 }] },
+    "seep_volley": { "gap": 0.5, "jitter": 0.04, "layers": [{ "wave": "triangle", "freq": [230, 170], "dur": 0.07, "vol": 0.12 }, { "wave": "triangle", "freq": [250, 180], "dur": 0.07, "vol": 0.1, "delay": 0.05 }, { "wave": "triangle", "freq": [210, 160], "dur": 0.07, "vol": 0.1, "delay": 0.1 }, { "wave": "triangle", "freq": [240, 175], "dur": 0.07, "vol": 0.08, "delay": 0.16 }, { "wave": "noise", "freq": [0, 0], "dur": 0.7, "vol": 0.16, "attack": 0.2, "filter": 2200, "filterType": "bandpass", "q": 1.2, "delay": 0.05 }] },
+    "seep_arrowrain": { "gap": 0.3, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.04, "vol": 0.16, "filter": 1600, "filterType": "bandpass", "q": 2 }, { "wave": "noise", "freq": [0, 0], "dur": 0.04, "vol": 0.14, "filter": 1300, "filterType": "bandpass", "q": 2, "delay": 0.03 }, { "wave": "noise", "freq": [0, 0], "dur": 0.04, "vol": 0.14, "filter": 1800, "filterType": "bandpass", "q": 2, "delay": 0.07 }, { "wave": "noise", "freq": [0, 0], "dur": 0.04, "vol": 0.12, "filter": 1400, "filterType": "bandpass", "q": 2, "delay": 0.11 }, { "wave": "noise", "freq": [0, 0], "dur": 0.04, "vol": 0.1, "filter": 1700, "filterType": "bandpass", "q": 2, "delay": 0.16 }, { "wave": "sine", "freq": [150, 60], "dur": 0.3, "vol": 0.14 }, { "wave": "noise", "freq": [0, 0], "dur": 0.5, "vol": 0.08, "attack": 0.05, "filter": 600, "delay": 0.05 }] },
+    "seep_echo": { "gap": 0.4, "jitter": 0.02, "layers": [{ "wave": "sine", "freq": [1320, 1250], "dur": 0.7, "vol": 0.05, "attack": 0.08 }, { "wave": "triangle", "freq": [880, 640], "dur": 0.55, "vol": 0.04, "attack": 0.05 }, { "wave": "noise", "freq": [0, 0], "dur": 0.45, "vol": 0.06, "attack": 0.2, "filter": 6000, "filterType": "highpass" }] },
+    "boss_takeover": { "gap": 2, "jitter": 0, "layers": [{ "wave": "sawtooth", "freq": [45, 90], "dur": 1.6, "vol": 0.18, "attack": 1.0, "filter": 700 }, { "wave": "square", "freq": [180, 720], "dur": 1.4, "vol": 0.04, "attack": 1.1, "filter": 2400 }, { "wave": "noise", "freq": [0, 0], "dur": 1.5, "vol": 0.08, "attack": 1.2, "filter": 3000, "filterType": "bandpass", "q": 4 }] },
+    "boss_cable": { "gap": 0.25, "jitter": 0.05, "layers": [{ "wave": "square", "freq": [140, 60], "dur": 0.18, "vol": 0.14, "filter": 1500 }, { "wave": "noise", "freq": [0, 0], "dur": 0.25, "vol": 0.2, "filter": 3500, "filterType": "bandpass", "q": 2 }, { "wave": "triangle", "freq": [900, 880], "dur": 0.4, "vol": 0.04, "delay": 0.05 }] },
+    "boss_fling": { "gap": 0.5, "jitter": 0.03, "layers": [{ "wave": "sawtooth", "freq": [90, 360], "dur": 0.5, "vol": 0.12, "attack": 0.35, "filter": 1400 }, { "wave": "noise", "freq": [0, 0], "dur": 0.4, "vol": 0.3, "attack": 0.02, "filter": 1800, "delay": 0.4 }, { "wave": "sine", "freq": [150, 50], "dur": 0.4, "vol": 0.4, "delay": 0.4 }] },
+    "boss_assemble": { "gap": 0.4, "jitter": 0.05, "layers": [{ "wave": "square", "freq": [1600, 1600], "dur": 0.04, "vol": 0.08, "filter": 4000 }, { "wave": "square", "freq": [1300, 1300], "dur": 0.04, "vol": 0.08, "filter": 4000, "delay": 0.12 }, { "wave": "square", "freq": [1900, 1900], "dur": 0.04, "vol": 0.08, "filter": 4000, "delay": 0.24 }, { "wave": "sine", "freq": [220, 110], "dur": 0.5, "vol": 0.12, "delay": 0.3 }] },
+    "boss_melt": { "gap": 0.8, "jitter": 0.02, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.7, "vol": 0.35, "filter": 2200 }, { "wave": "sine", "freq": [120, 35], "dur": 0.7, "vol": 0.45 }, { "wave": "sawtooth", "freq": [70, 40], "dur": 1.6, "vol": 0.14, "attack": 0.15, "filter": 600, "delay": 0.15 }, { "wave": "sine", "freq": [440, 220], "dur": 1.2, "vol": 0.05, "attack": 0.1, "delay": 0.2 }] },
+    "boss_siphon": { "gap": 1, "jitter": 0.02, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 2.5, "vol": 0.16, "attack": 0.4, "filter": 2600, "filterType": "highpass" }, { "wave": "sine", "freq": [600, 160], "dur": 2.5, "vol": 0.05, "attack": 0.3 }, { "wave": "noise", "freq": [0, 0], "dur": 2.2, "vol": 0.08, "attack": 0.5, "filter": 900, "filterType": "bandpass", "q": 3 }] },
+    "boss_freeze": { "gap": 0.5, "jitter": 0.03, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.08, "vol": 0.35, "filter": 6000, "filterType": "highpass" }, { "wave": "triangle", "freq": [2400, 1800], "dur": 0.5, "vol": 0.07, "delay": 0.03 }, { "wave": "triangle", "freq": [3200, 2600], "dur": 0.4, "vol": 0.05, "delay": 0.09 }, { "wave": "noise", "freq": [0, 0], "dur": 0.9, "vol": 0.14, "attack": 0.02, "filter": 4000, "filterType": "bandpass", "q": 2, "delay": 0.05 }] },
+    "boss_cutoff": { "gap": 0.4, "jitter": 0.02, "layers": [{ "wave": "sine", "freq": [300, 40], "dur": 0.5, "vol": 0.3 }, { "wave": "square", "freq": [120, 30], "dur": 0.4, "vol": 0.06, "filter": 900 }, { "wave": "noise", "freq": [0, 0], "dur": 0.15, "vol": 0.2, "filter": 2500 }] },
+    "boss_blades": { "gap": 0.6, "jitter": 0.03, "layers": [{ "wave": "sawtooth", "freq": [600, 1800], "dur": 0.6, "vol": 0.06, "attack": 0.3, "filter": 5000 }, { "wave": "noise", "freq": [0, 0], "dur": 1.0, "vol": 0.18, "attack": 0.2, "filter": 3200, "filterType": "bandpass", "q": 5 }, { "wave": "triangle", "freq": [2600, 2200], "dur": 0.9, "vol": 0.04, "attack": 0.2, "delay": 0.1 }] },
+    "boss_static": { "gap": 0.5, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.9, "vol": 0.18, "attack": 0.05, "filter": 2000, "filterType": "bandpass", "q": 1.5 }, { "wave": "square", "freq": [60, 60], "dur": 0.9, "vol": 0.05, "filter": 800 }, { "wave": "sine", "freq": [1200, 900], "dur": 0.3, "vol": 0.04, "delay": 0.3 }] },
+    "boss_arc": { "gap": 0.6, "jitter": 0.03, "layers": [{ "wave": "sawtooth", "freq": [110, 105], "dur": 2.5, "vol": 0.08, "attack": 0.05, "filter": 2500 }, { "wave": "noise", "freq": [0, 0], "dur": 2.5, "vol": 0.14, "attack": 0.05, "filter": 5000, "filterType": "highpass" }, { "wave": "square", "freq": [55, 55], "dur": 2.5, "vol": 0.04, "filter": 400 }] },
+    "mob_hiss": { "gap": 0.2, "jitter": 0.08, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.22, "vol": 0.1, "attack": 0.04, "filter": 4000, "filterType": "highpass" }, { "wave": "triangle", "freq": [1900, 1500], "dur": 0.12, "vol": 0.02 }] },
+    "mob_aim": { "gap": 0.2, "jitter": 0.05, "layers": [{ "wave": "sine", "freq": [700, 1500], "dur": 0.14, "vol": 0.05, "attack": 0.02 }, { "wave": "square", "freq": [2400, 2400], "dur": 0.02, "vol": 0.03, "filter": 6000 }] },
+    "mob_pressure": { "gap": 0.3, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.6, "vol": 0.12, "attack": 0.2, "filter": 5000, "filterType": "bandpass", "q": 3 }, { "wave": "triangle", "freq": [400, 900], "dur": 0.6, "vol": 0.03, "attack": 0.3 }] },
+    "mob_gulp": { "gap": 0.2, "jitter": 0.08, "layers": [{ "wave": "sine", "freq": [260, 110], "dur": 0.16, "vol": 0.14 }, { "wave": "noise", "freq": [0, 0], "dur": 0.08, "vol": 0.05, "filter": 700 }] },
+    "mob_paw": { "gap": 0.3, "jitter": 0.08, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.12, "vol": 0.14, "filter": 1200 }, { "wave": "noise", "freq": [0, 0], "dur": 0.12, "vol": 0.12, "filter": 1100, "delay": 0.16 }, { "wave": "sine", "freq": [90, 60], "dur": 0.1, "vol": 0.08 }] },
+    "mob_crackle": { "gap": 0.3, "jitter": 0.06, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.5, "vol": 0.1, "attack": 0.1, "filter": 2500, "filterType": "bandpass", "q": 1 }, { "wave": "sawtooth", "freq": [60, 90], "dur": 0.5, "vol": 0.05, "attack": 0.1, "filter": 500 }] },
+    "mob_tip": { "gap": 0.3, "jitter": 0.06, "layers": [{ "wave": "square", "freq": [120, 80], "dur": 0.15, "vol": 0.08, "filter": 700 }, { "wave": "noise", "freq": [0, 0], "dur": 0.1, "vol": 0.06, "filter": 900 }] },
+    "mob_brace": { "gap": 0.25, "jitter": 0.06, "layers": [{ "wave": "square", "freq": [1500, 1300], "dur": 0.04, "vol": 0.05, "filter": 3000 }, { "wave": "noise", "freq": [0, 0], "dur": 0.08, "vol": 0.05, "filter": 6000, "filterType": "highpass" }] },
+    "mob_gurgle": { "gap": 0.3, "jitter": 0.08, "layers": [{ "wave": "sine", "freq": [180, 120], "dur": 0.12, "vol": 0.12 }, { "wave": "sine", "freq": [220, 140], "dur": 0.12, "vol": 0.1, "delay": 0.15 }, { "wave": "sine", "freq": [160, 100], "dur": 0.15, "vol": 0.12, "delay": 0.3 }] },
+    "mob_clamp": { "gap": 0.2, "jitter": 0.05, "layers": [{ "wave": "square", "freq": [900, 600], "dur": 0.03, "vol": 0.06, "filter": 2500 }, { "wave": "square", "freq": [900, 600], "dur": 0.03, "vol": 0.06, "filter": 2500, "delay": 0.09 }] },
+    "tough_heave": { "gap": 0.3, "jitter": 0.04, "layers": [{ "wave": "sawtooth", "freq": [90, 55], "dur": 0.45, "vol": 0.12, "attack": 0.1, "filter": 600 }, { "wave": "noise", "freq": [0, 0], "dur": 0.3, "vol": 0.06, "filter": 400 }, { "wave": "square", "freq": [1200, 1200], "dur": 0.03, "vol": 0.04, "filter": 3000 }] },
+    "tough_growl": { "gap": 0.4, "jitter": 0.04, "layers": [{ "wave": "sawtooth", "freq": [55, 70], "dur": 0.7, "vol": 0.16, "attack": 0.15, "filter": 500 }, { "wave": "square", "freq": [110, 110], "dur": 0.7, "vol": 0.06, "filter": 300 }, { "wave": "noise", "freq": [0, 0], "dur": 0.6, "vol": 0.08, "filter": 300, "filterType": "bandpass", "q": 2 }] },
+    "tough_rack": { "gap": 0.3, "jitter": 0.04, "layers": [{ "wave": "square", "freq": [2000, 1600], "dur": 0.03, "vol": 0.07, "filter": 5000 }, { "wave": "square", "freq": [2000, 1600], "dur": 0.03, "vol": 0.07, "filter": 5000, "delay": 0.08 }, { "wave": "triangle", "freq": [600, 800], "dur": 0.3, "vol": 0.03, "delay": 0.1 }] },
+    "tough_whirr": { "gap": 0.3, "jitter": 0.04, "layers": [{ "wave": "sawtooth", "freq": [200, 700], "dur": 0.5, "vol": 0.05, "attack": 0.1, "filter": 1800 }, { "wave": "square", "freq": [2200, 2200], "dur": 0.02, "vol": 0.04, "filter": 6000 }] },
+    "tough_lockon": { "gap": 0.3, "jitter": 0.02, "layers": [{ "wave": "square", "freq": [1800, 1800], "dur": 0.05, "vol": 0.05, "filter": 4000 }, { "wave": "square", "freq": [1800, 1800], "dur": 0.05, "vol": 0.05, "filter": 4000, "delay": 0.12 }, { "wave": "square", "freq": [2400, 2400], "dur": 0.12, "vol": 0.05, "filter": 4000, "delay": 0.24 }] },
+    "tough_chamber": { "gap": 0.4, "jitter": 0.03, "layers": [{ "wave": "square", "freq": [300, 120], "dur": 0.08, "vol": 0.18, "filter": 1500 }, { "wave": "noise", "freq": [0, 0], "dur": 0.15, "vol": 0.15, "filter": 1500 }, { "wave": "sine", "freq": [70, 40], "dur": 0.5, "vol": 0.25, "delay": 0.05 }, { "wave": "square", "freq": [2200, 1800], "dur": 0.04, "vol": 0.08, "filter": 5000, "delay": 0.25 }, { "wave": "sawtooth", "freq": [60, 120], "dur": 0.6, "vol": 0.08, "attack": 0.4, "filter": 800, "delay": 0.3 }] },
+    "tough_heft": { "gap": 0.3, "jitter": 0.05, "layers": [{ "wave": "square", "freq": [160, 90], "dur": 0.12, "vol": 0.12, "filter": 800 }, { "wave": "noise", "freq": [0, 0], "dur": 0.1, "vol": 0.08, "filter": 900 }] },
+    "tough_scrape": { "gap": 0.4, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.25, "vol": 0.12, "filter": 1800, "filterType": "bandpass", "q": 2 }, { "wave": "noise", "freq": [0, 0], "dur": 0.25, "vol": 0.12, "filter": 1700, "filterType": "bandpass", "q": 2, "delay": 0.3 }, { "wave": "sawtooth", "freq": [70, 70], "dur": 0.6, "vol": 0.07, "attack": 0.2, "filter": 400 }] },
+    "tough_rasp": { "gap": 0.3, "jitter": 0.06, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.12, "vol": 0.08, "filter": 3000, "filterType": "highpass" }, { "wave": "noise", "freq": [0, 0], "dur": 0.12, "vol": 0.08, "filter": 3000, "filterType": "highpass", "delay": 0.12 }, { "wave": "square", "freq": [700, 600], "dur": 0.03, "vol": 0.05, "filter": 2000 }] },
+    "tough_snarl": { "gap": 0.3, "jitter": 0.05, "layers": [{ "wave": "sawtooth", "freq": [120, 90], "dur": 0.35, "vol": 0.12, "attack": 0.05, "filter": 900 }, { "wave": "noise", "freq": [0, 0], "dur": 0.3, "vol": 0.08, "filter": 900, "filterType": "bandpass", "q": 1.5 }] },
+    "tough_bellow": { "gap": 0.5, "jitter": 0.03, "layers": [{ "wave": "sawtooth", "freq": [50, 42], "dur": 0.9, "vol": 0.2, "attack": 0.25, "filter": 350 }, { "wave": "sine", "freq": [80, 60], "dur": 0.9, "vol": 0.2, "attack": 0.3 }, { "wave": "noise", "freq": [0, 0], "dur": 0.8, "vol": 0.08, "attack": 0.3, "filter": 250 }] },
+    "tough_snap": { "gap": 0.3, "jitter": 0.04, "layers": [{ "wave": "square", "freq": [3200, 2200], "dur": 0.02, "vol": 0.14, "filter": 8000 }, { "wave": "noise", "freq": [0, 0], "dur": 0.04, "vol": 0.12, "filter": 5000, "filterType": "highpass" }, { "wave": "triangle", "freq": [1800, 1700], "dur": 0.15, "vol": 0.04, "delay": 0.01 }] },
+    "tough_cock": { "gap": 0.3, "jitter": 0.05, "layers": [{ "wave": "square", "freq": [1600, 1200], "dur": 0.03, "vol": 0.1, "filter": 4000 }, { "wave": "noise", "freq": [0, 0], "dur": 0.05, "vol": 0.06, "filter": 3000, "filterType": "highpass" }] },
+    "tough_scope": { "gap": 0.4, "jitter": 0.02, "layers": [{ "wave": "square", "freq": [2000, 2000], "dur": 0.02, "vol": 0.05, "filter": 5000 }, { "wave": "sine", "freq": [500, 2600], "dur": 0.8, "vol": 0.04, "attack": 0.6 }] },
+    "tough_triple": { "gap": 0.4, "jitter": 0.02, "layers": [{ "wave": "square", "freq": [1400, 1400], "dur": 0.05, "vol": 0.05, "filter": 3500 }, { "wave": "square", "freq": [1600, 1600], "dur": 0.05, "vol": 0.05, "filter": 3500, "delay": 0.2 }, { "wave": "square", "freq": [1800, 1800], "dur": 0.05, "vol": 0.05, "filter": 3500, "delay": 0.4 }] },
+    "tough_draw": { "gap": 0.4, "jitter": 0.03, "layers": [{ "wave": "square", "freq": [2600, 2600], "dur": 0.02, "vol": 0.08, "filter": 6000 }, { "wave": "noise", "freq": [0, 0], "dur": 0.25, "vol": 0.14, "attack": 0.05, "filter": 4000, "filterType": "bandpass", "q": 3 }, { "wave": "triangle", "freq": [2600, 2000], "dur": 0.35, "vol": 0.05, "delay": 0.05 }] },
+    "tough_grip": { "gap": 0.3, "jitter": 0.05, "layers": [{ "wave": "square", "freq": [900, 700], "dur": 0.04, "vol": 0.08, "filter": 2000 }, { "wave": "noise", "freq": [0, 0], "dur": 0.1, "vol": 0.06, "filter": 2000, "filterType": "bandpass", "q": 2 }] },
+    "tough_turn": { "gap": 0.4, "jitter": 0.04, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.3, "vol": 0.12, "attack": 0.1, "filter": 1200, "filterType": "bandpass", "q": 1.5 }, { "wave": "triangle", "freq": [1800, 1500], "dur": 0.2, "vol": 0.05, "delay": 0.25 }] },
+    "tough_seal": { "gap": 0.5, "jitter": 0.03, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.5, "vol": 0.16, "attack": 0.05, "filter": 3000, "filterType": "bandpass", "q": 1 }, { "wave": "sine", "freq": [220, 330], "dur": 0.7, "vol": 0.06, "attack": 0.2 }, { "wave": "triangle", "freq": [880, 880], "dur": 0.5, "vol": 0.03, "attack": 0.1 }, { "wave": "noise", "freq": [0, 0], "dur": 0.3, "vol": 0.08, "filter": 5000, "filterType": "bandpass", "q": 4, "delay": 0.4 }] },
+    "tough_fan": { "gap": 0.4, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.18, "vol": 0.12, "filter": 3500, "filterType": "bandpass", "q": 1.2 }, { "wave": "noise", "freq": [0, 0], "dur": 0.18, "vol": 0.11, "filter": 3800, "filterType": "bandpass", "q": 1.2, "delay": 0.1 }, { "wave": "noise", "freq": [0, 0], "dur": 0.18, "vol": 0.1, "filter": 4100, "filterType": "bandpass", "q": 1.2, "delay": 0.2 }] },
+    "tough_igniter": { "gap": 0.4, "jitter": 0.04, "layers": [{ "wave": "square", "freq": [3000, 3000], "dur": 0.015, "vol": 0.08, "filter": 8000 }, { "wave": "square", "freq": [3000, 3000], "dur": 0.015, "vol": 0.08, "filter": 8000, "delay": 0.08 }, { "wave": "square", "freq": [3000, 3000], "dur": 0.015, "vol": 0.08, "filter": 8000, "delay": 0.16 }, { "wave": "noise", "freq": [0, 0], "dur": 0.4, "vol": 0.06, "attack": 0.2, "filter": 3000, "filterType": "highpass", "delay": 0.2 }] },
+    "tough_leak": { "gap": 0.5, "jitter": 0.03, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.9, "vol": 0.2, "attack": 0.15, "filter": 4000, "filterType": "highpass" }, { "wave": "sawtooth", "freq": [50, 35], "dur": 0.9, "vol": 0.1, "filter": 300 }, { "wave": "square", "freq": [180, 140], "dur": 0.3, "vol": 0.05, "filter": 600, "delay": 0.3 }] },
+    "tough_crouch": { "gap": 0.3, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.15, "vol": 0.1, "filter": 1500 }, { "wave": "square", "freq": [400, 300], "dur": 0.06, "vol": 0.06, "filter": 1000 }, { "wave": "noise", "freq": [0, 0], "dur": 0.12, "vol": 0.08, "filter": 1300, "delay": 0.2 }] },
+    "dash_heavy": { "gap": 0.2, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.45, "vol": 0.2, "attack": 0.02, "filter": 900 }, { "wave": "sine", "freq": [80, 50], "dur": 0.35, "vol": 0.2 }, { "wave": "sawtooth", "freq": [60, 100], "dur": 0.4, "vol": 0.06, "filter": 600 }] },
+    "dash_blade": { "gap": 0.2, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.25, "vol": 0.2, "attack": 0.02, "filter": 2800, "filterType": "bandpass", "q": 1.2 }, { "wave": "noise", "freq": [0, 0], "dur": 0.12, "vol": 0.1, "filter": 5000, "filterType": "highpass" }, { "wave": "triangle", "freq": [1400, 700], "dur": 0.2, "vol": 0.04 }] },
+    "dash_claw": { "gap": 0.2, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.3, "vol": 0.16, "filter": 1500, "filterType": "bandpass", "q": 1 }, { "wave": "sine", "freq": [120, 70], "dur": 0.2, "vol": 0.1 }] },
+    "dash_light": { "gap": 0.15, "jitter": 0.08, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.15, "vol": 0.07, "filter": 2000, "filterType": "bandpass", "q": 1 }] },
+    "weak_ting": { "gap": 0.08, "jitter": 0.03, "layers": [{ "wave": "square", "freq": [5200, 5200], "dur": 0.02, "vol": 0.08, "filter": 9000 }, { "wave": "triangle", "freq": [3400, 3300], "dur": 0.35, "vol": 0.12 }, { "wave": "sine", "freq": [6800, 6800], "dur": 0.15, "vol": 0.03 }] },
+    "mob_stagger": { "gap": 0.15, "jitter": 0.08, "layers": [{ "wave": "square", "freq": [220, 140], "dur": 0.07, "vol": 0.06, "filter": 900 }, { "wave": "noise", "freq": [0, 0], "dur": 0.06, "vol": 0.05, "filter": 1200 }] },
+    "tough_break": { "gap": 0.3, "jitter": 0.04, "layers": [{ "wave": "square", "freq": [400, 200], "dur": 0.08, "vol": 0.12, "filter": 2000 }, { "wave": "noise", "freq": [0, 0], "dur": 0.25, "vol": 0.14, "filter": 3000, "filterType": "bandpass", "q": 1 }, { "wave": "sine", "freq": [100, 50], "dur": 0.3, "vol": 0.15 }] },
+    "heat_puff": { "gap": 0.15, "jitter": 0.05, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.55, "vol": 0.22, "attack": 0.05, "filter": 1400 }, { "wave": "sawtooth", "freq": [60, 35], "dur": 0.5, "vol": 0.1, "filter": 500 }, { "wave": "noise", "freq": [0, 0], "dur": 0.6, "vol": 0.06, "attack": 0.1, "filter": 3000, "filterType": "highpass" }] },
+    "goo_burst": { "gap": 0.12, "jitter": 0.08, "layers": [{ "wave": "sine", "freq": [200, 60], "dur": 0.25, "vol": 0.2 }, { "wave": "noise", "freq": [0, 0], "dur": 0.3, "vol": 0.18, "filter": 900, "filterType": "bandpass", "q": 2 }, { "wave": "sine", "freq": [400, 150], "dur": 0.15, "vol": 0.06, "delay": 0.05 }] },
+    "acid_splat": { "gap": 0.12, "jitter": 0.08, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.2, "vol": 0.12, "filter": 1600, "filterType": "bandpass", "q": 1.5 }, { "wave": "noise", "freq": [0, 0], "dur": 0.5, "vol": 0.06, "attack": 0.05, "filter": 4000, "filterType": "highpass", "delay": 0.05 }] },
+    "mob_sink": { "gap": 0.3, "jitter": 0.05, "layers": [{ "wave": "square", "freq": [600, 500], "dur": 0.03, "vol": 0.05, "filter": 2000 }, { "wave": "sine", "freq": [400, 120], "dur": 0.35, "vol": 0.1 }, { "wave": "noise", "freq": [0, 0], "dur": 0.3, "vol": 0.06, "filter": 600 }] },
+    "mob_belt": { "gap": 0.3, "jitter": 0.05, "layers": [{ "wave": "sawtooth", "freq": [80, 160], "dur": 0.4, "vol": 0.07, "attack": 0.1, "filter": 1200 }, { "wave": "square", "freq": [1200, 1200], "dur": 0.02, "vol": 0.05, "filter": 4000 }, { "wave": "square", "freq": [1400, 1400], "dur": 0.02, "vol": 0.05, "filter": 4000, "delay": 0.1 }] },
+    "mob_click": { "gap": 0.08, "jitter": 0.03, "layers": [{ "wave": "square", "freq": [2000, 1500], "dur": 0.03, "vol": 0.1, "filter": 5000 }, { "wave": "noise", "freq": [0, 0], "dur": 0.03, "vol": 0.06, "filter": 4000, "filterType": "highpass" }] },
+    "paper_seal": { "gap": 0.3, "jitter": 0.03, "layers": [{ "wave": "noise", "freq": [0, 0], "dur": 0.12, "vol": 0.25, "filter": 2500, "filterType": "bandpass", "q": 1 }, { "wave": "sine", "freq": [150, 70], "dur": 0.25, "vol": 0.15 }, { "wave": "noise", "freq": [0, 0], "dur": 0.4, "vol": 0.08, "filter": 5000, "filterType": "bandpass", "q": 3, "delay": 0.05 }, { "wave": "triangle", "freq": [660, 640], "dur": 0.6, "vol": 0.03, "delay": 0.1 }] },
+    "jam_zap": { "gap": 0.3, "jitter": 0.05, "layers": [{ "wave": "sawtooth", "freq": [60, 60], "dur": 0.25, "vol": 0.06, "filter": 3000 }, { "wave": "noise", "freq": [0, 0], "dur": 0.25, "vol": 0.12, "filter": 4000, "filterType": "bandpass", "q": 2 }, { "wave": "square", "freq": [120, 120], "dur": 0.25, "vol": 0.03, "filter": 1500 }] },
+    "mob_shove": { "gap": 0.2, "jitter": 0.06, "layers": [{ "wave": "sine", "freq": [120, 60], "dur": 0.18, "vol": 0.2 }, { "wave": "noise", "freq": [0, 0], "dur": 0.12, "vol": 0.12, "filter": 1000 }] },
+    "mob_roll": { "gap": 0.3, "jitter": 0.06, "layers": [{ "wave": "square", "freq": [140, 110], "dur": 0.4, "vol": 0.06, "filter": 700 }, { "wave": "noise", "freq": [0, 0], "dur": 0.6, "vol": 0.08, "attack": 0.1, "filter": 1500, "filterType": "bandpass", "q": 1 }] },
+    "cmd_conch": { "gap": 1, "jitter": 0.02, "layers": [{ "wave": "sawtooth", "freq": [196, 185], "dur": 1.0, "vol": 0.1, "attack": 0.15, "filter": 900 }, { "wave": "sawtooth", "freq": [392, 370], "dur": 1.0, "vol": 0.03, "attack": 0.2, "filter": 1500 }, { "wave": "noise", "freq": [0, 0], "dur": 0.9, "vol": 0.04, "attack": 0.1, "filter": 400, "filterType": "bandpass", "q": 2 }] },
+    "bubble_pop": { "gap": 0.15, "jitter": 0.08, "layers": [{ "wave": "sine", "freq": [300, 900], "dur": 0.08, "vol": 0.12 }, { "wave": "noise", "freq": [0, 0], "dur": 0.15, "vol": 0.08, "filter": 2000, "filterType": "bandpass", "q": 3 }, { "wave": "sine", "freq": [180, 60], "dur": 0.2, "vol": 0.12 }] }
+  },
+  "overloadLoop": { "freq": 55, "vol": 0.16, "filter": 420, "lfo": 1.6 },
+  "music": {
+    "battle": { "bpm": 124, "bass": [40, 0, 40, 0, 43, 0, 40, 0, 38, 0, 38, 0, 43, 0, 45, 0], "lead": [0, 0, 0, 0, 64, 0, 0, 0, 0, 0, 67, 0, 0, 0, 62, 0], "kick": [1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0], "hat": [0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 1], "pad": [] },
+    "prepare": { "bpm": 72, "bass": [36, 0, 0, 0, 0, 0, 0, 0, 33, 0, 0, 0, 0, 0, 0, 0], "lead": [0, 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 0, 0, 67, 0], "kick": [], "hat": [], "pad": [48, 55, 60] },
+    "bgm_warehouse": {
+      "name": "废弃仓库",
+      "note": "沉重的金属感：低沉踩踏的底鼓、零星的工业敲击、D 小调上笨重的贝斯 riff；整备时只剩低音铺底和远处的滴答声。",
+      "mode": "D 自然小调",
+      "bpm": 90,
+      "steps": 16,
+      "beat": 4,
+      "swing": 0,
+      "root": 38,
+      "scale": [0, 2, 3, 5, 7, 8, 10],
+      "bright": { "calm": 1200, "combat": 5000, "peak": 14000 },
+      "sections": { "A": { "chords": [1, 1, 6, 7] }, "B": { "chords": [6, 6, 4, 5] } },
+      "form": ["A", "A", "B", "A"],
+      "voices": [
+        { "id": "drone", "from": "calm", "pitch": "chord", "octave": 1, "wave": "sawtooth", "unison": 2, "detune": 14, "attack": 0.8, "decay": 0.5, "sustain": 0.8, "release": 1.0, "gate": 1, "filter": 600, "vol": 0.11,
+          "pattern": "1+2+3 - - -  - - - -  - - - -  - - - -"
+        },
+        { "id": "ping", "from": "calm", "pitch": "chord", "octave": 3, "wave": "triangle", "partials": [1, 2], "attack": 0.002, "decay": 0.9, "filter": 3500, "pan": -0.35, "vol": 0.05,
+          "pattern": [
+            ". . . .  . . . .  . . 3 .  . . . .",
+            ". . . .  . . . .  . . . .  . . . .",
+            ". . . .  . . 2 .  . . . .  . . 3 .",
+            ". . . .  . . . .  . . . .  . . . ."
+          ]
+        },
+        { "id": "knock", "from": "calm", "wave": "noise", "filterType": "bandpass", "filter": 900, "q": 4, "attack": 0.002, "decay": 0.15, "pan": 0.2, "vol": 0.08,
+          "pattern": "x . . .  . . . .  o . . .  . . . ."
+        },
+        { "id": "kick", "from": "combat", "wave": "sine", "freq": [120, 38], "sweep": 0.12, "attack": 0.001, "decay": 0.45, "filter": 2000, "vol": 0.32,
+          "pattern": "X . . .  . . . .  X . . x  . . . .",
+          "sections": {
+            "B": "X . . .  . . x .  X . . .  . . . ."
+          }
+        },
+        { "id": "snare", "from": "combat", "wave": "noise", "filterType": "bandpass", "filter": 1600, "q": 0.9, "attack": 0.001, "decay": 0.2, "vol": 0.16,
+          "pattern": [
+            ". . . .  X . . .  . . . .  X . . .",
+            ". . . .  X . . .  . . . .  X . . o"
+          ]
+        },
+        { "id": "clang", "from": "combat", "wave": "square", "freq": [880, 860], "partials": [1, 1.47, 2.09], "filterType": "highpass", "filter": 1500, "attack": 0.001, "decay": 0.16, "pan": 0.35, "vol": 0.05,
+          "pattern": [
+            ". . x .  . . . .  . . . .  . . . .",
+            ". . . .  . . . .  . . x .  . . . o"
+          ]
+        },
+        { "id": "hat", "from": "combat", "wave": "noise", "filterType": "highpass", "filter": 7500, "attack": 0.001, "decay": 0.035, "pan": -0.15, "vol": 0.04,
+          "pattern": "x . o .  x . o .  x . o .  x . o ."
+        },
+        { "id": "bass", "from": "combat", "pitch": "chord", "octave": 0, "wave": "sawtooth", "unison": 2, "detune": 10, "attack": 0.004, "decay": 0.22, "sustain": 0.55, "release": 0.06, "gate": 0.85, "filter": 320, "filterEnv": 3, "q": 3, "vol": 0.17,
+          "pattern": [
+            "1 - - 1  . . 1 .  1 - . 1  . 1 3 .",
+            "1 - - 1  . . 1 .  1 - . .  4 . 3 ."
+          ],
+          "sections": {
+            "B": [
+              "1 - - -  . . 1 .  1 - - -  . . 3 .",
+              "1 - - -  . . 1 .  1 - . 1  . 2 3 ."
+            ]
+          }
+        },
+        { "id": "grind", "from": "peak", "pitch": "chord", "octave": 1, "wave": "sawtooth", "attack": 0.004, "decay": 0.15, "sustain": 0.4, "release": 0.05, "gate": 0.8, "filter": 1400, "filterEnv": 2, "pan": 0.2, "vol": 0.05,
+          "pattern": [
+            "1 - - 1  . . 1 .  1 - . 1  . 1 3 .",
+            "1 - - 1  . . 1 .  1 - . .  4 . 3 ."
+          ],
+          "sections": {
+            "B": [
+              "1 - - -  . . 1 .  1 - - -  . . 3 .",
+              "1 - - -  . . 1 .  1 - . 1  . 2 3 ."
+            ]
+          }
+        },
+        { "id": "ohat", "from": "peak", "wave": "noise", "filterType": "highpass", "filter": 6000, "attack": 0.001, "decay": 0.22, "pan": 0.15, "vol": 0.035,
+          "pattern": ". . x .  . . x .  . . x .  . . x ."
+        }
+      ]
+    },
+    "bgm_hatchery": {
+      "name": "孵化温室",
+      "note": "不安的有机感：三连音的心跳脉动、爬行的琶音、E 弗里几亚的小二度摩擦和窸窣的高频碎响；高潮加入一条叹息般下行的颤音旋律。",
+      "mode": "E 弗里几亚（三连音律动）",
+      "bpm": 100,
+      "steps": 12,
+      "beat": 3,
+      "swing": 0,
+      "root": 40,
+      "scale": [0, 1, 3, 5, 7, 8, 10],
+      "bright": { "calm": 1500, "combat": 5500, "peak": 12000 },
+      "sections": { "A": { "chords": [1, 2, 1, 5] }, "B": { "chords": [4, 4, 2, 5] } },
+      "form": ["A", "A", "B", "A"],
+      "voices": [
+        { "id": "drone", "from": "calm", "pitch": "scale", "octave": 1, "wave": "triangle", "attack": 1.0, "decay": 0.5, "sustain": 0.8, "release": 1.2, "gate": 1, "filter": 900, "vol": 0.08,
+          "pattern": "1 - -  - - -  - - -  - - -",
+          "sections": {
+            "B": "1+2 - -  - - -  - - -  - - -"
+          }
+        },
+        { "id": "pulse", "from": "calm", "pitch": "chord", "octave": 0, "wave": "sine", "attack": 0.005, "decay": 0.28, "filter": 500, "vol": 0.13,
+          "pattern": "1 . 1  . . .  1 . 1  . . ."
+        },
+        { "id": "crawl", "from": "calm", "pitch": "chord", "octave": 2, "wave": "triangle", "attack": 0.003, "decay": 0.22, "filter": 2200, "pan": -0.3, "vol": 0.06,
+          "pattern": [
+            "1 2 3  2 1 2  3 4 3  2 3 2",
+            "1 2 3  4 3 2  1 2 1  3 2 1"
+          ]
+        },
+        { "id": "kick", "from": "combat", "wave": "sine", "freq": [95, 40], "sweep": 0.1, "attack": 0.001, "decay": 0.3, "vol": 0.24,
+          "pattern": [
+            "X . .  . . x  . . .  X . .",
+            "X . .  . . x  . . x  X . ."
+          ]
+        },
+        { "id": "snare", "from": "combat", "wave": "noise", "filterType": "bandpass", "filter": 1300, "q": 1, "attack": 0.001, "decay": 0.16, "vol": 0.13,
+          "pattern": ". . .  X . .  . . .  X . ."
+        },
+        { "id": "skitter", "from": "combat", "wave": "noise", "filterType": "bandpass", "filter": 7000, "q": 2.5, "attack": 0.001, "decay": 0.025, "pan": 0.4, "vol": 0.05,
+          "pattern": [
+            "x o o  x o x  o x o  x o o",
+            "x o x  o o x  o x o  o x x"
+          ]
+        },
+        { "id": "tick", "from": "combat", "wave": "square", "freq": [3400, 3000], "partials": [1, 1.37], "filterType": "highpass", "filter": 2500, "attack": 0.001, "decay": 0.02, "pan": -0.4, "vol": 0.025,
+          "pattern": [
+            ". x .  . . x  . x .  x . .",
+            ". . x  . x .  . . x  . x ."
+          ]
+        },
+        { "id": "bass", "from": "combat", "pitch": "chord", "octave": 0, "wave": "sawtooth", "attack": 0.004, "decay": 0.16, "sustain": 0.25, "release": 0.05, "gate": 0.7, "filter": 280, "filterEnv": 3.5, "q": 5, "vol": 0.12,
+          "pattern": [
+            "1 . 1  . 1 .  1 . 1  . 4 .",
+            "1 . 1  . 1 .  1 . 1  2 . 1"
+          ]
+        },
+        { "id": "whine", "from": "peak", "pitch": "scale", "octave": 2, "wave": "sawtooth", "unison": 2, "detune": 18, "attack": 0.08, "decay": 0.3, "sustain": 0.7, "release": 0.3, "gate": 0.95, "filter": 2400, "vol": 0.05,
+          "pattern": [
+            "2 - -  - - 1  - - -  . . .",
+            "3 - 2  - 1 -  - - -  . . ."
+          ],
+          "sections": {
+            "B": [
+              "6 - -  - - 5  - - -  . . .",
+              "4 - -  - 3 -  - - -  . . .",
+              "2 - -  - - 1  - - -  . . .",
+              "3 - 2  - 1 -  - - -  . . ."
+            ]
+          }
+        },
+        { "id": "ohat", "from": "peak", "wave": "noise", "filterType": "highpass", "filter": 5500, "attack": 0.001, "decay": 0.18, "vol": 0.03,
+          "pattern": ". . x  . . x  . . x  . . x"
+        }
+      ]
+    },
+    "bgm_atrium": {
+      "name": "环形中庭",
+      "note": "最快的一首：A 多利亚上不停推进的八度贝斯、反拍镲、明亮急促的方波旋律；整备时只有铺底和琶音。",
+      "mode": "A 多利亚",
+      "bpm": 152,
+      "steps": 16,
+      "beat": 4,
+      "swing": 0,
+      "root": 45,
+      "scale": [0, 2, 3, 5, 7, 9, 10],
+      "bright": { "calm": 2500, "combat": 7000, "peak": 16000 },
+      "sections": { "A": { "chords": [1, 4, 1, 4] }, "B": { "chords": [3, 4, 7, 1] }, "C": { "chords": [4, 4, 5, 5] } },
+      "form": ["A", "A", "B", "C"],
+      "voices": [
+        { "id": "pad", "from": "calm", "pitch": "chord", "octave": 1, "wave": "sawtooth", "unison": 2, "detune": 12, "attack": 0.25, "decay": 0.4, "sustain": 0.8, "release": 0.5, "gate": 1, "filter": 1600, "vol": 0.1,
+          "pattern": "1+2+3 - - -  - - - -  - - - -  - - - -"
+        },
+        { "id": "arp", "from": "calm", "pitch": "chord", "octave": 2, "wave": "triangle", "attack": 0.002, "decay": 0.14, "filter": 3200, "pan": 0.3, "vol": 0.06,
+          "pattern": "1 . 3 .  4 . 3 .  5 . 3 .  4 . 2 ."
+        },
+        { "id": "bass", "from": "combat", "pitch": "chord", "octave": 0, "wave": "sawtooth", "unison": 2, "detune": 6, "attack": 0.003, "decay": 0.1, "sustain": 0.45, "release": 0.03, "gate": 0.6, "filter": 650, "filterEnv": 2.5, "q": 3, "vol": 0.13,
+          "pattern": [
+            "1 . 1 4  1 . 1 4  1 . 1 4  1 . 3 4",
+            "1 . 1 4  1 . 1 4  1 . 1 4  3 . 2 1"
+          ]
+        },
+        { "id": "kick", "from": "combat", "wave": "sine", "freq": [150, 45], "sweep": 0.08, "attack": 0.001, "decay": 0.2, "vol": 0.28,
+          "pattern": [
+            "X . . .  x . . .  X . . .  x . . .",
+            "X . . .  x . . .  X . . .  x . x ."
+          ]
+        },
+        { "id": "clap", "from": "combat", "wave": "noise", "filterType": "bandpass", "filter": 1500, "q": 1, "attack": 0.001, "decay": 0.13, "vol": 0.13,
+          "pattern": ". . . .  X . . .  . . . .  X . . ."
+        },
+        { "id": "hat", "from": "combat", "wave": "noise", "filterType": "highpass", "filter": 7800, "attack": 0.001, "decay": 0.07, "pan": -0.2, "vol": 0.05,
+          "pattern": ". . X .  . . X .  . . X .  . . X ."
+        },
+        { "id": "lead", "from": "combat", "pitch": "scale", "octave": 2, "wave": "square", "unison": 2, "detune": 6, "attack": 0.004, "decay": 0.12, "sustain": 0.6, "release": 0.06, "gate": 0.85, "filter": 4200, "filterEnv": 1.5, "pan": 0.1, "vol": 0.06,
+          "pattern": [
+            "5 - 5 6  5 - 3 -  1 - 3 -  5 - 8 -",
+            "6 - - -  4 - 6 -  8 - 6 -  4 - 2 -",
+            "5 - 5 6  5 - 3 -  1 - 3 -  5 - 7 -",
+            "6 - - -  - - 4 -  6 - 8 -  9 - - -"
+          ],
+          "sections": {
+            "B": [
+              "3 - - 5  - - 8 -  7 - 5 -  3 - 5 -",
+              "6 - - 4  - - 6 -  8 - 9 -  8 - 6 -",
+              "7 - - 9  - - 11 -  9 - 7 -  5 - 4 -",
+              "5 - - -  - - - -  8 - - -  - - . ."
+            ],
+            "C": [
+              "4 - 6 -  8 - 6 -  4 - 6 -  8 - 9 -",
+              "11 - - -  9 - 8 -  6 - - -  . . . .",
+              "5 - 7 -  9 - 7 -  5 - 7 -  9 - 10 -",
+              "12 - - -  - - - -  10 - 9 -  7 - 5 -"
+            ]
+          }
+        },
+        { "id": "sparkle", "from": "peak", "pitch": "chord", "octave": 3, "wave": "square", "attack": 0.001, "decay": 0.06, "filter": 5000, "pan": -0.3, "vol": 0.025,
+          "pattern": "1 2 3 4  3 2 1 2  3 4 5 4  3 2 3 4"
+        },
+        { "id": "ghat", "from": "peak", "wave": "noise", "filterType": "highpass", "filter": 9500, "attack": 0.001, "decay": 0.025, "pan": 0.25, "vol": 0.03,
+          "pattern": "x o x o  x o x o  x o x o  x o x o"
+        }
+      ]
+    },
+    "bgm_workshop": {
+      "name": "冷却车间",
+      "note": "机械和蒸汽：7/8 拍的活塞节奏、嘶嘶的蒸汽噪声，冷段（高而薄的钟声和铺底）与热段（低而厚的齐奏 riff）交替；B 小调五声音阶叠四度，怎么叠都不刺耳。",
+      "mode": "B 小调五声（7/8 拍）",
+      "bpm": 120,
+      "steps": 14,
+      "beat": 4,
+      "swing": 0,
+      "root": 35,
+      "scale": [0, 3, 5, 7, 10],
+      "bright": { "calm": 2200, "combat": 6000, "peak": 14000 },
+      "sections": { "cold": { "chords": [1, 3, 1, 4] }, "hot": { "chords": [1, 1, 5, 4] } },
+      "form": ["cold", "hot", "cold", "hot"],
+      "voices": [
+        { "id": "piston", "from": "calm", "wave": "noise", "filterType": "bandpass", "filter": 2200, "q": 3, "attack": 0.001, "decay": 0.05, "vol": 0.06,
+          "pattern": "x . o .  x . o .  x . o . o ."
+        },
+        { "id": "hiss", "from": "calm", "wave": "noise", "filterType": "highpass", "filter": 5000, "attack": 0.06, "decay": 0.4, "pan": 0.4, "vol": 0.045,
+          "pattern": ". . . .  . . . .  x . . . . .",
+          "sections": {
+            "hot": "x . . .  . . . .  x . . . . ."
+          }
+        },
+        { "id": "bell", "from": "calm", "pitch": "chord", "octave": 3, "wave": "sine", "partials": [1, 4], "attack": 0.002, "decay": 0.7, "pan": -0.3, "vol": 0.06,
+          "pattern": [
+            "1 . . 2  . . 3 .  . 4 . . 3 .",
+            "3 . . 2  . . 1 .  . 2 . . . ."
+          ],
+          "sections": {
+            "hot": ""
+          }
+        },
+        { "id": "frost", "from": "calm", "pitch": "chord", "octave": 2, "wave": "triangle", "unison": 2, "detune": 8, "attack": 0.4, "decay": 0.3, "sustain": 0.8, "release": 0.6, "gate": 1, "filter": 3000, "vol": 0.07,
+          "pattern": "1+2+3 - - -  - - - -  - - - - - -",
+          "sections": {
+            "hot": ""
+          }
+        },
+        { "id": "ember", "from": "calm", "pitch": "chord", "octave": 1, "wave": "sawtooth", "unison": 3, "detune": 16, "attack": 0.3, "decay": 0.3, "sustain": 0.8, "release": 0.5, "gate": 1, "filter": 450, "vol": 0.08,
+          "pattern": "",
+          "sections": {
+            "hot": "1+2 - - -  - - - -  - - - - - -"
+          }
+        },
+        { "id": "kick", "from": "combat", "wave": "sine", "freq": [130, 42], "sweep": 0.1, "attack": 0.001, "decay": 0.25, "vol": 0.28,
+          "pattern": "X . . .  . . . .  X . . . . .",
+          "sections": {
+            "hot": "X . . .  . . x .  X . . . x ."
+          }
+        },
+        { "id": "clank", "from": "combat", "wave": "noise", "filterType": "bandpass", "filter": 2400, "q": 2, "attack": 0.001, "decay": 0.11, "vol": 0.13,
+          "pattern": ". . . .  X . . .  . . . . X ."
+        },
+        { "id": "steam", "from": "combat", "wave": "noise", "filterType": "highpass", "filter": 6500, "attack": 0.008, "decay": 0.1, "pan": -0.25, "vol": 0.04,
+          "pattern": "x . o .  x . o .  x . o . x ."
+        },
+        { "id": "heat", "from": "combat", "pitch": "chord", "octave": 0, "wave": "sawtooth", "unison": 3, "detune": 14, "attack": 0.004, "decay": 0.2, "sustain": 0.6, "release": 0.05, "gate": 0.85, "filter": 420, "filterEnv": 3, "q": 2, "vol": 0.15,
+          "pattern": "",
+          "sections": {
+            "hot": [
+              "1 - 1 .  1 - 1 .  1 - . 2 3 .",
+              "1 - 1 .  1 - 1 .  4 - 3 - 2 ."
+            ]
+          }
+        },
+        { "id": "tick", "from": "combat", "pitch": "chord", "octave": 1, "wave": "square", "attack": 0.002, "decay": 0.09, "filter": 1100, "vol": 0.06,
+          "pattern": "1 . . 1  . . 1 .  . 1 . . 1 .",
+          "sections": {
+            "hot": ""
+          }
+        },
+        { "id": "whistle", "from": "peak", "pitch": "scale", "octave": 3, "wave": "square", "attack": 0.01, "decay": 0.15, "sustain": 0.6, "release": 0.08, "gate": 0.9, "filter": 3200, "pan": 0.15, "vol": 0.045,
+          "pattern": [
+            "6 - - -  5 - 4 -  5 - - - . .",
+            "4 - - -  3 - 2 -  1 - - - . ."
+          ],
+          "sections": {
+            "hot": [
+              "1 - 2 -  3 - 4 -  5 - 4 - 3 .",
+              "6 - - -  5 - - -  4 - - - . ."
+            ]
+          }
+        },
+        { "id": "ohat", "from": "peak", "wave": "noise", "filterType": "highpass", "filter": 6000, "attack": 0.001, "decay": 0.2, "vol": 0.03,
+          "pattern": ". . x .  . . x .  . . x . . x"
+        }
+      ]
+    },
+    "bgm_furnace": {
+      "name": "熔炉大厅",
+      "note": "Boss 战：C 和声小调，两小节换一个和弦的缓慢和声、沉重的八分音符脉冲和钟声，B 段铜管一路爬升；高潮加入十六分音符的琶音和镲，整首放亮。",
+      "mode": "C 和声小调",
+      "bpm": 84,
+      "steps": 16,
+      "beat": 4,
+      "swing": 0,
+      "root": 36,
+      "scale": [0, 2, 3, 5, 7, 8, 11],
+      "bright": { "calm": 900, "combat": 4000, "peak": 14000 },
+      "sections": { "A": { "chords": [1, 1, 6, 6, 4, 4, 5, 5] }, "B": { "chords": [4, 4, 6, 6, 7, 7, 5, 5] } },
+      "form": ["A", "B"],
+      "voices": [
+        { "id": "drone", "from": "calm", "pitch": "chord", "octave": 0, "wave": "sawtooth", "unison": 3, "detune": 10, "attack": 1.2, "decay": 0.5, "sustain": 0.9, "release": 1.5, "gate": 1, "filter": 260, "vol": 0.08,
+          "pattern": [
+            "1+3 - - -  - - - -  - - - -  - - - -",
+            "- - - -  - - - -  - - - -  - - - -"
+          ]
+        },
+        { "id": "choir", "from": "calm", "pitch": "chord", "octave": 1, "wave": "triangle", "unison": 2, "detune": 10, "attack": 0.9, "decay": 0.5, "sustain": 0.85, "release": 1.5, "gate": 1, "filter": 1300, "vol": 0.06,
+          "pattern": [
+            "1+2+3 - - -  - - - -  - - - -  - - - -",
+            "- - - -  - - - -  - - - -  - - - -"
+          ]
+        },
+        { "id": "toll", "from": "calm", "pitch": "chord", "octave": 2, "wave": "sine", "partials": [1, 2, 3], "attack": 0.003, "decay": 2.6, "pan": -0.2, "vol": 0.045,
+          "pattern": [
+            "1 . . .  . . . .  . . . .  . . . .",
+            ""
+          ]
+        },
+        { "id": "pulse", "from": "combat", "pitch": "chord", "octave": 0, "wave": "sawtooth", "attack": 0.003, "decay": 0.14, "filter": 240, "filterEnv": 3, "q": 3, "vol": 0.14,
+          "pattern": "1! . 1 .  1! . 1 .  1! . 1 .  1! . 1 ."
+        },
+        { "id": "kick", "from": "combat", "wave": "sine", "freq": [100, 32], "sweep": 0.14, "attack": 0.001, "decay": 0.5, "vol": 0.26,
+          "pattern": [
+            "X . . .  . . . .  . . x .  . . . .",
+            "X . . .  . . . .  . . x .  . . x ."
+          ]
+        },
+        { "id": "snare", "from": "combat", "wave": "noise", "filterType": "bandpass", "filter": 1100, "q": 0.8, "attack": 0.001, "decay": 0.28, "vol": 0.13,
+          "pattern": ". . . .  . . . .  X . . .  . . . ."
+        },
+        { "id": "boom", "from": "combat", "wave": "sine", "freq": [170, 70], "sweep": 0.2, "attack": 0.001, "decay": 0.32, "pan": 0.2, "vol": 0.1,
+          "pattern": [
+            "",
+            ". . . .  . . . .  . . . .  x . x x"
+          ]
+        },
+        { "id": "brass", "from": "combat", "pitch": "chord", "octave": 1, "wave": "sawtooth", "unison": 2, "detune": 8, "attack": 0.15, "decay": 0.4, "sustain": 0.8, "release": 0.4, "gate": 0.95, "filter": 900, "vol": 0.05,
+          "pattern": [
+            "1 - - -  - - - -  2 - - -  - - - -",
+            "3 - - -  - - - -  - - - -  2 - - -"
+          ],
+          "sections": {
+            "B": [
+              "3 - - -  - - - -  4 - - -  - - - -",
+              "5 - - -  - - - -  6 - - -  - - - -"
+            ]
+          }
+        },
+        { "id": "ostinato", "from": "peak", "pitch": "chord", "octave": 2, "wave": "sawtooth", "attack": 0.002, "decay": 0.08, "filter": 2200, "filterEnv": 1.8, "pan": 0.25, "vol": 0.045,
+          "pattern": "1 2 3 4  1 2 3 4  1 2 3 4  1 2 3 4",
+          "sections": {
+            "B": [
+              "1 2 3 4  1 2 3 4  1 2 3 4  1 2 3 4",
+              "1 2 3 4  2 3 4 5  3 4 5 6  4 5 6 4"
+            ]
+          }
+        },
+        { "id": "hat", "from": "peak", "wave": "noise", "filterType": "highpass", "filter": 8500, "attack": 0.001, "decay": 0.03, "pan": -0.25, "vol": 0.03,
+          "pattern": "x o x o  x o x o  x o x o  x o x o"
+        },
+        { "id": "stomp", "from": "peak", "wave": "sine", "freq": [80, 35], "sweep": 0.1, "attack": 0.001, "decay": 0.25, "vol": 0.12,
+          "pattern": ". . . .  x . . .  . . . .  x . . ."
+        }
+      ]
+    }
+  },
+  "overloadMusicFilter": 650
+}

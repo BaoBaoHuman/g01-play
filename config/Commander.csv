@@ -1,0 +1,18 @@
+﻿ID,Name,Ranged,Melee,Attack,Rest,Beat,Commands,Rules
+int,string,int,int,float,float,float,map<enum:Rotate|Volley|Cross|Block|Flank|Batch|Charge/float>,list<enum:ColdVolley|Swarm>
+设置 ID（7501 起），几关可以共用一行；格式和规则见《指挥官系统》和《关卡和怪物重做的工程评估》第 5.2 节,名称，只给填表的人看，例如“第一站·流水线节拍”,远程许可张数：同时能瞄你的远程小怪最多几只,近战许可张数：同时能出手（咬、捅、冲、自爆）的近战小怪最多几只,攻的长短，秒：这段时间里一道接一道发指令,歇的长短，秒：远程全部不开火、近战许可减半；填 0 表示只有攻（生存关最后的发狂）,轮射一拍几秒,能用的指令和权重：Rotate 轮射、Volley 齐射、Cross 交叉、Block 封路、Flank 包抄、Batch 批量出线、Charge 冲锋（齐射或交叉之后接）；权重只影响挑选，Batch 和 Charge 满足条件就用、不看权重,这一站特别的规矩：ColdVolley 你在冷区里时下一道优先齐射；Swarm 同一批的近战一窝一起冲（潮汐）
+7501,第 1 关·教学（轮射）,1,2,6,3,1.2,Rotate:1,
+7502,第 2 关·流水线节拍,2,3,6,2.5,1,Rotate:1;Batch:1,
+7503,第 3 关·流水线节拍（Hrok）,2,3,6,2.5,1,Rotate:1;Batch:1,
+7504,第 4 关·虫群（封路）,4,4,8,1.5,0.65,Rotate:1;Block:2,
+7505,第 5 关·虫群（割草）,2,6,5,2,0.9,Rotate:1;Flank:2;Block:2,
+7506,第 6 关·虫群（三子座）,3,6,6,2.5,0.9,Rotate:1;Flank:2;Block:2,
+7507,第 7 关·潮汐（只有轮射）,3,4,8,4,0.8,Rotate:1,
+7508,第 8 关·潮汐（齐射）,3,4,8,4,0.8,Rotate:1;Volley:2,Swarm
+7509,第 9 关·潮汐（大肥鱼）,3,4,8,4,0.8,Rotate:1;Volley:2,ColdVolley;Swarm
+7510,第 10 关·军阵（齐射）,3,5,7,2.5,0.8,Rotate:1;Volley:2,
+7511,第 11 关·军阵（冲锋）,3,5,7,2.5,0.8,Rotate:1;Volley:2;Charge:1,
+7512,第 12 关·军阵（交叉）,3,5,7,2.5,0.8,Rotate:1;Volley:2;Charge:1;Cross:1,
+7513,第 13 关·二阶段（自燃体一窝冲）,2,4,8,4,0.8,Rotate:1,Swarm
+7514,第 13 关·三阶段（干扰兵跟着拆塔）,2,4,7,2.5,0.8,Rotate:1,
+7599,灰盒（村人的测试行，不进关卡）,2,4,7,2.5,1,Rotate:1;Volley:2;Cross:1;Block:1;Flank:1;Charge:1,

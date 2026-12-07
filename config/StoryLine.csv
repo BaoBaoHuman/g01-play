@@ -1,0 +1,26 @@
+﻿ID,Level,Voice,Trigger,TriggerParam,Text
+int,ref:Level.ID,enum:Machine|Log|Turret,enum:LevelStart|LastWave|TargetAppear|LevelEnd|Event|Victory|Defeat,string,text
+句子 ID,所在关卡（一关分段的写第一段的关卡）,谁在说：Machine 机器广播、Log 回火的日志、Turret 人类军炮塔的语音,什么时候出：LevelStart 开场（等开场横幅收了）、LastWave 最后一波开始、TargetAppear 精英或 Boss 出场、LevelEnd 这一关打完、Event 某个关卡事件（填后一列，每次发生都出）、Victory 通关后写在胜利的结算界面上、Defeat 生命归零后写在失败的结算界面上（不看是哪一关，所在关卡留空，只认第一行）,Event 用：关卡事件名的开头，例如“开火:”是任何一座炮塔开火、“碰到:路障2”是车碰到路障 2,这句话（原文在《关卡流程（逐关）》每关的“文案”一行，归进爷）
+9501,6801,Machine,LastWave,,侦测到错误：拆解未完成。回收线准备重启。
+9502,6802,Machine,LevelStart,,回收线重启。
+9503,6803,Machine,TargetAppear,,拆解程序：重新执行。
+9504,6804,Machine,LevelStart,,排污网：异物下潜。
+9505,6805,Machine,LevelStart,,孵化区：全部批次释放。
+9506,6806,Machine,TargetAppear,,孵化区：母体接管。
+9507,6807,Log,LevelStart,,最后一条人类军通信：坚守待援。
+9508,6808,Log,LevelStart,,人类军作战计划：决战沿海平原。
+9509,6809,Machine,TargetAppear,,船坞：巡海机返航。
+9510,6809,Log,LevelEnd,,人类军数据库：回火，待拆解。
+9511,6810,Log,LevelStart,,人类军信号：零。
+9512,6810,Turret,Event,开火:,识别：友军。
+9513,6811,Machine,Event,碰到:路障2,侦测到抵抗。重新清扫。
+9514,6811,Turret,Event,开火:,识别：友军。
+9515,6812,Turret,Event,开火:,识别：友军。
+9516,6812,Machine,TargetAppear,,剩余信号：一。全军推进。
+9517,6812,Log,LevelEnd,,信号：仍在。
+9518,6813,Log,LevelStart,,等待指令：无。
+9519,6813,Log,LevelStart,,自主执行。
+9520,6813,Machine,TargetAppear,,终止条件：未满足。
+9521,6813,Turret,Event,开火:,识别：友军。
+9522,6813,Log,Victory,,使命完成。无人接收。
+9523,,Log,Defeat,,热核熄灭。拆解程序恢复。

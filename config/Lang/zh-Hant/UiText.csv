@@ -1,0 +1,532 @@
+﻿zh,zh-Hant,Note
+string,string,string
+中文原文：代码里 t(…)、L(…) 写的字，一字不差；{名字} 是代码填进去的数或名字,"zh-Hant 译文：{名字}、{P1%} 原样保留，位置可以挪；按数量变的写 {n, plural, one {…} other {…}}；空着时按退回顺序显示（多数语言先退英文）",在哪出现（文件名，npm run lang 自动填），给翻译和审校的人看
+武器 1,武器 1,core/character/slots.ts
+武器 2,武器 2,core/character/slots.ts
+插件 A,插件 A,core/character/slots.ts
+插件 B,插件 B,core/character/slots.ts
+插件 C,插件 C,core/character/slots.ts
+插件 D,插件 D,core/character/slots.ts
+插件 E,插件 E,core/character/slots.ts
+插件 F,插件 F,core/character/slots.ts
+闪避,閃避,game/style/partIcons.ts
+背包 1,背包 1,core/character/slots.ts
+背包 2,背包 2,core/character/slots.ts
+插件 G,插件 G,core/character/slots.ts
+背包 3,背包 3,core/character/slots.ts
+背包 4,背包 4,core/character/slots.ts
+选择,選擇,game/ui/ArcMenu.ts
+秒,秒,game/ui/partText.ts
+你在冷区里,你在冷區裡,core/enemy/commander/Commander.ts
+按权重,按權重,core/enemy/commander/Commander.ts
+轮射永远能用,輪射永遠能用,core/enemy/commander/Commander.ts
+抢点喷口,搶點噴口,core/enemy/monsters/boss/closedai.ts
+清零,清零,core/enemy/monsters/boss/closedai.ts
+该清零了,該清零了,core/enemy/monsters/boss/closedai.ts
+你站在喷口上,你站在噴口上,core/enemy/monsters/boss/closedai.ts
+抛卵,拋卵,core/enemy/monsters/device/husk.ts
+压爪,壓爪,core/enemy/monsters/elite/hrok.ts
+探爪,探爪,core/enemy/monsters/elite/hrok.ts
+切割光,切割光,core/enemy/monsters/elite/hrok.ts
+抓货投掷,抓貨投擲,core/enemy/monsters/elite/hrok.ts
+破城冲锋,破城衝鋒,core/enemy/monsters/elite/hrok.ts
+再冲一次,再衝一次,core/enemy/monsters/elite/hrok.ts
+震地,震地,core/enemy/monsters/elite/hrok.ts
+碎片风暴,碎片風暴,core/enemy/monsters/elite/hrok.ts
+甲壳横扫,甲殼橫掃,core/enemy/monsters/elite/sanzi.ts
+酸液喷吐,酸液噴吐,core/enemy/monsters/elite/sanzi.ts
+掘地突袭,掘地突襲,core/enemy/monsters/elite/sanzi.ts
+在喷酸射程内（一阶段射程打折）,在噴酸射程內（一階段射程打折）,core/enemy/monsters/elite/sanzi.ts
+找巢床,找巢床,core/enemy/monsters/elite/sanzi.ts
+点火圈,點火圈,core/enemy/monsters/elite/sanzi.ts
+还有空的巢床,還有空的巢床,core/enemy/monsters/elite/sanzi.ts
+有能点的火圈,有能點的火圈,core/enemy/monsters/elite/sanzi.ts
+移动,移動,game/ui/run/PrepareHud.ts
+纵劈,縱劈,core/enemy/monsters/elite/seep.ts
+居合,居合,core/enemy/monsters/elite/seep.ts
+连闪,連閃,core/enemy/monsters/elite/seep.ts
+跃斩,躍斬,core/enemy/monsters/elite/seep.ts
+见切,見切,core/enemy/monsters/elite/seep.ts
+踏地,踏地,core/enemy/monsters/elite/seep.ts
+贴身太久,貼身太久,core/enemy/monsters/elite/seep.ts
+热浪,熱浪,core/enemy/monsters/normal/ember.ts
+滚火桶,滾火桶,core/enemy/monsters/normal/ember.ts
+游,游,core/enemy/monsters/elite/whale.ts
+甩尾,甩尾,core/enemy/monsters/elite/whale.ts
+扑岸,撲岸,core/enemy/monsters/elite/whale.ts
+喷汽,噴汽,core/enemy/monsters/elite/whale.ts
+沸潮,沸潮,core/enemy/monsters/elite/whale.ts
+你在它甩尾的范围里,你在牠甩尾的範圍裡,core/enemy/monsters/elite/whale.ts
+扑得到你,撲得到你,core/enemy/monsters/elite/whale.ts
+热潮,熱潮,core/enemy/monsters/elite/whale.ts
+间歇泉,間歇泉,core/enemy/monsters/elite/whale.ts
+鲸跃,鯨躍,core/enemy/monsters/elite/whale.ts
+在池里等一下,在池裡等一下,core/enemy/monsters/elite/whale.ts
+引得它鲸跃,引得牠鯨躍,core/enemy/monsters/elite/whale.ts
+你离它够远,你離牠夠遠,core/enemy/monsters/elite/whale.ts
+上一招不是间歇泉,上一招不是間歇泉,core/enemy/monsters/elite/whale.ts
+上一招不是热潮,上一招不是熱潮,core/enemy/monsters/elite/whale.ts
+你在干地上,你在乾地上,core/enemy/monsters/elite/whale.ts
+潜咬,潛咬,core/enemy/monsters/elite/whale.ts
+你在水里,你在水裡,core/enemy/monsters/elite/whale.ts
+自爆,自爆,core/enemy/monsters/normal/assembler.ts
+醒了,醒了,core/enemy/monsters/normal/assembler.ts
+吸附,吸附,core/enemy/monsters/normal/barnacle.ts
+爬到了亮着的冷却装置边上,爬到了亮著的冷卻裝置邊上,core/enemy/monsters/normal/barnacle.ts
+酸液抛射,酸液拋射,core/enemy/monsters/normal/spitter.ts
+啃咬,啃咬,core/enemy/monsters/normal/scrap.ts
+冲撞,衝撞,core/enemy/monsters/normal/piper.ts
+盾击,盾擊,core/enemy/monsters/tough/lidguard.ts
+射击,射擊,core/enemy/monsters/normal/gunner.ts
+横闪,橫閃,core/enemy/monsters/tough/brood.ts
+孵化,孵化,core/enemy/monsters/tough/brood.ts
+甩囊,甩囊,core/enemy/monsters/tough/brood.ts
+跑开,跑開,core/enemy/monsters/tough/brood.ts
+侧闪,側閃,core/enemy/monsters/tough/fisheye.ts
+冷枪·大弹,冷槍·大彈,core/enemy/monsters/tough/fisheye.ts
+冷枪·三连,冷槍·三連,core/enemy/monsters/tough/fisheye.ts
+冷血大弹,冷血大彈,core/enemy/monsters/tough/fisheye.ts
+换位置,換位置,core/enemy/monsters/tough/fisheye.ts
+火焰喷射,火焰噴射,core/enemy/monsters/tough/welder.ts
+盾冲,盾衝,core/enemy/monsters/tough/lidguard.ts
+双爪,雙爪,core/enemy/monsters/tough/lidguard.ts
+扑咬,撲咬,core/enemy/monsters/tough/lidguard.ts
+突刺,突刺,core/enemy/monsters/tough/mantis.ts
+连扑两次,連撲兩次,core/enemy/monsters/tough/mantis.ts
+爪击,爪擊,core/enemy/monsters/tough/mantis.ts
+往后跳开,往後跳開,core/enemy/monsters/tough/mantis.ts
+护符,護符,core/enemy/monsters/tough/onmyoji.ts
+缚阵,縛陣,core/enemy/monsters/tough/onmyoji.ts
+瞬身,瞬身,core/enemy/monsters/tough/onmyoji.ts
+献身符,獻身符,core/enemy/monsters/tough/onmyoji.ts
+符纸齐发,符紙齊發,core/enemy/monsters/tough/onmyoji.ts
+身边有没贴护符的强悍怪,身邊有沒貼護符的強悍怪,core/enemy/monsters/tough/onmyoji.ts
+正在献身,正在獻身,core/enemy/monsters/tough/onmyoji.ts
+还没放符纸齐发,還沒放符紙齊發,core/enemy/monsters/tough/onmyoji.ts
+拍击,拍擊,core/enemy/monsters/tough/presser.ts
+蓄力冲刺,蓄力衝刺,core/enemy/monsters/tough/presser.ts
+冲刺＋旋转,衝刺＋旋轉,core/enemy/monsters/tough/presser.ts
+夹缝齐射,夾縫齊射,core/enemy/monsters/tough/rivet.ts
+预判连射,預判連射,core/enemy/monsters/tough/rivet.ts
+锁定连射,鎖定連射,core/enemy/monsters/tough/rivet.ts
+大弹,大彈,core/enemy/monsters/tough/rivet.ts
+横移换角度,橫移換角度,core/enemy/monsters/tough/rivet.ts
+冲斩,衝斬,core/enemy/monsters/tough/samurai.ts
+二连斩,二連斬,core/enemy/monsters/tough/samurai.ts
+回身斩,回身斬,core/enemy/monsters/tough/samurai.ts
+贴炸药,貼炸藥,core/enemy/monsters/tough/sapper.ts
+扑,撲,core/enemy/monsters/tough/sapper.ts
+抱雷,抱雷,core/enemy/monsters/tough/sapper.ts
+还有没坏的炮塔,還有沒壞的砲塔,core/enemy/monsters/tough/sapper.ts
+漏罐炸开,漏罐炸開,core/enemy/monsters/tough/welder.ts
+带火冲,帶火衝,core/enemy/monsters/tough/welder.ts
+武器,武器,game/ui/ResultScreen.ts
+{name} {tier} 级,{name} {tier} 級,core/run/Inventory.ts
+这个槽位是空的,這個欄位是空的,core/run/Inventory.ts
+只能升级武器和插件,只能升級武器和插件,core/run/Inventory.ts
+固定品级部件不能升级,固定品級零件不能升級,core/run/Inventory.ts
+已是最高品级,已是最高品級,core/run/Inventory.ts
+没有这个掉落物,沒有這個掉落物,core/run/Inventory.ts
+已达到可带走的数量，先丢下一个再捡,已達到可帶走的數量，先丟下一個再撿,core/run/Inventory.ts
+槽位已满，先丢下一个部件,欄位已滿，先丟下一個零件,core/run/Inventory.ts
+新部件要先确认奖励才能拆解,新零件要先確認獎勵才能拆解,core/run/Inventory.ts
+没有可移动的部件,沒有可移動的零件,core/run/Inventory.ts
+类型不符，不能放进这个槽位,類型不符，不能放進這個欄位,core/run/Inventory.ts
+对方部件类型不符，不能互换,對方零件類型不符，不能互換,core/run/Inventory.ts
+需要两个部件,需要兩個零件,core/run/Inventory.ts
+新部件要先确认奖励才能合成,新零件要先確認獎勵才能合成,core/run/Inventory.ts
+只有同一种部件、同品级才能合成,只有同一種零件、同品級才能合成,core/run/Inventory.ts
+固定品级部件不能合成,固定品級零件不能合成,core/run/Inventory.ts
+这个强化不能加到这把武器上,這個強化不能加到這把武器上,core/run/Inventory.ts
+{names}已到期,{names}已到期,core/run/RunState.ts
+回复了 {n} 点生命,回復了 {n} 點生命,core/run/RunState.ts
+恢复了 {n} 点生命,恢復了 {n} 點生命,core/run/growth.ts
+{name} 升到了 {tier} 级,{name} 升到了 {tier} 級,core/run/growth.ts
+战斗中不能拾取,戰鬥中不能拾取,core/run/RunState.ts
+只能在整备阶段丢弃,只能在整備階段丟棄,core/run/RunState.ts
+只能在整备阶段调整,只能在整備階段調整,core/run/RunState.ts
+只能在整备阶段合成,只能在整備階段合成,core/run/RunState.ts
+现在没有可选的强化,現在沒有可選的強化,core/run/RunState.ts
+只能在整备阶段拆解,只能在整備階段拆解,core/run/RunState.ts
+蓄力,蓄力,game/ui/partText.ts
+{tier} 级,{tier} 級,game/ui/mergeOption.ts
+插件,插件,game/style/partIcons.ts
+炮塔,砲塔,game/ui/pushShared.ts
+左键,左鍵,game/ui/prepare/infoBlock.ts
+右键,右鍵,game/ui/prepare/infoBlock.ts
+部件,零件,game/ui/PrepareView.ts
+本体强化,本體強化,game/ui/ResultScreen.ts
+测试场,測試場,game/maps/testArena.ts
+精英,菁英,game/ui/LevelHud.ts
+返回主菜单,返回主選單,game/ui/ResultScreen.ts
+不限,不限,game/ui/prepare/dragPreview.ts
+伤害,傷害,game/ui/mergeOption.ts
+热量,熱量,game/style/partIcons.ts
+通用,通用,game/style/partIcons.ts
+音乐,音樂,game/ui/settingsPage.ts
+{n} 秒,{n} 秒,game/ui/prepare/dragPreview.ts
+预览,預覽,game/ui/PrepareView.ts
+暂停,暫停,game/ui/ChoiceCards.ts
+继续,繼續,game/ui/run/pauseMenu.ts
+关卡编辑器,關卡編輯器,game/scenes/MenuScene.ts
+行为树编辑器,行為樹編輯器,game/scenes/MenuScene.ts
+特效编辑器,特效編輯器,game/scenes/MenuScene.ts
+取消,取消,game/scenes/MenuScene.ts
+知道了,知道了,game/scenes/MenuScene.ts
+致命一击,致命一擊,game/feedback/DeathFx.ts
+测试靶,測試靶,game/run/RunController.ts
+战斗中,戰鬥中,game/run/RunController.ts
+领奖,領獎,game/run/RunController.ts
+整备,整備,game/run/RunController.ts
+离开,離開,game/run/RunController.ts
+胜利,勝利,game/run/RunController.ts
+失败,失敗,game/run/RunController.ts
+第 {n} / {total} 关  {name}（{mode}关）,第 {n} / {total} 關  {name}（{mode}關）,game/run/RunController.ts
+带走 {n} / {max},帶走 {n} / {max},game/run/RunController.ts
+{name}  已拥有,{name}  已擁有,game/run/RunController.ts
+拾取,拾取,game/run/RunController.ts
+{mode}关,{mode}關,game/run/RunController.ts
+战斗结束后才能拾取,戰鬥結束後才能拾取,game/run/RunController.ts
+拾取：{name},拾取：{name},core/run/growth.ts
+读取配置,讀取配置,game/scenes/BootScene.ts
+配置有错误，修正 CSV 并保存后自动继续,配置有錯誤，修正 CSV 並儲存後自動繼續,game/scenes/BootScene.ts
+{key} 显示信息,{key} 顯示資訊,game/scenes/HudScene.ts
+F1 调试  ·  {info} 信息栏  ·  F3 刷怪  ·  {clean} 干净画面,F1 除錯  ·  {info} 資訊欄  ·  F3 刷怪  ·  {clean} 乾淨畫面,game/scenes/HudScene.ts
+干净画面：开发内容已隐藏，按 {key} 恢复,乾淨畫面：開發內容已隱藏，按 {key} 恢復,game/scenes/HudScene.ts
+干净画面已关闭,乾淨畫面已關閉,game/scenes/HudScene.ts
+信息栏（{key} 隐藏/显示）,資訊欄（{key} 隱藏/顯示）,game/scenes/HudScene.ts
+{theme} · 最终首领,{theme} · 最終首領,game/scenes/HudScene.ts
+{theme} · 精英,{theme} · 菁英,game/scenes/HudScene.ts
+返回,返回,game/scenes/MenuScene.ts
+继续@存档,繼續,game/scenes/MenuScene.ts
+重新开始,重新開始,game/scenes/MenuScene.ts
+开始游戏,開始遊戲,game/scenes/MenuScene.ts
+开启教学,開啟教學,game/scenes/MenuScene.ts
+设置,設定,game/scenes/MenuScene.ts
+编辑器,編輯器,game/scenes/MenuScene.ts
+退出,退出,game/scenes/MenuScene.ts
+"浏览器版本不能由页面关闭窗口，
+请直接关闭这个标签页。","瀏覽器版本不能由頁面關閉視窗，
+請直接關閉這個分頁。",game/scenes/MenuScene.ts
+存档作废,存檔作廢,game/scenes/MenuScene.ts
+"游戏内容改过，上次的存档对不上了，
+只能重新开始。","遊戲內容改過，上次的存檔對不上了，
+只能重新開始。",game/scenes/MenuScene.ts
+存档里的这一局会被放弃。,存檔裡的這一局會被放棄。,game/scenes/MenuScene.ts
+关闭,關閉,game/scenes/MenuScene.ts
+场景读取失败：{error},場景讀取失敗：{error},game/scenes/SandboxScene.ts
+配置已更新：{file},配置已更新：{file},game/scenes/SandboxScene.ts
+配置已重新读取,配置已重新讀取,game/scenes/SandboxScene.ts
+配置有 {n} 处错误，未生效，见左上角列表,配置有 {n} 處錯誤，未生效，見左上角清單,game/scenes/SandboxScene.ts
+测试场没有整备,測試場沒有整備,game/scenes/SandboxScene.ts
+掩体后的测试靶,掩體後的測試靶,game/scenes/sandbox/TestDummies.ts
+击退靶（普通小怪）,擊退靶（普通小怪）,game/scenes/sandbox/TestDummies.ts
+战斗结束：{name}  用时 {sec} 秒,戰鬥結束：{name}  用時 {sec} 秒,game/scenes/sandbox/battleEvents.ts
+战斗结束：场上怪物已清空,戰鬥結束：場上怪物已清空,game/scenes/sandbox/battleEvents.ts
+第 {n} / {total} 波,第 {n} / {total} 波,game/scenes/sandbox/battleEvents.ts
+Boss 进入第 {n} 阶段,Boss 進入第 {n} 階段,game/scenes/sandbox/battleEvents.ts
+生命归零（测试场自动回满）,生命歸零（測試場自動回滿）,game/scenes/sandbox/battleEvents.ts
+无法开火,無法開火,game/ui/graphData.ts
+用时 {time},用時 {time},game/ui/levelHud/Captions.ts
+过载,過載,game/ui/Crosshair.ts
+无敌,無敵,game/ui/levelHud/FoeBar.ts
+击杀,擊殺,game/style/partIcons.ts
+受伤,受傷,game/style/partIcons.ts
+护盾,護盾,game/style/partIcons.ts
+伤,傷,game/style/partLabels.ts
+追,追,game/style/partLabels.ts
+穿,穿,game/style/partLabels.ts
+爆,爆,game/style/partLabels.ts
+裂,裂,game/style/partLabels.ts
+冻,凍,game/style/partLabels.ts
+电,電,game/style/partLabels.ts
+灼,灼,game/style/partLabels.ts
+溢,溢,game/style/partLabels.ts
+弹,彈,game/style/partLabels.ts
+开,開,game/ui/ArcMenu.ts
+关,關,game/ui/ArcMenu.ts
+调整,調整,game/ui/ArcMenu.ts
+确认,確認,game/ui/ArcMenu.ts
+已有,已有,game/ui/ChoiceCards.ts
+机器广播,機器廣播,game/ui/CommLines.ts
+回火 · 日志,回火 · 日誌,game/ui/CommLines.ts
+人类军炮塔,人類軍砲塔,game/ui/CommLines.ts
+合成,合成,game/ui/ConnectionGraph.ts
+强悍怪掉落,強悍怪掉落,game/ui/LevelFx.ts
+精英掉落,菁英掉落,game/ui/LevelFx.ts
+里程碑奖励,里程碑獎勵,game/ui/LevelFx.ts
+保底掉落,保底掉落,game/ui/LevelFx.ts
+里程碑 {n} / {total},里程碑 {n} / {total},game/ui/LevelHud.ts
+奖励掉落,獎勵掉落,game/ui/LevelHud.ts
+目标达成！,目標達成！,game/ui/LevelHud.ts
+里程碑 {n} / {total} · 奖励掉落,里程碑 {n} / {total} · 獎勵掉落,game/ui/LevelHud.ts
+首领正在逼近,首領正在逼近,game/ui/LevelHud.ts
+精英正在逼近,菁英正在逼近,game/ui/LevelHud.ts
+大批敌人正在逼近,大批敵人正在逼近,game/ui/LevelHud.ts
+警报！,警報！,game/ui/LevelHud.ts
+狂暴！,狂暴！,game/ui/LevelHud.ts
+怪物发狂了，撑到最后,怪物發狂了，撐到最後,game/ui/LevelHud.ts
+撑住了！,撐住了！,game/ui/LevelHud.ts
+剩余的怪物全部消散,剩餘的怪物全部消散,game/ui/LevelHud.ts
+时间到,時間到,game/ui/LevelHud.ts
+达成 {n} / {total} 个里程碑,達成 {n} / {total} 個里程碑,game/ui/LevelHud.ts
+战线已夺回！,戰線已奪回！,game/ui/LevelHud.ts
+击败 {name}！,擊敗 {name}！,game/ui/LevelHud.ts
+电磁干扰,電磁干擾,game/ui/LevelHud.ts
+插件断开一半，武器照常,插件斷開一半，武器照常,game/ui/LevelHud.ts
+插件断开，武器照常,插件斷開，武器照常,game/ui/LevelHud.ts
+干扰解除,干擾解除,game/ui/LevelHud.ts
+插件恢复,插件恢復,game/ui/LevelHud.ts
+清场！,清場！,game/ui/LevelHud.ts
+丢到地上,丟到地上,game/ui/PrepareView.ts
+拆解,拆解,game/ui/PrepareView.ts
+确认奖励,確認獎勵,game/ui/PrepareView.ts
+战斗已暂停：只能调整槽位,戰鬥已暫停：只能調整欄位,game/ui/PrepareView.ts
+"绿圈是能放的位置
+拖到外面松开：取消","綠圈是能放的位置
+拖到外面鬆開：取消",game/ui/PrepareView.ts
+不能放入,不能放入,game/ui/PrepareView.ts
+合成完成：保留强化「{names}」,合成完成：保留強化「{names}」,game/ui/PrepareView.ts
+」「,」「,game/ui/PrepareView.ts
+合成完成：{name} {tier} 级,合成完成：{name} {tier} 級,game/ui/PrepareView.ts
+已丢到地上，关闭整备界面后可以重新拾取,已丟到地上，關閉整備介面後可以重新拾取,game/ui/PrepareView.ts
+拆解 +{xp} 经验,拆解 +{xp} 經驗,game/ui/PrepareView.ts
+确认奖励后才能拆,確認獎勵後才能拆,game/ui/PrepareView.ts
+再点一次确认,再點一次確認,game/ui/PrepareView.ts
+现在不能拆解,現在不能拆解,game/ui/PrepareView.ts
+拆解了{name}：+{xp} 经验,拆解了{name}：+{xp} 經驗,game/ui/PrepareView.ts
+确认奖励：{n} 个部件已拥有，地上其余部件已消失,確認獎勵：{n} 個零件已擁有，地上其餘零件已消失,game/ui/PrepareView.ts
+确认奖励：{n} 个部件已拥有,確認獎勵：{n} 個零件已擁有,game/ui/PrepareView.ts
+损毁,損毀,game/ui/PushHud.ts
+被攻击,被攻擊,game/ui/PushHud.ts
+没通电,沒通電,game/ui/PushHud.ts
+充能中,充能中,game/ui/PushHud.ts
+开火中,開火中,game/ui/PushHud.ts
+带走 {n} 件,帶走 {n} 件,game/ui/PushHud.ts
+干扰中 · 断开 {n} 个插件,干擾中 · 斷開 {n} 個插件,game/ui/PushHud.ts
+干扰中,干擾中,game/ui/PushHud.ts
+死亡回放 · 死前 {n} 秒（倒放）,死亡回放 · 死前 {n} 秒（倒放）,game/ui/ReplayWindow.ts
+◀◀ 倒放,◀◀ 倒放,game/ui/ReplayWindow.ts
+−{n} 秒,−{n} 秒,game/ui/ReplayWindow.ts
+生命归零,生命歸零,game/ui/ReplayWindow.ts
+死前 {s} 秒,死前 {s} 秒,game/ui/ReplayWindow.ts
+/ {total} 关,/ {total} 關,game/ui/ResultScreen.ts
+用时,用時,game/ui/ResultScreen.ts
+击败敌人,擊敗敵人,game/ui/ResultScreen.ts
+无,無,game/ui/ResultScreen.ts
+还没有强化,還沒有強化,game/ui/ResultScreen.ts
+再来一局,再來一局,game/ui/ResultScreen.ts
+瞄准,瞄準,game/ui/run/PrepareHud.ts
+热量环,熱量環,game/ui/run/TutorialHud.ts
+放弃本局,放棄本局,game/ui/run/ResultFlow.ts
+按失败结算,按失敗結算,game/ui/run/pauseMenu.ts
+放弃后按失败结算。,放棄後按失敗結算。,game/ui/run/pauseMenu.ts
+这一关从头打,這一關從頭打,game/ui/run/pauseMenu.ts
+本局不保留,本局不保留,game/ui/run/pauseMenu.ts
+"回到主菜单以后可以继续，
+这一关从头打。","回到主選單以後可以繼續，
+這一關從頭打。",game/ui/run/pauseMenu.ts
+本局不保留，直接回到主菜单。,本局不保留，直接回到主選單。,game/ui/run/pauseMenu.ts
+暂停@标题,暫停,game/ui/run/pauseMenu.ts
+留下处理,留下處理,game/ui/run/pauseMenu.ts
+直接离开,直接離開,game/ui/run/pauseMenu.ts
+部件会消失,零件會消失,game/ui/run/pauseMenu.ts
+确认并前往,確認並前往,game/ui/run/pauseMenu.ts
+带走手上的 {n} 件,帶走手上的 {n} 件,game/ui/run/pauseMenu.ts
+还有部件未处理,還有零件未處理,game/ui/run/pauseMenu.ts
+"地上 {ground} 个，手上未确认 {hand} 个。
+离开后它们会消失，本局不能找回。","地上 {ground} 個，手上未確認 {hand} 個。
+離開後它們會消失，本局不能找回。",game/ui/run/pauseMenu.ts
+选择 1 个新强化,選擇 1 個新強化,game/ui/mergeOption.ts
+合成完成：新增「{name}」,合成完成：新增「{name}」,game/ui/run/ChoiceFlow.ts
+升到 {n} 级,升到 {n} 級,game/ui/run/ChoiceFlow.ts
+升级,升級,game/ui/run/ChoiceFlow.ts
+选择 1 个本体强化,選擇 1 個本體強化,game/ui/run/ChoiceFlow.ts
+{name}：{desc},{name}：{desc},game/ui/run/ChoiceFlow.ts
+获得本体强化：{name},獲得本體強化：{name},game/ui/run/ChoiceFlow.ts
+教学,教學,game/ui/TipCard.ts
+确认奖励（还能带走 {n} 件）,確認獎勵（還能帶走 {n} 件）,game/ui/confirmLabel.ts
+确认奖励：带走 {take} 件（之后还能再带 {rest} 件）,確認獎勵：帶走 {take} 件（之後還能再帶 {rest} 件）,game/ui/confirmLabel.ts
+确认奖励：带走 {take} 件（带满了）,確認獎勵：帶走 {take} 件（帶滿了）,game/ui/confirmLabel.ts
+确认奖励：带走 {take} 件，地上其余 {lost} 件会消失,確認獎勵：帶走 {take} 件，地上其餘 {lost} 件會消失,game/ui/confirmLabel.ts
+左,左,game/ui/graphData.ts
+右,右,game/ui/graphData.ts
+击杀 {n},擊殺 {n},game/ui/levelHud/Captions.ts
+最终首领,最終首領,game/ui/levelHud/FoeBar.ts
+{rank} · 第 {n} 阶段,{rank} · 第 {n} 階段,game/ui/levelHud/FoeBar.ts
+连杀 ×{n},連殺 ×{n},game/ui/levelHud/HordeCount.ts
+连杀,連殺,game/ui/StreakMeter.ts
+剩余,剩餘,game/ui/levelHud/ObjectiveTrack.ts
+坚持住,堅持住,game/ui/levelHud/modeArcs.ts
+最后一波,最後一波,game/ui/levelHud/modeArcs.ts
+第 {n} 波,第 {n} 波,game/ui/levelHud/modeArcs.ts
+普通,普通,game/ui/levelShared.ts
+割草,割草,game/ui/levelShared.ts
+限时生存,限時生存,game/ui/levelShared.ts
+抢战线,搶戰線,game/ui/levelShared.ts
+Boss,Boss,game/ui/levelShared.ts
+消灭全部 {n} 波敌人,消滅全部 {n} 波敵人,game/ui/levelShared.ts
+{sec} 秒内击杀 {n} 只,{sec} 秒內擊殺 {n} 隻,game/ui/levelShared.ts
+坚持 {sec} 秒,堅持 {sec} 秒,game/ui/levelShared.ts
+把车推进占领圈，守住倒计时,把車推進佔領圈，守住倒數計時,game/ui/levelShared.ts
+击败 {name},擊敗 {name},game/ui/levelShared.ts
+第 {n} / {total} 关,第 {n} / {total} 關,game/ui/levelShared.ts
+测试,測試,game/ui/levelShared.ts
+已拥有,已擁有,game/ui/partText.ts
+新部件：确认奖励后才算拥有,新零件：確認獎勵後才算擁有,game/ui/partText.ts
+剩余关卡,剩餘關卡,game/ui/partText.ts
+关@单位,關,game/ui/partText.ts
+开火间隔,開火間隔,game/ui/mergeOption.ts
+每发热量,每發熱量,game/ui/mergeOption.ts
+强化,強化,game/ui/partText.ts
+本体强化 · {n} 个,本體強化 · {n} 個,game/ui/prepare/BodyCards.ts
+还没有本体强化：升级时四选一获得,還沒有本體強化：升級時四選一獲得,game/ui/prepare/BodyCards.ts
+这一关的收获,這一關的收穫,game/ui/prepare/LootTray.ts
+已带走 {n} / 上限 {max},已帶走 {n} / 上限 {max},game/ui/prepare/LootTray.ts
+{tier} 级@短,{tier} 級,game/ui/prepare/LootTray.ts
+在{slot},在{slot},game/ui/prepare/LootTray.ts
+已装上：{slot},已裝上：{slot},game/ui/prepare/LootTray.ts
+手上没有新部件,手上沒有新零件,game/ui/prepare/LootTray.ts
+这一关不掉部件,這一關不掉零件,game/ui/prepare/LootTray.ts
+已经拿满，地上还有 {n} 件捡不了,已經拿滿，地上還有 {n} 件撿不了,game/ui/prepare/LootTray.ts
+地上还有 {n} 件没捡,地上還有 {n} 件沒撿,game/ui/prepare/LootTray.ts
+点击一个部件，把它拿起来看,點擊一個零件，把它拿起來看,game/ui/prepare/detailBlocks.ts
+"空槽位
+这个槽位只连着插件，不连武器：
+放在这里的插件只影响相连的插件","空欄位
+這個欄位只連著插件，不連武器：
+放在這裡的插件只影響相連的插件",game/ui/prepare/detailBlocks.ts
+空槽位,空欄位,game/ui/prepare/detailBlocks.ts
+在背包,在背包,game/ui/prepare/detailBlocks.ts
+对{name}无效：{reason},對{name}無效：{reason},game/ui/prepare/detailBlocks.ts
+对它无效：{reason},對它無效：{reason},game/ui/prepare/detailBlocks.ts
+受到的影响,受到的影響,game/ui/prepare/detailBlocks.ts
+没有插件影响它,沒有插件影響它,game/ui/prepare/detailBlocks.ts
+搭档武器不产热，这把武器可能无法开火,搭檔武器不產熱，這把武器可能無法開火,game/ui/prepare/detailBlocks.ts
+搭档充热较慢，过载约需 {n} 秒,搭檔充熱較慢，過載約需 {n} 秒,game/ui/prepare/detailBlocks.ts
+{tier} 级已是最高品级，不能再合成,{tier} 級已是最高品級，不能再合成,game/ui/prepare/dragPreview.ts
+需要 2 个同类 {tier} 级{kind}才能合成,需要 2 個同類 {tier} 級{kind}才能合成,game/ui/prepare/dragPreview.ts
+换下来的{name}会去背包槽位（不生效）,換下來的{name}會去背包欄位（不生效）,game/ui/prepare/dragPreview.ts
+换下来的{name}会去{slot},換下來的{name}會去{slot},game/ui/prepare/dragPreview.ts
+预览 // {what},預覽 // {what},game/ui/prepare/dragPreview.ts
+不能合成,不能合成,game/ui/prepare/dragPreview.ts
+合成：{from} 级 → {to} 级,合成：{from} 級 → {to} 級,game/ui/prepare/dragPreview.ts
+生命周期：回满,生命週期：回滿,game/ui/prepare/dragPreview.ts
+效果变化,效果變化,game/ui/prepare/dragPreview.ts
+{name} 不能放进{slot},{name} 不能放進{slot},game/ui/prepare/dragPreview.ts
+不能互换,不能互換,game/ui/prepare/dragPreview.ts
+武器对比,武器比較,game/ui/prepare/dragPreview.ts
+互换,互換,game/ui/prepare/dragPreview.ts
+放入,放入,game/ui/prepare/dragPreview.ts
+放进背包槽位：不生效，不消耗生命周期,放進背包欄位：不生效，不消耗生命週期,game/ui/prepare/dragPreview.ts
+放下去以后连着,放下去以後連著,game/ui/prepare/dragPreview.ts
+放下去以后受到的影响,放下去以後受到的影響,game/ui/prepare/dragPreview.ts
+离开原位后不再连着,離開原位後不再連著,game/ui/prepare/dragPreview.ts
+离开原位后失去,離開原位後失去,game/ui/prepare/dragPreview.ts
+每秒伤害,每秒傷害,game/ui/prepare/dragPreview.ts
+每秒产热,每秒產熱,game/ui/prepare/dragPreview.ts
+当前,目前,game/ui/prepare/infoBlock.ts
+换上,換上,game/ui/prepare/infoBlock.ts
+收获,收穫,game/ui/prepare/layout.ts
+装配,配裝,game/ui/prepare/layout.ts
+制导只作用于弹丸和手雷,導引只作用於彈丸和手榴彈,game/ui/prepare/linkInfo.ts
+反弹只作用于弹丸和光束,反彈只作用於彈丸和光束,game/ui/prepare/linkInfo.ts
+分裂对光环无效,分裂對光環無效,game/ui/prepare/linkInfo.ts
+只作用于武器，对插件无效,只作用於武器，對插件無效,game/ui/prepare/linkInfo.ts
+分裂要连着一把能分裂的武器，才有小弹,分裂要連著一把能分裂的武器，才有小彈,game/ui/prepare/linkInfo.ts
+它不对命中起反应，分裂的小弹触发不了,它不對命中起反應，分裂的小彈觸發不了,game/ui/prepare/linkInfo.ts
+它不造成伤害，没有可响应或加成的伤害,它不造成傷害，沒有可響應或加成的傷害,game/ui/prepare/linkInfo.ts
+背包槽位 1,背包欄位 1,game/ui/prepare/slotInfo.ts
+背包槽位 2,背包欄位 2,game/ui/prepare/slotInfo.ts
+背包槽位 3,背包欄位 3,game/ui/prepare/slotInfo.ts
+背包槽位 4,背包欄位 4,game/ui/prepare/slotInfo.ts
+插件槽,插件欄,game/ui/prepare/slotInfo.ts
+回到战斗,回到戰鬥,game/ui/prepare/stage.ts
+背包槽位,背包欄位,game/ui/prepare/stage.ts
+靠近车才会走,靠近車才會走,game/ui/pushShared.ts
+清掉车旁的敌人,清掉車旁的敵人,game/ui/pushShared.ts
+打碎路障,打碎路障,game/ui/pushShared.ts
+战线已夺回,戰線已奪回,game/ui/pushShared.ts
+炮塔充能,砲塔充能,game/ui/pushShared.ts
+守住,守住,game/ui/pushShared.ts
+车停了：{why},車停了：{why},game/ui/pushShared.ts
+推车前进,推車前進,game/ui/pushShared.ts
+炮塔 {n},砲塔 {n},game/ui/pushShared.ts
+音效,音效,game/ui/settingsPage.ts
+全屏,全螢幕,game/ui/settingsPage.ts
+语言,語言,game/ui/settingsPage.ts
+（翻译中）,（翻譯中）,game/ui/settingsPage.ts
+灼×{n},灼×{n},game/view/TargetView.ts
+总伤害 {n},總傷害 {n},game/view/TargetView.ts
+初步测试,初步測試,game/view/menu/MenuDial.ts
+吐酸球,吐酸球,core/enemy/monsters/elite/sanzi.ts
+你离她够远（放风筝）,你離她夠遠（放風箏）,core/enemy/monsters/elite/sanzi.ts
+连环掘地,連環掘地,core/enemy/monsters/elite/sanzi.ts
+生命低到能用连环掘地,生命低到能用連環掘地,core/enemy/monsters/elite/sanzi.ts
+选择新强化（第 {n} 个，共 {total} 个）,選擇新強化（第 {n} 個，共 {total} 個）,game/ui/mergeOption.ts
+已有的强化,已有的強化,game/ui/ChoiceCards.ts
+常驻,常駐,game/ui/OwnedPanel.ts
+还有 {n} 项,還有 {n} 項,game/ui/OwnedPanel.ts
+{name}也会触发这一组,{name}也會觸發這一組,game/ui/OwnedPanel.ts
+新,新,game/ui/OwnedPanel.ts
+会触发这张,會觸發這張,game/ui/OwnedPanel.ts
+回到选牌,回到選牌,game/ui/OwnedPanel.ts
+相连的插件,相連的插件,game/ui/ChoiceCards.ts
+暂无演示,暫無演示,game/ui/ChoiceCards.ts
+选完才完成合成，不能取消,選完才完成合成，不能取消,game/ui/ChoiceCards.ts
+点射,點射,game/ui/partText.ts
+点一下开一枪，按住不会连发,點一下開一槍，按住不會連發,game/ui/partText.ts
+按住蓄力，松开才投出,按住蓄力，放開才投出,game/ui/partText.ts
+重看教学,重看教學,game/ui/settingsPage.ts
+"看过的教学提示会从头再出一遍，
+下一关起生效。","看過的教學提示會從頭再出一遍，
+下一關起生效。",game/ui/settingsPage.ts
+重看,重看,game/ui/settingsPage.ts
+教学还没走完：照左边的提示做完，门才会开,教學還沒走完：照左邊的提示做完，門才會開,game/run/RunController.ts
+先把两把同种的武器合成，门才会开,先把兩把同種的武器合成，門才會開,game/run/RunController.ts
+仅能在过载模式下开火,僅能在過載模式下開火,game/ui/partText.ts
+升级@合成,升級,game/ui/prepare/dragPreview.ts
+特殊武器强化二选一 ×{n},特殊武器強化二選一 ×{n},game/ui/prepare/dragPreview.ts
+特殊武器强化二选一,特殊武器強化二選一,game/ui/prepare/dragPreview.ts
+强化已齐，不用再选,強化已齊，不用再選,game/ui/prepare/dragPreview.ts
+目前在背包槽位中，不生效,目前在背包欄位中，不生效,game/ui/prepare/detailBlocks.ts
+开火,開火,game/ui/run/PrepareHud.ts
+左侧武器,左側武器,game/ui/prepare/slotInfo.ts
+右侧武器,右側武器,game/ui/prepare/slotInfo.ts
+特殊武器,特殊武器,core/character/slots.ts
+"空槽位
+只放特殊武器（游隼、杜鹃、雷鸟），用右键开火","空欄位
+只放特殊武器（遊隼、杜鵑、雷鳥），用右鍵開火",game/ui/prepare/detailBlocks.ts
+特殊武器槽,特殊武器欄,game/ui/prepare/slotInfo.ts
+减少闪烁,減少閃爍,game/ui/settingsPage.ts
+使命完成,使命完成,game/ui/ResultScreen.ts
+特殊武器槽打通第 {n} 关才解锁,特殊武器欄打通第 {n} 關才解鎖,core/run/Inventory.ts
+读取资源 {n}%,讀取資源 {n}%,game/scenes/MenuScene.ts
+产卵,產卵,core/enemy/monsters/elite/sanzi.ts
+短扑,短撲,core/enemy/monsters/elite/sanzi.ts
+拄刀,拄刀,core/enemy/monsters/elite/seep.ts
+号令,號令,core/enemy/monsters/elite/seep.ts
+一文字,一文字,core/enemy/monsters/elite/seep.ts
+本阵前移,本陣前移,core/enemy/monsters/elite/seep.ts
+步法,步法,core/enemy/monsters/elite/seep.ts
+三连斩,三連斬,core/enemy/monsters/elite/seep.ts
+乱突,亂突,core/enemy/monsters/elite/seep.ts
+影斩,影斬,core/enemy/monsters/elite/seep.ts
+飞燕,飛燕,core/enemy/monsters/elite/seep.ts
+该往前压了,該往前壓了,core/enemy/monsters/elite/seep.ts
+你露在开阔处,你露在開闊處,core/enemy/monsters/elite/seep.ts
+你离得远或躲着,你離得遠或躲著,core/enemy/monsters/elite/seep.ts
+换接口,換接口,core/enemy/monsters/boss/closedai.ts
+放射甩货,放射甩貨,core/enemy/monsters/boss/closedai.ts
+合围甩货,合圍甩貨,core/enemy/monsters/boss/closedai.ts
+组装线,組裝線,core/enemy/monsters/boss/closedai.ts
+吸冷,吸冷,core/enemy/monsters/boss/closedai.ts
+断冷,斷冷,core/enemy/monsters/boss/closedai.ts
+刃环外放,刃環外放,core/enemy/monsters/boss/closedai.ts
+夺塔,奪塔,core/enemy/monsters/boss/closedai.ts
+桩间电弧,樁間電弧,core/enemy/monsters/boss/closedai.ts
+该换接口了,該換接口了,core/enemy/monsters/boss/closedai.ts
+组装体不多,組裝體不多,core/enemy/monsters/boss/closedai.ts
+有能吸的冷区,有能吸的冷區,core/enemy/monsters/boss/closedai.ts
+有能换的冷区,有能換的冷區,core/enemy/monsters/boss/closedai.ts
+有能夺的炮塔,有能奪的砲塔,core/enemy/monsters/boss/closedai.ts

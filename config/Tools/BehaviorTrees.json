@@ -1,0 +1,898 @@
+{
+  "说明": "怪物的行为树（D189）：每只怪物一棵，按行为脚本名（Enemy.csv 的 Brain）。行为树只管什么时候出哪一招；每一招的蓄力、预警、出手写在行为脚本里，树上用“出招”节点调用。节点种类见 H5/src/core/enemy/bt/catalog.ts，格式和数值引用的写法见 H5/src/core/enemy/README.md。用 H5 的行为树编辑器改，或者直接改这个文件",
+  "trees": {
+    "scrap": {
+      "note": "离你 pounceRange 米内、看得到你就伏低扑过去（同时扑的够 pounceMax 只时这一招不出，接着围；12-05 重做）",
+      "root": { "type": "sequence", "note": "扑咬", "children": [
+          {"type": "ready", "attack": "pounce"},
+          {"type": "distance", "max": ["param.pounceRange", "self.radius"], "note": "扑得到"},
+          {"type": "sight", "note": "中间有墙、货物、掩体就不扑（扑过去会撞上）"},
+          {"type": "cooldown", "attack": "pounce"},
+          {"type": "skill", "name": "pounce"},
+          {"type": "recover", "seconds": "param.recover"}
+        ] }
+    },
+    "gunner": {
+      "note": "保持距离骚扰：冷却好了、在射程内、看得到玩家就瞄准开一枪（新一局，借 shooter 的树）",
+      "root": { "type": "sequence", "note": "射击", "children": [
+          {"type": "ready", "attack": "shot"},
+          {"type": "distance", "max": ["param.keep.max", "common.engageSlack"], "note": "保持距离的上限再放宽一点"},
+          {"type": "sight"},
+          {"type": "cooldown", "attack": "shot"},
+          {"type": "skill", "name": "shot"},
+          {"type": "recover", "seconds": "param.recover"}
+        ] }
+    },
+    "spitter": {
+      "note": "在射程内就朝玩家此刻的位置抛酸液（新一局，借 lobber 的树）",
+      "root": { "type": "sequence", "note": "酸液抛射", "children": [
+          {"type": "ready", "attack": "lob"},
+          {"type": "distance", "max": "attack.lob.range"},
+          {"type": "cooldown", "attack": "lob"},
+          {"type": "skill", "name": "lob"},
+          {"type": "recover", "seconds": "param.recover"}
+        ] }
+    },
+    "piper": {
+      "note": "在冲撞距离内、看得到玩家就蓄力冲过去（新一局，借 rammer 的树）",
+      "root": { "type": "sequence", "note": "冲撞", "children": [
+          {"type": "distance", "max": "param.engage"},
+          {"type": "ready", "attack": "ram"},
+          {"type": "sight"},
+          {"type": "cooldown", "attack": "ram"},
+          {"type": "skill", "name": "ram"},
+          {"type": "recover", "seconds": "param.recover"}
+        ] }
+    },
+    "ember": {
+      "note": "贴身就张开笼子炸；离你 rollMin～rollRange 米、看得到你就滚火桶（12-05 近战精简版）",
+      "root": { "type": "selector", "children": [
+          { "type": "sequence", "note": "贴身：热浪", "children": [
+              {"type": "distance", "max": ["attack.detonate.range", "self.radius"]},
+              {"type": "skill", "name": "detonate"}
+            ] },
+          { "type": "sequence", "note": "滚火桶", "children": [
+              {"type": "ready", "attack": "roll"},
+              {"type": "distance", "min": "param.rollMin", "max": "param.rollRange"},
+              {"type": "sight"},
+              {"type": "cooldown", "attack": "roll"},
+              {"type": "skill", "name": "roll"}
+            ] }
+        ] }
+    },
+    "chiller": {
+      "note": "不出手：冷凝体只在死亡时散出冷雾（写在行为脚本的死亡效果里）（新一局，借 coolant 的树）",
+      "root": {"type": "idle"}
+    },
+    "ashigaru": {
+      "note": "枪阵：排队、推进、枪墙、冲锋时齐刺都在行为脚本里（整排要一起动），树上不出招（12-05 重做）",
+      "root": {"type": "idle"}
+    },
+    "presser": {
+      "note": "残血以后只会冲刺＋旋转（12 米内、看得到、冷却好了才转；转完晃 spinRecover 秒；进残血先有一段击破表现，在脚本里）；平时贴身拍击，远了蓄力冲刺（只看墙：隔着货物照冲，撞碎它们）",
+      "root": { "type": "selector", "children": [
+          { "type": "sequence", "note": "残血：冲刺＋旋转", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "ready", "attack": "spin"},
+              {"type": "distance", "max": "param.engage", "note": "12 米内才转（制作人 11-20 要加条件，具体条件进爷补，待确认）"},
+              {"type": "sight", "wallsOnly": true},
+              {"type": "cooldown", "attack": "spin"},
+              {"type": "skill", "name": "spin"},
+              {"type": "recover", "seconds": "param.spinRecover"}
+            ] },
+          { "type": "sequence", "note": "拍击", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "distance", "max": "attack.slam.range"},
+              {"type": "ready", "attack": "slam"},
+              {"type": "cooldown", "attack": "slam"},
+              {"type": "skill", "name": "slam"},
+              {"type": "recover", "seconds": "param.slamRecover"}
+            ] },
+          { "type": "sequence", "note": "冲刺", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "distance", "min": "param.minChargeDist", "max": "param.engage"},
+              {"type": "ready", "attack": "charge"},
+              {"type": "sight", "wallsOnly": true},
+              {"type": "cooldown", "attack": "charge"},
+              {"type": "skill", "name": "charge"},
+              {"type": "recover", "seconds": "param.recover"}
+            ] }
+        ] }
+    },
+    "rivet": {
+      "note": "残血以后只会锁定连射；平时 a 夹缝齐射、b 预判连射轮着打，每打完横着挪一段",
+      "root": { "type": "selector", "children": [
+          { "type": "sequence", "note": "残血：锁定连射", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "ready", "attack": "lock"},
+              {"type": "sight"},
+              {"type": "cooldown", "attack": "lock"},
+              {"type": "skill", "name": "lock"}
+            ] },
+          { "type": "sequence", "note": "a、b 轮着打", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "distance", "max": "param.engage"},
+              {"type": "sight"},
+              { "type": "rotate", "children": [
+                  { "type": "sequence", "key": "gap", "note": "a 夹缝齐射", "children": [
+                      {"type": "ready", "attack": "gap"},
+                      {"type": "cooldown", "attack": "gap"},
+                      {"type": "skill", "name": "gap"},
+                      {"type": "recover", "seconds": "param.recover"},
+                      {"type": "skill", "name": "shift"}
+                    ] },
+                  { "type": "sequence", "key": "lead", "note": "b 预判连射", "children": [
+                      {"type": "ready", "attack": "lead"},
+                      {"type": "cooldown", "attack": "lead"},
+                      {"type": "skill", "name": "lead"},
+                      {"type": "recover", "seconds": "param.recover"},
+                      {"type": "skill", "name": "shift"}
+                    ] },
+                  { "type": "sequence", "key": "slug", "note": "大弹：招牌招，大受击（12-05 定位）", "children": [
+                      {"type": "ready", "attack": "slug"},
+                      {"type": "cooldown", "attack": "slug"},
+                      {"type": "skill", "name": "slug"},
+                      {"type": "recover", "seconds": "param.recover"},
+                      {"type": "skill", "name": "shift"}
+                    ] }
+                ] }
+            ] }
+        ] }
+    },
+    "samurai": {
+      "note": "贴身二连斩；约 6 米外冲斩（只看墙），冲斩后收刀；残血时冲斩后接回身斩、收刀更久",
+      "root": { "type": "selector", "children": [
+          { "type": "sequence", "note": "二连斩", "children": [
+              {"type": "distance", "max": "attack.twinSlash.range"},
+              {"type": "ready", "attack": "twinSlash"},
+              {"type": "cooldown", "attack": "twinSlash"},
+              {"type": "skill", "name": "twinSlash"},
+              {"type": "recover", "seconds": "param.twinRecover"}
+            ] },
+          { "type": "sequence", "note": "冲斩", "children": [
+              {"type": "distance", "min": "param.minSlashDist", "max": "param.engage"},
+              {"type": "ready", "attack": "dashSlash"},
+              {"type": "sight", "wallsOnly": true},
+              {"type": "cooldown", "attack": "dashSlash"},
+              {"type": "skill", "name": "dashSlash"},
+              { "type": "selector", "note": "残血：回身斩", "children": [
+                  { "type": "sequence", "children": [
+                      {"type": "phase", "min": 1},
+                      {"type": "skill", "name": "backSlash"},
+                      {"type": "recover", "seconds": "param.lowRecover"}
+                    ] },
+                  {"type": "recover", "seconds": "param.recover"}
+                ] }
+            ] }
+        ] }
+    },
+    "welder": {
+      "note": "残血以后一边追一边喷短火；平时走近了、看得到玩家就喷火，喷完排气",
+      "root": { "type": "selector", "children": [
+          { "type": "sequence", "note": "残血：带火冲", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "skill", "name": "torch"}
+            ] },
+          { "type": "sequence", "note": "火焰喷射", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "ready", "attack": "flame"},
+              {"type": "distance", "max": "param.engage"},
+              {"type": "sight"},
+              {"type": "cooldown", "attack": "flame"},
+              {"type": "skill", "name": "flame"},
+              {"type": "vent", "seconds": "param.ventTime", "vuln": "param.ventVuln"}
+            ] }
+        ] }
+    },
+    "lidguard": {
+      "note": "平时护着身边的远程怪：贴身盾击、4～9 米盾冲（冲完井盖卡地）；残血掀盖以后贴身双爪、3～6 米扑咬",
+      "root": { "type": "selector", "children": [
+          { "type": "sequence", "note": "残血：双爪", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "distance", "max": "attack.twinClaw.range"},
+              {"type": "ready", "attack": "twinClaw"},
+              {"type": "cooldown", "attack": "twinClaw"},
+              {"type": "skill", "name": "twinClaw"},
+              {"type": "recover", "seconds": "param.clawRecover"}
+            ] },
+          { "type": "sequence", "note": "残血：扑咬", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "distance", "min": "param.pounceMin", "max": "param.pounceMax"},
+              {"type": "ready", "attack": "pounce"},
+              {"type": "sight", "wallsOnly": true},
+              {"type": "cooldown", "attack": "pounce"},
+              {"type": "skill", "name": "pounce"},
+              {"type": "recover", "seconds": "param.pounceRecover"}
+            ] },
+          { "type": "sequence", "note": "盾击", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "distance", "max": "attack.bash.range"},
+              {"type": "ready", "attack": "bash"},
+              {"type": "cooldown", "attack": "bash"},
+              {"type": "skill", "name": "bash"},
+              {"type": "recover", "seconds": "param.recover"}
+            ] },
+          { "type": "sequence", "note": "盾冲", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "distance", "min": "param.chargeMin", "max": "param.engage"},
+              {"type": "ready", "attack": "shieldCharge"},
+              {"type": "sight", "wallsOnly": true},
+              {"type": "cooldown", "attack": "shieldCharge"},
+              {"type": "skill", "name": "shieldCharge"}
+            ] }
+        ] }
+    },
+    "brood": {
+      "note": "被贴身就甩囊、跑开；每 Cooldown 秒孵一窝（产口张开时能打断）；残血孵得快一倍",
+      "root": { "type": "selector", "children": [
+          { "type": "sequence", "note": "甩囊", "children": [
+              {"type": "distance", "max": "param.sweepRange"},
+              {"type": "ready", "attack": "sweep"},
+              {"type": "cooldown", "attack": "sweep"},
+              {"type": "skill", "name": "sweep"},
+              {"type": "skill", "name": "run"}
+            ] },
+          { "type": "sequence", "note": "残血：胀囊", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "ready", "attack": "hatch"},
+              {"type": "cooldown", "attack": "hatch", "seconds": "param.lowHatchEvery"},
+              {"type": "skill", "name": "hatch"}
+            ] },
+          { "type": "sequence", "note": "孵化", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "ready", "attack": "hatch"},
+              {"type": "distance", "max": "param.engage"},
+              {"type": "cooldown", "attack": "hatch"},
+              {"type": "skill", "name": "hatch"}
+            ] }
+        ] }
+    },
+    "mantis": {
+      "note": "绕着你转；贴身爪击、远一点突刺（蓄力能打断），打完跳开；残血直接追，连扑两次后喘",
+      "root": { "type": "selector", "children": [
+          { "type": "sequence", "note": "残血：连扑两次", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "ready", "attack": "lunge"},
+              {"type": "distance", "max": "param.engage"},
+              {"type": "sight", "wallsOnly": true},
+              {"type": "cooldown", "attack": "lunge"},
+              {"type": "skill", "name": "frenzy"},
+              {"type": "vent", "seconds": "param.lowVent", "vuln": "param.lowVentVuln"}
+            ] },
+          { "type": "sequence", "note": "爪击", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "distance", "max": "attack.claw.range"},
+              {"type": "ready", "attack": "claw"},
+              {"type": "cooldown", "attack": "claw"},
+              {"type": "skill", "name": "claw"},
+              {"type": "skill", "name": "hop"}
+            ] },
+          { "type": "sequence", "note": "突刺", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "distance", "max": "param.engage"},
+              {"type": "ready", "attack": "lunge"},
+              {"type": "sight", "wallsOnly": true},
+              {"type": "cooldown", "attack": "lunge"},
+              {"type": "skill", "name": "lunge"},
+              {"type": "recover", "seconds": "param.recover"},
+              {"type": "skill", "name": "hop"}
+            ] }
+        ] }
+    },
+    "fisheye": {
+      "note": "离你远远的；大弹、三连轮流（瞄准时能打断），每打两枪换个位置；你走近了只后退；残血站着只打大弹",
+      "root": { "type": "selector", "children": [
+          { "type": "sequence", "note": "残血：冷血大弹", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "ready", "attack": "bolt"},
+              {"type": "sight"},
+              {"type": "cooldown", "attack": "bolt", "seconds": "param.lowCooldown"},
+              {"type": "skill", "name": "coldBolt"}
+            ] },
+          { "type": "sequence", "note": "怕近身：只后退", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "distance", "max": "param.retreat"},
+              {"type": "idle"}
+            ] },
+          { "type": "sequence", "note": "冷枪", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "ready", "attack": "bolt"},
+              {"type": "distance", "max": "param.engage"},
+              {"type": "sight"},
+              {"type": "cooldown", "attack": "bolt"},
+              { "type": "cycle", "counter": "kind", "children": [
+                  {"type": "skill", "name": "bolt"},
+                  {"type": "skill", "name": "volley"}
+                ] },
+              {"type": "recover", "seconds": "param.recover"},
+              { "type": "selector", "note": "每打两枪换个位置", "children": [
+                  { "type": "sequence", "children": [
+                      {"type": "every", "n": "param.relocateEvery", "counter": "shots"},
+                      {"type": "skill", "name": "relocate"}
+                    ] },
+                  {"type": "idle"}
+                ] }
+            ] }
+        ] }
+    },
+    "onmyoji": {
+      "note": "辅助优先：先给身边的强悍怪贴护符，没有就对你画缚阵；你走近就瞬身；残血找强悍怪献身，没有就符纸齐发",
+      "root": { "type": "selector", "children": [
+          { "type": "sequence", "note": "残血：献身符", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "check", "name": "devoting"},
+              {"type": "skill", "name": "devote"}
+            ] },
+          { "type": "sequence", "note": "瞬身", "children": [
+              {"type": "distance", "max": "param.blinkRange"},
+              {"type": "ready", "attack": "blink"},
+              {"type": "cooldown", "attack": "blink"},
+              {"type": "skill", "name": "blink"}
+            ] },
+          { "type": "sequence", "note": "残血：符纸齐发", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "check", "name": "papersPending"},
+              {"type": "skill", "name": "papers"},
+              {"type": "recover", "seconds": "param.recover"}
+            ] },
+          { "type": "sequence", "note": "护符", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "ready", "attack": "charm"},
+              {"type": "check", "name": "canCharm"},
+              {"type": "cooldown", "attack": "charm"},
+              {"type": "skill", "name": "charm"},
+              {"type": "recover", "seconds": "param.recover"}
+            ] },
+          { "type": "sequence", "note": "缚阵", "children": [
+              {"type": "ready", "attack": "seal"},
+              {"type": "distance", "max": "param.engage"},
+              {"type": "sight"},
+              {"type": "cooldown", "attack": "seal"},
+              {"type": "skill", "name": "seal"},
+              {"type": "recover", "seconds": "param.recover"}
+            ] }
+        ] }
+    },
+    "assembler": {
+      "note": "拼好、醒了以后冲到身边鼓胀自爆（拿不到鼓胀许可就接着走）",
+      "root": { "type": "sequence", "note": "自爆", "children": [
+          {"type": "check", "name": "awake"},
+          {"type": "distance", "max": "param.triggerRange"},
+          {"type": "skill", "name": "detonate"}
+        ] }
+    },
+    "barnacle": {
+      "note": "爬到亮着的冷却装置边上就扣上去",
+      "root": { "type": "sequence", "note": "吸附", "children": [
+          {"type": "check", "name": "atZone"},
+          {"type": "skill", "name": "latch"}
+        ] }
+    },
+    "jammer": {
+      "note": "不攻击：走到哪里由脚本决定（护卫、拆塔者的炮塔、复电的炮塔、跟着你）",
+      "root": {"type": "idle"}
+    },
+    "sapper": {
+      "note": "去炮塔脚下贴炸药，贴完跑开再来；炮塔全坏了就扑你；残血抱雷",
+      "root": { "type": "selector", "children": [
+          { "type": "sequence", "note": "残血：抱雷", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "check", "name": "hasTurret"},
+              {"type": "skill", "name": "hug"}
+            ] },
+          { "type": "sequence", "note": "贴炸药", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "check", "name": "hasTurret"},
+              {"type": "ready", "attack": "plant"},
+              {"type": "cooldown", "attack": "plant"},
+              {"type": "skill", "name": "plant"}
+            ] },
+          { "type": "sequence", "note": "炮塔全坏了：扑你", "children": [
+              { "type": "invert", "children": [
+                  {"type": "check", "name": "hasTurret"}
+                ] },
+              {"type": "distance", "max": "attack.pounce.range"},
+              {"type": "ready", "attack": "pounce"},
+              {"type": "cooldown", "attack": "pounce"},
+              {"type": "skill", "name": "pounce"},
+              {"type": "recover", "seconds": "param.recover"}
+            ] }
+        ] }
+    },
+    "hrok": {
+      "note": "一阶段龙门吊：你跑太远就不出招追过来；5 米内压爪优先，其余按距离挑最久没用过的；每三招喘息；挪位置在空闲、收招和蓄力时一起做（11-26）。二阶段脱轨：碎片风暴（之后转晕）、冲锋（没撞墙再冲一次）、震地两圈，收招很短",
+      "root": { "type": "selector", "children": [
+          { "type": "sequence", "note": "二阶段", "children": [
+              {"type": "phase", "min": 1},
+              { "type": "rotate", "children": [
+                  { "type": "sequence", "key": "spin", "children": [
+                      {"type": "ready", "attack": "spin"},
+                      {"type": "cooldown", "attack": "spin"},
+                      {"type": "skill", "name": "spin"},
+                      {"type": "vent", "seconds": "param.ventAfterSpin", "vuln": "param.spinVuln"}
+                    ] },
+                  { "type": "sequence", "key": "ram", "children": [
+                      {"type": "ready", "attack": "ram"},
+                      {"type": "distance", "min": "param.ramMin", "max": "attack.ram.range"},
+                      {"type": "sight", "wallsOnly": true},
+                      {"type": "cooldown", "attack": "ram"},
+                      {"type": "skill", "name": "ram"},
+                      {"type": "skill", "name": "ramAgain"}
+                    ] },
+                  { "type": "sequence", "key": "slam", "children": [
+                      {"type": "ready", "attack": "slam"},
+                      {"type": "distance", "max": "param.slamRange"},
+                      {"type": "cooldown", "attack": "slam"},
+                      {"type": "skill", "name": "slam"}
+                    ] }
+                ] },
+              {"type": "recover", "seconds": "param.recover2"}
+            ] },
+          { "type": "sequence", "note": "一阶段：你太远了，不出招追过来", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "distance", "min": "param.chaseDist"}
+            ] },
+          { "type": "sequence", "note": "一阶段：压爪优先", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "distance", "max": "attack.claw.range"},
+              {"type": "ready", "attack": "claw"},
+              {"type": "cooldown", "attack": "claw"},
+              {"type": "skill", "name": "claw"},
+              {"type": "recover", "seconds": "param.recover"},
+              { "type": "selector", "note": "每 ventEvery 招喘息一次", "children": [
+                  { "type": "sequence", "children": [
+                      {"type": "every", "n": "param.ventEvery", "counter": "round"},
+                      {"type": "vent", "seconds": "param.ventTime", "vuln": "param.ventVuln"}
+                    ] },
+                  {"type": "idle"}
+                ] }
+            ] },
+          { "type": "sequence", "note": "一阶段：按距离挑招", "children": [
+              {"type": "phase", "max": 0},
+              { "type": "rotate", "children": [
+                  { "type": "sequence", "key": "reach", "children": [
+                      {"type": "ready", "attack": "reach"},
+                      {"type": "distance", "max": "attack.reach.range"},
+                      {"type": "cooldown", "attack": "reach"},
+                      {"type": "skill", "name": "reach"}
+                    ] },
+                  { "type": "sequence", "key": "beam", "children": [
+                      {"type": "ready", "attack": "beam"},
+                      {"type": "distance", "max": "attack.beam.range"},
+                      {"type": "cooldown", "attack": "beam"},
+                      {"type": "skill", "name": "beam"}
+                    ] },
+                  { "type": "sequence", "key": "hurl", "children": [
+                      {"type": "ready", "attack": "hurl"},
+                      {"type": "distance", "max": "attack.hurl.range"},
+                      {"type": "cooldown", "attack": "hurl"},
+                      {"type": "skill", "name": "hurl"}
+                    ] }
+                ] },
+              {"type": "recover", "seconds": "param.recover"},
+              { "type": "selector", "note": "每 ventEvery 招喘息一次", "children": [
+                  { "type": "sequence", "children": [
+                      {"type": "every", "n": "param.ventEvery", "counter": "round"},
+                      {"type": "vent", "seconds": "param.ventTime", "vuln": "param.ventVuln"}
+                    ] },
+                  {"type": "idle"}
+                ] }
+            ] }
+        ] }
+    },
+    "heldcargo": {
+      "note": "不动、不出手：位置由 Hrok 摆",
+      "root": {"type": "idle"}
+    },
+    "sanzi": {
+      "note": "（12-04 第三版）一阶段只在巢心室里：产卵（走到巢床、蹲下产一团卵）和酸液喷吐轮着来，不躲柱子；孩子被火、雷烧死一大窝时的反噬写在行为脚本里；二阶段一直追：离得远先吐酸球，点火圈（追着你一段接一段烧）和掘地突袭（钻出来布雷，引爆的雷也炸她自己）轮着来；两个阶段你贴近都先横扫；连续出手 roundMax 次，二阶段等掘地收尾才喘息，一阶段直接喘息；二阶段剩 quakeAt 以下连环掘地，短扑（三连扑和跃杀合成）冷却好了先出",
+      "root": { "type": "selector", "children": [
+          { "type": "sequence", "note": "甲壳横扫（二阶段叫刃腿横扫）", "children": [
+              {"type": "ready", "attack": "sweep"},
+              {"type": "distance", "max": ["attack.sweep.range", "self.radius"]},
+              {"type": "cooldown", "attack": "sweep"},
+              {"type": "mark", "name": "sweep"},
+              {"type": "tally", "counter": "round"},
+              {"type": "skill", "name": "sweep"},
+              {"type": "recover", "seconds": "param.recover"}
+            ] },
+          { "type": "sequence", "note": "连续出手太多次：收尾", "children": [
+              {"type": "count", "counter": "round", "min": "param.roundMax"},
+              { "type": "selector", "children": [
+                  { "type": "sequence", "note": "二阶段用掘地收尾", "children": [
+                      {"type": "phase", "min": 1},
+                      {"type": "ready", "attack": "burrow"},
+                      {"type": "cooldown", "attack": "burrow"},
+                      {"type": "mark", "name": "burrow"},
+                      {"type": "tally", "counter": "round"},
+                      {"type": "skill", "name": "burrow"},
+                      {"type": "reset", "counter": "round"},
+                      {"type": "vent", "seconds": "param.ventAfterBurrow", "vuln": "param.ventVuln"}
+                    ] },
+                  { "type": "sequence", "note": "直接喘息（只在一阶段；二阶段只有掘地之后才喘，11-26）", "children": [
+                      {"type": "phase", "max": 0},
+                      {"type": "reset", "counter": "round"},
+                      {"type": "vent", "seconds": "param.ventRound", "vuln": "param.ventVuln"}
+                    ] }
+                ] }
+            ] },
+          { "type": "sequence", "note": "一阶段", "children": [
+              {"type": "phase", "max": 0},
+              { "type": "rotate", "mark": false, "children": [
+                  { "type": "sequence", "key": "nest", "note": "产卵：走到空的巢床上蹲下，产一团卵", "children": [
+                      {"type": "ready", "attack": "nest"},
+                      {"type": "check", "name": "nestRoom"},
+                      { "type": "selector", "children": [
+                          { "type": "sequence", "children": [
+                              {"type": "skill", "name": "findNestSpot"},
+                              {"type": "cooldown", "attack": "nest"},
+                              {"type": "mark", "name": "nest"},
+                              {"type": "tally", "counter": "round"},
+                              {"type": "skill", "name": "nest"},
+                              {"type": "recover", "seconds": "param.recover"}
+                            ] },
+                          {"type": "cooldown", "attack": "nest", "note": "没有空的巢床：这一招先冷却"}
+                        ] }
+                    ] },
+                  { "type": "sequence", "key": "spray", "note": "酸液喷吐", "children": [
+                      {"type": "ready", "attack": "spray"},
+                      {"type": "check", "name": "sprayReach"},
+                      {"type": "sight"},
+                      {"type": "cooldown", "attack": "spray"},
+                      {"type": "mark", "name": "spray"},
+                      {"type": "tally", "counter": "round"},
+                      {"type": "skill", "name": "spray"},
+                      {"type": "recover", "seconds": "param.recover"}
+                    ] }
+                ] }
+            ] },
+          { "type": "sequence", "note": "二阶段", "children": [
+              {"type": "phase", "min": 1},
+              { "type": "selector", "children": [
+                  { "type": "sequence", "note": "杀招：连环掘地（剩 quakeAt 生命以下；之后喘息）", "children": [
+                      {"type": "ready", "attack": "quake"},
+                      {"type": "check", "name": "quakeHp"},
+                      {"type": "cooldown", "attack": "quake"},
+                      {"type": "mark", "name": "quake"},
+                      {"type": "tally", "counter": "round"},
+                      {"type": "skill", "name": "quake"},
+                      {"type": "reset", "counter": "round"},
+                      {"type": "vent", "seconds": "param.ventAfterQuake", "vuln": "param.ventVuln"}
+                    ] },
+                  { "type": "sequence", "note": "短扑（12-04，三连扑和跃杀合成）：你在 lungeReach 米内、看得见你；先换到你空的那一侧，再吐丝扑过去", "children": [
+                      {"type": "ready", "attack": "lunge"},
+                      {"type": "distance", "max": "param.lungeReach"},
+                      {"type": "sight"},
+                      {"type": "cooldown", "attack": "lunge"},
+                      {"type": "mark", "name": "lunge"},
+                      {"type": "tally", "counter": "round"},
+                      {"type": "skill", "name": "lunge"},
+                      {"type": "recover", "seconds": "param.recover"}
+                    ] },
+                  { "type": "sequence", "note": "吐酸球：你离她远（放风筝）就吐", "children": [
+                      {"type": "ready", "attack": "spit"},
+                      {"type": "check", "name": "spitReach"},
+                      {"type": "cooldown", "attack": "spit"},
+                      {"type": "mark", "name": "spit"},
+                      {"type": "tally", "counter": "round"},
+                      {"type": "skill", "name": "spit"},
+                      {"type": "recover", "seconds": "param.recover"}
+                    ] },
+                  { "type": "rotate", "mark": false, "children": [
+                      { "type": "sequence", "key": "ignite", "note": "点火圈：从离你最近的一段起，追着你一段接一段烧", "children": [
+                          {"type": "ready", "attack": "ignite"},
+                          {"type": "check", "name": "igniteTarget"},
+                          {"type": "cooldown", "attack": "ignite"},
+                          {"type": "mark", "name": "ignite"},
+                          {"type": "tally", "counter": "round"},
+                          {"type": "skill", "name": "ignite"},
+                          {"type": "recover", "seconds": "param.recover"}
+                        ] },
+                      { "type": "sequence", "key": "burrow", "note": "掘地突袭：钻出来时引爆附近的雷，再往你周围布新雷", "children": [
+                          {"type": "ready", "attack": "burrow"},
+                          {"type": "cooldown", "attack": "burrow"},
+                          {"type": "mark", "name": "burrow"},
+                          {"type": "tally", "counter": "round"},
+                          {"type": "skill", "name": "burrow"},
+                          {"type": "reset", "counter": "round"},
+                          {"type": "vent", "seconds": "param.ventAfterBurrow", "vuln": "param.ventVuln"}
+                        ] }
+                    ] }
+                ] }
+            ] }
+        ] }
+    },
+    "hive": {
+      "note": "（借虫巢的树）不出手：巢穴只按时孵出小怪（写在行为脚本的每步更新里）",
+      "root": {"type": "idle"}
+    },
+    "pod": {
+      "note": "（借虫卵的树）不出手：虫卵到时间就孵化（写在行为脚本的每步更新里）",
+      "root": {"type": "idle"}
+    },
+    "clutch": {
+      "note": "（借虫卵的树）不出手：卵团到时间一窝一起孵出来（写在行为脚本的每步更新里）",
+      "root": {"type": "idle"}
+    },
+    "bloater": {
+      "note": "（借爆裂体的树）冲到玩家身边鼓胀自爆",
+      "root": { "type": "sequence", "note": "自爆", "children": [
+          {"type": "distance", "max": ["attack.detonate.range", "self.radius"]},
+          {"type": "skill", "name": "detonate"}
+        ] }
+    },
+    "husk": {
+      "note": "（D357）不出手：蜕下的空壳只是掩体，不再下蛋",
+      "root": {"type": "idle"}
+    },
+    "whale": {
+      "note": "一阶段「冷潮」（D491）：只在水里动；你贴近就甩尾，你在水里就潜咬（看得见背鳍），你在干地上扑得到就扑岸（滑到干地上必搁浅），你在干地上就喷汽，其余游向你；二阶段「沸潮」：沸潮（之后泄压）先放；你在干地上、离它远就鲸跃；离它远就间歇泉；其余热潮；同一招不连着出两次",
+      "root": { "type": "selector", "children": [
+          { "type": "sequence", "note": "二阶段：沸潮", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "ready", "attack": "surge"},
+              {"type": "cooldown", "attack": "surge"},
+              {"type": "skill", "name": "surge"},
+              {"type": "vent", "seconds": "param.ventTime", "vuln": "param.ventVuln"}
+            ] },
+          { "type": "sequence", "note": "二阶段：你在干地上、离它远，鲸跃（落在干地上搁浅）", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "check", "name": "leapOk"},
+              {"type": "ready", "attack": "leap"},
+              {"type": "cooldown", "attack": "leap"},
+              {"type": "skill", "name": "leap"}
+            ] },
+          { "type": "sequence", "note": "二阶段：你离它远，间歇泉", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "check", "name": "playerFar"},
+              {"type": "check", "name": "freshGeyser"},
+              {"type": "ready", "attack": "geyser"},
+              {"type": "cooldown", "attack": "geyser"},
+              {"type": "skill", "name": "geyser"},
+              {"type": "recover", "seconds": "param.recover"}
+            ] },
+          { "type": "sequence", "note": "二阶段：热潮（你那一块涨热水）", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "check", "name": "freshTide"},
+              {"type": "ready", "attack": "tide"},
+              {"type": "cooldown", "attack": "tide"},
+              {"type": "skill", "name": "tide"},
+              {"type": "recover", "seconds": "param.recover"}
+            ] },
+          { "type": "sequence", "note": "二阶段：你离得近、热潮刚出过，间歇泉", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "check", "name": "freshGeyser"},
+              {"type": "ready", "attack": "geyser"},
+              {"type": "cooldown", "attack": "geyser"},
+              {"type": "skill", "name": "geyser"},
+              {"type": "recover", "seconds": "param.recover"}
+            ] },
+          { "type": "sequence", "note": "二阶段：没有招好了，等一下", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "skill", "name": "simmer"}
+            ] },
+          { "type": "sequence", "note": "一阶段：你贴近就甩尾", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "check", "name": "playerNear"},
+              {"type": "ready", "attack": "tail"},
+              {"type": "cooldown", "attack": "tail"},
+              {"type": "skill", "name": "tail"},
+              {"type": "recover", "seconds": "param.recover"}
+            ] },
+          { "type": "sequence", "note": "一阶段：你在水里，就潜下去从下面咬", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "check", "name": "playerWet"},
+              {"type": "ready", "attack": "bite"},
+              {"type": "cooldown", "attack": "bite"},
+              {"type": "skill", "name": "bite"},
+              {"type": "recover", "seconds": "param.biteRecover"}
+            ] },
+          { "type": "sequence", "note": "一阶段：你在干地上，扑岸（滑上干地就搁浅）", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "check", "name": "canLunge"},
+              {"type": "ready", "attack": "lunge"},
+              {"type": "cooldown", "attack": "lunge"},
+              {"type": "skill", "name": "lunge"}
+            ] },
+          { "type": "sequence", "note": "一阶段：你在干地上，就从水里喷汽", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "check", "name": "playerDry"},
+              {"type": "ready", "attack": "steam"},
+              {"type": "cooldown", "attack": "steam"},
+              {"type": "skill", "name": "steam"},
+              {"type": "recover", "seconds": "param.recover"}
+            ] },
+          { "type": "sequence", "note": "一阶段：游向你", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "skill", "name": "swim"}
+            ] }
+        ] }
+    },
+    "seep": {
+      "note": "一阶段「大将·不动如山」：本阵前移最先；贴身太久踏地；号令冷却好了就发（突击、枪阵、弓阵、破城、鼓舞、枪阵轮着）；你贴近就纵劈；你露在开阔处就一文字；都没有就拄刀站着。二阶段「浪人·高频压力」：见切冷却好了必出；贴身乱突，近身三连斩；你离得远或躲着就跃斩；中距离影斩；远了居合、飞燕；连闪；都在冷却就走一步步法",
+      "root": { "type": "selector", "children": [
+          { "type": "sequence", "note": "二阶段：见切（冷却一好就出）", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "ready", "attack": "counter"},
+              {"type": "cooldown", "attack": "counter"},
+              {"type": "skill", "name": "mikiri"}
+            ] },
+          { "type": "sequence", "note": "二阶段：你贴身（3.5 米内），乱突", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "distance", "max": 3.5},
+              {"type": "ready", "attack": "ranzuki"},
+              {"type": "cooldown", "attack": "ranzuki"},
+              {"type": "skill", "name": "ranzuki"}
+            ] },
+          { "type": "sequence", "note": "二阶段：你在近身范围，三连斩", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "distance", "max": "param.stringRange"},
+              {"type": "ready", "attack": "slash"},
+              {"type": "cooldown", "attack": "slash"},
+              {"type": "skill", "name": "string"}
+            ] },
+          { "type": "sequence", "note": "二阶段：你离得远或躲着，跃斩", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "check", "name": "farAway"},
+              {"type": "ready", "attack": "leap"},
+              {"type": "cooldown", "attack": "leap"},
+              {"type": "skill", "name": "leap"}
+            ] },
+          { "type": "sequence", "note": "二阶段：中距离，影斩", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "distance", "min": 4, "max": 11},
+              {"type": "ready", "attack": "kage"},
+              {"type": "cooldown", "attack": "kage"},
+              {"type": "skill", "name": "kage"}
+            ] },
+          { "type": "sequence", "note": "二阶段：你在中远距离，居合", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "distance", "min": "param.iaiMin"},
+              {"type": "ready", "attack": "iai"},
+              {"type": "cooldown", "attack": "iai"},
+              {"type": "skill", "name": "iai"}
+            ] },
+          { "type": "sequence", "note": "二阶段：你在远处，飞燕", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "distance", "min": "param.hienMin"},
+              {"type": "ready", "attack": "hien"},
+              {"type": "cooldown", "attack": "hien"},
+              {"type": "skill", "name": "hien"}
+            ] },
+          { "type": "sequence", "note": "二阶段：连闪", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "ready", "attack": "flash"},
+              {"type": "cooldown", "attack": "flash"},
+              {"type": "skill", "name": "flash"}
+            ] },
+          { "type": "sequence", "note": "二阶段：都在冷却，走一步步法", "children": [
+              {"type": "phase", "min": 1},
+              {"type": "skill", "name": "footwork"}
+            ] },
+          { "type": "sequence", "note": "一阶段：一排枪阵压过去了，本阵前移", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "check", "name": "advanceDue"},
+              {"type": "skill", "name": "advance"}
+            ] },
+          { "type": "sequence", "note": "一阶段：你贴身太久，踏地震开", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "check", "name": "hugged"},
+              {"type": "ready", "attack": "stomp"},
+              {"type": "cooldown", "attack": "stomp"},
+              {"type": "skill", "name": "stomp"},
+              {"type": "recover", "seconds": "param.recover"}
+            ] },
+          { "type": "sequence", "note": "一阶段：号令", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "ready", "attack": "command"},
+              {"type": "cooldown", "attack": "command"},
+              {"type": "skill", "name": "command"}
+            ] },
+          { "type": "sequence", "note": "一阶段：你贴近了，纵劈（卡刀）", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "distance", "max": "param.meleeRange"},
+              {"type": "ready", "attack": "cleave"},
+              {"type": "cooldown", "attack": "cleave"},
+              {"type": "skill", "name": "cleave"}
+            ] },
+          { "type": "sequence", "note": "一阶段：你露在开阔处，一文字", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "check", "name": "exposed"},
+              {"type": "ready", "attack": "ichimonji"},
+              {"type": "cooldown", "attack": "ichimonji"},
+              {"type": "skill", "name": "ichimonji"},
+              {"type": "recover", "seconds": "param.recover"}
+            ] },
+          { "type": "sequence", "note": "一阶段：拄刀站着", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "skill", "name": "stand"}
+            ] }
+        ] }
+    },
+    "flag": {
+      "note": "不出招：只有一圈干扰，被打倒时 Seep 失衡（脚本里结算）",
+      "root": {"type": "idle"}
+    },
+    "closedai": {
+      "note": "三个阶段各接管一站的设施：一阶段先插进接口，你站在喷口上它抢先点着，组装线、放射甩货、合围甩货冷却好了就出；二阶段吸冷、断冷、刃环外放；三阶段到时间先清零，其余夺塔、桩间电弧",
+      "root": { "type": "selector", "children": [
+          { "type": "sequence", "note": "三阶段：清零", "children": [
+              {"type": "phase", "min": 2},
+              {"type": "check", "name": "zeroDue"},
+              {"type": "skill", "name": "zero"}
+            ] },
+          { "type": "sequence", "note": "一阶段：抢点喷口", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "check", "name": "onVent"},
+              {"type": "ready", "attack": "hijack"},
+              {"type": "cooldown", "attack": "hijack"},
+              {"type": "skill", "name": "hijack"}
+            ] },
+          { "type": "sequence", "note": "一阶段：换接口", "children": [
+              {"type": "phase", "max": 0},
+              {"type": "check", "name": "portDue"},
+              {"type": "skill", "name": "dock"}
+            ] },
+          { "type": "sequence", "note": "一阶段「中枢」：指挥回收线", "children": [
+              {"type": "phase", "max": 0},
+              { "type": "selector", "children": [
+                  { "type": "sequence", "children": [
+                      {"type": "ready", "attack": "assemble"},
+                      {"type": "check", "name": "roomForAssemblers"},
+                      {"type": "cooldown", "attack": "assemble"},
+                      {"type": "skill", "name": "assemble"}
+                    ] },
+                  { "type": "sequence", "children": [
+                      {"type": "ready", "attack": "fling"},
+                      {"type": "cooldown", "attack": "fling"},
+                      {"type": "skill", "name": "fling"}
+                    ] },
+                  { "type": "sequence", "children": [
+                      {"type": "ready", "attack": "converge"},
+                      {"type": "cooldown", "attack": "converge"},
+                      {"type": "skill", "name": "converge"}
+                    ] }
+                ] }
+            ] },
+          { "type": "sequence", "note": "二阶段「熔流」：指挥供能线", "children": [
+              {"type": "phase", "min": 1, "max": 1},
+              { "type": "selector", "children": [
+                  { "type": "sequence", "children": [
+                      {"type": "ready", "attack": "siphon"},
+                      {"type": "check", "name": "canSiphon"},
+                      {"type": "cooldown", "attack": "siphon"},
+                      {"type": "skill", "name": "siphon"}
+                    ] },
+                  { "type": "sequence", "children": [
+                      {"type": "ready", "attack": "reroute"},
+                      {"type": "check", "name": "canReroute"},
+                      {"type": "cooldown", "attack": "reroute"},
+                      {"type": "skill", "name": "reroute"}
+                    ] },
+                  { "type": "sequence", "children": [
+                      {"type": "ready", "attack": "bladeBurst"},
+                      {"type": "cooldown", "attack": "bladeBurst"},
+                      {"type": "skill", "name": "bladeBurst"}
+                    ] }
+                ] }
+            ] },
+          { "type": "sequence", "note": "三阶段「清零」：指挥战线", "children": [
+              {"type": "phase", "min": 2},
+              { "type": "selector", "children": [
+                  { "type": "sequence", "children": [
+                      {"type": "ready", "attack": "seize"},
+                      {"type": "check", "name": "canSeize"},
+                      {"type": "cooldown", "attack": "seize"},
+                      {"type": "skill", "name": "seize"}
+                    ] },
+                  { "type": "sequence", "children": [
+                      {"type": "ready", "attack": "arc"},
+                      {"type": "cooldown", "attack": "arc"},
+                      {"type": "skill", "name": "arc"}
+                    ] }
+                ] }
+            ] }
+        ] }
+    }
+  }
+}

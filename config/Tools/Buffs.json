@@ -1,0 +1,51 @@
+{
+  "说明": "Buff 工具数据（H5 草稿，格式待《技术方案》和《工具设计》确认）。stack：refresh 刷新时间、stack 增加层数、independent 各自独立计时；maxStacks 为 null 表示不限；tick 为持续伤害结算间隔（秒），没有持续伤害填 null。effects 是默认效果，部件施加时可按品级覆盖：moveSpeedAdd 为主动移速加成（与其他加成相加），slow 为移速降低比例（取最强的一个）。",
+  "buffs": {
+    "buff_katana_haste": {
+      "名称": "朱雀命中加速",
+      "duration": 2,
+      "stack": "refresh",
+      "maxStacks": null,
+      "tick": null,
+      "effects": {
+        "moveSpeedAdd": 0.4
+      }
+    },
+    "buff_quickstep": {
+      "名称": "反冲助推（雨燕强化）",
+      "duration": 1,
+      "stack": "refresh",
+      "maxStacks": null,
+      "tick": null,
+      "effects": {
+        "moveSpeedAdd": 0.6
+      }
+    },
+    "buff_burn": {
+      "名称": "灼烧（各层共用一个计时器，每叠一层刷新；每跳伤害是各层伤害之和）",
+      "duration": 3,
+      "stack": "stack",
+      "maxStacks": null,
+      "tick": 1,
+      "effects": {}
+    },
+    "buff_slow": {
+      "名称": "减速（孔雀“冷却光环”强化施加；同档刷新，取最强）",
+      "duration": 1,
+      "stack": "refresh",
+      "maxStacks": null,
+      "tick": null,
+      "effects": {
+        "slow": 0.18
+      }
+    },
+    "buff_freeze": {
+      "名称": "冰冻（无法移动和攻击，行为暂停；冻结期间不刷新）",
+      "duration": 1,
+      "stack": "refresh",
+      "maxStacks": null,
+      "tick": null,
+      "effects": {}
+    }
+  }
+}

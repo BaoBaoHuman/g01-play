@@ -1,0 +1,1604 @@
+﻿zh,en,Note
+string,string,string
+中文原文：代码里 t(…)、L(…) 写的字，一字不差；{名字} 是代码填进去的数或名字,英文译文：{名字} 原样保留，位置可以挪；空着时游戏里显示中文，配置校验给警告,在哪出现（文件和行号，npm run lang 自动填），给翻译和审校的人看
+{name} {tier} 级,{name} T{tier},core/run/Inventory.ts
+没有这个掉落物,No such drop,core/run/Inventory.ts
+已达到可带走的数量，先丢下一个再捡,Take limit reached. Drop one first,core/run/Inventory.ts
+槽位已满，先丢下一个部件,Slots full. Drop a Part first,core/run/Inventory.ts
+这个槽位是空的,This Slot is empty,core/run/Inventory.ts
+新部件要先确认奖励才能拆解,Confirm Rewards before dismantling new Parts,core/run/Inventory.ts
+没有可移动的部件,No Part to move,core/run/Inventory.ts
+类型不符，不能放进这个槽位,Wrong type for this Slot,core/run/Inventory.ts
+对方部件类型不符，不能互换,The other Part's type doesn't fit. Can't swap,core/run/Inventory.ts
+需要两个部件,Needs two Parts,core/run/Inventory.ts
+新部件要先确认奖励才能合成,Confirm Rewards before merging new Parts,core/run/Inventory.ts
+只有同一种部件、同品级才能合成,Only the same Part at the same Tier can merge,core/run/Inventory.ts
+固定品级部件不能合成,Fixed-Tier Parts can't merge,core/run/Inventory.ts
+只能升级武器和插件,Only weapons and Mods can be upgraded,core/run/Inventory.ts
+固定品级部件不能升级,Fixed-Tier Parts can't be upgraded,core/run/Inventory.ts
+已是最高品级,Already max Tier,core/run/Inventory.ts
+这个强化不能加到这把武器上,This Upgrade can't go on this Weapon,core/run/Inventory.ts
+{names}已到期,{names} expired,core/run/RunState.ts
+回复了 {n} 点生命,Restored {n} HP,core/run/RunState.ts
+恢复了 {n} 点生命,Recovered {n} HP,core/run/growth.ts
+{name} 升到了 {tier} 级,{name} upgraded to Tier {tier},core/run/growth.ts
+战斗中不能拾取,Can't pick up during combat,core/run/RunState.ts
+只能在整备阶段丢弃,Can only drop during Loadout,core/run/RunState.ts
+只能在整备阶段调整,Can only rearrange during Loadout,core/run/RunState.ts
+只能在整备阶段合成,Can only merge during Loadout,core/run/RunState.ts
+现在没有可选的强化,No Upgrade to choose right now,core/run/RunState.ts
+只能在整备阶段拆解,Can only dismantle during Loadout,core/run/RunState.ts
+致命一击,Killing Blow,game/feedback/DeathFx.ts
+普通,Assault,game/ui/levelShared.ts
+割草,Horde,game/ui/levelShared.ts
+限时生存,Survival,game/ui/levelShared.ts
+精英,Elite,game/ui/LevelHud.ts
+Boss,Boss,game/ui/levelShared.ts
+测试靶,Target Dummy,game/run/RunController.ts
+{name}  已拥有,{name}  (Owned),game/run/RunController.ts
+拾取,Pick Up,game/run/RunController.ts
+{mode}关,{mode} Stage,game/run/RunController.ts
+战斗结束后才能拾取,Pick up after the battle ends,game/run/RunController.ts
+拾取：{name},Picked up: {name},core/run/growth.ts
+读取配置,Loading,game/scenes/BootScene.ts
+{theme} · 最终首领,{theme} · Final Boss,game/scenes/HudScene.ts
+{theme} · 精英,{theme} · Elite,game/scenes/HudScene.ts
+返回,Back,game/scenes/MenuScene.ts
+开始游戏,Start Game,game/scenes/MenuScene.ts
+开启教学,Tutorial,game/scenes/MenuScene.ts
+设置,Settings,game/scenes/MenuScene.ts
+退出,Quit,game/scenes/MenuScene.ts
+"浏览器版本不能由页面关闭窗口，
+请直接关闭这个标签页。","The browser version can't close its own window.
+Please close this tab directly.",game/scenes/MenuScene.ts
+知道了,Got It,game/scenes/MenuScene.ts
+关闭,Close,game/scenes/MenuScene.ts
+开,On,game/ui/ArcMenu.ts
+关,Off,game/ui/ArcMenu.ts
+取消,Cancel,game/scenes/MenuScene.ts
+选择,Select,game/ui/ArcMenu.ts
+调整,Adjust,game/ui/ArcMenu.ts
+确认,Confirm,game/ui/ArcMenu.ts
+/ {total} 关,/ {total},game/ui/ResultScreen.ts
+已有,Owned,game/ui/ChoiceCards.ts
+暂停,Pause,game/ui/ChoiceCards.ts
+死亡回放 · 死前 {n} 秒（倒放）,Death Replay · Last {n}s (Rewind),game/ui/ReplayWindow.ts
+◀◀ 倒放,◀◀ REWIND,game/ui/ReplayWindow.ts
+−{n} 秒,−{n}s,game/ui/ReplayWindow.ts
+生命归零,HP Depleted,game/ui/ReplayWindow.ts
+死前 {s} 秒,{s}s before death,game/ui/ReplayWindow.ts
+胜利,Victory,game/run/RunController.ts
+失败,Defeat,game/run/RunController.ts
+用时,Time,game/ui/ResultScreen.ts
+击败敌人,Kills,game/ui/ResultScreen.ts
+本体强化,Core Upgrades,game/ui/ResultScreen.ts
+无,None,game/ui/ResultScreen.ts
+武器,Weapon,game/ui/ResultScreen.ts
+还没有强化,No upgrades yet,game/ui/ResultScreen.ts
+再来一局,Play Again,game/ui/ResultScreen.ts
+返回主菜单,Main Menu,game/ui/ResultScreen.ts
+移动,Move,game/ui/run/PrepareHud.ts
+瞄准,Aim,game/ui/run/PrepareHud.ts
+闪避,Dodge,game/style/partIcons.ts
+整备,Loadout,game/run/RunController.ts
+离开,Leaving,game/run/RunController.ts
+确认奖励：{n} 个部件已拥有，地上其余部件已消失,Rewards confirmed: {n} parts now owned; the rest on the ground are gone,game/ui/PrepareView.ts
+确认奖励：{n} 个部件已拥有,Rewards confirmed: {n} parts now owned,game/ui/PrepareView.ts
+热量环,Heat Ring,game/ui/run/TutorialHud.ts
+继续,Resume,game/ui/run/pauseMenu.ts
+放弃本局,Abandon Run,game/ui/run/ResultFlow.ts
+按失败结算,Counts as defeat,game/ui/run/pauseMenu.ts
+放弃后按失败结算。,Abandoning counts as a defeat.,game/ui/run/pauseMenu.ts
+本局不保留,Run not kept,game/ui/run/pauseMenu.ts
+本局不保留，直接回到主菜单。,This run won't be kept. Return to the main menu.,game/ui/run/pauseMenu.ts
+测试场,Test Range,game/maps/testArena.ts
+留下处理,Stay,game/ui/run/pauseMenu.ts
+直接离开,Leave Anyway,game/ui/run/pauseMenu.ts
+部件会消失,Parts will be lost,game/ui/run/pauseMenu.ts
+确认并前往,Confirm & Go,game/ui/run/pauseMenu.ts
+带走手上的 {n} 件,Take the {n} in hand,game/ui/run/pauseMenu.ts
+还有部件未处理,Unclaimed Parts Left,game/ui/run/pauseMenu.ts
+"地上 {ground} 个，手上未确认 {hand} 个。
+离开后它们会消失，本局不能找回。","{ground} on the ground, {hand} unconfirmed in hand.
+If you leave, they're gone for the rest of this run.",game/ui/run/pauseMenu.ts
+合成,Merge,game/ui/ConnectionGraph.ts
+选择 1 个新强化,Choose 1 New Upgrade,game/ui/mergeOption.ts
+合成完成：新增「{name}」,"Merged: added ""{name}""",game/ui/run/ChoiceFlow.ts
+升到 {n} 级,Level {n},game/ui/run/ChoiceFlow.ts
+升级,Level Up,game/ui/run/ChoiceFlow.ts
+选择 1 个本体强化,Choose 1 Core Upgrade,game/ui/run/ChoiceFlow.ts
+{name}：{desc},{name}: {desc},game/ui/run/ChoiceFlow.ts
+获得本体强化：{name},Core Upgrade gained: {name},game/ui/run/ChoiceFlow.ts
+左键,LMB,game/ui/prepare/infoBlock.ts
+右键,RMB,game/ui/prepare/infoBlock.ts
+教学,Tutorial,game/ui/TipCard.ts
+消灭全部 {n} 波敌人,Clear all {n} waves,game/ui/levelShared.ts
+{sec} 秒内击杀 {n} 只,Kill {n} in {sec}s,game/ui/levelShared.ts
+坚持 {sec} 秒,Survive {sec}s,game/ui/levelShared.ts
+击败 {name},Defeat {name},game/ui/levelShared.ts
+第 {n} / {total} 关,Stage {n} / {total},game/ui/levelShared.ts
+音效,Sound,game/ui/settingsPage.ts
+音乐,Music,game/ui/settingsPage.ts
+全屏,Fullscreen,game/ui/settingsPage.ts
+语言,Language,game/ui/settingsPage.ts
+强悍怪掉落,Brute Drop,game/ui/LevelFx.ts
+精英掉落,Elite Drop,game/ui/LevelFx.ts
+里程碑奖励,Milestone Reward,game/ui/LevelFx.ts
+保底掉落,Guaranteed Drop,game/ui/LevelFx.ts
+过载,Overload,game/ui/Crosshair.ts
+灼×{n},Burn×{n},game/view/TargetView.ts
+总伤害 {n},Total {n},game/view/TargetView.ts
+每秒伤害,DPS,game/ui/prepare/dragPreview.ts
+武器 1,Weapon 1,core/character/slots.ts
+武器 2,Weapon 2,core/character/slots.ts
+插件 A,Mod A,core/character/slots.ts
+插件 B,Mod B,core/character/slots.ts
+插件 C,Mod C,core/character/slots.ts
+插件 D,Mod D,core/character/slots.ts
+插件 E,Mod E,core/character/slots.ts
+插件 F,Mod F,core/character/slots.ts
+插件 G,Mod G,core/character/slots.ts
+背包 1,Bag 1,core/character/slots.ts
+背包 2,Bag 2,core/character/slots.ts
+背包 3,Bag 3,core/character/slots.ts
+背包 4,Bag 4,core/character/slots.ts
+Boss 进入第 {n} 阶段,Boss enters Phase {n},game/scenes/sandbox/battleEvents.ts
+通用,General,game/style/partIcons.ts
+热量,Heat,game/style/partIcons.ts
+击杀,Kill,game/style/partIcons.ts
+受伤,Hurt,game/style/partIcons.ts
+护盾,Shield,game/style/partIcons.ts
+插件,Mod,game/style/partIcons.ts
+伤,Dm,game/style/partLabels.ts
+追,Hm,game/style/partLabels.ts
+穿,Pi,game/style/partLabels.ts
+爆,Bl,game/style/partLabels.ts
+裂,Sp,game/style/partLabels.ts
+冻,Fr,game/style/partLabels.ts
+电,Ar,game/style/partLabels.ts
+灼,Bu,game/style/partLabels.ts
+溢,Ov,game/style/partLabels.ts
+弹,Ri,game/style/partLabels.ts
+最终首领,Final Boss,game/ui/levelHud/FoeBar.ts
+无敌,Invincible,game/ui/levelHud/FoeBar.ts
+剩余,Time Left,game/ui/levelHud/ObjectiveTrack.ts
+连杀 ×{n},Combo ×{n},game/ui/levelHud/HordeCount.ts
+连杀,Combo,game/ui/StreakMeter.ts
+坚持住,Hold On,game/ui/levelHud/modeArcs.ts
+最后一波,Final Wave,game/ui/levelHud/modeArcs.ts
+第 {n} 波,Wave {n},game/ui/levelHud/modeArcs.ts
+第 {n} / {total} 波,Wave {n} / {total},game/scenes/sandbox/battleEvents.ts
+{rank} · 第 {n} 阶段,{rank} · Phase {n},game/ui/levelHud/FoeBar.ts
+里程碑 {n} / {total},Milestone {n} / {total},game/ui/LevelHud.ts
+奖励掉落,Reward Dropped,game/ui/LevelHud.ts
+目标达成！,Goal Reached!,game/ui/LevelHud.ts
+里程碑 {n} / {total} · 奖励掉落,Milestone {n} / {total} · Reward Dropped,game/ui/LevelHud.ts
+首领正在逼近,The Boss is approaching,game/ui/LevelHud.ts
+精英正在逼近,An Elite is approaching,game/ui/LevelHud.ts
+大批敌人正在逼近,A horde is approaching,game/ui/LevelHud.ts
+警报！,Warning!,game/ui/LevelHud.ts
+狂暴！,Frenzy!,game/ui/LevelHud.ts
+怪物发狂了，撑到最后,Enemies are frenzied. Hold out to the end,game/ui/LevelHud.ts
+撑住了！,Survived!,game/ui/LevelHud.ts
+剩余的怪物全部消散,All remaining enemies dissipate,game/ui/LevelHud.ts
+时间到,Time's Up,game/ui/LevelHud.ts
+达成 {n} / {total} 个里程碑,{n} / {total} Milestones Reached,game/ui/LevelHud.ts
+击败 {name}！,{name} Defeated!,game/ui/LevelHud.ts
+清场！,Cleared!,game/ui/LevelHud.ts
+用时 {time},Time {time},game/ui/levelHud/Captions.ts
+击杀 {n},Kills {n},game/ui/levelHud/Captions.ts
+{tier} 级已是最高品级，不能再合成,Tier {tier} is the max tier and can't be merged,game/ui/prepare/dragPreview.ts
+需要 2 个同类 {tier} 级{kind}才能合成,Merging needs 2 Tier {tier} {kind}s of the same kind,game/ui/prepare/dragPreview.ts
+部件,Part,game/ui/PrepareView.ts
+背包槽位 1,Bag Slot 1,game/ui/prepare/slotInfo.ts
+背包槽位 2,Bag Slot 2,game/ui/prepare/slotInfo.ts
+背包槽位 3,Bag Slot 3,game/ui/prepare/slotInfo.ts
+背包槽位 4,Bag Slot 4,game/ui/prepare/slotInfo.ts
+插件槽,Mod Slot,game/ui/prepare/slotInfo.ts
+收获,Loot,game/ui/prepare/layout.ts
+装配,Equip,game/ui/prepare/layout.ts
+确认奖励,Confirm Rewards,game/ui/PrepareView.ts
+回到战斗,Back to Battle,game/ui/prepare/stage.ts
+背包槽位,Bag Slots,game/ui/prepare/stage.ts
+丢到地上,Drop,game/ui/PrepareView.ts
+拆解,Dismantle,game/ui/PrepareView.ts
+这一关的收获,Loot This Stage,game/ui/prepare/LootTray.ts
+已带走 {n} / 上限 {max},Taken {n} / {max},game/ui/prepare/LootTray.ts
+{tier} 级,Tier {tier},game/ui/mergeOption.ts
+在{slot},In {slot},game/ui/prepare/LootTray.ts
+已装上：{slot},Equipped: {slot},game/ui/prepare/LootTray.ts
+手上没有新部件,No new parts in hand,game/ui/prepare/LootTray.ts
+这一关不掉部件,No parts drop this stage,game/ui/prepare/LootTray.ts
+已经拿满，地上还有 {n} 件捡不了,Limit reached: {n} on the ground can't be picked up,game/ui/prepare/LootTray.ts
+地上还有 {n} 件没捡,{n} left on the ground,game/ui/prepare/LootTray.ts
+当前,Current,game/ui/prepare/infoBlock.ts
+换上,New,game/ui/prepare/infoBlock.ts
+点击一个部件，把它拿起来看,Click a part to inspect it,game/ui/prepare/detailBlocks.ts
+"空槽位
+这个槽位只连着插件，不连武器：
+放在这里的插件只影响相连的插件","Empty Slot
+This slot links only to mods, not weapons:
+a mod here only affects linked mods",game/ui/prepare/detailBlocks.ts
+空槽位,Empty Slot,game/ui/prepare/detailBlocks.ts
+在背包,In Bag,game/ui/prepare/detailBlocks.ts
+已拥有,Owned,game/ui/partText.ts
+新部件：确认奖励后才算拥有,New part: owned only after Confirm Rewards,game/ui/partText.ts
+受到的影响,Affected By,game/ui/prepare/detailBlocks.ts
+没有插件影响它,No mods affect it,game/ui/prepare/detailBlocks.ts
+对{name}无效：{reason},No effect on {name}: {reason},game/ui/prepare/detailBlocks.ts
+对它无效：{reason},No effect on it: {reason},game/ui/prepare/detailBlocks.ts
+制导只作用于弹丸和手雷,Homing only works on projectiles and grenades,game/ui/prepare/linkInfo.ts
+反弹只作用于弹丸和光束,Rebound only works on projectiles and beams,game/ui/prepare/linkInfo.ts
+分裂对光环无效,Split has no effect on pulses,game/ui/prepare/linkInfo.ts
+只作用于武器，对插件无效,Only works on weapons (no effect on Mods),game/ui/prepare/linkInfo.ts
+分裂要连着一把能分裂的武器，才有小弹,Split needs a linked weapon it can split to make copies,game/ui/prepare/linkInfo.ts
+它不对命中起反应，分裂的小弹触发不了,It does not react to hits so split copies cannot trigger it,game/ui/prepare/linkInfo.ts
+它不造成伤害，没有可响应或加成的伤害,It deals no damage so there is nothing to react to or boost,game/ui/prepare/linkInfo.ts
+搭档武器不产热，这把武器可能无法开火,Partner weapon makes no Heat; this weapon may not fire,game/ui/prepare/detailBlocks.ts
+搭档充热较慢，过载约需 {n} 秒,Partner builds Heat slowly: Overload takes about {n}s,game/ui/prepare/detailBlocks.ts
+换下来的{name}会去背包槽位（不生效）,{name} will be moved to a bag slot (inactive),game/ui/prepare/dragPreview.ts
+换下来的{name}会去{slot},{name} will be moved to {slot},game/ui/prepare/dragPreview.ts
+预览 // {what},Preview // {what},game/ui/prepare/dragPreview.ts
+不能合成,Can't Merge,game/ui/prepare/dragPreview.ts
+合成：{from} 级 → {to} 级,Merge: Tier {from} → Tier {to},game/ui/prepare/dragPreview.ts
+生命周期：回满,Lifespan: fully restored,game/ui/prepare/dragPreview.ts
+效果变化,Effect Change,game/ui/prepare/dragPreview.ts
+不能放入,Can't Place,game/ui/PrepareView.ts
+{name} 不能放进{slot},{name} can't go in {slot},game/ui/prepare/dragPreview.ts
+不能互换,Can't Swap,game/ui/prepare/dragPreview.ts
+武器对比,Weapon Compare,game/ui/prepare/dragPreview.ts
+互换,Swap,game/ui/prepare/dragPreview.ts
+放入,Place,game/ui/prepare/dragPreview.ts
+放进背包槽位：不生效，不消耗生命周期,"Into a bag slot: inactive, lifespan not used",game/ui/prepare/dragPreview.ts
+放下去以后连着,Linked Once Placed,game/ui/prepare/dragPreview.ts
+放下去以后受到的影响,Affected By Once Placed,game/ui/prepare/dragPreview.ts
+离开原位后不再连着,No Longer Linked Once Moved,game/ui/prepare/dragPreview.ts
+离开原位后失去,Lost Once Moved,game/ui/prepare/dragPreview.ts
+预览,Preview,game/ui/PrepareView.ts
+"绿圈是能放的位置
+拖到外面松开：取消","Green rings show valid spots
+Release outside to cancel",game/ui/PrepareView.ts
+合成完成：保留强化「{names}」,"Merged, kept upgrades ""{names}""",game/ui/PrepareView.ts
+」「,""", """,game/ui/PrepareView.ts
+合成完成：{name} {tier} 级,Merged: {name} Tier {tier},game/ui/PrepareView.ts
+已丢到地上，关闭整备界面后可以重新拾取,Dropped. Close the Loadout to pick it up again,game/ui/PrepareView.ts
+拆解 +{xp} 经验,Dismantle +{xp} XP,game/ui/PrepareView.ts
+确认奖励后才能拆,Confirm Rewards First,game/ui/PrepareView.ts
+再点一次确认,Click Again to Confirm,game/ui/PrepareView.ts
+现在不能拆解,Can't dismantle right now,game/ui/PrepareView.ts
+拆解了{name}：+{xp} 经验,Dismantled {name}: +{xp} XP,game/ui/PrepareView.ts
+本体强化 · {n} 个,Core Upgrades · {n},game/ui/prepare/BodyCards.ts
+还没有本体强化：升级时四选一获得,No Core Upgrades yet: pick 1 of 4 on Level Up,game/ui/prepare/BodyCards.ts
+伤害,Damage,game/ui/mergeOption.ts
+开火间隔,Fire Interval,game/ui/mergeOption.ts
+{n} 秒,{n}s,game/ui/prepare/dragPreview.ts
+每发热量,Heat / Shot,game/ui/mergeOption.ts
+每秒产热,Heat / s,game/ui/prepare/dragPreview.ts
+剩余关卡,Stages Left,game/ui/partText.ts
+不限,No Limit,game/ui/prepare/dragPreview.ts
+强化,Upgrades,game/ui/partText.ts
+确认奖励（还能带走 {n} 件）,Confirm Rewards (can take {n} more),game/ui/confirmLabel.ts
+确认奖励：带走 {take} 件（之后还能再带 {rest} 件）,Confirm Rewards: Take {take} ({rest} more later),game/ui/confirmLabel.ts
+确认奖励：带走 {take} 件（带满了）,Confirm Rewards: Take {take} (limit reached),game/ui/confirmLabel.ts
+确认奖励：带走 {take} 件，地上其余 {lost} 件会消失,"Confirm Rewards: Take {take}, the other {lost} on the ground will vanish",game/ui/confirmLabel.ts
+左,L,game/ui/graphData.ts
+右,R,game/ui/graphData.ts
+无法开火,Can't Fire,game/ui/graphData.ts
+蓄力,Charge,game/ui/partText.ts
+秒,s,game/ui/partText.ts
+发,shots,debug/perf/StressTest.ts
+距离,Distance,core/enemy/bt/catalog.ts
+冷却,Cooldown,game/bt/btText.ts
+关@单位,stages,game/ui/partText.ts
+{tier} 级@短,T{tier},game/ui/prepare/LootTray.ts
+暂停@标题,Paused,game/ui/run/pauseMenu.ts
+战斗已暂停：只能调整槽位,Combat paused: you can only rearrange slots,game/ui/PrepareView.ts
+画法：{kinds},Draw style: {kinds},core/config/effects.ts
+画在哪一层：ground 地面、top 空中、add 发光叠加（默认）,"Render layer: ground, top (air), add (additive glow, default)",core/config/effects.ts
+数量（乘调用处给的数量，不给就是 1）,Count (times the caller's count; 1 if not given),core/config/effects.ts
+晚多少秒才出现,Delay in seconds before appearing,core/config/effects.ts
+存在几秒（乘调用处给的时长）,Lifetime in seconds (times the caller's duration),core/config/effects.ts
+飞出去的速度，像素/秒（乘调用处给的速度）,"Launch speed, px/s (times the caller's speed)",core/config/effects.ts
+往上飘的初速度，像素/秒,"Initial upward speed, px/s",core/config/effects.ts
+飞散的扇形宽度，度；360 是四面八方,Spread fan width in degrees; 360 is all directions,core/config/effects.ts
+在调用处给的方向上再转多少度,Extra rotation in degrees on top of the caller's direction,core/config/effects.ts
+出生位置离中心多远（乘调用处的大小）,Spawn distance from center (times the caller's size),core/config/effects.ts
+大小，像素（乘调用处的大小）,"Size, px (times the caller's size)",core/config/effects.ts
+一生结束时的大小；不写就不变,Size at end of life; unchanged if omitted,core/config/effects.ts
+大小怎么变：linear 匀速、out 先快后慢、in 先慢后快,"Size easing: linear, out (fast then slow), in (slow then fast)",core/config/effects.ts
+size 乘调用处的起始大小（start，默认）还是结束大小（end）,"Whether size multiplies the caller's start size (start, default) or end size (end)",core/config/effects.ts
+线宽，像素（火花、环、线、裂纹；乘调用处的线宽）,"Line width, px (spark, ring, line, crack; times the caller's width)",core/config/effects.ts
+结束时的线宽；不写就不变,Line width at end; unchanged if omitted,core/config/effects.ts
+火花拉多长：速度 × stretch,Spark length: speed × stretch,core/config/effects.ts
+火花最长多少像素,Max spark length in px,core/config/effects.ts
+每秒保留多少速度：1 不减速，越小停得越快,"Speed kept per second: 1 means no slowdown, lower stops faster",core/config/effects.ts
+向下的加速度，负数往上飘,Downward acceleration; negative floats up,core/config/effects.ts
+旋转速度，度/秒,"Spin speed, deg/s",core/config/effects.ts
+停下时旋转也停,Stop spinning when stopped,core/config/effects.ts
+初始朝向：random 随机、velocity 朝飞的方向,"Initial facing: random, or velocity (along travel)",core/config/effects.ts
+"颜色：""#rrggbb""，""$"" 是调用处给的颜色，""$2"" 是第二个颜色；写成数组就随时间渐变，可以写 [0.3, ""#ff0000""] 指定时刻","Color: ""#rrggbb""; ""$"" is the caller's color, ""$2"" the second color. An array fades over time; use [0.3, ""#ff0000""] to set a moment",core/config/effects.ts
+不透明度 0～1；写成数组就随时间变化，同样可以指定时刻,"Opacity 0–1; an array changes over time, moments can be set the same way",core/config/effects.ts
+从左到右试，第一个成功的就停；全部失败才算失败,Tries children left to right and stops at the first success; fails only if all fail,core/enemy/bt/catalog.ts
+顺序,Sequence,core/enemy/bt/catalog.ts
+从左到右做，有一个失败就停；全部成功才算成功,Runs children left to right and stops at the first failure; succeeds only if all succeed,core/enemy/bt/catalog.ts
+轮换,Rotation,core/enemy/bt/catalog.ts
+在现在能用的分支里挑最久没用过的；能不能用看分支开头的条件,Picks the least recently used of the available branches; a branch is available if its leading conditions pass,core/enemy/bt/catalog.ts
+挑中就记为用过,Mark Used When Picked,core/enemy/bt/catalog.ts
+循环,Cycle,core/enemy/bt/catalog.ts
+每次按顺序轮到下一个分支,Moves on to the next branch in order each time,core/enemy/bt/catalog.ts
+计数名,Counter Name,core/enemy/bt/catalog.ts
+取反,Invert,core/enemy/bt/catalog.ts
+成功变失败、失败变成功,Turns success into failure and failure into success,core/enemy/bt/catalog.ts
+冷却好了,Off Cooldown,core/enemy/bt/catalog.ts
+这一招的冷却已经结束,This attack's cooldown has ended,core/enemy/bt/catalog.ts
+攻击,Attack,core/enemy/bt/catalog.ts
+和玩家的距离在范围内（两头都算）,Distance to the player is within range (inclusive),core/enemy/bt/catalog.ts
+至少,Min,core/enemy/bt/catalog.ts
+至多,Max,core/enemy/bt/catalog.ts
+看得到玩家,Can See Player,core/enemy/bt/catalog.ts
+中间没有遮挡；只算墙时，隔着箱子和掩体也算看得到,"Nothing blocks the view; with Walls Only, crates and cover don't count",core/enemy/bt/catalog.ts
+只算墙,Walls Only,core/enemy/bt/catalog.ts
+阶段,Phase,core/enemy/bt/catalog.ts
+当前阶段在范围内（0 是一阶段）,Current phase is within range (0 is Phase 1),core/enemy/bt/catalog.ts
+每 N 次,Every N,core/enemy/bt/catalog.ts
+每经过一次计数加 1，正好是 N 的倍数时成功,Adds 1 to the counter on each pass; succeeds when it is a multiple of N,core/enemy/bt/catalog.ts
+计数,Counter,core/enemy/bt/catalog.ts
+计数在范围内（两头都算）,Counter is within range (inclusive),core/enemy/bt/catalog.ts
+脚本条件,Script Condition,core/enemy/bt/catalog.ts
+行为脚本提供的条件,A condition provided by the behavior script,core/enemy/bt/catalog.ts
+条件,Condition,core/enemy/bt/catalog.ts
+出招,Skill,core/enemy/bt/catalog.ts
+行为脚本里写好的一招：蓄力、预警、出手、后摇,"A move written in the behavior script: wind-up, warning, strike, recovery",core/enemy/bt/catalog.ts
+招式,Skill,core/enemy/bt/catalog.ts
+进入冷却,Start Cooldown,core/enemy/bt/catalog.ts
+让一招进入冷却；不填秒数时用这一招自己的冷却,"Puts an attack on cooldown; without Seconds, uses the attack's own cooldown",core/enemy/bt/catalog.ts
+后摇,Recovery,core/enemy/bt/catalog.ts
+原地停一会儿,Stands still for a while,core/enemy/bt/catalog.ts
+喘息,Vent,core/enemy/bt/catalog.ts
+原地停一会儿，期间受到的伤害变为若干倍,"Stands still for a while, taking multiplied damage meanwhile",core/enemy/bt/catalog.ts
+受伤倍率,Damage Taken ×,core/enemy/bt/catalog.ts
+不动作,Idle,core/enemy/bt/catalog.ts
+什么也不做，算成功,Does nothing and succeeds,core/enemy/bt/catalog.ts
+记为用过,Mark Used,core/enemy/bt/catalog.ts
+把轮换里这个名字的分支记为刚用过，它要等别的分支都轮过才再被挑中,Marks the Rotate branch with this name as just used; it won't be picked again until every other branch has had a turn,core/enemy/bt/catalog.ts
+分支名,Branch Name,core/enemy/bt/catalog.ts
+计数加一,Counter +1,core/enemy/bt/catalog.ts
+把这个计数加 1,Adds 1 to this counter,core/enemy/bt/catalog.ts
+计数归零,Reset Counter,core/enemy/bt/catalog.ts
+把循环或“每 N 次”的计数归零，从头数,"Resets a Cycle or ""Every N"" counter to zero to start over",core/enemy/bt/catalog.ts
+组合,Composite,core/enemy/bt/catalog.ts
+动作,Action,core/enemy/bt/catalog.ts
+甲壳横扫,Carapace Sweep,core/enemy/monsters/elite/sanzi.ts
+酸液喷吐,Acid Spray,core/enemy/monsters/elite/sanzi.ts
+掘地突袭,Burrow Strike,core/enemy/monsters/elite/sanzi.ts
+在喷酸射程内（一阶段射程打折）,In acid spray range (shorter in Phase 1),core/enemy/monsters/elite/sanzi.ts
+热浪,Heatwave,core/enemy/monsters/normal/ember.ts
+滚火桶,Rolling Barrel,core/enemy/monsters/normal/ember.ts
+破城冲锋,Siege Charge,core/enemy/monsters/elite/hrok.ts
+再冲一次,Charge Again,core/enemy/monsters/elite/hrok.ts
+震地,Ground Slam,core/enemy/monsters/elite/hrok.ts
+碎片风暴,Debris Storm,core/enemy/monsters/elite/hrok.ts
+酸液抛射,Acid Lob,core/enemy/monsters/normal/spitter.ts
+啃咬,Bite,core/enemy/monsters/normal/scrap.ts
+自爆,Self-Destruct,core/enemy/monsters/normal/assembler.ts
+冲撞,Ram,core/enemy/monsters/normal/piper.ts
+盾击,Shield Bash,core/enemy/monsters/tough/lidguard.ts
+射击,Shoot,core/enemy/monsters/normal/gunner.ts
+火焰喷射,Flamethrower,core/enemy/monsters/tough/welder.ts
+刷怪口,Spawn Point,core/level/mapCheck.ts
+入口,Gate,core/level/mapCheck.ts
+压力板,Pressure Plate,core/level/mapCheck.ts
+测试靶位,Dummy Spot,core/level/mapCheck.ts
+场景名称不能为空,Scene name can't be empty,core/level/mapCheck.ts
+入口有 {n} 个，只能摆 1 个（整备完走进去去下一关）,"{n} gates placed, only 1 allowed (walk into it to go to the next level)",core/level/mapCheck.ts
+场景的宽度和纵深应为正数,Scene width and depth must be positive,core/level/mapCheck.ts
+圆形场景的宽度和纵深应相同（直径）,A circular scene's width and depth must be equal (the diameter),core/level/mapCheck.ts
+正六边形场景的纵深应是宽度的 √3/2 倍（宽 {w} 米，纵深应约为 {h} 米）,"A hexagonal scene's depth must be √3/2 of its width (width {w}m, depth should be about {h}m)",core/level/mapCheck.ts
+每个场景都要绑定一首音乐,Every scene needs a music track,core/level/mapCheck.ts
+音乐“{bgm}”在 Tools/Sounds.json 的 music 中不存在,"Music ""{bgm}"" is not under music in Tools/Sounds.json",core/level/mapCheck.ts
+不可破坏物类型“{type}”不存在,"Indestructible type ""{type}"" doesn't exist",core/level/mapCheck.ts
+{name}没有默认尺寸，要拖出一个矩形,{name} has no default size; drag out a rectangle,core/level/mapCheck.ts
+{name}的宽高应为正数,{name}'s width and height must be positive,core/level/mapCheck.ts
+可破坏物类型“{type}”不存在,"Destructible type ""{type}"" doesn't exist",core/level/mapCheck.ts
+{name}缺少位置,{name} has no position,core/level/mapCheck.ts
+触发器类型“{type}”不存在,"Trigger type ""{type}"" doesn't exist",core/level/mapCheck.ts
+{name}缺少位置和半径,{name} has no position and radius,core/level/mapCheck.ts
+{name}缺少矩形，或宽高不是正数,"{name} has no rectangle, or its width/height isn't positive",core/level/mapCheck.ts
+Tools/Maps.json 的 triggers 缺少区域类触发器的数值，用不了{name},triggers in Tools/Maps.json lacks the zone trigger values; {name} can't be used,core/level/mapCheck.ts
+Tools/Maps.json 的 triggers 缺少压力板的数值,triggers in Tools/Maps.json lacks the pressure plate values,core/level/mapCheck.ts
+压力板连着第 {n} 组净化喷口，但没有这一组,"Pressure plate links to purge vent group {n}, but that group doesn't exist",core/level/mapCheck.ts
+第 {n} 组净化喷口没有压力板启动它，永远不会喷火,"Purge vent group {n} has no pressure plate, so it will never fire",core/level/mapCheck.ts
+刷怪口只有 {n} 个，至少要 3 个,Only {n} spawn point(s); at least 3 are required,core/level/mapCheck.ts
+测试靶位有 {n} 个，只有最后一个会用上,{n} dummy spots; only the last one is used,core/level/mapCheck.ts
+出生点,Player Start,core/level/mapCheck.ts
+{label} {where} 在场景外，或离边界不足 {d} 米,"{label} {where} is outside the scene, or less than {d}m from the edge",core/level/mapCheck.ts
+{label} {where} 离不可破坏物或可破坏物不足 {d} 米,{label} {where} is less than {d}m from an indestructible or destructible,core/level/mapCheck.ts
+{label} {where} 和出生点之间被不可破坏物隔断，怪物会困在里面,{label} {where} is cut off from Player Start by indestructibles; enemies will be trapped,core/level/mapCheck.ts
+{label} {where} 和出生点之间被不可破坏物隔断,{label} {where} is cut off from Player Start by indestructibles,core/level/mapCheck.ts
+{label} {where} 和出生点之间被不可破坏物隔断，玩家过不去,{label} {where} is cut off from Player Start by indestructibles; the player can't get there,core/level/mapCheck.ts
+{label} {where} 要先打坏或推开可破坏物才走得到,{label} {where} is only reachable after breaking or pushing destructibles,core/level/mapCheck.ts
+角色移动,Character movement,core/perf.ts
+玩家子弹与命中,Player bullets and hits,core/perf.ts
+波次与关卡,Waves and stages,core/perf.ts
+寻路网格重建,Nav mesh rebuild,core/perf.ts
+怪物决策与动作,Enemy decisions and actions,core/perf.ts
+怪物寻路和视线,Enemy pathing and sight,core/perf.ts
+怪物互相避让,Enemy avoidance,core/perf.ts
+怪物移动与碰撞,Enemy movement and collision,core/perf.ts
+敌方子弹,Enemy bullets,core/perf.ts
+敌方区域、射线、预警,"Enemy zones, beams, warnings",core/perf.ts
+地形区域,Terrain zones,core/perf.ts
+规则其他,Rules other,core/perf.ts
+画角色,Draw character,core/perf.ts
+画玩家子弹和命中特效,Draw player bullets and hit FX,core/perf.ts
+画怪物和敌方子弹,Draw enemies and enemy bullets,core/perf.ts
+画关卡特效和贴花,Draw stage FX and decals,core/perf.ts
+画场景和物件,Draw scene and objects,core/perf.ts
+战斗界面,Combat HUD,core/perf.ts
+镜头和准星,Camera and crosshair,core/perf.ts
+一阶段,Phase 1,debug/BtPanel.ts
+二阶段,Phase 2,debug/BtPanel.ts
+三阶段,Phase 3,debug/BtPanel.ts
+四阶段,Phase 4,debug/BtPanel.ts
+出手,Attack,debug/BtPanel.ts
+引导,Channel,debug/BtPanel.ts
+冲刺,Dash,debug/BtPanel.ts
+跃起,Leap,debug/BtPanel.ts
+潜地,Burrow,debug/BtPanel.ts
+待机,Idle,debug/BtPanel.ts
+失衡,Stunned,debug/BtPanel.ts
+出现,Spawn,debug/BtPanel.ts
+换阶段,Phase change,debug/BtPanel.ts
+行为树 · 实时,Behavior tree · Live,debug/BtPanel.ts
+看哪一只怪物,Which enemy to watch,debug/BtPanel.ts
+成功@行为树节点,Success,debug/BtPanel.ts
+失败@行为树节点,Failure,debug/BtPanel.ts
+正在做,Running,debug/BtPanel.ts
+把整棵树放进视野,Fit the whole tree in view,debug/BtPanel.ts
+适应,Fit,debug/BtPanel.ts
+在行为树编辑器里打开这只怪物的树,Open this enemy's tree in the behavior tree editor,debug/BtPanel.ts
+编辑,Edit,debug/BtPanel.ts
+场上没有怪物。用 F3 刷一只出来,No enemies. Press F3 to spawn one,debug/BtPanel.ts
+黑板,Blackboard,debug/BtPanel.ts
+决策记录,Decision log,debug/BtPanel.ts
+自动（离玩家最近）,Auto (nearest to player),debug/BtPanel.ts
+{name} {n}s前,{name} {n}s ago,debug/BtPanel.ts
+怪物,Enemy,debug/BtPanel.ts
+{n} 米,{n}m,debug/BtPanel.ts
+阶段 · 生命,Phase · HP,debug/BtPanel.ts
+{n}阶段,Phase {n},debug/BtPanel.ts
+冷却中,Cooling,debug/BtPanel.ts
+视野宽度 米,View width (m),debug/DebugPanel.ts
+死区比例,Dead zone ratio,debug/DebugPanel.ts
+跟随延迟 秒,Follow lag (s),debug/DebugPanel.ts
+前瞻最大距离 米,Look-ahead max distance (m),debug/DebugPanel.ts
+前瞻到位时间 秒,Look-ahead settle time (s),debug/DebugPanel.ts
+前瞻比例,Look-ahead ratio,debug/DebugPanel.ts
+闪避 FOV 脉冲,Dodge FOV pulse,debug/DebugPanel.ts
+Boss 视野宽度 米,Boss view width (m),debug/DebugPanel.ts
+精英视野宽度 米,Elite view width (m),debug/DebugPanel.ts
+Boss 镜头融合 秒,Boss camera blend (s),debug/DebugPanel.ts
+Boss 镜头偏向 Boss 的比例,Boss camera bias toward Boss,debug/DebugPanel.ts
+Boss 视野最宽 米,Boss widest view (m),debug/DebugPanel.ts
+Boss 安全框里 Boss 的身位 米,Boss room in Boss safe frame (m),debug/DebugPanel.ts
+安全框上边留给血条的比例,Safe frame top inset for HP bar,debug/DebugPanel.ts
+安全框下边留给生命环的比例,Safe frame bottom inset for health ring,debug/DebugPanel.ts
+安全框左右留给按键提示的比例,Safe frame side inset for key hints,debug/DebugPanel.ts
+过载拉远 米,Overload zoom-out (m),debug/DebugPanel.ts
+拉远到位 秒,Zoom-out time (s),debug/DebugPanel.ts
+收回 秒,Zoom-in time (s),debug/DebugPanel.ts
+进入时径向模糊,Radial blur on enter,debug/DebugPanel.ts
+径向模糊 秒,Radial blur (s),debug/DebugPanel.ts
+定格 秒,Freeze (s),debug/DebugPanel.ts
+定格时敌人速度,Enemy speed during freeze,debug/DebugPanel.ts
+感应圈加大 米,Sense radius bonus (m),debug/DebugPanel.ts
+定格后无敌 秒,Invincible after freeze (s),debug/DebugPanel.ts
+内置冷却 秒,Internal cooldown (s),debug/DebugPanel.ts
+镜头推近,Camera push-in,debug/DebugPanel.ts
+暗角加深,Vignette deepen,debug/DebugPanel.ts
+暗角收紧,Vignette tighten,debug/DebugPanel.ts
+去色程度,Desaturation,debug/DebugPanel.ts
+闪白,White flash,debug/DebugPanel.ts
+闪白 秒,White flash (s),debug/DebugPanel.ts
+径向模糊,Radial blur,debug/DebugPanel.ts
+音乐低通 Hz,Music low-pass (Hz),debug/DebugPanel.ts
+顿帧 秒,Hit stop (s),debug/DebugPanel.ts
+红闪,Red flash,debug/DebugPanel.ts
+红闪 秒,Red flash (s),debug/DebugPanel.ts
+拉远增加的视野 米,Zoom-out view added (m),debug/DebugPanel.ts
+拉远用时 秒,Zoom-out duration (s),debug/DebugPanel.ts
+连接图熄灭用时 秒,Link Map power-down (s),debug/DebugPanel.ts
+红圈出现 秒,Red ring appears (s),debug/DebugPanel.ts
+红圈消失 秒,Red ring disappears (s),debug/DebugPanel.ts
+故障开始 秒,Glitch start (s),debug/DebugPanel.ts
+故障渐强用时 秒,Glitch ramp-up (s),debug/DebugPanel.ts
+关机开始 秒,Shutdown start (s),debug/DebugPanel.ts
+关机用时 秒,Shutdown duration (s),debug/DebugPanel.ts
+黑场 秒,Black screen (s),debug/DebugPanel.ts
+怪物散开速度（倍）,Enemy scatter speed (x),debug/DebugPanel.ts
+角色变暗 秒,Character dim (s),debug/DebugPanel.ts
+回放开头停顿 秒,Replay opening pause (s),debug/DebugPanel.ts
+回放小窗出现 秒,Replay window appears (s),debug/DebugPanel.ts
+慢动作倍率,Slow-mo scale,debug/DebugPanel.ts
+慢动作保持 秒,Slow-mo hold (s),debug/DebugPanel.ts
+慢动作恢复 秒,Slow-mo recovery (s),debug/DebugPanel.ts
+金色闪屏,Gold flash,debug/DebugPanel.ts
+金色闪屏 秒,Gold flash (s),debug/DebugPanel.ts
+聚焦推近,Focus push-in,debug/DebugPanel.ts
+聚焦偏向精英,Focus bias toward Elite,debug/DebugPanel.ts
+聚焦到位 秒,Focus in (s),debug/DebugPanel.ts
+聚焦收回 秒,Focus out (s),debug/DebugPanel.ts
+爆散后再保持 秒,Hold after burst (s),debug/DebugPanel.ts
+部件飞行 秒,Part flight (s),debug/DebugPanel.ts
+部件跃起高度 米,Part jump height (m),debug/DebugPanel.ts
+战斗贴花留存（秒）,Combat decal lifetime (s),debug/DebugPanel.ts
+战斗贴花淡出（秒）,Combat decal fade (s),debug/DebugPanel.ts
+战斗贴花上限,Combat decal limit,debug/DebugPanel.ts
+战斗贴花不透明度,Combat decal opacity,debug/DebugPanel.ts
+焦痕最小直径（米）,Scorch min diameter (m),debug/DebugPanel.ts
+焦痕最大直径（米）,Scorch max diameter (m),debug/DebugPanel.ts
+残骸最小直径（米）,Wreck min diameter (m),debug/DebugPanel.ts
+普通怪与精英的残骸最大直径（米）,Minion and Elite wreck max diameter (m),debug/DebugPanel.ts
+虫液最小直径（米）,Goo min diameter (m),debug/DebugPanel.ts
+虫液最大直径（米）,Goo max diameter (m),debug/DebugPanel.ts
+每关固定贴花数量上限,Fixed decals per stage (max),debug/DebugPanel.ts
+固定贴花整体不透明度（0～1）,Fixed decal opacity (0-1),debug/DebugPanel.ts
+油渍、水渍、菌斑和熔渣的最小尺寸（米）,"Oil, water, fungus, slag min size (m)",debug/DebugPanel.ts
+油渍、水渍、菌斑和熔渣的最大尺寸（米）,"Oil, water, fungus, slag max size (m)",debug/DebugPanel.ts
+固定裂缝最小长度（米）,Fixed crack min length (m),debug/DebugPanel.ts
+固定裂缝最大长度（米）,Fixed crack max length (m),debug/DebugPanel.ts
+碎片喷出扇形（度，0 为四散）,"Shard spray cone (deg, 0 = all around)",debug/DebugPanel.ts
+落地残片数（普通怪）,Debris pieces (Minions),debug/DebugPanel.ts
+残片滑行距离（米）,Debris slide distance (m),debug/DebugPanel.ts
+打爆门槛（溢出伤害 / 生命上限，0 不分档）,"Blowout threshold (overkill / Max HP, 0 = off)",debug/DebugPanel.ts
+打爆顿帧（秒）,Blowout hit stop (s),debug/DebugPanel.ts
+打爆镜头冲击（米）,Blowout camera kick (m),debug/DebugPanel.ts
+物件材质亮度（0 为不用）,Object texture brightness (0 = off),debug/DebugPanel.ts
+物件材质一张铺多大（米）,Object texture tile size (m),debug/DebugPanel.ts
+物件顶面图、侧面图亮度,Object top/side sprite brightness,debug/DebugPanel.ts
+场景视角（0 斜角、1 完全俯视、2 透视；重新进关生效）,"Scene view (0 oblique, 1 top-down, 2 perspective; re-enter the level)",debug/DebugPanel.ts
+透视力度（每高 1 米放大百分之几）,Perspective strength (% growth per meter of height),debug/DebugPanel.ts
+照亮场景的闪光强度（0 关）,Scene flash light strength (0 = off),debug/DebugPanel.ts
+逐像素光照的力度（0 关；只在高画质档；重新进关生效）,Per-pixel lighting strength (0 = off; high quality tier only; re-enter the level),debug/DebugPanel.ts
+画质档（0 自动、1 低、2 中、3 高）,Quality tier (0 auto / 1 low / 2 medium / 3 high),debug/DebugPanel.ts
+泛光阈值,Bloom threshold,debug/DebugPanel.ts
+泛光模糊半径,Bloom blur radius,debug/DebugPanel.ts
+泛光模糊次数,Bloom blur steps,debug/DebugPanel.ts
+泛光强度,Bloom strength,debug/DebugPanel.ts
+角色和特效的发光,Character and FX glow,debug/DebugPanel.ts
+压暗部,Deepen shadows,debug/DebugPanel.ts
+暗角半径,Vignette radius,debug/DebugPanel.ts
+暗角强度,Vignette strength,debug/DebugPanel.ts
+慢动作暗角加深,Slow-mo vignette deepen,debug/DebugPanel.ts
+清场慢动作速度,Clear slow-mo speed,debug/DebugPanel.ts
+清场慢动作 秒,Clear slow-mo (s),debug/DebugPanel.ts
+清场镜头推近,Clear camera push-in,debug/DebugPanel.ts
+清场镜头推近 秒,Clear camera push-in (s),debug/DebugPanel.ts
+清场金色闪屏,Clear gold flash,debug/DebugPanel.ts
+清场金色闪屏 秒,Clear gold flash (s),debug/DebugPanel.ts
+回血淡绿闪屏,Heal green flash,debug/DebugPanel.ts
+回血淡绿闪屏 秒,Heal green flash (s),debug/DebugPanel.ts
+回血镜头推近,Heal camera push-in,debug/DebugPanel.ts
+回血镜头推近 秒,Heal camera push-in (s),debug/DebugPanel.ts
+回血四边绿光,Heal edge glow,debug/DebugPanel.ts
+回血四边绿光 秒,Heal edge glow (s),debug/DebugPanel.ts
+生存关发狂时长 秒,Survival frenzy duration (s),debug/DebugPanel.ts
+生存关发狂移速倍率,Survival frenzy move speed (x),debug/DebugPanel.ts
+生存关发狂冷却倍率,Survival frenzy cooldown (x),debug/DebugPanel.ts
+震屏上限,Screen shake max,debug/DebugPanel.ts
+震屏频率 次/秒,Screen shake frequency (/s),debug/DebugPanel.ts
+震屏不衰减的距离 米,Shake full-strength distance (m),debug/DebugPanel.ts
+震屏最弱的距离 米,Shake weakest distance (m),debug/DebugPanel.ts
+最远处的震屏比例,Shake ratio at max distance,debug/DebugPanel.ts
+镜头后坐弹回 秒,Camera recoil return (s),debug/DebugPanel.ts
+镜头后坐上限 米,Camera recoil max (m),debug/DebugPanel.ts
+顿帧最小间隔 秒,Hit stop min gap (s),debug/DebugPanel.ts
+FOV 脉冲边缘鼓起,FOV pulse edge bulge,debug/DebugPanel.ts
+开火 FOV 脉冲 秒,Fire FOV pulse (s),debug/DebugPanel.ts
+闪避径向模糊,Dodge radial blur,debug/DebugPanel.ts
+小受击闪屏,Small hit flash,debug/DebugPanel.ts
+小受击闪屏 秒,Small hit flash (s),debug/DebugPanel.ts
+小受击推镜 米,Small hit camera kick (m),debug/DebugPanel.ts
+大受击闪屏,Big hit flash,debug/DebugPanel.ts
+大受击闪屏 秒,Big hit flash (s),debug/DebugPanel.ts
+大受击推镜 米,Big hit camera kick (m),debug/DebugPanel.ts
+大受击顿帧 秒,Big hit stop (s),debug/DebugPanel.ts
+来袭方向弧标 秒,Incoming arc marker (s),debug/DebugPanel.ts
+准星命中标记 秒,Crosshair hit marker (s),debug/DebugPanel.ts
+准星击杀标记 秒,Crosshair kill marker (s),debug/DebugPanel.ts
+显示冷却弧的最短间隔 秒,Min interval to show cooldown arc (s),debug/DebugPanel.ts
+终结一击推近,Finisher push-in,debug/DebugPanel.ts
+终结一击推近 秒,Finisher push-in (s),debug/DebugPanel.ts
+击杀 Boss 闪白,Boss kill white flash,debug/DebugPanel.ts
+击杀 Boss 闪白 秒,Boss kill white flash (s),debug/DebugPanel.ts
+击杀 Boss 径向模糊,Boss kill radial blur,debug/DebugPanel.ts
+击杀 Boss 径向模糊 秒,Boss kill radial blur (s),debug/DebugPanel.ts
+Boss 大招闪白,Boss ultimate white flash,debug/DebugPanel.ts
+Boss 换阶段震屏,Boss phase change shake,debug/DebugPanel.ts
+Boss 换阶段震屏 秒,Boss phase change shake (s),debug/DebugPanel.ts
+怪物自爆震屏,Enemy self-destruct shake,debug/DebugPanel.ts
+怪物自爆震屏 秒,Enemy self-destruct shake (s),debug/DebugPanel.ts
+玩家爆炸震屏,Player explosion shake,debug/DebugPanel.ts
+玩家爆炸震屏 秒,Player explosion shake (s),debug/DebugPanel.ts
+爆燃桶震屏,Fuel barrel shake,debug/DebugPanel.ts
+爆燃桶震屏 秒,Fuel barrel shake (s),debug/DebugPanel.ts
+转身速度 度/秒,Turn speed (deg/s),debug/DebugPanel.ts
+闪避缓存 秒,Dodge buffer (s),debug/DebugPanel.ts
+单点开火缓存 秒,Semi-auto fire buffer (s),debug/DebugPanel.ts
+近距离瞄准半径 米,Close aim radius (m),debug/DebugPanel.ts
+移动碰撞半径 米,Move collision radius (m),debug/DebugPanel.ts
+受击半径 米,Hit radius (m),debug/DebugPanel.ts
+闪避可用的白边,Dodge ready outline,debug/DebugPanel.ts
+闪避冷却时角色变暗,Dim while dodge cools,debug/DebugPanel.ts
+武器侧向距离 米,Weapon side offset (m),debug/DebugPanel.ts
+武器跟随延迟 秒,Weapon follow lag (s),debug/DebugPanel.ts
+武器挂点碰撞半径 米,Weapon mount collision radius (m),debug/DebugPanel.ts
+击退滑动时间 秒,Knockback glide time (s),debug/DebugPanel.ts
+遮挡墙体不透明度,Occluding wall opacity,debug/DebugPanel.ts
+剩余怪物提示数量,Remaining enemy hints,debug/DebugPanel.ts
+拾取距离 米,Pickup range (m),debug/DebugPanel.ts
+入口触发半径 米,Gate trigger radius (m),debug/DebugPanel.ts
+读取中,Loading,debug/DebugPanel.ts
+调试面板（F1）,Debug panel (F1),debug/DebugPanel.ts
+配置,Config,debug/DebugPanel.ts
+状态,Status,debug/DebugPanel.ts
+错误,Errors,debug/DebugPanel.ts
+警告,Warnings,debug/DebugPanel.ts
+写回,Write-back,debug/DebugPanel.ts
+重新读取配置（放弃未写回的调整）,Reload config (discard unsaved tweaks),debug/DebugPanel.ts
+性能,Performance,debug/DebugPanel.ts
+帧率,FPS,debug/DebugPanel.ts
+显示碰撞范围,Show colliders,debug/DebugPanel.ts
+镜头,Camera,debug/DebugPanel.ts
+显示死区与前瞻,Show dead zone and look-ahead,debug/DebugPanel.ts
+过载镜头,Overload camera,debug/DebugPanel.ts
+试播（立即过载）,Preview (Overload now),debug/DebugPanel.ts
+画面与反馈,Visuals and feedback,debug/DebugPanel.ts
+击杀反馈,Kill feedback,debug/DebugPanel.ts
+地面贴花（固定贴花重新进关生效）,Ground decals (fixed decals apply on stage re-entry),debug/DebugPanel.ts
+场景物件的材质和顶面图（重新进关生效）,Object textures and top sprites (apply on stage re-entry),debug/DebugPanel.ts
+完美闪避,Perfect Dodge,debug/DebugPanel.ts
+试播（立即触发）,Preview (trigger now),debug/DebugPanel.ts
+死亡演出,Death sequence,debug/DebugPanel.ts
+击杀精英,Elite kill,debug/DebugPanel.ts
+手感,Handling,debug/DebugPanel.ts
+有错误，未生效,"Has errors, not applied",debug/DebugPanel.ts
+v{n} 已生效,v{n} applied,debug/DebugPanel.ts
+回放（自动回归）,Replays (regression),debug/DebugPanel.ts
+正在录：{secs} 秒、{n} 关,"Recording: {secs}s, {n} stages",debug/DebugPanel.ts
+（{n} 处不可回放：{first}）," ({n} unreplayable: {first})",debug/DebugPanel.ts
+不在一局里（从主菜单开始游戏才录）,Not in a run (recording starts from the main menu),debug/DebugPanel.ts
+存成（名字）,Save as (name),debug/DebugPanel.ts
+结果,Result,debug/DebugPanel.ts
+刷新状态,Refresh status,debug/DebugPanel.ts
+核对并存进回放库（H5/tests/replays/）,Verify and save to replay library (H5/tests/replays/),debug/DebugPanel.ts
+不在一局里，没有可存的,"Not in a run, nothing to save",debug/DebugPanel.ts
+这一局用过调试功能或热重载过配置，回放不会和实际一样，不能存：{list},"This run used debug features or hot-reloaded config, so the replay won't match. Can't save: {list}",debug/DebugPanel.ts
+已存：{file}。运行 npm run replay:update 生成它的基准,Saved: {file}. Run npm run replay:update to generate its baseline,debug/DebugPanel.ts
+存失败：{error},Save failed: {error},debug/DebugPanel.ts
+耗时分解（右上角）,Time breakdown (top right),debug/DebugPanel.ts
+压测（在测试场跑，玩家无敌）,"Stress test (run in Test Range, player invincible)",debug/DebugPanel.ts
+全部跑一遍（约 2 分钟）,Run all (about 2 min),debug/DebugPanel.ts
+停止,Stop,debug/DebugPanel.ts
+写回 {file},Write back {file},debug/DebugPanel.ts
+{title}（有改动未写回）,{title} (unsaved changes),debug/DebugPanel.ts
+写入中…,Writing…,debug/DebugPanel.ts
+已写入 {file},Wrote {file},debug/DebugPanel.ts
+失败：{error},Failed: {error},debug/DebugPanel.ts
+武器、热量与受击（调试）,"Weapons, Heat and hits (debug)",debug/DebugPanel.ts
+空,Empty,debug/BuildPanel.ts
+重新装备两把武器,Re-equip both Weapons,debug/DebugPanel.ts
+热量设为 95,Set Heat to 95,debug/DebugPanel.ts
+立即过载,Overload now,debug/DebugPanel.ts
+热量清零,Clear Heat,debug/DebugPanel.ts
+模拟小受击（8 点）,Simulate small hit (8),debug/DebugPanel.ts
+模拟大受击（35 点，硬直 0.4 秒，击退 3 米）,"Simulate big hit (35, 0.4s stagger, 3m knockback)",debug/DebugPanel.ts
+回满生命,Restore full HP,debug/DebugPanel.ts
+插件与强化（调试装配）,Mods and Upgrades (debug loadout),debug/DebugPanel.ts
+插件 {slot},Mod {slot},debug/DebugPanel.ts
+{slot} 品级,{slot} Tier,debug/BuildPanel.ts
+{slot}武器按品级重抽强化,Reroll {slot} Weapon Upgrades by Tier,debug/DebugPanel.ts
+角色参数 · {name},Character stats · {name},debug/DebugPanel.ts
+刷怪面板（F3）,Spawn panel (F3),debug/EnemyPanel.ts
+数量,Count,debug/EnemyPanel.ts
+位置,Position,debug/EnemyPanel.ts
+玩家周围,Around player,debug/EnemyPanel.ts
+光标处,At cursor,debug/EnemyPanel.ts
+画面外,Off screen,debug/EnemyPanel.ts
+生命倍率,HP multiplier,debug/EnemyPanel.ts
+伤害倍率,Damage multiplier,debug/EnemyPanel.ts
+刷出,Spawn,debug/EnemyPanel.ts
+刷出一波混编,Spawn a mixed Wave,debug/EnemyPanel.ts
+精英和 Boss,Elites and Bosses,debug/EnemyPanel.ts
+进入下一阶段,Next phase,debug/EnemyPanel.ts
+清除全部怪物,Clear all enemies,debug/EnemyPanel.ts
+怪物停止行动,Freeze enemies,debug/EnemyPanel.ts
+玩家无敌,Player invincible,debug/EnemyPanel.ts
+场上怪物,Enemies alive,debug/EnemyPanel.ts
+场景与波次,Scenes and Waves,debug/EnemyPanel.ts
+进入场景,Enter scene,debug/EnemyPanel.ts
+开始波次,Start Waves,debug/EnemyPanel.ts
+停止波次并清场,Stop Waves and clear,debug/EnemyPanel.ts
+本关直接通关,Clear this Stage,debug/EnemyPanel.ts
+跳到第几关,Jump to Stage,debug/EnemyPanel.ts
+跳关（进入这一关）,Jump to that Stage's level,debug/EnemyPanel.ts
+按进度开局到这一关,New run at this Stage (progress loadout),debug/EnemyPanel.ts
+跳关的装备,Jump loadout,debug/EnemyPanel.ts
+预设：{name},Preset: {name},debug/EnemyPanel.ts
+标准（雨燕、啄木鸟、游隼）,"Standard (Swift, Woodpecker, Peregrine)",debug/jump.ts
+热（渡鸦、翠鸟、杜鹃）,"Hot (Raven, Kingfisher, Cuckoo)",debug/jump.ts
+过载（朱雀、渡鸦、雷鸟）,"Overload (Vermilion, Raven, Thunderbird)",debug/jump.ts
+进入上面选中的关卡,Enter selected level,debug/EnemyPanel.ts
+发放部件,Give Part,debug/EnemyPanel.ts
+发放本体强化,Give Core Upgrade,debug/EnemyPanel.ts
+结束这一局，回到测试场,"End Run, back to Test Range",debug/EnemyPanel.ts
+关卡,Level,debug/EnemyPanel.ts
+品级,Tier,debug/EnemyPanel.ts
+场景,Scene,debug/EnemyPanel.ts
+敌人组,Enemy group,debug/EnemyPanel.ts
+帧率 {fps}   间隔 95% {p95} 毫秒,FPS {fps}   Interval 95% {p95} ms,debug/perf/PerfMonitor.ts
+CPU {cpu}  = 更新 {update} + 渲染 {render},CPU {cpu}  = Update {update} + Render {render},debug/perf/PerfMonitor.ts
+规则 {rules}   画面 {views}   其他 {other},Rules {rules}   View {views}   Other {other},debug/perf/PerfMonitor.ts
+—— 耗时最多（毫秒/帧）——,—— Top costs (ms/frame) ——,debug/perf/PerfMonitor.ts
+近战虫群（碎屑虫）,Melee swarm (Scrap Mites),debug/perf/StressTest.ts
+只,enemies,debug/perf/StressTest.ts
+远程怪（射手，会开枪）,"Ranged enemies (Shooters, firing)",debug/perf/StressTest.ts
+敌方子弹（场上保持这么多发）,Enemy bullets (kept at this count),debug/perf/StressTest.ts
+自动开火打虫群（渡鸦、啄木鸟 3 级；玩家子弹、命中和击杀特效）,"Auto-fire at swarm (Raven, Woodpecker T3; player bullets, hit and kill FX)",debug/perf/StressTest.ts
+只在场,alive,debug/perf/StressTest.ts
+自己推进（窗口在后台，只量 CPU，不含显卡）,"Manual stepping (window in background, CPU only, no GPU)",debug/perf/StressTest.ts
+真实刷新（含显卡）,Real refresh (includes GPU),debug/perf/StressTest.ts
+测量方式：{mode},Measured by: {mode},debug/perf/StressTest.ts
+压测中：{label},Stress testing: {label},debug/perf/StressTest.ts
+| 量 | 场上怪物 | 敌方子弹 | 玩家子弹 | 每秒击杀 | 帧率 | 间隔 95% | CPU 平均 | CPU 95% | 规则 | 画面 | 渲染 | 耗时最多的三项 | 稳定 60 帧 |,| Amount | Enemies | Enemy bullets | Player bullets | Kills/s | FPS | Interval 95% | CPU avg | CPU 95% | Rules | View | Render | Top 3 costs | Stable 60 FPS |,debug/perf/StressTest.ts
+是（留余量）,Yes (with margin),debug/perf/StressTest.ts
+本机是,This machine only,debug/perf/StressTest.ts
+否,No,debug/perf/StressTest.ts
+调试功能 {name},Debug feature {name},debug/replay/ReplayCapture.ts
+热重载了配置 {file},Hot-reloaded config {file},debug/replay/ReplayCapture.ts
+热重载了配置,Hot-reloaded config,debug/replay/ReplayCapture.ts
+回放和实际一致：{n} 秒逐秒对上（回放用了 {secs} 秒）,Replay matches: {n}s matched second by second (replay took {secs}s),debug/replay/ReplayCapture.ts
+回放和实际从第 {n} 秒起对不上,Replay diverges from second {n},debug/replay/ReplayCapture.ts
+小怪,Minion,game/bt/BtEditor.ts
+强悍怪,Brute,game/bt/BtEditor.ts
+行为树编辑器,Behavior Tree Editor,game/scenes/MenuScene.ts
+{name}（{key}）,{name} ({key}),game/bt/BtEditor.ts
+保存,Save,game/bt/BtEditor.ts
+撤销,Undo,game/bt/BtEditor.ts
+重做,Redo,game/bt/BtEditor.ts
+▶ 试玩,▶ Playtest,game/bt/BtEditor.ts
+保存后进测试场，刷出这只怪物，打开行为树面板看它实时决策,"Save, then spawn this monster in the Test Range with the behavior tree panel open to watch its decisions live",game/bt/BtEditor.ts
+适应窗口,Fit View,game/bt/BtEditor.ts
+全部展开,Expand All,game/bt/BtEditor.ts
+双击节点折叠或展开它的子树,Double-click a node to collapse or expand its subtree,game/bt/BtEditor.ts
+拖动节点,Drag Node,game/bt/BtEditor.ts
+这只怪物还没有行为树，从左边的节点库开始搭,This monster has no behavior tree yet. Start building from the node library on the left,game/bt/BtEditor.ts
+有 {n} 个问题，改好才能保存,Fix {n} issue(s) before saving,game/bt/BtEditor.ts
+保存中……,Saving...,game/bt/BtEditor.ts
+保存失败：{err},Save failed: {err},game/bt/BtEditor.ts
+已保存，游戏里的怪物立即按新的树行动,Saved. Monsters in game now follow the new tree,game/bt/BtEditor.ts
+保存 ●,Save ●,game/bt/BtEditor.ts
+撤销：{action},Undo: {action},game/bt/BtEditor.ts
+没有可以撤销的,Nothing to undo,game/bt/BtEditor.ts
+行为脚本“{brain}”没有登记,"Behavior script ""{brain}"" is not registered",game/bt/BtEditor.ts
+未知,Unknown,game/bt/BtEditor.ts
+招式库（行为脚本提供）,Skills (from Behavior Script),game/bt/BtEditor.ts
+没有招式,No skills,game/bt/BtEditor.ts
+节点库,Node Library,game/bt/BtEditor.ts
+加入{node},Add {node},game/bt/BtEditor.ts
+这棵树,This Tree,game/bt/BtEditor.ts
+点一个节点编辑它,Click a node to edit it,game/bt/BtEditor.ts
+种类,Type,game/bt/BtEditor.ts
+换成{node},Change to {node},game/bt/BtEditor.ts
+轮换按这个名字记“上次用过”；名字相同的分支共用一份记录,"Rotate tracks ""last used"" by this name; branches with the same name share one record",game/bt/BtEditor.ts
+轮换名,Rotate Key,game/bt/BtEditor.ts
+不填用节点位置,Blank = node position,game/bt/BtEditor.ts
+改轮换名,Edit Rotate Key,game/bt/BtEditor.ts
+备注,Note,game/bt/BtEditor.ts
+写给自己和别人看的说明，会显示在节点上,Notes for yourself and others; shown on the node,game/bt/BtEditor.ts
+改备注,Edit Note,game/bt/BtEditor.ts
+上移,Move Up,game/bt/BtEditor.ts
+下移,Move Down,game/bt/BtEditor.ts
+复制,Duplicate,game/bt/BtEditor.ts
+复制节点,Duplicate Node,game/bt/BtEditor.ts
+删除,Delete,game/bt/BtEditor.ts
+删除节点,Delete Node,game/bt/BtEditor.ts
+包进选择,Wrap in Selector,game/bt/BtEditor.ts
+用一个选择节点把它包起来,Wrap it in a Selector node,game/bt/BtEditor.ts
+包进顺序,Wrap in Sequence,game/bt/BtEditor.ts
+用一个顺序节点把它包起来,Wrap it in a Sequence node,game/bt/BtEditor.ts
+这只怪物怎么出招，一两句话,"How this monster attacks, in a sentence or two",game/bt/BtEditor.ts
+改说明,Edit Description,game/bt/BtEditor.ts
+检查,Validation,game/bt/BtEditor.ts
+✓ 没有问题，可以保存,"✓ No issues, ready to save",game/bt/BtEditor.ts
+改{field},Edit {field},game/bt/BtEditor.ts
+（不填）,(none),game/bt/BtEditor.ts
+{value}（不存在）,{value} (missing),game/bt/BtEditor.ts
+{name}（{key}，冷却名）,"{name} ({key}, cooldown name)",game/bt/BtEditor.ts
+数字或引用,Number or reference,game/bt/BtEditor.ts
+要填,Required,game/bt/BtEditor.ts
+从这只怪物的配置里挑一个数值；已有内容时用加号接在后面,Pick a value from this monster's config; appended with + if the field isn't empty,game/bt/BtEditor.ts
+＋ 引用…,+ Reference...,game/bt/BtEditor.ts
+{name}·下限,{name} · Min,game/bt/BtEditor.ts
+{name}·上限,{name} · Max,game/bt/BtEditor.ts
+行为参数,Behavior Params,game/bt/BtEditor.ts
+其他,Other,game/bt/BtEditor.ts
+行为树试玩　·　玩家无敌　·　<b>R</b> 再刷一只　·　<b>F6</b> 行为树面板　·　<b>{key}</b> 回到行为树编辑器,Behavior Tree Playtest  ·  Player invincible  ·  <b>R</b> spawn another  ·  <b>F6</b> behavior tree panel  ·  <b>{key}</b> back to editor,game/bt/btPlaytest.ts
+选择@行为树节点,Selector,game/bt/btText.ts
+秒@行为树字段,Seconds,game/bt/btText.ts
+保持距离,Keep Distance,game/bt/btText.ts
+交战距离,Engage Range,game/bt/btText.ts
+后退距离,Retreat Range,game/bt/btText.ts
+最短冲锋距离,Min Charge Distance,game/bt/btText.ts
+啃咬距离,Bite Range,game/bt/btText.ts
+盾撞距离,Bash Range,game/bt/btText.ts
+最小射程,Min Range,game/bt/btText.ts
+环形间隔,Ring Interval,game/bt/btText.ts
+连招后喘息,Vent After Combo,game/bt/btText.ts
+绞杀后喘息,Vent After Ring,game/bt/btText.ts
+旋风后喘息,Vent After Spin,game/bt/btText.ts
+号令后喘息,Vent After Call,game/bt/btText.ts
+掘地后喘息,Vent After Burrow,game/bt/btText.ts
+喘息受伤倍率,Vent Damage Taken ×,game/bt/btText.ts
+喘息间隔,Vent Interval,game/bt/btText.ts
+喘息时长,Vent Duration,game/bt/btText.ts
+收尾喘息,Closing Vent,game/bt/btText.ts
+连续出手上限,Max Attacks in a Row,game/bt/btText.ts
+绞杀圈冷却,Ring Cooldown,game/bt/btText.ts
+交战余量,Engage Slack,game/bt/btText.ts
+硬直,Stagger,game/bt/btText.ts
+击退,Knockback,game/bt/btText.ts
+预警,Warning,game/bt/btText.ts
+射程,Range,game/bt/btText.ts
+半径,Radius,game/bt/btText.ts
+角度,Angle,game/bt/btText.ts
+速度,Speed,game/bt/btText.ts
+持续,Duration,game/bt/btText.ts
+间隔,Interval,game/bt/btText.ts
+出手循环,Attack Cycle,game/bt/btText.ts
+出手计数,Attack Count,game/bt/btText.ts
+射击次数,Shots Fired,game/bt/btText.ts
+攻击次数,Attacks Made,game/bt/btText.ts
+第 {n} 阶段,Phase {n},game/bt/btText.ts
+{name}·第 {n} 个,{name} · #{n},game/bt/btText.ts
+共用·{name},Common · {name},game/bt/btText.ts
+自身半径,Self Radius,game/bt/btText.ts
+{attack} 冷却好了,{attack} ready,game/bt/btText.ts
+距离 {lo}～{hi} 米,Distance {lo}–{hi}m,game/bt/btText.ts
+距离 ≤ {hi} 米,Distance ≤ {hi}m,game/bt/btText.ts
+距离 ≥ {lo} 米,Distance ≥ {lo}m,game/bt/btText.ts
+距离不限,Any distance,game/bt/btText.ts
+看得到玩家（只算墙）,Can See Player (walls only),game/bt/btText.ts
+任何阶段,Any phase,game/bt/btText.ts
+{phase}起,From {phase},game/bt/btText.ts
+每 {n} 次一次,Once every {n},game/bt/btText.ts
+{attack} 进入冷却,{attack}: start cooldown,game/bt/btText.ts
+{attack} 冷却 {n} 秒,{attack}: cooldown {n}s,game/bt/btText.ts
+后摇 {n} 秒,Recovery {n}s,game/bt/btText.ts
+喘息 {n} 秒,Vent {n}s,game/bt/btText.ts
+记为用过：{name},Mark used: {name},game/bt/btText.ts
+{counter} 归零,Reset {counter},game/bt/btText.ts
+循环（{counter}）,Cycle ({counter}),game/bt/btText.ts
+受伤 ×{n},Damage taken ×{n},game/bt/btText.ts
+由分支自己记“用过”,"Branches mark ""used"" themselves",game/bt/btText.ts
+关卡编辑器,Level Editor,game/scenes/MenuScene.ts
+打开场景（来自 Scene.csv）,Open scene (from Scene.csv),game/editor/EditorUi.ts
+新建,New,game/editor/EditorUi.ts
+新建一个空场景,Create an empty scene,game/editor/EditorUi.ts
+写回 Tools/Maps.json 和 Scene.csv（Ctrl/⌘+S）,Write back to Tools/Maps.json and Scene.csv (Ctrl/⌘+S),game/editor/EditorUi.ts
+另存为新场景,Save as New Scene,game/editor/EditorUi.ts
+用新的场景 ID 和地图名另存一份,Save a copy with a new scene ID and map name,game/editor/EditorUi.ts
+看全图,Fit View,game/editor/EditorUi.ts
+快捷键 F,Shortcut: F,game/editor/EditorUi.ts
+实景：关,Live View: Off,game/editor/EditorUi.ts
+画布垫上游戏里的场景画面（所见即所得）；可破坏物仍按示意图显示。快捷键 V,Show the in-game scene under the canvas (WYSIWYG); destructibles still use the schematic. Shortcut: V,game/editor/EditorUi.ts
+试玩：选一个关卡或敌人组,Playtest: pick a level or enemy group,game/editor/EditorUi.ts
+有未保存的改动时先保存，再进入这个场景试玩；按 F4 回来,"Saves unsaved changes first, then playtests this scene; press F4 to return",game/editor/EditorUi.ts
+（新场景，未保存）,"(New scene, unsaved)",game/editor/EditorUi.ts
+有 {n} 个错误，改好才能保存,{n} error(s); fix them before saving,game/editor/EditorUi.ts
+实景：开,Live View: On,game/editor/EditorUi.ts
+撤销：{what}（Ctrl/⌘+Z）,Undo: {what} (Ctrl/⌘+Z),game/editor/EditorUi.ts
+没有可撤销的修改,Nothing to undo,game/editor/EditorUi.ts
+重做：{what}（Shift+Ctrl/⌘+Z）,Redo: {what} (Shift+Ctrl/⌘+Z),game/editor/EditorUi.ts
+没有可重做的修改,Nothing to redo,game/editor/EditorUi.ts
+选择和移动,Select & Move,game/editor/EditorUi.ts
+点选、拖动、框选已摆好的物件（Esc）,"Click, drag or box-select placed objects (Esc)",game/editor/EditorUi.ts
+选中 {n} 个物件,{n} Objects Selected,game/editor/EditorUi.ts
+选中的物件,Selected Object,game/editor/EditorUi.ts
+正在摆放“{name}”：在画布上点一下（没有默认尺寸的拖出大小）。Esc 取消。,"Placing ""{name}"": click on the canvas (drag out a size if it has no default size). Esc to cancel.",game/editor/EditorUi.ts
+点物件选中；在左边选一种物件来摆放。,Click an object to select it; pick an object type on the left to place it.,game/editor/EditorUi.ts
+类型,Type,game/editor/EditorUi.ts
+出生点（玩家进场的位置）,Player Start (where the player enters),game/editor/EditorUi.ts
+移动出生点,Move Player Start,game/editor/EditorUi.ts
+{type}（不存在）,{type} (missing),game/editor/EditorUi.ts
+换类型,Change type,game/editor/EditorUi.ts
+改大小,Resize,game/editor/EditorUi.ts
+左上角,Top Left,game/editor/EditorUi.ts
+宽 × 高,W × H,game/editor/EditorUi.ts
+中心,Center,game/editor/EditorUi.ts
+默认尺寸；改了之后按矩形保存,"Default size; once changed, it is saved as a rectangle",game/editor/EditorUi.ts
+改半径,Change radius,game/editor/EditorUi.ts
+相位（秒）,Phase (s),game/editor/EditorUi.ts
+改相位,Change phase,game/editor/EditorUi.ts
+错开各个蒸汽口的喷发节奏,Offsets the eruption timing between steam vents,game/editor/EditorUi.ts
+编组,Group,game/editor/EditorUi.ts
+改编组,Change group,game/editor/EditorUi.ts
+同一组的喷口被同一块压力板一起启动,Vents in the same group are triggered together by the same pressure plate,game/editor/EditorUi.ts
+踩下时启动哪一组净化喷口,Which purge vent group fires when stepped on,game/editor/EditorUi.ts
+第 {n} 组净化喷口,Purge Vent Group {n},game/editor/EditorUi.ts
+第 {n} 组（没有这一组）,Group {n} (does not exist),game/editor/EditorUi.ts
+改连接,Change link,game/editor/EditorUi.ts
+连接,Link,game/editor/EditorUi.ts
+场景里还没有净化喷口：先摆一个喷口，再回来连接。,"No purge vents in this scene yet: place a vent first, then come back to link it.",game/editor/EditorUi.ts
+场景属性（ID {id}）,Scene Properties (ID {id}),game/editor/EditorUi.ts
+场景属性（新场景）,Scene Properties (New Scene),game/editor/EditorUi.ts
+改名称,Rename,game/editor/EditorUi.ts
+名称,Name,game/editor/EditorUi.ts
+矩形,Rectangle,game/editor/EditorUi.ts
+圆形（宽 = 直径）,Circle (width = diameter),game/editor/EditorUi.ts
+正六边形（宽 = 两尖角之间，纵深自动算）,"Hexagon (width = corner to corner, depth auto)",game/editor/EditorUi.ts
+改形状,Change shape,game/editor/EditorUi.ts
+形状,Shape,game/editor/EditorUi.ts
+直径,Diameter,game/editor/EditorUi.ts
+宽（纵深自动算）,Width (depth auto),game/editor/EditorUi.ts
+宽 × 纵深,W × D,game/editor/EditorUi.ts
+改主题,Change theme,game/editor/EditorUi.ts
+画面主题,Theme,game/editor/EditorUi.ts
+{bgm}（不在曲目里）,{bgm} (not in track list),game/editor/EditorUi.ts
+（未绑定）,(None),game/editor/EditorUi.ts
+Tools/Sounds.json 的 music 里的名称,Key under music in Tools/Sounds.json,game/editor/EditorUi.ts
+改音乐,Change music,game/editor/EditorUi.ts
+试听,Preview,game/editor/EditorUi.ts
+不可破坏物 {solids}、可破坏物 {props}（合计不超过 15）、刷怪口 {spawns}、入口 {exits},"Indestructibles {solids}, destructibles {props} (15 max in total), spawn points {spawns}, gates {exits}",game/editor/EditorUi.ts
+检查：{e} 个错误，{w} 个警告,"Check: {e} error(s), {w} warning(s)",game/editor/EditorUi.ts
+没有发现问题。,No issues found.,game/editor/EditorUi.ts
+有错误时不能保存。点一条可以选中相关的物件。,Can't save while there are errors. Click an entry to select the objects involved.,game/editor/EditorUi.ts
+第 {n} 组,Group {n},game/editor/MapRenderer.ts
+相位 {s} 秒,Phase {s}s,game/editor/MapRenderer.ts
+未命名,Untitled,game/editor/MapRenderer.ts
+{name}  {w} × {h} 米（圆形）,{name}  {w} × {h}m (circle),game/editor/MapRenderer.ts
+{name}  {w} × {h} 米（六边形）,{name}  {w} × {h}m (hexagon),game/editor/MapRenderer.ts
+{name}  {w} × {h} 米,{name}  {w} × {h}m,game/editor/MapRenderer.ts
+{name}（可推）,{name} (pushable),game/editor/MapRenderer.ts
+普通关,Assault,game/editor/editorIo.ts
+割草关,Horde,game/editor/editorIo.ts
+限时生存关,Survival,game/editor/editorIo.ts
+精英关,Elite,game/editor/editorIo.ts
+Boss 关,Boss,game/editor/editorIo.ts
+{id} {name}（{mode}）,{id} {name} ({mode}),game/editor/editorIo.ts
+用这个场景的关卡,Levels Using This Scene,game/editor/editorIo.ts
+{id} {name}（只刷波次）,{id} {name} (waves only),game/editor/editorIo.ts
+这些关卡的敌人组,Enemy Groups of These Levels,game/editor/editorIo.ts
+其他敌人组（只刷波次）,Other Enemy Groups (waves only),game/editor/editorIo.ts
+不刷怪，只走一走,"No enemies, just walk around",game/editor/editorIo.ts
+已写入文件，但配置校验没有通过（{n} 处错误，见左上角列表）：{msg},"Files written, but config validation failed ({n} error(s), see the list at top left): {msg}",game/editor/editorIo.ts
+已写入文件，但重新读取配置时没有看到这个场景，请刷新页面,"Files written, but the scene didn't show up after reloading the config. Please refresh the page",game/editor/editorIo.ts
+不可破坏物,Indestructibles,game/editor/editorModel.ts
+可破坏物,Destructibles,game/editor/editorModel.ts
+触发器,Triggers,game/editor/editorModel.ts
+修改,Edit,game/editor/FxEditor.ts
+不刷怪,No enemies,game/editor/playtest.ts
+关卡 {id} {name},Level {id} {name},game/editor/playtest.ts
+敌人组 {id},Enemy group {id},game/editor/playtest.ts
+开始失败：{msg},Failed to start: {msg},game/editor/playtest.ts
+试玩：{what}　·　按 {key} 回到关卡编辑器,Playtest: {what}  ·  Press {key} to return to the Level Editor,game/editor/playtest.ts
+深色,Dark,game/editor/fxPreview.ts
+中灰,Mid Gray,game/editor/fxPreview.ts
+亮色,Light,game/editor/fxPreview.ts
+方向 {deg}°（按“方向复位”回到预览参数）,"Direction {deg}° (""Reset Dir"" returns to preview params)",game/editor/FxEditor.ts
+整体,Effect,game/editor/FxEditor.ts
+有改动还没保存,Unsaved changes,game/editor/FxEditor.ts
+已和文件一致,In sync with file,game/editor/FxEditor.ts
+文件被改过了，你这里还有没保存的改动（保存会覆盖文件里的这个特效）,"File changed on disk, but you have unsaved changes (saving will overwrite this effect in the file)",game/editor/FxEditor.ts
+保存中…,Saving…,game/editor/FxEditor.ts
+保存失败：{error},Save failed: {error},game/editor/FxEditor.ts
+已写入文件，但配置没有重新读取（看看左上角的配置错误）,"File written, but the config didn't reload (check the config errors at top left)",game/editor/editorDoc.ts
+已保存,Saved,game/editor/FxEditor.ts
+特效编辑器,FX Editor,game/scenes/MenuScene.ts
+暂停或继续预览（空格：马上重播一次）,Pause or resume preview (Space: replay now),game/editor/FxEditor.ts
+重播,Replay,game/editor/FxEditor.ts
+马上重播一次（空格）,Replay now (Space),game/editor/FxEditor.ts
+原速,1x Speed,game/editor/FxEditor.ts
+1/2 慢放,1/2 Speed,game/editor/FxEditor.ts
+1/4 慢放,1/4 Speed,game/editor/FxEditor.ts
+1/10 慢放,1/10 Speed,game/editor/FxEditor.ts
+实际大小,Actual Size,game/editor/FxEditor.ts
+放大 {n} 倍,Zoom {n}x,game/editor/FxEditor.ts
+缩小,Zoom Out,game/editor/FxEditor.ts
+背景：{name},BG: {name},game/editor/FxEditor.ts
+胶片,Film,game/editor/FxEditor.ts
+一次画出整个过程的 {n} 个瞬间，截一张图就能看清,"Draw {n} moments of the whole effect at once, readable in one screenshot",game/editor/FxEditor.ts
+方向复位,Reset Dir,game/editor/FxEditor.ts
+回到预览参数里的方向（在预览台上按住拖可以改方向）,Return to the direction in preview params (drag on the stage to change it),game/editor/FxEditor.ts
+临时换调用处给的颜色（$）看看效果，不保存,Temporarily change the caller color ($) to try it out; not saved,game/editor/FxEditor.ts
+原色,Reset Color,game/editor/FxEditor.ts
+回到预览参数里的颜色,Return to the color in preview params,game/editor/FxEditor.ts
+特效,Effects,game/editor/FxEditor.ts
+搜索名字或说明,Search name or note,game/editor/FxEditor.ts
+新建（复制当前）,New (Copy Current),game/editor/FxEditor.ts
+用当前特效做底子新建一个，起个英文名字,Create a new effect based on the current one; give it an English name,game/editor/FxEditor.ts
+说明：这个特效用在哪、想要什么感觉,Note: where this effect is used and the feel you want,game/editor/FxEditor.ts
+从表里删掉这个特效,Delete this effect from the table,game/editor/FxEditor.ts
+从表里删掉“{name}”吗？,"Delete ""{name}"" from the table?",game/editor/FxEditor.ts
+JSON 写错了：{error},Invalid JSON: {error},game/editor/FxEditor.ts
+第 {n} 层,Layer {n},game/editor/fxFields.ts
+加字段…,Add field…,game/editor/fxFields.ts
+复制这一层,Duplicate this layer,game/editor/fxFields.ts
+删掉这一层,Delete this layer,game/editor/fxFields.ts
+加一层,Add Layer,game/editor/fxFields.ts
+加一层柔光（再改画法）,Add a glow layer (then change draw),game/editor/fxFields.ts
+代码中没有这一项，不会生效,Not in code; has no effect,game/editor/fxFields.ts
+去掉这个字段（用默认值）,Remove this field (use default),game/editor/fxFields.ts
+名字只用英文字母、数字和下划线，字母开头,"Use only letters, digits and underscores, starting with a letter",game/editor/FxEditor.ts
+已经有这个名字了,That name already exists,game/editor/FxEditor.ts
+战斗中,Combat,game/run/RunController.ts
+领奖,Rewards,game/run/RunController.ts
+第 {n} / {total} 关  {name}（{mode}关）,Stage {n} / {total}  {name} ({mode} Stage),game/run/RunController.ts
+带走 {n} / {max},Take {n} / {max},game/run/RunController.ts
+配置有错误，修正 CSV 并保存后自动继续,Config has errors. Fix the CSV and save to continue automatically,game/scenes/BootScene.ts
+服务器没有正常回应（{status}）,Unexpected response from the server ({status}),game/editor/editorDoc.ts
+已撤销,Undone,game/editor/FxEditor.ts
+已重做,Redone,game/editor/FxEditor.ts
+读不到场景 {id}：Scene.csv 里没有这一行，或者它的地图不存在,"Can't load scene {id}: it's not in Scene.csv, or its map doesn't exist",game/scenes/EditorScene.ts
+已打开：{id} {name},Opened: {id} {name},game/scenes/EditorScene.ts
+新场景：摆好后点“保存”，会让你起名字并分配新的场景 ID,"New scene: when done, click ""Save"" to name it and get a new scene ID",game/scenes/EditorScene.ts
+检查出错：{msg},Check failed: {msg},game/scenes/EditorScene.ts
+先保存新场景，才能试玩,Save the new scene before playtesting,game/scenes/EditorScene.ts
+摆放{name},Place {name},game/scenes/EditorScene.ts
+移动 {n} 个物件,Move {n} objects,game/scenes/EditorScene.ts
+移动{name},Move {name},game/scenes/EditorScene.ts
+物件,Object,game/editor/EditorUi.ts
+微调位置,Nudge,game/scenes/EditorScene.ts
+摆放{name}：在画布上拖出大小（点一下用默认大小）,Place {name}: drag out a size on the canvas (click for the default size),game/scenes/EditorScene.ts
+摆放{name}：在画布上点一下；可以连续摆放，Esc 结束,"Place {name}: click on the canvas; you can keep placing, Esc to finish",game/scenes/EditorScene.ts
+出生点不能删除，只能移动,"Player Start can't be deleted, only moved",game/scenes/EditorScene.ts
+删除 {n} 个物件,Delete {n} objects,game/scenes/EditorScene.ts
+复制 {n} 个物件,Duplicate {n} objects,game/scenes/EditorScene.ts
+有 {n} 个错误，不能保存。第一个：{msg},Can't save: {n} error(s). First: {msg},game/scenes/EditorScene.ts
+已保存：场景 {id} {name}（地图 {map}）,Saved: scene {id} {name} (map {map}),game/scenes/EditorScene.ts
+保存失败：{msg},Save failed: {msg},game/scenes/EditorScene.ts
+{key} 显示信息,{key} Show Info,game/scenes/HudScene.ts
+F1 调试  ·  {info} 信息栏  ·  F3 刷怪  ·  {clean} 干净画面,F1 Debug  ·  {info} Info  ·  F3 Spawn  ·  {clean} Clean View,game/scenes/HudScene.ts
+干净画面：开发内容已隐藏，按 {key} 恢复,"Clean View: dev overlays hidden, press {key} to restore",game/scenes/HudScene.ts
+干净画面已关闭,Clean View off,game/scenes/HudScene.ts
+信息栏（{key} 隐藏/显示）,Info ({key} hide/show),game/scenes/HudScene.ts
+编辑器,Editors,game/scenes/MenuScene.ts
+掩体后的测试靶,Target Dummy Behind Cover,game/scenes/sandbox/TestDummies.ts
+击退靶（普通小怪）,Knockback Dummy (Minion),game/scenes/sandbox/TestDummies.ts
+场景读取失败：{error},Failed to load scene: {error},game/scenes/SandboxScene.ts
+战斗结束：{name}  用时 {sec} 秒,Combat over: {name}  Time {sec}s,game/scenes/sandbox/battleEvents.ts
+战斗结束：场上怪物已清空,Combat over: all enemies cleared,game/scenes/sandbox/battleEvents.ts
+生命归零（测试场自动回满）,HP hit zero (refilled in Test Range),game/scenes/sandbox/battleEvents.ts
+开始：{name}（{n} 波）,Start: {name} ({n} waves),debug/sandboxHooks.ts
+槽位已满，部件放在脚下,Slots full; Part dropped at your feet,debug/sandboxHooks.ts
+测试场没有整备,No Loadout in Test Range,game/scenes/SandboxScene.ts
+配置已更新：{file},Config updated: {file},game/scenes/SandboxScene.ts
+配置已重新读取,Config reloaded,game/scenes/SandboxScene.ts
+配置有 {n} 处错误，未生效，见左上角列表,"Config has {n} errors, not applied. See list at top left",game/scenes/SandboxScene.ts
+{hand}强化：{names},{hand} Upgrades: {names},game/scenes/sandbox/infoLines.ts
+{name}  第 {n} / {total} 波,{name}  Wave {n} / {total},game/scenes/sandbox/infoLines.ts
+排队 {n} 只,Queued {n},game/scenes/sandbox/infoLines.ts
+用时 {sec} 秒,Time {sec}s,game/scenes/sandbox/infoLines.ts
+（已结束）," (ended)",game/scenes/sandbox/infoLines.ts
+种子 {seed},Seed {seed},game/scenes/sandbox/infoLines.ts
+场景 {name},Scene {name},game/scenes/sandbox/infoLines.ts
+战斗中（区域效果生效）,In combat (zone effects active),game/scenes/sandbox/infoLines.ts
+场上怪物 {n},Enemies {n},game/scenes/sandbox/infoLines.ts
+（{n} 只即将出现）," ({n} incoming)",game/scenes/sandbox/infoLines.ts
+已停止行动,Frozen,game/scenes/sandbox/infoLines.ts
+生命 {hp} / {max},HP {hp} / {max},game/scenes/sandbox/infoLines.ts
+受击无敌,Hit invincibility,game/scenes/sandbox/infoLines.ts
+热量 {heat} / {max},Heat {heat} / {max},game/scenes/sandbox/infoLines.ts
+实际速度 {speed} 米/秒（移速倍率 ×{mul}{buff}）,Speed {speed}m/s (move mult ×{mul}{buff}),game/scenes/sandbox/infoLines.ts
+，含加速 +{pct}%,", incl. boost +{pct}%",game/scenes/sandbox/infoLines.ts
+闪避冷却 {sec} 秒,Dodge Cooldown {sec}s,game/scenes/sandbox/infoLines.ts
+闪避中,Dodging,game/scenes/sandbox/infoLines.ts
+G01 · H5   配置 v{ver} · {tables} 张表 · {rows} 行数据,G01 · H5   Config v{ver} · {tables} tables · {rows} rows,game/scenes/sandbox/infoLines.ts
+{name}  生命 {hp}  移速 {speed} 米/秒  加速 {accel} 秒  减速 {decel} 秒  受击无敌 {inv} 秒,{name}  HP {hp}  Move {speed}m/s  Accel {accel}s  Decel {decel}s  Hit invincibility {inv}s,game/scenes/sandbox/infoLines.ts
+默认闪避  距离 {dist} 米  时长 {dur} 秒  无敌 {inv} 秒  冷却 {cd} 秒,Default Dodge  Distance {dist}m  Duration {dur}s  Invincible {inv}s  Cooldown {cd}s,game/scenes/sandbox/infoLines.ts
+热量上限 {max}  散热 {rate}/秒（停火 {delay} 秒后）  满热自然冷却 {full} 秒,Max Heat {max}  Cool {rate}/s (after {delay}s ceasefire)  Full heat cools in {full}s,game/scenes/sandbox/infoLines.ts
+过载散热 {rate}/秒 → 过载 {sec} 秒  {verdict},Overload cool {rate}/s → Overload {sec}s  {verdict},game/scenes/sandbox/infoLines.ts
+✓ 过载散热不快于自然散热,✓ Overload cooling is no faster than natural cooling,game/scenes/sandbox/infoLines.ts
+✗ 过载散热快过自然散热，打满过载会成为最优,✗ Overload cools faster than natural cooling; maxing Overload becomes optimal,game/scenes/sandbox/infoLines.ts
+测试,Test,game/ui/levelShared.ts
+初步测试,Early Test,game/view/menu/MenuDial.ts
+固定贴花往边上靠（0 均匀，1 都在边上）,"Fixed decals hug edges (0 even, 1 all at edges)",debug/DebugPanel.ts
+地面烘焙：接触阴影深度（0 为不画）,Floor bake: contact shadow depth (0 = off),debug/DebugPanel.ts
+地面烘焙：接触阴影宽度（米）,Floor bake: contact shadow width (m),debug/DebugPanel.ts
+地面烘焙：靠边污渍深度（0 为不画）,Floor bake: edge grime depth (0 = off),debug/DebugPanel.ts
+地面烘焙：污渍从边上往里铺多宽（米）,Floor bake: edge grime band width (m),debug/DebugPanel.ts
+开始一局（上面选的层组）,Start a Run (stage group above),debug/EnemyPanel.ts
+层组,Stage group,debug/EnemyPanel.ts
+你在冷区里,you are in a cold zone,core/enemy/commander/Commander.ts
+按权重,by weight,core/enemy/commander/Commander.ts
+轮射永远能用,rotation is always available,core/enemy/commander/Commander.ts
+关掉指挥官（之后开始的关生效）,Turn off commander (from next level),debug/DebugPanel.ts
+Commander.csv 的行,Commander.csv row,debug/DebugPanel.ts
+按这一行启动（测试场也行）,Start with this row (works in test field),debug/DebugPanel.ts
+停掉,Stop,debug/DebugPanel.ts
+没有指挥官（这一关没配，或者关掉了）,"No commander (not set for this level, or turned off)",debug/DebugPanel.ts
+{name}：{phase}，还剩 {left} 秒,"{name}: {phase}, {left} s left",debug/DebugPanel.ts
+攻,attack,debug/DebugPanel.ts
+歇,rest,debug/DebugPanel.ts
+远程许可 {held}/{limit} {who},Ranged permits {held}/{limit} {who},debug/DebugPanel.ts
+近战许可 {held}/{limit},Melee permits {held}/{limit},debug/DebugPanel.ts
+正在：{cmd},Now: {cmd},debug/DebugPanel.ts
+（剩 {n} 拍）," ({n} beats left)",debug/DebugPanel.ts
+打完的间隔还剩 {s} 秒,Gap after command: {s} s,debug/DebugPanel.ts
+正在：等下一道,Now: waiting for next command,debug/DebugPanel.ts
+上一道：{cmd}（{why}）,Last: {cmd} ({why}),debug/DebugPanel.ts
+让位 {s} 秒,Yielding {s} s,debug/DebugPanel.ts
+冲锋 {s} 秒,Charge {s} s,debug/DebugPanel.ts
+包抄 {s} 秒,Flank {s} s,debug/DebugPanel.ts
+当场调（不写回）,Live tune (not saved),debug/DebugPanel.ts
+远程许可,Ranged permits,debug/DebugPanel.ts
+近战许可,Melee permits,debug/DebugPanel.ts
+攻 秒,Attack s,debug/DebugPanel.ts
+歇 秒（0 表示只有攻）,Rest s (0 = attack only),debug/DebugPanel.ts
+轮射一拍 秒,Rotation beat s,debug/DebugPanel.ts
+全部炮塔：充能后开火,All turrets: charge then fire,debug/DebugPanel.ts
+全部炮塔：直接开火,All turrets: fire now,debug/DebugPanel.ts
+全部炮塔：休眠,All turrets: dormant,debug/DebugPanel.ts
+这个场景没有炮塔,No turrets in this scene,debug/DebugPanel.ts
+休眠,dormant,debug/DebugPanel.ts
+充能,charging,debug/DebugPanel.ts
+开火,Fire,game/ui/run/PrepareHud.ts
+坏了,broken,debug/DebugPanel.ts
+{name}：{state}，耐久 {hp}/{max},"{name}: {state}, durability {hp}/{max}",debug/DebugPanel.ts
+炮塔,Turrets,game/ui/pushShared.ts
+射程 米,Range m,debug/DebugPanel.ts
+每发伤害,Damage per shot,debug/DebugPanel.ts
+每秒几发,Shots per second,debug/DebugPanel.ts
+充能 秒,Charge s,debug/DebugPanel.ts
+拍击,Clap,core/enemy/monsters/tough/presser.ts
+蓄力冲刺,Charged Dash,core/enemy/monsters/tough/presser.ts
+冲刺＋旋转,Spin Dash,core/enemy/monsters/tough/presser.ts
+夹缝齐射,Gap Volley,core/enemy/monsters/tough/rivet.ts
+预判连射,Lead Burst,core/enemy/monsters/tough/rivet.ts
+锁定连射,Locked Burst,core/enemy/monsters/tough/rivet.ts
+大弹,Slug,core/enemy/monsters/tough/rivet.ts
+横移换角度,Sidestep,core/enemy/monsters/tough/rivet.ts
+冲斩,Dash Slash,core/enemy/monsters/tough/samurai.ts
+二连斩,Twin Slash,core/enemy/monsters/tough/samurai.ts
+回身斩,Return Slash,core/enemy/monsters/tough/samurai.ts
+漏罐炸开,Tank Burst,core/enemy/monsters/tough/welder.ts
+带火冲,Burning Rush,core/enemy/monsters/tough/welder.ts
+抢战线,Front Line,game/ui/levelShared.ts
+把车推进占领圈，守住倒计时,Push the cart into the capture ring and hold out,game/ui/levelShared.ts
+波次写 @名字 从这个刷怪口刷；炮塔、占领圈同名的连在一起；推车和同名的轨道放在一起；关卡事件按名字,Waves use @name to spawn here; a turret and a ring with the same name are linked; a cart sits on the rail of the same name; level events use the name,game/editor/EditorUi.ts
+改名字,Rename,game/editor/EditorUi.ts
+名字,Name,game/editor/EditorUi.ts
+路径（传送带、轨道）,"Paths (belts, rails)",game/editor/EditorUi.ts
+改路径名字,Rename path,game/editor/EditorUi.ts
+删除路径,Delete path,game/editor/EditorUi.ts
+"x,y; x,y; ……从第一个点走向最后一个点","x,y; x,y; ... runs from the first point to the last",game/editor/EditorUi.ts
+改路径的点,Edit path points,game/editor/EditorUi.ts
+点,Points,game/editor/EditorUi.ts
+名字@米; ……推车走到这里发关卡事件 车到:名字,name@meters; ... the cart sends level event 车到:name when it gets here,game/editor/EditorUi.ts
+改标记,Edit marks,game/editor/EditorUi.ts
+标记,Marks,game/editor/EditorUi.ts
+改传送带,Edit belt,game/editor/EditorUi.ts
+传送带,Belt,game/editor/EditorUi.ts
+速度、间距,"Speed, spacing",game/editor/EditorUi.ts
+米/秒，0 是停着的,m/s (0 = a stopped belt),game/editor/EditorUi.ts
+货物之间隔几米,Meters between cargo,game/editor/EditorUi.ts
+轮流送的货物种类（objects 里的），逗号分开；空着只送兵,"Cargo types to cycle (from objects), comma separated; empty = troops only",game/editor/EditorUi.ts
+货物,Cargo,game/editor/EditorUi.ts
+新路径,New path,game/editor/EditorUi.ts
+加路径,Add path,game/editor/EditorUi.ts
+横闪,Sidestep,core/enemy/monsters/tough/brood.ts
+孵化,Hatch,core/enemy/monsters/tough/brood.ts
+甩囊,Sac Swing,core/enemy/monsters/tough/brood.ts
+跑开,Run Off,core/enemy/monsters/tough/brood.ts
+侧闪,Sidestep,core/enemy/monsters/tough/fisheye.ts
+冷枪·大弹,Cold Shot: Slug,core/enemy/monsters/tough/fisheye.ts
+冷枪·三连,Cold Shot: Burst,core/enemy/monsters/tough/fisheye.ts
+冷血大弹,Cold-Blooded Slug,core/enemy/monsters/tough/fisheye.ts
+换位置,Relocate,core/enemy/monsters/tough/fisheye.ts
+盾冲,Shield Rush,core/enemy/monsters/tough/lidguard.ts
+双爪,Twin Claws,core/enemy/monsters/tough/lidguard.ts
+扑咬,Pounce,core/enemy/monsters/tough/lidguard.ts
+突刺,Strike,core/enemy/monsters/tough/mantis.ts
+连扑两次,Double Strike,core/enemy/monsters/tough/mantis.ts
+爪击,Claw,core/enemy/monsters/tough/mantis.ts
+往后跳开,Hop Back,core/enemy/monsters/tough/mantis.ts
+护符,Ward Charm,core/enemy/monsters/tough/onmyoji.ts
+缚阵,Binding Seal,core/enemy/monsters/tough/onmyoji.ts
+瞬身,Paper Blink,core/enemy/monsters/tough/onmyoji.ts
+献身符,Sacrifice Charm,core/enemy/monsters/tough/onmyoji.ts
+符纸齐发,Paper Swarm,core/enemy/monsters/tough/onmyoji.ts
+身边有没贴护符的强悍怪,Uncharmed tough monster nearby,core/enemy/monsters/tough/onmyoji.ts
+正在献身,Sacrificing,core/enemy/monsters/tough/onmyoji.ts
+还没放符纸齐发,Paper Swarm not used yet,core/enemy/monsters/tough/onmyoji.ts
+醒了,Awake,core/enemy/monsters/normal/assembler.ts
+吸附,Latch,core/enemy/monsters/normal/barnacle.ts
+爬到了亮着的冷却装置边上,Reached a lit cooling unit,core/enemy/monsters/normal/barnacle.ts
+贴炸药,Plant Charge,core/enemy/monsters/tough/sapper.ts
+扑,Pounce,core/enemy/monsters/tough/sapper.ts
+抱雷,Bear Hug Bomb,core/enemy/monsters/tough/sapper.ts
+还有没坏的炮塔,An unbroken turret remains,core/enemy/monsters/tough/sapper.ts
+压爪,Claw Slam,core/enemy/monsters/elite/hrok.ts
+探爪,Reaching Claw,core/enemy/monsters/elite/hrok.ts
+切割光,Cutting Beam,core/enemy/monsters/elite/hrok.ts
+抓货投掷,Cargo Hurl,core/enemy/monsters/elite/hrok.ts
+抛卵,Lob Eggs,core/enemy/monsters/device/husk.ts
+扑岸,Beach Lunge,core/enemy/monsters/elite/whale.ts
+喷汽,Steam Spray,core/enemy/monsters/elite/whale.ts
+沸潮,Boiling Surge,core/enemy/monsters/elite/whale.ts
+扑得到你,Can reach you,core/enemy/monsters/elite/whale.ts
+热潮,Hot Tide,core/enemy/monsters/elite/whale.ts
+间歇泉,Geysers,core/enemy/monsters/elite/whale.ts
+鲸跃,Breach Leap,core/enemy/monsters/elite/whale.ts
+在池里等一下,Wait in the pool,core/enemy/monsters/elite/whale.ts
+引得它鲸跃,Can bait its Breach Leap,core/enemy/monsters/elite/whale.ts
+你离它够远,You are far enough away,core/enemy/monsters/elite/whale.ts
+上一招不是间歇泉,Last move wasn't Geysers,core/enemy/monsters/elite/whale.ts
+上一招不是热潮,Last move wasn't Hot Tide,core/enemy/monsters/elite/whale.ts
+纵劈,Overhead Cleave,core/enemy/monsters/elite/seep.ts
+居合,Iaido Draw,core/enemy/monsters/elite/seep.ts
+连闪,Flash Steps,core/enemy/monsters/elite/seep.ts
+跃斩,Leaping Slash,core/enemy/monsters/elite/seep.ts
+见切,Mikiri Counter,core/enemy/monsters/elite/seep.ts
+踏地,Stomp,core/enemy/monsters/elite/seep.ts
+贴身太久,Crowded too long,core/enemy/monsters/elite/seep.ts
+抢点喷口,Hijack Vent,core/enemy/monsters/boss/closedai.ts
+清零,Zero Out,core/enemy/monsters/boss/closedai.ts
+该清零了,Zero Out is due,core/enemy/monsters/boss/closedai.ts
+你站在喷口上,You stand on a vent,core/enemy/monsters/boss/closedai.ts
+只挡人和怪的移动，不挡子弹、射线、光束、冲击环和视线（集水井、月池的栏杆）,"Blocks movement only, not bullets, beams, shockwaves or sight (sump, moon-pool railing)",game/editor/EditorUi.ts
+改挡不挡子弹,Toggle bullet blocking,game/editor/EditorUi.ts
+只挡路,Blocks movement only,game/editor/EditorUi.ts
+战线已夺回！,Line retaken!,game/ui/LevelHud.ts
+电磁干扰,Jammed,game/ui/LevelHud.ts
+插件断开，武器照常,Plugins offline. Weapons still work.,game/ui/LevelHud.ts
+干扰解除,Jamming cleared,game/ui/LevelHud.ts
+插件恢复,Plugins back online,game/ui/LevelHud.ts
+损毁,Destroyed,game/ui/PushHud.ts
+被攻击,Under attack,game/ui/PushHud.ts
+没通电,No power,game/ui/PushHud.ts
+充能中,Charging,game/ui/PushHud.ts
+开火中,Firing,game/ui/PushHud.ts
+带走 {n} 件,Carry {n},game/ui/PushHud.ts
+干扰中 · 断开 {n} 个插件,Jammed · {n} plugins offline,game/ui/PushHud.ts
+干扰中,Jammed,game/ui/PushHud.ts
+靠近车才会走,Stay close to move it,game/ui/pushShared.ts
+清掉车旁的敌人,Clear enemies near the cart,game/ui/pushShared.ts
+打碎路障,Break the barrier,game/ui/pushShared.ts
+战线已夺回,Line retaken,game/ui/pushShared.ts
+炮塔充能,Turret charging,game/ui/pushShared.ts
+守住,Hold,game/ui/pushShared.ts
+车停了：{why},Cart stopped: {why},game/ui/pushShared.ts
+推车前进,Push the cart,game/ui/pushShared.ts
+炮塔 {n},Turret {n},game/ui/pushShared.ts
+插件断开一半，武器照常,Half your plugins offline. Weapons still work.,game/ui/LevelHud.ts
+机器广播,Machine broadcast,game/ui/CommLines.ts
+回火 · 日志,Temper · Log,game/ui/CommLines.ts
+人类军炮塔,Human turret,game/ui/CommLines.ts
+基础近战 + 基础远程（碎屑虫、射手、冲撞兵、盾卫）,"Base melee + base ranged (scrap, gunner, piper, lidguard)",debug/EnemyPanel.ts
+狙击 + 喷火（自燃体、喷吐者、冲撞兵、冷凝体）,"Sniper + flamer (ember, spitter, piper, chiller)",debug/EnemyPanel.ts
+武士 + 术士（足轻、干扰兵、射手）,"Samurai + sorcerer (ashigaru, jammer, gunner)",debug/EnemyPanel.ts
+货物的间距序列，米，逗号分开，循环用；写 1.5 就是两件挨在一起；空着就是每件都隔上面的“间距”,Cargo gaps in meters (comma separated and repeated). 1.5 puts two crates side by side. Empty = every crate uses the spacing above,game/editor/EditorUi.ts
+货物间距序列,Cargo gaps,game/editor/EditorUi.ts
+普通掉落迸出 秒,Drop burst (s),debug/DebugPanel.ts
+普通掉落跃起高度 米,Drop hop height (m),debug/DebugPanel.ts
+多件错开 秒,Multi-drop stagger (s),debug/DebugPanel.ts
+聚焦时玩家离边缘（0 不限制）,Player edge margin in focus (0 = off),debug/DebugPanel.ts
+继续@存档,Continue,game/scenes/MenuScene.ts
+重新开始,New Run,game/scenes/MenuScene.ts
+存档作废,Save Discarded,game/scenes/MenuScene.ts
+"游戏内容改过，上次的存档对不上了，
+只能重新开始。","The game has changed since your last save.
+Please start a new run.",game/scenes/MenuScene.ts
+存档里的这一局会被放弃。,The saved run will be abandoned.,game/scenes/MenuScene.ts
+这一关从头打,This level starts over,game/ui/run/pauseMenu.ts
+"回到主菜单以后可以继续，
+这一关从头打。","You can continue from the main menu;
+this level will start over.",game/ui/run/pauseMenu.ts
+从存档继续的一局,Run continued from a save,debug/replay/ReplayCapture.ts
+主角说话：下一句（演示）,Speak: next line (demo),debug/DebugPanel.ts
+选一只怪物（树存在 Tools/BehaviorTrees.json）,Pick an enemy (trees are stored in Tools/BehaviorTrees.json),game/bt/BtEditor.ts
+{name}的行为树,{name}'s behavior tree,game/bt/BtEditor.ts
+选和改,Select & edit,game/bt/BtEditor.ts
+选中节点,Select a node,game/bt/BtEditor.ts
+放到组合节点上＝移进去；放到其他节点上＝移到它后面,Drop on a composite = move inside; drop on any other node = move after it,game/bt/BtEditor.ts
+在节点之间移动：左是上一层，右是第一个子节点,"Move between nodes: left = parent, right = first child",game/bt/BtEditor.ts
+把选中的节点往前、往后挪,Move the selected node earlier / later,game/bt/BtEditor.ts
+复制选中的节点,Duplicate the selected node,game/bt/BtEditor.ts
+删除选中的节点,Delete the selected node,game/bt/BtEditor.ts
+双击,Double-click,game/bt/BtEditor.ts
+折叠或展开这个节点下面的子树,Collapse or expand the subtree under this node,game/bt/BtEditor.ts
+看,View,game/bt/BtEditor.ts
+拖空白处,Drag empty space,game/bt/BtEditor.ts
+平移,Pan,game/bt/BtEditor.ts
+滚轮,Wheel,game/bt/BtEditor.ts
+缩放,Zoom,game/bt/BtEditor.ts
+搜节点,Find a node,game/bt/BtEditor.ts
+存和退,Save & undo,game/bt/BtEditor.ts
+试玩的时候按它回到编辑器,"While playtesting, press it to return to the editor",game/bt/BtEditor.ts
+打开这张表,Open this sheet,game/bt/BtEditor.ts
+点一个节点选中它；拖空白处平移，滚轮缩放,"Click a node to select it; drag empty space to pan, wheel to zoom",game/bt/BtEditor.ts
+选中了根节点：左边点一种节点加到它下面；右边改它的种类,Root selected: click a node type on the left to add it underneath; change its kind on the right,game/bt/BtEditor.ts
+选中了“{node}”：右边改它；拖到组合节点上＝移进去，拖到其他节点上＝移到它后面；Delete 删除，Ctrl/⌘+D 复制,"“{node}” selected: edit it on the right; drag onto a composite = move inside, onto another node = move after it; Delete removes, Ctrl/⌘+D duplicates",game/bt/BtEditor.ts
+全部,All,game/editor/EditorUi.ts
+流水线,Assembly line,game/editor/EditorUi.ts
+下水道,Sewer,game/editor/EditorUi.ts
+海底,Seabed,game/editor/EditorUi.ts
+战场,Battlefield,game/editor/EditorUi.ts
+核心,Core,game/editor/EditorUi.ts
+机关,Triggers,game/editor/EditorUi.ts
+路径,Paths,game/editor/EditorUi.ts
+选和摆,Select & place,game/editor/EditorUi.ts
+选中；拖动物件；在空白处拖出框选,Select; drag objects; drag on empty space to box-select,game/editor/EditorUi.ts
+加选或取消,Add to / remove from selection,game/editor/EditorUi.ts
+拖白色小方块,Drag white handles,game/editor/EditorUi.ts
+改大小、改半径,Resize / change radius,game/editor/EditorUi.ts
+按住时不吸附 0.5 米的网格,Hold to disable snapping to the 0.5 m grid,game/editor/EditorUi.ts
+微调 0.5 米；按住 Alt 每次 0.1 米,Nudge 0.5 m; hold Alt for 0.1 m,game/editor/EditorUi.ts
+删除选中的物件,Delete selected objects,game/editor/EditorUi.ts
+复制选中的物件,Duplicate selected objects,game/editor/EditorUi.ts
+结束摆放；取消选中,Stop placing; clear selection,game/editor/EditorUi.ts
+中键,Middle button,game/editor/EditorUi.ts
+按住拖动：平移,Hold and drag: pan,game/editor/EditorUi.ts
+空格,Space,game/editor/EditorUi.ts
+实景：垫上游戏里的场景画面,Real view: show the in-game scene underneath,game/editor/EditorUi.ts
+点一下看是哪些错误,Click to see the errors,game/editor/EditorUi.ts
+正在摆放“{name}”：在画布上点一下摆一个（没有默认大小的要拖出大小），可以连着摆；Esc 结束,Placing “{name}”: click the canvas to place one (drag out a size if it has no default); keep clicking to place more; Esc to stop,game/editor/EditorUi.ts
+选中了 {n} 个：拖动一起移动，方向键微调，Delete 删除，Ctrl/⌘+D 复制；Esc 取消选中,"{n} selected: drag to move together, arrows to nudge, Delete to remove, Ctrl/⌘+D to duplicate; Esc clears",game/editor/EditorUi.ts
+选中了 1 个：拖动移动，拖白色小方块改大小，方向键微调；右边“物件”页改属性,"1 selected: drag to move, drag white handles to resize, arrows to nudge; edit properties on the “Object” tab",game/editor/EditorUi.ts
+点物件选中，在空白处拖出框选；左边选一种物件来摆。右键拖动平移，滚轮缩放,"Click an object to select, drag empty space to box-select; pick an object type on the left to place. Right-drag to pan, wheel to zoom",game/editor/EditorUi.ts
+{n} 个错误，不能保存,"{n} error(s), cannot save",game/editor/EditorUi.ts
+搜物件的名字或说明,Search object name or description,game/editor/EditorUi.ts
+{title}（{n}）,{title} ({n}),game/editor/EditorUi.ts
+没有找到“{q}”。换个字试试，或者按 Esc 清空,"Nothing matches “{q}”. Try another word, or press Esc to clear",game/editor/EditorUi.ts
+这一类里没有物件,No objects in this category,game/editor/EditorUi.ts
+鼠标停在一种物件上，这里显示它是做什么的。点一下开始摆。,Hover an object type to see what it does here. Click to start placing.,game/editor/EditorUi.ts
+（没有写说明）,(no description),game/editor/EditorUi.ts
+{n} 个错误,{n} error(s),game/editor/EditorUi.ts
+{n} 个警告,{n} warning(s),game/editor/EditorUi.ts
+场景的地面、墙和调色用哪一套；清单是现有场景用过的主题,"Which floor, wall and color-grade set the scene uses; the list is the themes used by existing scenes",game/editor/EditorUi.ts
+{theme}（没有别的场景用）,{theme} (not used by any other scene),game/editor/EditorUi.ts
+（没选）,(none),game/editor/EditorUi.ts
+只有警告，可以保存。点一条可以选中相关的物件。,Warnings only; you can save. Click one to select the related objects.,game/editor/EditorUi.ts
+行为树,Tree,game/editor/shell.ts
+现在在这里,You are here,game/editor/shell.ts
+去{name}（有没保存的改动会先问）,Go to {name} (asks first if there are unsaved changes),game/editor/shell.ts
+“{what}”有改动没保存,“{what}” has unsaved changes,game/editor/shell.ts
+要离开这里，这些改动怎么办？,You are about to leave. What should happen to these changes?,game/editor/shell.ts
+不保存,Don't save,game/editor/shell.ts
+保存并离开,Save and leave,game/editor/shell.ts
+确定,OK,game/editor/shell.ts
+{name}的全部快捷键,All shortcuts: {name},game/editor/shell.ts
+或,or,game/editor/shell.ts
+全部快捷键（?）,All shortcuts (?),game/editor/shell.ts
+全部快捷键,All shortcuts,game/editor/shell.ts
+展开这一栏,Expand this panel,game/editor/shell.ts
+收起这一栏，画布占满,Collapse this panel so the canvas fills the space,game/editor/shell.ts
+这个特效还有写错的地方，改好才能保存,This effect still has errors; fix them before saving,game/editor/FxEditor.ts
+写回 Tools/Effects.json（Ctrl/⌘+S）,Write back to Tools/Effects.json (Ctrl/⌘+S),game/editor/FxEditor.ts
+马上重播一次,Replay now,game/editor/FxEditor.ts
+在预览台上按住拖,Hold and drag on the stage,game/editor/FxEditor.ts
+改特效朝哪个方向（“方向复位”回到预览参数）,Change the effect's direction (“Reset direction” returns to the preview setting),game/editor/FxEditor.ts
+撤销（在输入框里打字时，撤销的是输入框里的字）,"Undo (while typing in a field, it undoes the typing)",game/editor/FxEditor.ts
+在预览台上按住拖可以改方向 · 空格重播 · 青色小圈是玩家的大小，网格一格 1 米 · 鼠标停在右边的参数名上有说明,"Hold and drag on the stage to change direction · Space replays · the cyan circle is the player's size, one grid cell = 1 m · hover a parameter name on the right for help",game/editor/FxEditor.ts
+放弃全部改动,Discard all changes,game/editor/FxEditor.ts
+回到文件里的样子（只想退一步用顶栏的“撤销”）,Revert to what is in the file (use “Undo” in the top bar to go back one step),game/editor/FxEditor.ts
+删除这个特效,Delete this effect,game/editor/FxEditor.ts
+会直接改 Tools/Effects.json。代码里还在用它的地方会放不出来。,This edits Tools/Effects.json directly. Code that still uses it will fail to play it.,game/editor/FxEditor.ts
+新建特效（复制“{name}”）,New effect (copy of “{name}”),game/editor/FxEditor.ts
+起一个代号：代码里用它来放这个特效。只用英文字母、数字和下划线，字母开头。,"Give it an id: code plays the effect by this id. Letters, digits and underscores only, starting with a letter.",game/editor/FxEditor.ts
+新场景,New scene,game/scenes/EditorScene.ts
+保存新场景,Save new scene,game/scenes/EditorScene.ts
+给新场景起个名字。会用下一个空着的场景 ID，在 Scene.csv 末尾加一行。,Name the new scene. It takes the next free scene ID and adds a row at the end of Scene.csv.,game/scenes/EditorScene.ts
+画法,Draw style,game/editor/fxFields.ts
+画在哪层,Layer,game/editor/fxFields.ts
+晚多久出现,Delay,game/editor/fxFields.ts
+存在多久,Lifetime,game/editor/fxFields.ts
+往上飘,Rise,game/editor/fxFields.ts
+扇形宽度,Spread,game/editor/fxFields.ts
+偏转角度,Angle offset,game/editor/fxFields.ts
+出生距离,Spawn radius,game/editor/fxFields.ts
+大小,Size,game/editor/fxFields.ts
+结束时大小,End size,game/editor/fxFields.ts
+大小怎么变,Size easing,game/editor/fxFields.ts
+大小按哪头,Size base,game/editor/fxFields.ts
+线宽,Width,game/editor/fxFields.ts
+结束时线宽,End width,game/editor/fxFields.ts
+拉长,Stretch,game/editor/fxFields.ts
+最长,Max length,game/editor/fxFields.ts
+减速,Drag,game/editor/fxFields.ts
+重力,Gravity,game/editor/fxFields.ts
+旋转,Spin,game/editor/fxFields.ts
+停下时停转,Stop spin at rest,game/editor/fxFields.ts
+初始朝向,Initial rotation,game/editor/fxFields.ts
+颜色,Color,game/editor/fxFields.ts
+不透明度,Opacity,game/editor/fxFields.ts
+柔光,Glow,game/editor/fxFields.ts
+圆点,Dot,game/editor/fxFields.ts
+火花条,Spark streak,game/editor/fxFields.ts
+烟团,Smoke puff,game/editor/fxFields.ts
+碎片,Shard,game/editor/fxFields.ts
+落地的残片,Ground debris,game/editor/fxFields.ts
+星芒,Flare,game/editor/fxFields.ts
+命中星芒,Impact flare,game/editor/fxFields.ts
+枪口火舌,Muzzle flame,game/editor/fxFields.ts
+柔边冲击环,Soft shock ring,game/editor/fxFields.ts
+环,Ring,game/editor/fxFields.ts
+技能光环,Skill halo,game/editor/fxFields.ts
+线,Line,game/editor/fxFields.ts
+地面裂纹,Ground crack,game/editor/fxFields.ts
+地面,Ground,game/editor/fxFields.ts
+空中,Air,game/editor/fxFields.ts
+发光叠加,Additive glow,game/editor/fxFields.ts
+匀速,Linear,game/editor/fxFields.ts
+先快后慢,Ease out,game/editor/fxFields.ts
+先慢后快,Ease in,game/editor/fxFields.ts
+起始大小,Start size,game/editor/fxFields.ts
+结束大小,End size,game/editor/fxFields.ts
+随机,Random,game/editor/fxFields.ts
+朝飞的方向,Along velocity,game/editor/fxFields.ts
+没有找到“{q}”,Nothing matches “{q}”,game/editor/FxEditor.ts
+基础特效：代码给数量、速度、大小，表里写的是倍数,"Base effect: code supplies count, speed and size; the table holds multipliers",game/editor/FxEditor.ts
+代号：代码里用它来放这个特效，不能改,Id: code plays the effect by this id; it cannot be changed,game/editor/FxEditor.ts
+中文名,Display name,game/editor/FxEditor.ts
+不写就显示代号,Leave empty to show the id,game/editor/FxEditor.ts
+分组,Group,game/editor/FxEditor.ts
+不写归“其他”,Leave empty for “Other”,game/editor/FxEditor.ts
+高级：直接改 JSON,Advanced: edit JSON directly,game/editor/FxEditor.ts
+（和上面是同一份，改哪边都行）,(same data as above; edit either one),game/editor/FxEditor.ts
+小,min,game/editor/fxFields.ts
+最小值：每颗粒子在最小和最大之间随机取一个,Minimum: each particle picks a random value between min and max,game/editor/fxFields.ts
+大,max,game/editor/fxFields.ts
+最大值,Maximum,game/editor/fxFields.ts
+搜节点（Ctrl/⌘+F）,Find node (Ctrl/⌘+F),game/bt/BtEditor.ts
+按名字、备注或种类搜；回车跳到下一个，Esc 清空,"Search by name, note or kind; Enter jumps to the next, Esc clears",game/bt/BtEditor.ts
+{n} 个,{n} found,game/bt/BtEditor.ts
+没有,none,game/bt/BtEditor.ts
+点一下：选中的是组合节点就加在它下面，否则加在它后面。鼠标停在上面，最下面一行写它是做什么的,"Click: added under the selected node if it is a composite, otherwise after it. Hover to see what it does in the bottom line",game/bt/BtEditor.ts
+搜名字或代号,Search name or id,game/bt/BtEditor.ts
+没有找到,Nothing found,debug/DebugPanel.ts
+找参数：打几个字，例如“闪避”,"Find a parameter: type a few letters, e.g. “dodge”",debug/DebugPanel.ts
+{n} 行,{n} rows,debug/DebugPanel.ts
+指挥官,Commander,debug/DebugPanel.ts
+战线（灰盒）,Front line (greybox),debug/DebugPanel.ts
+一局,Run,debug/EnemyPanel.ts
+构筑面板（F7）,Build Panel (F7),debug/BuildPanel.ts
+刷新,Refresh,debug/BuildPanel.ts
+存成跳关预设…,Save as jump preset…,debug/BuildPanel.ts
+删掉跳关预设…,Delete jump preset…,debug/BuildPanel.ts
+先开一局：预设存的是一局里的构筑,Start a run first: presets save the build of a run,debug/BuildPanel.ts
+预设的名字（同名的会覆盖）,Preset name (same name overwrites),debug/BuildPanel.ts
+还没有存过跳关预设,No jump presets saved yet,debug/BuildPanel.ts
+要删的预设：{names},Preset to delete: {names},debug/BuildPanel.ts
+现在不在战斗里,Not in battle,debug/BuildPanel.ts
+改的是,Editing,debug/BuildPanel.ts
+这一局（换关、存档都带着）,This run (kept across levels and saves),debug/BuildPanel.ts
+测试场（只改眼前的装备）,Test Range (current gear only),debug/BuildPanel.ts
+武器和强化,Weapons & Upgrades,debug/BuildPanel.ts
+{slot} 按品级重抽强化,Reroll {slot} upgrades by tier,debug/BuildPanel.ts
+机制牌（{n} 张）,Core Upgrade Cards ({n}),debug/BuildPanel.ts
+去掉,Remove,debug/BuildPanel.ts
+新加,Add,debug/BuildPanel.ts
+加上,Add It,debug/BuildPanel.ts
+数值池累计,Stat Pool Totals,debug/BuildPanel.ts
+（点）," (pts)",debug/BuildPanel.ts
+游,Swim,core/enemy/monsters/elite/whale.ts
+甩尾,Tail Swipe,core/enemy/monsters/elite/whale.ts
+你在它甩尾的范围里,You are in its tail range,core/enemy/monsters/elite/whale.ts
+你在干地上,You are on dry deck,core/enemy/monsters/elite/whale.ts
+潜咬,Submerged Bite,core/enemy/monsters/elite/whale.ts
+你在水里,You are in the water,core/enemy/monsters/elite/whale.ts
+找巢床,Find a nest bed,core/enemy/monsters/elite/sanzi.ts
+点火圈,Light the fire ring,core/enemy/monsters/elite/sanzi.ts
+还有空的巢床,A nest bed is free,core/enemy/monsters/elite/sanzi.ts
+有能点的火圈,A fire ring segment can be lit,core/enemy/monsters/elite/sanzi.ts
+（翻译中）,(in progress),game/ui/settingsPage.ts
+吐酸球,Acid Spit,core/enemy/monsters/elite/sanzi.ts
+你离她够远（放风筝）,Player far enough (kiting),core/enemy/monsters/elite/sanzi.ts
+连环掘地,Chain Burrow,core/enemy/monsters/elite/sanzi.ts
+生命低到能用连环掘地,Health low enough for Chain Burrow,core/enemy/monsters/elite/sanzi.ts
+选择新强化（第 {n} 个，共 {total} 个）,Choose an upgrade ({n} of {total}),game/ui/mergeOption.ts
+已有的强化,Current upgrades,game/ui/ChoiceCards.ts
+常驻,Always,game/ui/OwnedPanel.ts
+还有 {n} 项,+{n} more,game/ui/OwnedPanel.ts
+{name}也会触发这一组,{name} also triggers these,game/ui/OwnedPanel.ts
+新,New,game/ui/OwnedPanel.ts
+会触发这张,Triggers this card,game/ui/OwnedPanel.ts
+回到选牌,Back to choice,game/ui/OwnedPanel.ts
+相连的插件,Linked Mods,game/ui/ChoiceCards.ts
+暂无演示,No demo yet,game/ui/ChoiceCards.ts
+选完才完成合成，不能取消,The merge completes once you choose. It cannot be undone.,game/ui/ChoiceCards.ts
+点射,Tap,game/ui/partText.ts
+点一下开一枪，按住不会连发,One shot per click; holding does not repeat,game/ui/partText.ts
+按住蓄力，松开才投出,"Hold to charge, release to throw",game/ui/partText.ts
+重看教学,Replay Tutorial,game/ui/settingsPage.ts
+"看过的教学提示会从头再出一遍，
+下一关起生效。","Tutorial tips you have seen will show again,
+starting from the next level.",game/ui/settingsPage.ts
+重看,Replay,game/ui/settingsPage.ts
+不变的矢量图拓成图片,Bake unchanging vector graphics into images,debug/DebugPanel.ts
+重画检查（右下角）,Redraw check (bottom right),debug/DebugPanel.ts
+重画检查打印到控制台,Print redraw check to console,debug/DebugPanel.ts
+拓了 {n},baked {n},debug/perf/RedrawCheck.ts
+不再拓 {n},won't bake {n},debug/perf/RedrawCheck.ts
+—— 每帧重画的矢量图（指令数）——,— Vector graphics redrawn every frame (commands) —,debug/perf/RedrawCheck.ts
+合计 {n} 条；拓成图片 {k} 张，{mb} MB,"Total {n}; baked {k} images, {mb} MB",debug/perf/RedrawCheck.ts
+教学还没走完：照左边的提示做完，门才会开,Tutorial not finished: follow the tips on the left to open the Gate,game/run/RunController.ts
+先把两把同种的武器合成，门才会开,Merge the two matching weapons first to open the Gate,game/run/RunController.ts
+仅能在过载模式下开火,Fires only during Overload,game/ui/partText.ts
+升级@合成,Upgrade,game/ui/prepare/dragPreview.ts
+特殊武器强化二选一 ×{n},Pick 1 of 2 special weapon upgrades ×{n},game/ui/prepare/dragPreview.ts
+特殊武器强化二选一,Pick 1 of 2 special weapon upgrades,game/ui/prepare/dragPreview.ts
+强化已齐，不用再选,All upgrades owned; nothing to pick,game/ui/prepare/dragPreview.ts
+目前在背包槽位中，不生效,"Currently in a bag slot, inactive",game/ui/prepare/detailBlocks.ts
+左侧武器,Left Weapon,game/ui/prepare/slotInfo.ts
+左侧品级,Left Tier,debug/DebugPanel.ts
+右侧武器,Right Weapon,game/ui/prepare/slotInfo.ts
+右侧品级,Right Tier,debug/DebugPanel.ts
+左侧,Left,debug/DebugPanel.ts
+右侧,Right,debug/DebugPanel.ts
+特殊武器,Special Weapon,core/character/slots.ts
+背包,Backpack,debug/BuildPanel.ts
+"空槽位
+只放特殊武器（游隼、杜鹃、雷鸟），用右键开火","Empty slot
+Special weapons only (Peregrine, Cuckoo, Thunderbird). Fire with RMB",game/ui/prepare/detailBlocks.ts
+特殊武器槽,Special Weapon Slot,game/ui/prepare/slotInfo.ts
+进了战斗才能用拍照模式,Photo Mode only works in battle,debug/photo/PhotoMode.ts
+这个浏览器录不了像,This browser cannot record video,debug/photo/PhotoMode.ts
+已存到 {file},Saved to {file},debug/photo/PhotoMode.ts
+开发服务器没存成，已交给浏览器下载：{file},Dev server could not save it; downloading via the browser: {file},debug/photo/PhotoMode.ts
+{n} 倍速,{n}x speed,debug/photo/PhotoMode.ts
+自由镜头 {n} 倍,Free camera {n}x,debug/photo/PhotoMode.ts
+镜头跟着主角,Camera follows the player,debug/photo/PhotoMode.ts
+界面藏着,UI hidden,debug/photo/PhotoMode.ts
+界面显示,UI shown,debug/photo/PhotoMode.ts
+录像中 {n} 秒,Recording {n}s,debug/photo/PhotoMode.ts
+拍照模式,Photo Mode,debug/photo/PhotoMode.ts
+P 暂停或继续  ·  . 走一帧  ·  [ ] 慢放的档  ·  方向键挪镜头（Shift 加快）  ·  滚轮缩放  ·  0 镜头回主角,P pause/resume  ·  . step one frame  ·  [ ] slow-motion speed  ·  Arrows move camera (Shift faster)  ·  Wheel zoom  ·  0 camera back to player,debug/photo/PhotoMode.ts
+U 界面  ·  V 检查视图  ·  Enter 存图  ·  R 录像  ·  H 藏这条提示  ·  F8 退出,U UI  ·  V inspect view  ·  Enter save image  ·  R record  ·  H hide this bar  ·  F8 exit,debug/photo/PhotoMode.ts
+只看明暗,Values only,debug/photo/PhotoMode.ts
+只看剪影,Silhouettes only,debug/photo/PhotoMode.ts
+减少闪烁,Reduce Flashing,game/ui/settingsPage.ts
+使命完成,Mission Complete,game/ui/ResultScreen.ts
+特殊武器槽打通第 {n} 关才解锁,The Special Weapon Slot unlocks after you clear Level {n},core/run/Inventory.ts
+贴图（前缀 张数 像素 加过 删过）,"Textures (prefix, count, pixels, added, removed)",debug/DebugPanel.ts
+特殊,Special,debug/DebugPanel.ts
+当场改了配置 {file},Config changed live: {file},debug/replay/ReplayCapture.ts
+文件在外面改了：这里没有没保存的改动，已换成文件里的（可以撤销）,"File changed outside: no unsaved edits here, so it was reloaded (undoable)",game/bt/BtEditor.ts
+文件被改过了，你这里还有没保存的改动（保存会覆盖文件里的这棵树）,File changed outside while you have unsaved edits (saving will overwrite this tree in the file),game/bt/BtEditor.ts
+文件里已经没有这只怪物的树了：保存会把它写回去,This monster's tree is gone from the file: saving will write it back,game/bt/BtEditor.ts
+文件里已经没有这个特效了：保存会把它写回去,This effect is gone from the file: saving will write it back,game/editor/FxEditor.ts
+已删除“{name}”,"Deleted ""{name}""",game/editor/FxEditor.ts
+正在保存,Saving,game/editor/editorDoc.ts
+文件在外面改了,File changed outside,game/editor/editorDoc.ts
+保存失败,Save failed,game/editor/editorDoc.ts
+文件被改过了，你这里还有没保存的改动（保存会覆盖文件里的这个场景）,File changed outside while you have unsaved edits (saving will overwrite this scene in the file),game/scenes/EditorScene.ts
+配置里已经没有场景 {id} 了（Scene.csv 的这一行或它的地图被删了）,Scene {id} is gone from the config (its Scene.csv row or map was deleted),game/scenes/EditorScene.ts
+读取资源 {n}%,Loading {n}%,game/scenes/MenuScene.ts
+产卵,Lay Eggs,core/enemy/monsters/elite/sanzi.ts
+短扑,Short Pounce,core/enemy/monsters/elite/sanzi.ts
+拄刀,Planted Blade,core/enemy/monsters/elite/seep.ts
+号令,Command,core/enemy/monsters/elite/seep.ts
+一文字,Ichimonji,core/enemy/monsters/elite/seep.ts
+本阵前移,Advance the Camp,core/enemy/monsters/elite/seep.ts
+步法,Footwork,core/enemy/monsters/elite/seep.ts
+三连斩,Triple Slash,core/enemy/monsters/elite/seep.ts
+乱突,Thrust Flurry,core/enemy/monsters/elite/seep.ts
+影斩,Shadow Cut,core/enemy/monsters/elite/seep.ts
+飞燕,Flying Swallow,core/enemy/monsters/elite/seep.ts
+该往前压了,Time to advance,core/enemy/monsters/elite/seep.ts
+你露在开阔处,You are in the open,core/enemy/monsters/elite/seep.ts
+你离得远或躲着,You are far or hidden,core/enemy/monsters/elite/seep.ts
+换接口,Switch Port,core/enemy/monsters/boss/closedai.ts
+放射甩货,Cargo Burst,core/enemy/monsters/boss/closedai.ts
+合围甩货,Cargo Pincer,core/enemy/monsters/boss/closedai.ts
+组装线,Assembly Line,core/enemy/monsters/boss/closedai.ts
+吸冷,Coolant Siphon,core/enemy/monsters/boss/closedai.ts
+断冷,Cooling Cutoff,core/enemy/monsters/boss/closedai.ts
+刃环外放,Blade Ring Release,core/enemy/monsters/boss/closedai.ts
+夺塔,Turret Seizure,core/enemy/monsters/boss/closedai.ts
+桩间电弧,Pylon Arc,core/enemy/monsters/boss/closedai.ts
+该换接口了,Time to switch ports,core/enemy/monsters/boss/closedai.ts
+组装体不多,Few assemblers,core/enemy/monsters/boss/closedai.ts
+有能吸的冷区,A cold zone to siphon,core/enemy/monsters/boss/closedai.ts
+有能换的冷区,A cold zone to switch,core/enemy/monsters/boss/closedai.ts
+有能夺的炮塔,A turret to seize,core/enemy/monsters/boss/closedai.ts

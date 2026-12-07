@@ -1,0 +1,202 @@
+﻿File,Path,zh,ko
+string,string,string,string
+工具数据文件（Tools/ 下，不带 .json）,要翻译的那个字段在 JSON 里的位置，用点连起来（solids.wall.name）；哪些位置要翻写在代码的 TOOL_TEXT 里,翻译时的中文原文：表里的中文改了以后和这里对不上，校验报“译文过期”，游戏里按退回顺序显示；改好译文后把这里也改成新的中文,"ko 译文：{名字}、{P1%} 原样保留，位置可以挪；按数量变的写 {n, plural, one {…} other {…}}；空着时按退回顺序显示（多数语言先退英文）"
+Tools/Maps,solids.wall.name,墙,벽
+Tools/Maps,solids.pillar.name,承重柱,지지 기둥
+Tools/Maps,solids.column.name,培养柱,배양 기둥
+Tools/Maps,solids.hexcolumn.name,六角培养柱,육각 배양 기둥
+Tools/Maps,solids.block.name,石台,석대
+Tools/Maps,solids.machine.name,设备,설비
+Tools/Maps,solids.disassembly_bench.name,拆解台,분해대
+Tools/Maps,solids.cargo_shell.name,机体外壳,기체 외장
+Tools/Maps,solids.cargo_crate.name,军用箱,군용 상자
+Tools/Maps,solids.belt_gate.name,传送带开口,컨베이어 개구부
+Tools/Maps,solids.belt_station.name,炮台工位架,포대 작업대
+Tools/Maps,solids.crane_hook.name,吊钩,크레인 훅
+Tools/Maps,solids.lamp_fixture.name,顶灯灯具,천장 조명
+Tools/Maps,solids.rack_mech.name,机体挂架,기체 거치대
+Tools/Maps,solids.pipe_pile.name,塌落的管道堆,무너진 파이프 더미
+Tools/Maps,solids.pipe_column.name,管道立柱,파이프 기둥
+Tools/Maps,solids.valve.name,阀门,밸브
+Tools/Maps,solids.hive_pillar.name,巢柱,둥지 기둥
+Tools/Maps,solids.spore_pod.name,孢囊,포자낭
+Tools/Maps,solids.pump.name,大水泵,대형 펌프
+Tools/Maps,solids.console.name,控制台,제어대
+Tools/Maps,solids.cooling_unit.name,冷却装置,냉각 장치
+Tools/Maps,solids.moonpool_gantry.name,月池吊架,문풀 갠트리
+Tools/Maps,solids.sandbag.name,沙袋,모래주머니
+Tools/Maps,solids.relay.name,中继,중계기
+Tools/Maps,solids.bunker_ruin.name,塌了一半的掩体,반쯤 무너진 엄폐호
+Tools/Maps,solids.stakes.name,木桩和铁丝网,말뚝과 철조망
+Tools/Maps,solids.turret_gun.name,炮塔炮身,포탑 포신
+Tools/Maps,solids.wreck_mech_fallen.name,倒下的机体,쓰러진 기체
+Tools/Maps,solids.wreck_mech_torso.name,机体躯干,기체 몸통
+Tools/Maps,solids.wreck_mech_head.name,机体头部,기체 머리
+Tools/Maps,solids.wreck_mech_limb.name,机体断肢,기체 잘린 팔다리
+Tools/Maps,solids.wreck_gun.name,炮管残骸,포신 잔해
+Tools/Maps,solids.wreck_vehicle.name,车辆残骸,차량 잔해
+Tools/Maps,solids.fortress_wall.name,要塞残墙,요새 잔벽
+Tools/Maps,solids.hexcell.name,六角墙块,육각 벽 블록
+Tools/Maps,solids.hexcover.name,六角掩体块,육각 엄폐 블록
+Tools/Maps,solids.wall.desc,任意大小的墙：挡路、挡子弹和射线，打不坏,"크기 자유로운 벽: 이동, 탄환, 광선을 막으며 파괴 불가"
+Tools/Maps,solids.pillar.desc,应急掩体；把冲锋的怪物引过来，撞上会晕,임시 엄폐물. 돌진하는 적을 유인해 부딪히게 하면 기절
+Tools/Maps,solids.column.desc,挡视线的粗柱子：怪物会躲在后面，玩家也能借它卡视线,"시야를 가리는 굵은 기둥: 적이 뒤에 숨고, 플레이어도 시야 차단에 활용 가능"
+Tools/Maps,solids.hexcolumn.desc,和地面六角格同形的培养柱（孵化温室）：挡视线的粗柱子，怪物会躲在后面。碰撞范围比画出来的六边形略小,"바닥 육각 타일과 같은 모양의 배양 기둥(부화 온실): 시야를 가리는 굵은 기둥으로, 적이 뒤에 숨음. 충돌 범위는 그려진 육각형보다 약간 작음"
+Tools/Maps,solids.block.desc,场地中央的大块阻挡：围出环路，切断两侧的射线,필드 중앙의 큰 장애물: 순환로를 만들고 양쪽 사이의 사선을 차단
+Tools/Maps,solids.machine.desc,分割通道的固定设备,통로를 나누는 고정 설비
+Tools/Maps,solids.disassembly_bench.desc,流水线：把人类机体拆开的工作台（第 1 关回火醒来的地方）（老八，新五站贴图第一批）,"생산 라인: 인간 기체를 분해하는 작업대(스테이지 1에서 템퍼가 깨어나는 곳)(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.cargo_shell.desc,流水线：传送带上被拆下的人类机体外壳（老八，新五站贴图第一批）,"생산 라인: 컨베이어 위에서 뜯겨 나온 인간 기체 외장(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.cargo_crate.desc,流水线：传送带上的军用箱（老八，新五站贴图第一批）,"생산 라인: 컨베이어 위의 군용 상자(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.belt_gate.desc,流水线：传送带穿墙的开口，玩家过不去的栅栏（老八，新五站贴图第一批）,"생산 라인: 컨베이어가 벽을 통과하는 개구부. 플레이어는 지나갈 수 없는 격자(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.belt_station.desc,流水线：卡在传送带上的炮台工位架（老八，新五站贴图第一批）,"생산 라인: 컨베이어에 걸린 포대 작업대(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.crane_hook.desc,流水线：传送带上方的吊钩（样板里先当矮物件摆出来看图）（老八，新五站贴图第一批）,"생산 라인: 컨베이어 위의 크레인 훅(샘플에서는 우선 낮은 오브젝트로 배치해 그림 확인)(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.lamp_fixture.desc,流水线：顶灯灯具（样板里先当矮物件摆出来看图）（老八，新五站贴图第一批）,"생산 라인: 천장 조명 기구(샘플에서는 우선 낮은 오브젝트로 배치해 그림 확인)(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.rack_mech.desc,流水线：挂着待拆人类机体的架子（老八，新五站贴图第一批）,"생산 라인: 분해 대기 중인 인간 기체를 걸어 둔 거치대(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.pipe_pile.desc,下水道：塌下来的管道堆，挡路、收窄通道（老八，新五站贴图第一批）,"하수도: 무너진 파이프 더미. 길을 막고 통로를 좁힘(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.pipe_column.desc,下水道：挡视线的管道立柱（老八，新五站贴图第一批）,"하수도: 시야를 가리는 파이프 기둥(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.valve.desc,下水道：人类的老式手动阀（老八，新五站贴图第一批）,"하수도: 인간이 쓰던 구식 수동 밸브(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.hive_pillar.desc,巢：挡视线的巢柱（老八，新五站贴图第一批）,"둥지: 시야를 가리는 둥지 기둥(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.spore_pod.desc,巢：孢囊（样板里先当物件摆出来看图）（老八，新五站贴图第一批）,"둥지: 포자낭(샘플에서는 우선 오브젝트로 배치해 그림 확인)(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.pump.desc,海底：人类的大水泵（老八，新五站贴图第一批）,"해저: 인간의 대형 펌프(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.console.desc,海底：长条的控制台（老八，新五站贴图第一批）,"해저: 길쭉한 제어대(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.cooling_unit.desc,海底：冷却装置（老八，新五站贴图第一批）,"해저: 냉각 장치(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.moonpool_gantry.desc,海底：月池上的吊架（老八，新五站贴图第一批）,"해저: 문풀 위의 갠트리(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.sandbag.desc,战场：沙袋（老八，新五站贴图第一批）,"전장: 모래주머니(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.relay.desc,战场：炮塔的供电中继（老八，新五站贴图第一批）,"전장: 포탑 전력 중계기(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.bunker_ruin.desc,战场：塌了一半的掩体（老八，新五站贴图第一批）,"전장: 반쯤 무너진 엄폐호(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.stakes.desc,战场：木桩和铁丝网（老八，新五站贴图第一批）,"전장: 말뚝과 철조망(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.turret_gun.desc,战场：炮塔会转的炮身（样板里单独摆出来看图，正式由炮塔的画法叠在底座上）（老八，新五站贴图第一批）,"전장: 회전하는 포탑 포신(샘플에서는 따로 배치해 그림 확인, 실제로는 포탑 그리기로 받침대 위에 겹침)(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.wreck_mech_fallen.desc,战场：倒下的人类军机体残骸（老八，新五站贴图第一批）,"전장: 쓰러진 인간군 기체 잔해(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.wreck_mech_torso.desc,战场：人类军机体的躯干残骸（老八，新五站贴图第一批）,"전장: 인간군 기체의 몸통 잔해(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.wreck_mech_head.desc,战场：人类军机体的头部残骸（老八，新五站贴图第一批）,"전장: 인간군 기체의 머리 잔해(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.wreck_mech_limb.desc,战场：人类军机体的断臂、断腿（老八，新五站贴图第一批）,"전장: 인간군 기체의 잘린 팔과 다리(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.wreck_gun.desc,战场：炮管和武器残骸（老八，新五站贴图第一批）,"전장: 포신과 무기 잔해(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.wreck_vehicle.desc,战场：烧毁的车辆（老八，新五站贴图第一批）,"전장: 불탄 차량(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.fortress_wall.desc,核心：人类要塞的残墙（老八，新五站贴图第一批）,"코어: 인간 요새의 잔벽(라오바, 신규 5구역 텍스처 1차)"
+Tools/Maps,solids.hexcell.desc,六角场景的墙：一格一块，挡路、挡子弹和视线，打不坏（下水道三关）,"육각 맵의 벽: 한 칸에 한 블록. 이동, 탄환, 시야를 막으며 파괴 불가(하수도 3개 스테이지)"
+Tools/Maps,solids.hexcover.desc,六角场景的掩体和巢柱：一格一块，7 格或 3 格一簇，挡路、挡子弹和视线，打不坏（下水道三关）,"육각 맵의 엄폐물과 둥지 기둥: 한 칸에 한 블록, 7칸 또는 3칸이 한 무리. 이동, 탄환, 시야를 막으며 파괴 불가(하수도 3개 스테이지)"
+Tools/Maps,objects.shelf.name,货架,선반
+Tools/Maps,objects.crate.name,木箱,나무 상자
+Tools/Maps,objects.cart.name,推车,손수레
+Tools/Maps,objects.barrel.name,爆燃桶,폭연 드럼통
+Tools/Maps,objects.cover.name,低矮掩体,낮은 엄폐물
+Tools/Maps,objects.pillar_weak.name,朽坏的承重柱,썩은 지지 기둥
+Tools/Maps,objects.coolant_tower.name,冷却塔,냉각탑
+Tools/Maps,objects.turret.name,炮塔,포탑
+Tools/Maps,objects.turret_wreck.name,炮塔残骸,포탑 잔해
+Tools/Maps,objects.charge.name,炸药,폭약
+Tools/Maps,objects.powercart.name,供能车,전력 수레
+Tools/Maps,objects.barricade.name,路障,바리케이드
+Tools/Maps,objects.spore_mine.name,孢囊雷,포자 지뢰
+Tools/Maps,objects.hive_wall.name,巢壁,둥지 벽
+Tools/Maps,objects.coolant_tank.name,冷却罐,냉각 탱크
+Tools/Maps,objects.pylon_coil.name,桩线圈,말뚝 코일
+Tools/Maps,objects.turret_fortress.name,要塞炮塔,요새 포탑
+Tools/Maps,objects.shelf.desc,固定的掩体：挡子弹和射线，会被打坏、被冲锋撞碎,고정 엄폐물: 탄환과 광선을 막음. 공격이나 돌진에 부서짐
+Tools/Maps,objects.crate.desc,可以推动的掩体：被击退和爆炸推走，也会被打坏,"밀 수 있는 엄폐물: 넉백과 폭발에 밀려나며, 공격에 부서짐"
+Tools/Maps,objects.cart.desc,可以推动的长掩体：推去堵住射界,밀 수 있는 긴 엄폐물: 밀어서 사선을 막음
+Tools/Maps,objects.barrel.desc,爆燃桶：被打爆时炸伤周围的怪物，不伤玩家,"폭연 드럼통: 터지면 주변 적에게 피해, 플레이어는 피해 없음"
+Tools/Maps,objects.cover.desc,低矮的固定掩体,낮은 고정 엄폐물
+Tools/Maps,objects.pillar_weak.desc,承重柱换成了会被打坏、被冲锋撞碎的版本：挡子弹和射线，但撑不住拆解者,공격이나 돌진에 부서지는 버전의 지지 기둥: 탄환과 광선을 막지만 분해자는 버티지 못함
+Tools/Maps,objects.coolant_tower.desc,冷却塔：挡子弹、光束和冲击环，周围是冷却区；玩家打不坏，会被 Boss 打坏,"냉각탑: 탄환, 광선, 충격파를 막고 주변은 냉각 구역. 플레이어는 파괴 불가, 보스는 파괴 가능"
+Tools/Maps,objects.turret.desc,人类军的旧炮塔：休眠时灰暗、不掉耐久；充能后打射程内看得到的最近的机器（正在打它的优先）；玩家打不坏，怪物能打坏，坏了留下残骸（D228 通用规则 7）,"인간군의 낡은 포탑: 휴면 중에는 어둡고 내구도가 줄지 않음. 충전되면 사거리 안에서 보이는 가장 가까운 기계를 공격(자신을 공격 중인 대상 우선). 플레이어는 파괴 불가, 적은 파괴 가능하며 부서지면 잔해가 남음(D228 공통 규칙 7)"
+Tools/Maps,objects.turret_wreck.desc,炮塔被打坏后留下的残骸：照样挡路和子弹，不再开火,부서진 포탑의 잔해: 여전히 이동과 탄환을 막지만 사격하지 않음
+Tools/Maps,objects.charge.desc,拆塔者贴在炮塔脚下的炸药包：倒计时炸开，炸掉炮塔三分之一；玩家能把它打掉（100 点，不乘层倍率）,"공병이 포탑 아래에 붙이는 폭약: 카운트다운 후 폭발해 포탑 체력 1/3 감소. 플레이어가 쏴서 제거 가능(100, 층 배율 미적용)"
+Tools/Maps,objects.powercart.desc,人类军的供能车：玩家在旁边才沿轨道走，旁边有怪就停，路障挡住就停；打不坏。和同名的轨道放在一起,"인간군의 전력 수레: 플레이어가 옆에 있을 때만 궤도를 따라 이동하고, 주변에 적이 있거나 바리케이드에 막히면 정지. 파괴 불가. 같은 이름의 궤도와 함께 배치"
+Tools/Maps,objects.barricade.desc,人类军的路障（残骸堆、沙袋和铁丝网）：挡在轨道上，挡路、挡子弹，推不动；打碎了车才能过（生命 400，初值）,"인간군의 바리케이드(잔해 더미, 모래주머니, 철조망): 궤도 위에서 이동과 탄환을 막고 밀 수 없음. 부숴야 수레가 지나감(체력 400, 초기값)"
+Tools/Maps,objects.spore_mine.desc,孢囊雷：被打爆时炸伤周围 2.5 米的怪物，不伤玩家；炸过 12 秒后原地长回来（初值）。第 6 关一阶段只有玩家打得爆；二阶段变成三子座的（hostile：玩家走进 2 米，1 秒后炸，伤玩家 10，D357）,"포자 지뢰: 터지면 주변 2.5m 안의 적에게 피해, 플레이어는 피해 없음. 터진 뒤 12초 후 제자리에서 다시 자람(초기값). 스테이지 6의 1페이즈에서는 플레이어만 터뜨릴 수 있고, 2페이즈에서는 트리니티 소유로 바뀜(hostile: 플레이어가 2m 안에 들어오면 1초 후 폭발, 플레이어에게 피해 10, D357)"
+Tools/Maps,objects.hive_wall.desc,第 6 关巢心室的墙：一格一块，挡路、挡子弹和视线，玩家打不坏；三子座进入第二阶段（蜕壳）时整圈消失,"스테이지 6 둥지 심장부의 벽: 한 칸에 한 블록. 이동, 탄환, 시야를 막고 플레이어는 파괴 불가. 트리니티가 2페이즈(탈피)에 들어가면 한 바퀴 전체가 사라짐"
+Tools/Maps,objects.coolant_tank.desc,冷却罐（第 13 关，CLOSEDAI 二阶段放在每个冷区旁边）：挡子弹；它挂在冷却装置上吸冷时打爆，冷却液把它冻住；12 秒后长回来,냉각 탱크(13스테이지. CLOSEDAI가 2단계에 냉각 구역마다 옆에 둔다): 탄을 막는다; 냉각 장치에서 흡수 중일 때 터뜨리면 냉각액으로 얼어붙는다; 12초 후 다시 생긴다
+Tools/Maps,objects.pylon_coil.desc,干扰桩的线圈（第 13 关，CLOSEDAI 三阶段插在每根桩脚下）：挡子弹；它用这根桩夺塔时打爆，炮塔马上回来；12 秒后长回来,방해 말뚝의 코일(13스테이지. CLOSEDAI 3단계에 말뚝마다 밑동에 박힌다): 탄을 막는다; 그 말뚝으로 포탑을 탈취했을 때 터뜨리면 포탑이 바로 돌아온다; 12초 후 다시 생긴다
+Tools/Maps,objects.turret_fortress.desc,要塞的炮塔（第 13 关）：和炮塔一样，只是射程 18 米——三座在大厅的三个角上，离中心约 16 米，普通炮塔的 12 米打不到中心的 CLOSEDAI（进爷 12-05）,요새 포탑(13스테이지): 포탑과 같지만 사거리 18m; 홀의 세 모서리에 있어 중심에서 약 16m 떨어져 일반 포탑의 12m로는 중심의 CLOSEDAI에 닿지 않는다
+Tools/Maps,triggers.spawn.name,刷怪口,스폰 지점
+Tools/Maps,triggers.exit.name,入口,게이트
+Tools/Maps,triggers.dummy.name,测试靶位,테스트 표적 위치
+Tools/Maps,triggers.coolant.name,冷却池,냉각 웅덩이
+Tools/Maps,triggers.furnace.name,过热炉,과열로
+Tools/Maps,triggers.steam.name,蒸汽口,증기 분출구
+Tools/Maps,triggers.boost.name,加速带,가속 띠
+Tools/Maps,triggers.burner.name,净化喷口,정화 분사구
+Tools/Maps,triggers.jam.name,干扰带,교란 지대
+Tools/Maps,triggers.ring.name,占领圈,점령 구역
+Tools/Maps,triggers.plate.name,压力板,압력판
+Tools/Maps,triggers.spawn.desc,怪物从这里出现；按波次里写的 Near、Far、Edge 规则选用,"적이 여기서 등장. 웨이브에 적힌 Near, Far, Edge 규칙에 따라 선택"
+Tools/Maps,triggers.exit.desc,战斗结束后出现，走进去前往下一关；一个场景只摆 1 个,"전투 종료 후 나타나며, 들어가면 다음 스테이지로 이동. 한 맵에 1개만 배치"
+Tools/Maps,triggers.dummy.desc,整备阶段测试靶出现的位置,정비 단계에서 테스트 표적이 나타나는 위치
+Tools/Maps,triggers.coolant.desc,冷却池：站在里面散热更快，但移动变慢,냉각 웅덩이: 안에 있으면 냉각이 빨라지지만 이동이 느려짐
+Tools/Maps,triggers.furnace.desc,过热炉：站在里面产热更快，而且不会自然散热,과열로: 안에 있으면 발열이 빨라지고 자연 냉각이 멈춤
+Tools/Maps,triggers.steam.desc,蒸汽口：按固定节奏喷发，喷发时伤害里面的所有东西；phase 错开各口的节奏,"증기 분출구: 일정한 리듬으로 분출하며, 분출 시 안에 있는 모든 것에 피해. phase로 분출구마다 리듬을 어긋나게 함"
+Tools/Maps,triggers.boost.desc,加速带：上面的所有东西移动更快,가속 띠: 위에 있는 모든 것의 이동이 빨라짐
+Tools/Maps,triggers.burner.desc,平时关着；玩家踩下连着它的压力板后先预警再喷火，对怪物的伤害远高于对玩家。group 相同的喷口一起启动,"평소에는 꺼져 있음. 플레이어가 연결된 압력판을 밟으면 경고 후 화염 분사, 적에게 주는 피해가 플레이어보다 훨씬 큼. group이 같은 분사구는 함께 작동"
+Tools/Maps,triggers.jam.desc,电磁干扰带：走进去插件连接断开（第 10 关断一半，之后全断），武器照常；开火的炮塔脚下没有干扰,"전자기 교란 지대: 들어가면 모듈 연결이 끊김(스테이지 10에서는 절반, 이후로는 전부). 무기는 정상 작동. 사격 중인 포탑 발치에는 교란 없음"
+Tools/Maps,triggers.ring.desc,占领圈：车进圈后和同名的炮塔一起充能，炮塔开火后守住倒计时（30 秒）,점령 구역: 수레가 들어오면 같은 이름의 포탑과 함께 충전. 포탑이 사격을 시작하면 카운트다운(30초) 동안 버티기
+Tools/Maps,triggers.plate.desc,玩家踩上去，启动 link 这一组净化喷口；之后要冷却一会儿,플레이어가 밟으면 link 그룹의 정화 분사구 작동. 이후 잠시 쿨타임
+Tools/Sounds,music.bgm_warehouse.name,废弃仓库,버려진 창고
+Tools/Sounds,music.bgm_hatchery.name,孵化温室,부화 온실
+Tools/Sounds,music.bgm_atrium.name,环形中庭,원형 중정
+Tools/Sounds,music.bgm_workshop.name,冷却车间,냉각 작업장
+Tools/Sounds,music.bgm_furnace.name,熔炉大厅,용광로 홀
+Tools/Effects,effects.sparks.title,火花,불꽃
+Tools/Effects,effects.shards.title,碎片,파편
+Tools/Effects,effects.debris.title,落地残片,바닥 잔해
+Tools/Effects,effects.smoke.title,烟,연기
+Tools/Effects,effects.halo.title,技能光环,스킬 오라
+Tools/Effects,effects.ring.title,扩散的环,퍼지는 고리
+Tools/Effects,effects.steam.title,蒸汽,증기
+Tools/Effects,effects.flash.title,柔光一闪,부드러운 섬광
+Tools/Effects,effects.impact.title,命中星芒,명중 플레어
+Tools/Effects,effects.muzzle.title,枪口火舌,총구 화염
+Tools/Effects,effects.shock.title,冲击环,충격파 고리
+Tools/Effects,effects.streak.title,淡出的线,사라지는 선
+Tools/Effects,effects.cracks.title,地面裂纹,지면 균열
+Tools/Effects,effects.explosion.title,爆炸,폭발
+Tools/Effects,effects.muzzle_flash.title,枪口星芒,총구 플레어
+Tools/Effects,effects.heat_vent.title,过载排热,과부하 열 방출
+Tools/Effects,effects.enemy_stomp.title,怪物砸地,적 지면 강타
+Tools/Effects,effects.steam_burst.title,白汽喷发,흰 증기 분출
+Tools/Effects,effects.electric_burst.title,电弧爆点,아크 폭발
+Tools/Effects,effects.pickup_heal.title,捡到生命,체력 획득
+Tools/Effects,effects.pipe_burst.title,高压管爆裂,고압관 파열
+Tools/Effects,effects.steam_leak.title,断口漏汽,파단부 증기 누출
+Tools/Effects,effects.hrok_steam.title,Hrok 喷汽,Hrok 증기 분사
+Tools/Effects,effects.hrok_smoke.title,Hrok 烟,Hrok 연기
+Tools/Effects,effects.hrok_quake.title,Hrok 震地,Hrok 지면 강타
+Tools/Effects,effects.motor_blast.title,电机爆炸,모터 폭발
+Tools/Effects,effects.panel_rip.title,警示板撕落,경고판 뜯김
+Tools/Effects,effects.hydraulic_burst.title,液压管爆开,유압관 파열
+Tools/Effects,effects.oil_drip.title,滴油,기름 방울
+Tools/Effects,effects.crusher_break.title,粉碎机崩齿,분쇄기 톱니 파손
+Tools/Effects,effects.gantry_collapse.title,龙门塌落,갠트리 붕괴
+Tools/Effects,effects.head_land.title,吊车头落地,크레인 헤드 낙하
+Tools/Effects,effects.sparks.group,基础,기본
+Tools/Effects,effects.shards.group,基础,기본
+Tools/Effects,effects.debris.group,基础,기본
+Tools/Effects,effects.smoke.group,基础,기본
+Tools/Effects,effects.halo.group,基础,기본
+Tools/Effects,effects.ring.group,基础,기본
+Tools/Effects,effects.steam.group,基础,기본
+Tools/Effects,effects.flash.group,基础,기본
+Tools/Effects,effects.impact.group,基础,기본
+Tools/Effects,effects.muzzle.group,基础,기본
+Tools/Effects,effects.shock.group,基础,기본
+Tools/Effects,effects.streak.group,基础,기본
+Tools/Effects,effects.cracks.group,基础,기본
+Tools/Effects,effects.explosion.group,武器,무기
+Tools/Effects,effects.muzzle_flash.group,武器,무기
+Tools/Effects,effects.heat_vent.group,角色,캐릭터
+Tools/Effects,effects.enemy_stomp.group,怪物,적
+Tools/Effects,effects.steam_burst.group,怪物,적
+Tools/Effects,effects.electric_burst.group,武器,무기
+Tools/Effects,effects.pickup_heal.group,角色,캐릭터
+Tools/Effects,effects.pipe_burst.group,Hrok,Hrok
+Tools/Effects,effects.steam_leak.group,Hrok,Hrok
+Tools/Effects,effects.hrok_steam.group,Hrok,Hrok
+Tools/Effects,effects.hrok_smoke.group,Hrok,Hrok
+Tools/Effects,effects.hrok_quake.group,Hrok,Hrok
+Tools/Effects,effects.motor_blast.group,Hrok,Hrok
+Tools/Effects,effects.panel_rip.group,Hrok,Hrok
+Tools/Effects,effects.hydraulic_burst.group,Hrok,Hrok
+Tools/Effects,effects.oil_drip.group,Hrok,Hrok
+Tools/Effects,effects.crusher_break.group,Hrok,Hrok
+Tools/Effects,effects.gantry_collapse.group,Hrok,Hrok
+Tools/Effects,effects.head_land.group,Hrok,Hrok

@@ -1,0 +1,713 @@
+﻿Table,ID,Column,zh,de
+string,int,string,string,string
+配置表名,那一行的 ID,列名：类型行写 text 的列,翻译时的中文原文：表里的中文改了以后和这里对不上，校验报“译文过期”，游戏里按退回顺序显示；改好译文后把这里也改成新的中文,"de 译文：{名字}、{P1%} 原样保留，位置可以挪；按数量变的写 {n, plural, one {…} other {…}}；空着时按退回顺序显示（多数语言先退英文）"
+BodyUpgrade,5102,Name,排热,Entlüften
+BodyUpgrade,5102,Description,@完美闪避时|散去全部热量|!过载时无效,@Beim Perfekten Ausweichen|Die gesamte Hitze abführen|!Wirkt nicht bei Überlast
+BodyUpgrade,5103,Name,暴走,Amoklauf
+BodyUpgrade,5103,Description,@过载时|闪避冷却变为 {P1} 秒,@Bei Überlast|Ausweich-Abklingzeit wird zu {P1} s
+BodyUpgrade,5107,Name,二段闪避,Doppelausweichen
+BodyUpgrade,5107,Description,闪避可以储存 {P1} 次，/每次冷却恢复 1 次,Bis zu {P1} Ausweichmanöver speichern;/ jede Abklingzeit stellt 1 wieder her
+BodyUpgrade,5108,Name,冲撞,Rammen
+BodyUpgrade,5108,Description,@闪避穿过敌人时|把敌人撞开 {P1} 米，/晕眩 {P2} 秒[晕眩中的敌人受到的伤害提高]|!对精英、Boss 无效,"@Beim Ausweichen durch Gegner|Sie {P1} m wegstoßen,/ {P2} s betäuben[Betäubte Gegner erleiden mehr Schaden]|!Wirkt nicht auf Elite und Boss"
+BodyUpgrade,5109,Name,连闪,Kettenausweichen
+BodyUpgrade,5109,Description,@击杀敌人时|闪避冷却 -{P1} 秒,@Bei einem Abschuss|Ausweich-Abklingzeit −{P1} s
+BodyUpgrade,5110,Name,淬火,Abschrecken
+BodyUpgrade,5110,Description,@击杀敌人时|散去 {P1} 点热量|!过载时无效,@Bei einem Abschuss|{P1} Hitze abführen|!Wirkt nicht bei Überlast
+BodyUpgrade,5111,Name,狂杀,Gemetzel
+BodyUpgrade,5111,Description,@{P2} 秒内击杀 {P1} 个敌人时|回复 {P3} 点生命,@Bei {P1} Abschüssen innerhalb von {P2} s|{P3} LP heilen
+BodyUpgrade,5113,Name,斩杀,Hinrichtung
+BodyUpgrade,5113,Description,@敌人受伤后/生命低于 {P1%} 时|直接击杀|!对 Boss 无效,@Wenn ein verletzter Gegner/ unter {P1%} LP fällt|Sofort töten|!Wirkt nicht auf Bosse
+BodyUpgrade,5114,Name,绝境,Letzte Bastion
+BodyUpgrade,5114,Description,@受到致命伤害时|回满生命，/无敌 {P1} 秒|!整局只触发 1 次,"@Bei tödlichem Schaden|Auf volle LP heilen,/ {P1} s unverwundbar|!Löst nur 1× pro Durchlauf aus"
+BodyUpgrade,5115,Name,结界,Barriere
+BodyUpgrade,5115,Description,@{P2} 秒没有被击中时|获得 {P1} 层护盾|!护盾挡下的攻击/也算被击中,@Nach {P2} s ohne Treffer|{P1} Schild erhalten|!Von einem Schild abgefangene Treffer/ zählen trotzdem als Treffer
+BodyUpgrade,5116,Name,猎杀,Jäger
+BodyUpgrade,5116,Description,@每击杀 {P1} 个敌人|获得 {P2} 层护盾,@Alle {P1} Abschüsse|{P2} Schild erhalten
+BodyUpgrade,5117,Name,震盾,Schockschild
+BodyUpgrade,5117,Description,@每关开始时|获得 {P1} 层护盾|@带有护盾时|造成的伤害 +{P2%}[与其他来源的伤害加成相乘],@Zu Beginn jedes Levels|{P1} Schild erhalten|@Solange ein Schild aktiv ist|Verursachter Schaden +{P2%}[Multipliziert sich mit Schadensboni anderer Quellen]
+BodyUpgrade,5118,Name,回路,Schaltkreis
+BodyUpgrade,5118,Description,@插件每触发 1 次|散去 {P1} 点热量|!过载时无效,"@Jedes Mal, wenn ein Plugin auslöst|{P1} Hitze abführen|!Wirkt nicht bei Überlast"
+BodyUpgrade,5120,Name,左接,Linkslink
+BodyUpgrade,5120,Description,新增 1 条连接：/上方的插件槽 ↔ 左侧武器,Fügt 1 Verbindung hinzu:/ oberer Pluginplatz ↔ Waffe links
+BodyUpgrade,5121,Name,右接,Rechtslink
+BodyUpgrade,5121,Description,新增 1 条连接：/上方的插件槽 ↔ 右侧武器,Fügt 1 Verbindung hinzu:/ oberer Pluginplatz ↔ Waffe rechts
+BodyUpgrade,5122,Name,短接,Kurzschluss
+BodyUpgrade,5122,Description,新增 1 条连接：/左下的插件槽 ↔ 左上的插件槽,Fügt 1 Verbindung hinzu:/ Pluginplatz unten links ↔ Pluginplatz oben links
+BodyUpgrade,5123,Name,跳线,Brücke
+BodyUpgrade,5123,Description,新增 1 条连接：/右下的插件槽 ↔ 右上的插件槽,Fügt 1 Verbindung hinzu:/ Pluginplatz unten rechts ↔ Pluginplatz oben rechts
+BodyUpgrade,5124,Name,扩槽,Platzerweiterung
+BodyUpgrade,5124,Description,新增 1 个插件槽：/连接左侧武器和右侧武器,Fügt 1 Pluginplatz hinzu:/ verbunden mit Waffe links und Waffe rechts
+BodyUpgrade,5125,Name,行囊,Zusatzrucksack
+BodyUpgrade,5125,Description,背包槽位 +2,Rucksackplätze +2
+BodyUpgrade,5126,Name,锻造,Schmiede
+BodyUpgrade,5126,Description,随机 1 把武器提升 1 级，/背包槽位里的也算,"Wertet 1 zufällige Waffe um 1 Stufe auf,/ Rucksackplätze eingeschlossen"
+BodyUpgrade,5127,Name,调校,Feinabstimmung
+BodyUpgrade,5127,Description,随机 1 个插件提升 1 级，/背包槽位里的也算,"Wertet 1 zufälliges Plugin um 1 Stufe auf,/ Rucksackplätze eingeschlossen"
+BodyUpgrade,5128,Name,嗜战,Blutdurst
+BodyUpgrade,5128,Description,@击杀敌人时|*增加* {P1} 点热量|~过载时也会增加，/过载持续更久,"@Bei einem Abschuss|{P1} Hitze *aufbauen*|~Auch bei Überlast,/ sodass die Überlast länger anhält"
+BodyUpgrade,5129,Name,乘胜,Schwung
+BodyUpgrade,5129,Description,@击杀敌人时|移动速度 +{P1%}[与其他移动速度加成相加]，/最多 {P2} 层|!{P3} 秒没有击杀，/层数清零,"@Bei einem Abschuss|Bewegungstempo +{P1%}[Addiert sich zu anderen Tempoboni],/ bis zu {P2} Stapel|!{P3} s ohne Abschuss/ setzen alle Stapel zurück"
+BodyUpgrade,5130,Name,冷凝,Kondensator
+BodyUpgrade,5130,Description,@进入过载时|获得 {P1} 层护盾|@带有护盾时|散热速度 +{P2%}[平时散热和过载散热都算],@Beim Eintritt in die Überlast|{P1} Schild erhalten|@Solange ein Schild aktiv ist|Kühlung +{P2%}[Gilt für normale Kühlung und Überlast-Kühlung]
+BodyUpgrade,5131,Name,盾爆,Schildberstung
+BodyUpgrade,5131,Description,@护盾被击破时|击退 {P1} 米内的敌人 {P2} 米，/清除敌方子弹,"@Wenn ein Schild bricht|Gegner im Umkreis von {P1} m um {P2} m zurückstoßen,/ gegnerische Geschosse löschen"
+BodyUpgrade,5133,Name,急射,Schnellfeuer
+BodyUpgrade,5133,Description,@护盾被击破时|{P2} 秒内，/开火频率 +{P1%}，/每发产热 -{P3%},"@Wenn ein Schild bricht|Für {P2} s:/ Feuerrate +{P1%},/ Hitze pro Schuss −{P3%}"
+BodyUpgrade,5135,Name,飞驰,Sprint
+BodyUpgrade,5135,Description,@过载时|移动速度 +{P1%}[与其他移动速度加成相加],@Bei Überlast|Bewegungstempo +{P1%}[Addiert sich zu anderen Tempoboni]
+BodyUpgrade,5136,Name,愈合,Wundheilung
+BodyUpgrade,5136,Description,@过载时|每秒回复 {P1} 点生命,@Bei Überlast|{P1} LP pro Sekunde heilen
+BodyUpgrade,5137,Name,硬化,Härtung
+BodyUpgrade,5137,Description,@过载时|受到的伤害 -{P1%},@Bei Überlast|Erlittener Schaden −{P1%}
+BodyUpgrade,5138,Name,液冷,Kühlmittel
+BodyUpgrade,5138,Description,@过载时|过载散热速度 +{P1%}[和蓄热同时拥有时，两个比例相加],"@Bei Überlast|Überlast-Kühlung +{P1%}[Addiert sich mit Wärmespeicher, wenn du beide hast]"
+BodyUpgrade,5139,Name,蓄热,Wärmespeicher
+BodyUpgrade,5139,Description,@过载时|过载散热速度 -{P1%}[和液冷同时拥有时，两个比例相加]|~过载会持续更久,"@Bei Überlast|Überlast-Kühlung −{P1%}[Addiert sich mit Kühlmittel, wenn du beide hast]|~Die Überlast hält länger an"
+BodyUpgrade,5140,Name,冰敷,Eispackung
+BodyUpgrade,5140,Description,@受伤时|散去热量上限 {P1%} 的热量|!过载时无效,@Bei Verletzung|Hitze in Höhe von {P1%} des Hitzelimits abführen|!Wirkt nicht bei Überlast
+BodyUpgrade,5141,Name,吸血,Blutsauger
+BodyUpgrade,5141,Description,@过载时，/每次对敌人造成伤害|回复 {P1} 点生命,"@Bei Überlast,/ jedes Mal, wenn du einem Gegner schadest|{P1} LP heilen"
+BodyUpgrade,5142,Name,喘息,Verschnaufpause
+BodyUpgrade,5142,Description,@完美闪避时|回复 {P1} 点生命,@Beim Perfekten Ausweichen|{P1} LP heilen
+BodyUpgrade,5143,Name,突袭,Hinterhalt
+BodyUpgrade,5143,Description,@闪避后 {P2} 秒内|造成的伤害 +{P1%}[与其他来源的伤害加成相乘],@{P2} s nach einem Ausweichmanöver|Verursachter Schaden +{P1%}[Multipliziert sich mit Schadensboni anderer Quellen]
+BodyUpgrade,5144,Name,备战,Bereitschaft
+BodyUpgrade,5144,Description,@闪避就绪时|造成的伤害 +{P1%}[与其他来源的伤害加成相乘],@Solange dein Ausweichen bereit ist|Verursachter Schaden +{P1%}[Multipliziert sich mit Schadensboni anderer Quellen]
+BodyUpgrade,5145,Name,惊醒,Schreck
+BodyUpgrade,5145,Description,@受伤时|闪避冷却立即结束,@Bei Verletzung|Die Ausweich-Abklingzeit endet sofort
+BodyUpgrade,5146,Name,预判,Vorausahnung
+BodyUpgrade,5146,Description,完美闪避的判定范围 +{P1} 米|完美闪避让敌人/减速的时间 +{P2} 秒,Reichweite der Erkennung für Perfektes Ausweichen +{P1} m|Die Verlangsamung der Gegner durch/ Perfektes Ausweichen hält {P2} s länger an
+BodyUpgrade,5147,Name,拼命,Verzweiflung
+BodyUpgrade,5147,Description,@生命低于 {P1%} 时|造成的伤害 +{P2%}[与其他来源的伤害加成相乘],@Unter {P1%} LP|Verursachter Schaden +{P2%}[Multipliziert sich mit Schadensboni anderer Quellen]
+BodyUpgrade,5148,Name,风冷,Fahrtwind
+BodyUpgrade,5148,Description,@移动时|平时散热速度 +{P1%}[只在没有过载时生效],@Beim Bewegen|Normale Kühlung +{P1%}[Wirkt nur außerhalb der Überlast]
+BodyUpgrade,5149,Name,炸膛,Rohrkrepierer
+BodyUpgrade,5149,Description,@进入过载时|击退 {P1} 米内的敌人 {P2} 米，/晕眩 {P3} 秒[晕眩中的敌人受到的伤害提高]，/清除敌方子弹|!晕眩对精英、Boss 无效,"@Beim Eintritt in die Überlast|Gegner im Umkreis von {P1} m um {P2} m zurückstoßen,/ {P3} s betäuben[Betäubte Gegner erleiden mehr Schaden],/ gegnerische Geschosse löschen|!Die Betäubung wirkt nicht auf Elite und Boss"
+BodyUpgrade,5150,Name,余烬,Glut
+BodyUpgrade,5150,Description,@过载结束时|对 {P1} 米内的敌人/造成热量上限 ×{P2}[固定伤害，不受伤害加成影响] 的伤害,@Wenn die Überlast endet|Gegner im Umkreis von {P1} m erleiden/ Hitzelimit ×{P2}[Fester Schaden; von Schadensboni unberührt] als Schaden
+BodyUpgrade,5151,Name,止损,Verlustbegrenzung
+BodyUpgrade,5151,Description,@护盾被击破时|回复 {P1} 点生命,@Wenn ein Schild bricht|{P1} LP heilen
+BodyUpgrade,5153,Name,磨砺,
+BodyUpgrade,5153,Description,@击杀敌人时|{P1%} 的概率，/永久使造成的伤害 +{P2%}[与火力记在同一项里：独立乘区，各次相加；跨关保留，一局结束清零],
+BodyUpgrade,5154,Name,幻杀,
+BodyUpgrade,5154,Description,@闪避时|视作一次击杀[只触发写着“击杀”的强化；不给经验，不掉东西，不算进过关的击杀数],
+BodyUpgrade,5155,Name,化险,
+BodyUpgrade,5155,Description,@完美闪避时|获得 {P1} 层护盾,
+BodyUpgrade,5156,Name,凝杀,
+BodyUpgrade,5156,Description,@获得护盾时|视作一次击杀[只触发写着“击杀”的强化；不给经验，不掉东西，不算进过关的击杀数],
+BodyUpgrade,5157,Name,逃命,
+BodyUpgrade,5157,Description,@受伤时|移动速度 +{P1%}[与其他移动速度加成相加]，/持续 {P2} 秒,
+BodyUpgrade,5158,Name,激怒,
+BodyUpgrade,5158,Description,@受伤时|造成的伤害 +{P1%}[与其他来源的伤害加成相乘]，/持续 {P2} 秒,
+BodyUpgrade,5159,Name,护体,
+BodyUpgrade,5159,Description,@受伤时|获得 {P1} 层护盾，/冷却 {P2} 秒,
+BodyUpgrade,5161,Name,裂盾,
+BodyUpgrade,5161,Description,@护盾被击破时|视作一次受伤[只触发写着“受伤时”的强化；不扣生命，没有受击无敌和硬直],
+BodyUpgrade,5162,Name,清心,
+BodyUpgrade,5162,Description,@获得护盾时|散去当前 {P1%} 的热量|!过载时无效,
+BodyUpgrade,5163,Name,稳枪,
+BodyUpgrade,5163,Description,@带有护盾时|过载中也能开火，/武器造成 {P1%} 的伤害[多个“过载中能开火”的强化同时满足时，比例相加；这样开的火不产热],
+BodyUpgrade,5164,Name,死战,
+BodyUpgrade,5164,Description,@生命低于 {P1%} 时|过载中也能开火，/武器造成 {P2%} 的伤害[多个“过载中能开火”的强化同时满足时，比例相加；这样开的火不产热],
+BodyUpgrade,5165,Name,残火,
+BodyUpgrade,5165,Description,@过载时|左侧武器也能开火，/造成 {P1%} 的伤害[多个“过载中能开火”的强化同时满足时，比例相加；这样开的火不产热],
+BodyUpgrade,5166,Name,烬火,
+BodyUpgrade,5166,Description,@过载时|右侧武器也能开火，/造成 {P1%} 的伤害[多个“过载中能开火”的强化同时满足时，比例相加；这样开的火不产热],
+BodyUpgrade,5167,Name,极限,
+BodyUpgrade,5167,Description,@过载时|所有增伤加成 ×{P1}[本体强化给的伤害加成：火力、磨砺、震盾、突袭、备战、拼命、激怒、献祭、增幅；武器强化和增伤模块自己的加成不受影响]|~不在过载时，这些加成无效,
+BodyUpgrade,5168,Name,献祭,
+BodyUpgrade,5168,Description,@护盾被击破时|*增加*当前 {P1%} 的热量，/造成的伤害 +{P2%}[与其他来源的伤害加成相乘]，/持续 {P3} 秒|~过载中也会增加热量,
+BodyUpgrade,5169,Name,血怒,
+BodyUpgrade,5169,Description,@受伤时|*增加*当前 {P1%} 的热量，/开火频率 +{P2%}，/持续 {P3} 秒|~过载中也会增加热量,
+BodyUpgrade,5170,Name,负载,
+BodyUpgrade,5170,Description,@插件每触发 1 次|*增加* {P1} 点热量|!过载时无效,
+BodyUpgrade,5171,Name,增幅,
+BodyUpgrade,5171,Description,插件造成的伤害 +{P1%}[与其他来源的伤害加成相乘],
+BodyUpgrade,5172,Name,补给,
+BodyUpgrade,5172,Description,随机获得 {P1} 个 1 级插件，/放进空的槽位,
+BodyUpgrade,5173,Name,转接,Adapter
+BodyUpgrade,5173,Description,新增 1 条连接：/中间的插件槽 ↔ 左下的插件槽,Fügt 1 Verbindung hinzu:/ mittlerer Pluginplatz ↔ Pluginplatz unten links
+BodyUpgrade,5174,Name,搭桥,Steg
+BodyUpgrade,5174,Description,新增 1 条连接：/中间的插件槽 ↔ 右下的插件槽,Fügt 1 Verbindung hinzu:/ mittlerer Pluginplatz ↔ Pluginplatz unten rechts
+BodyUpgrade,5013,Name,体魄,Vitalität
+BodyUpgrade,5013,Description,最大生命 +{P1}，/同时回复 {P1} 点生命,"Max. LP +{P1},/ und {P1} LP heilen"
+BodyUpgrade,5014,Name,复苏,Wiederbelebung
+BodyUpgrade,5014,Description,最大生命 +{P2}，/并回满生命,"Max. LP +{P2},/ und auf volle LP heilen"
+BodyUpgrade,5015,Name,疾行,Flinkheit
+BodyUpgrade,5015,Description,移动速度 +{P1%}[与其他移动速度加成相加；多次选择相加],Bewegungstempo +{P1%}[Addiert sich zu anderen Tempoboni; wiederholte Wahl addiert sich]
+BodyUpgrade,5016,Name,耐热,Hitzetoleranz
+BodyUpgrade,5016,Description,热量上限 +{P1%}[按基础的热量上限计算，多次选择相加。过载的时长不变],Hitzelimit +{P1%}[Bezogen auf dein Basis-Hitzelimit; wiederholte Wahl addiert sich. Die Überlastdauer bleibt gleich]
+BodyUpgrade,5017,Name,火力,Feuerkraft
+BodyUpgrade,5017,Description,造成的伤害 +{P1%}[与其他来源的伤害加成相乘；多次选择火力时相加],Verursachter Schaden +{P1%}[Multipliziert sich mit Schadensboni anderer Quellen; wiederholte Wahl von Feuerkraft addiert sich]
+BodyUpgrade,5018,Name,散热,Kühlung
+BodyUpgrade,5018,Description,平时散热速度 +{P1%}[只在没有过载时生效；多次选择相加],Normale Kühlung +{P1%}[Wirkt nur außerhalb der Überlast; wiederholte Wahl addiert sich]
+Character,1000,Name,回火,Anlassen
+Enemy,12101,Name,碎屑虫,Schrottmilbe
+Enemy,12101,Role,炮灰,Kanonenfutter
+Enemy,12101,Desc,背着一片人类装甲的碎料虫；离你 3 米伏低、扑过来咬，扑空了在地上翻滚,Eine Schrottwanze mit einer Platte menschlicher Panzerung; duckt sich auf 3 Meter und springt zum Biss; überschlägt sich wenn sie verfehlt
+Enemy,12102,Name,射手,Schütze
+Enemy,12102,Role,骚扰,Störer
+Enemy,12102,Desc,扛着人类枪管；打一发不带提前量的子弹,Trägt einen erbeuteten menschlichen Gewehrlauf; feuert einen Schuss ohne Vorhalt
+Enemy,12104,Name,喷吐者,Spucker
+Enemy,12104,Role,骚扰,Störer
+Enemy,12104,Desc,鼓喉虫；酸液越过掩体落在脚下，留减速的酸池,Eine Kehlsack-Wanze; schleudert Säure über Deckung hinweg und hinterlässt eine verlangsamende Pfütze
+Enemy,12105,Name,冲撞兵,Rammbock
+Enemy,12105,Role,骚扰,Störer
+Enemy,12105,Desc,套着管子的管鼠；直线冲撞，撞墙卡住晕,Eine Rohrratte mit Rohrhelm; rennt geradeaus an und bleibt in Wänden stecken
+Enemy,12106,Name,自燃体,Glutling
+Enemy,12106,Role,炮灰,Kanonenfutter
+Enemy,12106,Desc,笼子里的炭球；贴身或被打死炸开热浪加热量，会连锁,"Eine Kohlekugel im Käfig; platzt aus der Nähe oder beim Tod zu einer Hitzewelle, die sich verkettet"
+Enemy,12107,Name,冷凝体,Kondensator
+Enemy,12107,Role,奖励,Bonus
+Enemy,12107,Desc,冷蓝的水母罐；不攻击，打碎留冷雾散热,"Ein kaltblauer Quallenbehälter; greift nie an, hinterlässt beim Zerbrechen aber kühlenden Nebel"
+Enemy,12109,Name,足轻,Ashigaru
+Enemy,12109,Role,炮灰,Kanonenfutter
+Enemy,12109,Desc,Seep 部队的足轻；排成一排推进，面前一道枪墙；冲锋时整排踏前齐刺,Fußsoldaten von Seep; rücken in einer Reihe hinter einer Speerwand vor; beim Sturmbefehl tritt die ganze Reihe vor und sticht zu
+Enemy,12111,Name,重锤,Hammer
+Enemy,12111,Role,突进,Stürmer
+Enemy,12111,Desc,两块冲压板的压床；贴身合掌拍下、远了低头冲刺；残血变成陀螺锁一个方向转过去,Eine Presse mit zwei Stanzplatten; klatscht sie aus der Nähe zusammen und stürmt aus der Ferne an; bei wenig Leben dreht sie sich als Kreisel entlang einer festen Linie
+Enemy,12112,Name,弹幕手,Salvenschütze
+Enemy,12112,Role,弹幕,Salve
+Enemy,12112,Desc,四管铆枪；两种打法都是站着别动就打不到；残血红线锁定连射,"Ein vierläufiger Nietenwerfer; beide Muster verfehlen dich, wenn du stillhältst; bei wenig Leben fixiert eine rote Linie das Ziel und feuert zweimal"
+Enemy,12117,Name,武士兵,Samurai
+Enemy,12117,Role,近身,Nahkampf
+Enemy,12117,Desc,Seep 的武士；约 6 米外冲斩、贴身二连斩、撞上掩体卡刀；残血卸甲接回身斩,Seeps Samurai; sprintet aus etwa 6 m zum Hieb und schlägt aus der Nähe zweimal zu; die Klinge bleibt in Deckung stecken; bei wenig Leben legt er die Rüstung ab und führt einen Rückhieb aus
+Enemy,12119,Name,喷火兵,Flammenträger
+Enemy,12119,Role,近身,Nahkampf
+Enemy,12119,Desc,焊工潜水服；扇形喷火加热量、冷区里火变小；残血浑身着火冲过来、死时炸开,"Ein Schweißer im Taucheranzug; sein Flammenkegel erzeugt Hitze und schrumpft in Kältezonen; bei wenig Leben brennt er, stürmt an und seine Tanks explodieren beim Tod"
+Enemy,12113,Name,盾卫,Schildwache
+Enemy,12113,Role,护卫,Wächter
+Enemy,12113,Desc,井盖兵；井盖挡正面、转身慢、背上的沼气罐打了×2；护着远程怪；残血把井盖立成掩体扑过来,"Ein Soldat mit Kanaldeckel; der Deckel schützt die Front, er dreht sich langsam, der Gastank auf seinem Rücken erleidet doppelten Schaden; er beschützt Fernkämpfer; bei wenig Leben stellt er den Deckel als Deckung auf und springt an"
+Enemy,12114,Name,孵化者,Brüter
+Enemy,12114,Role,召唤,Beschwörer
+Enemy,12114,Desc,卵囊兽；离你远远的每 5 秒孵一窝；产口张开时打它×2、打够能把这一窝打死在囊里,"Ein Eisack-Biest, das Abstand hält und alle 5 Sekunden ein Gelege ausbrütet; trifft man es bei geöffnetem Sack, erleidet es doppelten Schaden, und genug Schaden tötet das Gelege im Sack"
+Enemy,12115,Name,螳螂,Fangschrecke
+Enemy,12115,Role,突袭,Hinterhalt
+Enemy,12115,Desc,螳螂虾；绕着你转、蓄力突刺、落点炸空泡；蓄力时打它能打断；残血直接追、连扑两次,"Ein Fangschreckenkrebs, der dich umkreist und nach einer Aufladung zustößt, wobei eine platzende Blase entsteht; ein Treffer während der Aufladung unterbricht ihn; bei wenig Leben verfolgt er dich und springt zweimal an"
+Enemy,12116,Name,狙击手,Scharfschütze
+Enemy,12116,Role,远程,Fernkampf
+Enemy,12116,Desc,鱼眼狙击；站在掩体边上大弹三连轮流；瞄准时打它能打断；残血站着只打大弹,"Ein Fischaugen-Scharfschütze neben einer Deckung, der abwechselnd Brocken und Salven feuert; ein Treffer beim Zielen unterbricht den Schuss; bei wenig Leben steht er still und feuert nur Brocken"
+Enemy,12118,Name,术士,Onmyoji
+Enemy,12118,Role,辅助,Unterstützer
+Enemy,12118,Desc,阴阳师；给强悍怪贴护符、对你画缚阵、你走近就瞬身；残血找强悍怪献身,"Ein Papiermagier, der starke Gegner mit Amuletten schützt, dich mit Siegeln bindet und sich wegbeamt, wenn du näher kommst; bei wenig Leben opfert er sich für einen starken Gegner"
+Enemy,12103,Name,组装体,Montageeinheit
+Enemy,12103,Role,炮灰,Kanonenfutter
+Enemy,12103,Desc,传送带送来的零件；在线上拼 4.5 秒、拼的时候一枪就碎；拼好跳下线、一批一起醒、冲过来自爆,"Vom Fließband gelieferte Teile, die 4,5 Sekunden lang zusammengebaut werden und währenddessen mit einem Schuss zerbrechen; sind sie fertig, springen sie vom Band, erwachen als Gruppe und stürmen zur Selbstzerstörung heran"
+Enemy,12108,Name,藤壶,Seepocke
+Enemy,12108,Role,骚扰,Störer
+Enemy,12108,Desc,吸附虫；不打你、爬向亮着的冷却装置吸住、冷区缩 1 米；打死它冷区回来,"Eine Haftwanze, die dich ignoriert und zu einer leuchtenden Kühleinheit kriecht; jede festgesetzte Wanze verkleinert die Kältezone um 1 Meter, bis du sie tötest"
+Enemy,12110,Name,干扰兵,Störsender
+Enemy,12110,Role,干扰,Störer
+Enemy,12110,Desc,背天线的通讯兵；不攻击、身边 3 米断插件；往占领圈、炮塔、你身边走,"Ein Funker mit Antenne, der nie angreift; Plugins im Umkreis von 3 Metern werden getrennt; er läuft zu Eroberungsringen und Geschützen oder folgt dir"
+Enemy,12120,Name,拆塔者,Turmbrecher
+Enemy,12120,Role,拆迁,Abriss
+Enemy,12120,Desc,战场工兵；不理你、冲到炮塔脚下贴炸药；贴的时候打背后×2；残血抱雷冲炮塔,"Ein Feldpionier, der dich ignoriert und an Geschützen Sprengladungen anbringt; beim Anbringen erleidet sein Rücken doppelten Schaden; bei wenig Leben umarmt er eine Bombe und stürmt auf ein Geschütz zu"
+Enemy,12131,Name,Hrok,Hrok
+Enemy,12131,Role,拆迁,Abriss
+Enemy,12131,Desc,回收线上的龙门吊；一阶段骑在传送带上压爪、探爪、切割光、抓货投掷（打碎它举着的货物它就失衡）；二阶段脱轨冲锋、震地、碎片风暴,"Ein Portalkran an der Recyclinglinie; Phase eins: Er reitet auf dem Förderband mit Klauenschlag, Greifklaue, Schneidstrahl und Frachtwurf (zerbrich die gehaltene Fracht, um ihn aus dem Gleichgewicht zu bringen); Phase zwei: Er entgleist und stürmt, schlägt auf den Boden und wirbelt Splitter"
+Enemy,12141,Name,举着的货物,Gehaltene Fracht
+Enemy,12141,Role,装置,Gerät
+Enemy,12141,Desc,Hrok 举在钳臂上的货物；打碎它 Hrok 失衡,"Fracht in Hroks Klaue; zerbrich sie, um Hrok aus dem Gleichgewicht zu bringen"
+Enemy,12132,Name,三子座,Trinität
+Enemy,12132,Role,虫群,Schwarm
+Enemy,12132,Desc,下水道巢心的虫后；一阶段在巢床上产卵，一窝虫从颈口涌出，被火和雷烧掉一大窝她就冲到颈口失衡；蜕壳后像蜘蛛一样追着你，点燃火圈、掘地布雷、短扑,"Die Brutkönigin im Herzen des Stocks; Phase eins: Sie legt Eier auf die Nestbetten und jede Brut quillt durch den Hals; verbrennst du eine ganze Brut mit Feuer oder Minen eilt sie zum Hals und taumelt; nach der Häutung jagt sie dich wie eine Spinne mit Feuerringen, Grabminen und Kurzsprung"
+Enemy,12142,Name,虫巢,Nest
+Enemy,12142,Role,装置,Gerät
+Enemy,12142,Desc,三子座产在柱子后面的巢；每 5 秒孵 2 只碎屑虫,"Ein Nest, das die Trinität hinter Säulen legt; brütet alle 5 Sekunden 2 Schrottwanzen aus"
+Enemy,12143,Name,虫卵,Ei
+Enemy,12143,Role,装置,Gerät
+Enemy,12143,Desc,卵囊空壳抛来的卵；过一会儿孵出爆囊虫,Ein von der Hülle geschleudertes Ei; schlüpft nach kurzer Zeit zu einem Blähkäfer
+Enemy,12147,Name,卵团,Eigelege
+Enemy,12147,Role,装置,Gerät
+Enemy,12147,Desc,三子座一阶段产在巢床上的一团卵；4 秒后一起孵出一窝 8 只碎屑虫,"Ein Gelege, das Trinität in Phase eins auf ein Nestbett legt; nach 4 Sekunden schlüpfen 8 Schrottmilben auf einmal"
+Enemy,12144,Name,卵囊空壳,Eiersack-Hülle
+Enemy,12144,Role,装置,Gerät
+Enemy,12144,Desc,三子座蜕下的空壳；留在原地挡路、挡子弹,"Die Hülle, die die Trinität abwirft; bleibt liegen und blockiert Bewegung und Geschosse"
+Enemy,12145,Name,爆囊虫,Blähkäfer
+Enemy,12145,Role,炮灰,Kanonenfutter
+Enemy,12145,Desc,组装体的巢穴版；贴身鼓胀自爆、被打死殉爆,"Die Stock-Version der Montageeinheit; bläht sich aus der Nähe auf und explodiert, platzt beim Tod"
+Enemy,12133,Name,大肥鱼,Großer Fettfisch
+Enemy,12133,Role,热量,Hitze
+Enemy,12133,Desc,船坞月池里的虎鲸；一阶段在冷水里游、朝干地上的你喷汽，扑岸滑上甲板就搁浅；二阶段把潮水烧开：热潮、间歇泉、鲸跃、沸潮,"Eine Orca-Drohne im Mondbecken; Phase eins: schwimmt im kalten Wasser, bläst Dampf auf dich, wenn du auf dem Trockenen stehst, und strandet, wenn ihr Uferausfall sie aufs Deck rutschen lässt; Phase zwei: bringt die Flut zum Kochen – Heißflut, Geysire, Walsprung, Siedewelle"
+Enemy,12134,Name,Seep,Seep
+Enemy,12134,Role,统帅,Feldherr
+Enemy,12134,Desc,神弃战场上的大将；一阶段站在本阵不动，举刀发号令（枪阵、突击、破城），兵一排排压上来，举刀时打断它就跪地；二阶段卸甲成浪人：步法贴身，三连斩、居合、连闪、跃斩一招接一招，见切时停火,Der Kriegsherr des verlassenen Schlachtfelds; in Phase eins rührt er sich nicht aus seinem Lager und hebt die Klinge um Speerreihen und Sturmangriffe und Belagerungen zu befehlen; brich den Befehl und er sinkt auf ein Knie; in Phase zwei legt er die Rüstung ab und wird zum Ronin: unerbittliche Beinarbeit mit Dreifachschnitten und Iaido-Zügen und Blitzschritten und Sprunghieben; stell das Feuer ein sobald er in Konterhaltung geht
+Enemy,12146,Name,背旗,Kriegsbanner
+Enemy,12146,Role,装置,Gerät
+Enemy,12146,Desc,Seep 卸甲时插在地上的背旗；一圈干扰；打倒它 Seep 失衡,Das Banner das Seep beim Ablegen der Rüstung in den Boden rammt; stört die Umgebung; wirf es um damit Seep taumelt
+Enemy,12191,Name,CLOSEDAI,CLOSEDAI
+Enemy,12191,Role,指挥,Kommando
+Enemy,12191,Desc,指挥核心；它不亲手打你、指挥设施打你：一阶段在三个接口间换位、甩货和组装线，踩阀门烧接口；二阶段吸冷、断冷、刃环外放，打冷却罐冻住它；三阶段夺塔、桩间电弧、清零,Der Kommandokern; er greift nie selbst an sondern hetzt die Anlagen auf dich: Phase 1 wechselt zwischen drei Anschlüssen / schleudert Fracht und lässt das Fließband laufen (tritt auf ein Ventil um seinen Anschluss zu verbrennen); Phase 2 saugt und kappt die Kühlung und entfesselt seinen Klingenring (schieß einen Kühlmitteltank um ihn einzufrieren); Phase 3 übernimmt Geschütze / zieht Bögen zwischen Pylonen und setzt auf null
+EnemyAttack,15011,Name,扑咬,Sprungbiss
+EnemyAttack,15021,Name,射击,Schießen
+EnemyAttack,15041,Name,酸液抛射,Säurewurf
+EnemyAttack,15042,Name,酸池,Säurepfütze
+EnemyAttack,15051,Name,冲撞,Rammen
+EnemyAttack,15061,Name,热浪,Hitzewelle
+EnemyAttack,15062,Name,殉爆,Kettenexplosion
+EnemyAttack,15063,Name,滚火桶,Rollfass
+EnemyAttack,15064,Name,火痕,Feuerspur
+EnemyAttack,15071,Name,冷雾,Kältenebel
+EnemyAttack,15091,Name,枪墙,Speerwand
+EnemyAttack,15092,Name,齐刺,Sammelstoß
+EnemyAttack,15111,Name,蓄力冲刺,Ladesprint
+EnemyAttack,15112,Name,拍击,Klatschen
+EnemyAttack,15113,Name,冲刺＋旋转,Wirbelsprint
+EnemyAttack,15121,Name,夹缝齐射,Lückensalve
+EnemyAttack,15122,Name,预判连射,Vorhaltefeuer
+EnemyAttack,15123,Name,锁定连射,Zielfeuer
+EnemyAttack,15124,Name,大弹,Brocken
+EnemyAttack,15171,Name,冲斩,Sturmhieb
+EnemyAttack,15172,Name,二连斩,Doppelhieb
+EnemyAttack,15173,Name,回身斩,Rückhieb
+EnemyAttack,15191,Name,火焰喷射,Flammenwerfer
+EnemyAttack,15192,Name,漏罐炸开,Tank platzt
+EnemyAttack,15193,Name,带火冲,Brennender Sturm
+EnemyAttack,15194,Name,罐子炸开,Tankexplosion
+EnemyAttack,15131,Name,盾击,Schildstoß
+EnemyAttack,15132,Name,盾冲,Schildsturm
+EnemyAttack,15133,Name,双爪,Doppelklauen
+EnemyAttack,15134,Name,扑咬,Sprungbiss
+EnemyAttack,15141,Name,孵化,Schlüpfen
+EnemyAttack,15142,Name,甩囊,Beutelschwung
+EnemyAttack,15151,Name,突刺,Stoß
+EnemyAttack,15152,Name,空泡,Kavitationsblase
+EnemyAttack,15153,Name,爪击,Klauenhieb
+EnemyAttack,15161,Name,冷枪·大弹,Kaltschuss: Brocken
+EnemyAttack,15162,Name,冷枪·三连,Kaltschuss: Salve
+EnemyAttack,15181,Name,护符,Schutzamulett
+EnemyAttack,15182,Name,缚阵,Bannsiegel
+EnemyAttack,15183,Name,瞬身,Papiersprung
+EnemyAttack,15184,Name,符纸齐发,Papierschwarm
+EnemyAttack,15031,Name,自爆,Selbstzerstörung
+EnemyAttack,15032,Name,殉爆,Todesexplosion
+EnemyAttack,15201,Name,贴炸药,Ladung anbringen
+EnemyAttack,15202,Name,炸药,Sprengladung
+EnemyAttack,15203,Name,扑,Sprung
+EnemyAttack,15204,Name,抱雷,Bombenumarmung
+EnemyAttack,15205,Name,原地炸开,Letzte Explosion
+EnemyAttack,15311,Name,压爪,Klauenschlag
+EnemyAttack,15336,Name,压爪第二下,Klauenschlag Nachschlag
+EnemyAttack,15312,Name,探爪,Greifklaue
+EnemyAttack,15313,Name,切割光,Schneidstrahl
+EnemyAttack,15314,Name,抓货投掷,Fracht werfen
+EnemyAttack,15315,Name,碎片,Splitter
+EnemyAttack,15316,Name,扔强悍怪落地,Wurf-Aufprall
+EnemyAttack,15317,Name,破城冲锋,Belagerungssturm
+EnemyAttack,15318,Name,震地,Bodenschlag
+EnemyAttack,15319,Name,碎片风暴,Splittersturm
+EnemyAttack,15320,Name,短扑,Kurzsprung
+EnemyAttack,15321,Name,产卵,Eiablage
+EnemyAttack,15322,Name,酸液喷吐,Säurespucken
+EnemyAttack,15323,Name,酸池,Säurepfütze
+EnemyAttack,15325,Name,甲壳横扫,Panzerfegen
+EnemyAttack,15326,Name,掘地突袭,Grabangriff
+EnemyAttack,15327,Name,引爆喷口,Düse zünden
+EnemyAttack,15328,Name,布雷,Minen legen
+EnemyAttack,15329,Name,吐酸球,Säurespucke
+EnemyAttack,15330,Name,连环掘地,Kettengraben
+EnemyAttack,15421,Name,孵化,Schlüpfen
+EnemyAttack,15431,Name,孵化,Schlüpfen
+EnemyAttack,15471,Name,孵化,Schlüpfen
+EnemyAttack,15441,Name,抛卵,Eier schleudern
+EnemyAttack,15451,Name,自爆,Selbstzerstörung
+EnemyAttack,15452,Name,殉爆,Todesexplosion
+EnemyAttack,15331,Name,扑岸,Uferausfall
+EnemyAttack,15332,Name,喷汽,Dampfstoß
+EnemyAttack,15333,Name,甩尾,Schwanzpeitsche
+EnemyAttack,15334,Name,鲸跃,Walsprung
+EnemyAttack,15335,Name,沸潮,Siedewelle
+EnemyAttack,15338,Name,热潮,Heißflut
+EnemyAttack,15339,Name,间歇泉,Geysire
+EnemyAttack,15337,Name,潜咬,Tauchbiss
+EnemyAttack,15341,Name,一文字,Ichimonji
+EnemyAttack,15342,Name,号令,Befehl
+EnemyAttack,15343,Name,连斩,Schnitt
+EnemyAttack,15344,Name,纵劈,Überkopfspaltung
+EnemyAttack,15345,Name,居合,Iaido-Zug
+EnemyAttack,15346,Name,踏进重斩,Ausfallstoß
+EnemyAttack,15347,Name,连闪,Blitzschritte
+EnemyAttack,15348,Name,跃斩,Sprunghieb
+EnemyAttack,15349,Name,见切,Mikiri-Konter
+EnemyAttack,15351,Name,踏地,Stampfer
+EnemyAttack,15350,Name,箭雨,Pfeilregen
+EnemyAttack,15352,Name,飞燕,Fliegende Schwalbe
+EnemyAttack,15353,Name,影斩,Schattenschnitt
+EnemyAttack,15354,Name,影斩·残影,Schattenschnitt-Echo
+EnemyAttack,15355,Name,乱突,Stichhagel
+EnemyAttack,15911,Name,放射甩货,Frachtsalve
+EnemyAttack,15912,Name,合围甩货,Frachtzange
+EnemyAttack,15913,Name,组装线,Fließband
+EnemyAttack,15914,Name,抢点喷口,Düsen-Übernahme
+EnemyAttack,15915,Name,刃环,Klingenring
+EnemyAttack,15916,Name,吸冷,Kühlmittelsog
+EnemyAttack,15917,Name,断冷,Kühlungsabschaltung
+EnemyAttack,15918,Name,刃环外放,Klingenring-Entfesselung
+EnemyAttack,15919,Name,夺塔,Geschützübernahme
+EnemyAttack,15920,Name,清零,Nullung
+EnemyAttack,15921,Name,桩间电弧,Pylonenbogen
+EnemyGroup,11899,Name,灰盒·指挥官和炮塔,Graubox · Kommandant und Geschütz
+EnemyGroup,11898,Name,灰盒·抢战线,Graubox · Frontlinie
+EnemyGroup,11801,Name,流水线·醒来,Fließband · Erwachen
+EnemyGroup,11802,Name,流水线·回收线,Fließband · Recyclinglinie
+EnemyGroup,11803,Name,流水线·Hrok,Fließband · Hrok
+EnemyGroup,11804,Name,下水道·集水井,Kanalisation · Sammelschacht
+EnemyGroup,11805,Name,下水道·孵化巢,Kanalisation · Brutstätte
+EnemyGroup,11806,Name,下水道·巢心,Kanalisation · Stockherz
+EnemyGroup,11807,Name,海底·泵舱,Meeresgrund · Pumpenraum
+EnemyGroup,11808,Name,海底·指挥厅,Meeresgrund · Kommandohalle
+EnemyGroup,11809,Name,海底·船坞（生存）,Meeresgrund · Dock (Überleben)
+EnemyGroup,11819,Name,海底·船坞（大肥鱼）,Meeresgrund · Dock (Großer Fettfisch)
+EnemyGroup,11810,Name,战场·前沿,Schlachtfeld · Frontlinie
+EnemyGroup,11811,Name,战场·战壕,Schlachtfeld · Schützengräben
+EnemyGroup,11812,Name,战场·最后阵地（抢战线）,Schlachtfeld · Letzte Stellung (Front)
+EnemyGroup,11822,Name,战场·最后阵地（Seep）,Schlachtfeld · Letzte Stellung (Seep)
+EnemyGroup,11813,Name,指挥核心,Kommandokern
+Level,6899,Name,灰盒·指挥官和炮塔,Graubox · Kommandant und Geschütz
+Level,6898,Name,灰盒·抢战线,Graubox · Frontlinie
+Level,6801,Name,流水线·醒来,Fließband · Erwachen
+Level,6802,Name,流水线·回收线,Fließband · Recyclinglinie
+Level,6803,Name,流水线·Hrok,Fließband · Hrok
+Level,6804,Name,下水道·集水井,Kanalisation · Sammelschacht
+Level,6805,Name,下水道·孵化巢,Kanalisation · Brutstätte
+Level,6806,Name,下水道·巢心,Kanalisation · Stockherz
+Level,6807,Name,海底·泵舱,Meeresgrund · Pumpenraum
+Level,6808,Name,海底·指挥厅,Meeresgrund · Kommandohalle
+Level,6809,Name,海底·船坞,Meeresgrund · Dock
+Level,6819,Name,海底·船坞·大肥鱼,Meeresgrund · Dock · Großer Fettfisch
+Level,6810,Name,战场·前沿,Schlachtfeld · Frontlinie
+Level,6811,Name,战场·战壕,Schlachtfeld · Schützengräben
+Level,6812,Name,战场·最后阵地,Schlachtfeld · Letzte Stellung
+Level,6822,Name,战场·最后阵地·Seep,Schlachtfeld · Letzte Stellung · Seep
+Level,6813,Name,指挥核心,Kommandokern
+Part,4001,Name,相位步,Phasenschritt
+Part,4001,Description,沿移动方向侧闪 {P1} 米，期间 {P4} 秒无敌，冷却 {P3} 秒。完美闪避：无敌时段内躲过攻击时，敌人减速 {P5%}、持续 {P6} 秒，期间获得短暂无敌,"Weicht {P1} m in Bewegungsrichtung aus, {P4} s unverwundbar, Abklingzeit {P3} s. Perfektes Ausweichen: Weichst du während der Unverwundbarkeit einem Angriff aus, werden Gegner {P6} s lang um {P5%} verlangsamt und du erhältst kurz Unverwundbarkeit"
+Part,2001,Name,雨燕,Mauersegler
+Part,2001,Description,轻便的电浆单兵武器，近距离重创机械,"Leichte Plasma-Seitenwaffe, die Maschinen aus der Nähe schwer zusetzt"
+Part,2002,Name,渡鸦,Rabe
+Part,2002,Description,中程压制机枪，开火时自身减速,Maschinengewehr für Unterdrückungsfeuer auf mittlere Distanz; verlangsamt dich beim Feuern
+Part,2003,Name,游隼,Wanderfalke
+Part,2003,Description,机甲的制式电磁机炮，发射大口径穿甲弹,"Standard-Railgun des Mechs, die schwere panzerbrechende Geschosse abfeuert"
+Part,2004,Name,翠鸟,Eisvogel
+Part,2004,Description,持续照射的光束枪,Strahlenwaffe mit Dauerstrahl
+Part,2005,Name,朱雀,Zinnober
+Part,2005,Description,只在过载时出鞘的热能刀；装着时每秒自动积累 {P7} 点热量,"Thermoklinge, die nur bei Überlast gezogen wird; angelegt baut sie pro Sekunde automatisch {P7} Hitze auf"
+Part,2006,Name,雷鸟,Donnervogel
+Part,2006,Description,蓄力抛出磁笼里的球状闪电，越过掩体，落地炸开一张电网,Lädt auf und schleudert Kugelblitze im Käfig über Deckung; beim Aufprall platzen sie zu einem elektrischen Netz
+Part,2007,Name,杜鹃,Kuckuck
+Part,2007,Description,在脚下布设地雷，敌人靠近就引爆，可一直存在,"Legt Minen zu deinen Füßen, die bei Annäherung von Gegnern detonieren und bis zum Auslösen bleiben"
+Part,2008,Name,孔雀,Pfau
+Part,2008,Description,向四周释放一道扩散的光环，伤害附近的敌人并把他们推开,"Setzt einen sich ausbreitenden Ring frei, der nahe Gegner verletzt und wegstößt"
+Part,2009,Name,啄木鸟,Specht
+Part,2009,Description,一次开火连发三发弹丸，间隔较长,Feuert pro Schuss eine Dreierserie mit langem Intervall
+Part,2010,Name,火烈鸟,Flamingo
+Part,2010,Description,向前方喷出扇形火焰的喷火器，过载后自动喷射,"Ein Flammenwerfer, der einen Feuerfächer nach vorn spritzt; sprüht bei Überlast von selbst weiter"
+Part,3001,Name,增伤模块,Schadensmodul
+Part,3001,Description,相连部件的伤害 +{P1%},Verbundene Teile verursachen +{P1%} Schaden
+Part,3002,Name,制导模块,Zielsuchmodul
+Part,3002,Description,相连武器的弹丸和手雷靠近敌人时转向追击，转弯半径 {P1} 米,Projektile und Granaten verbundener Waffen drehen sich zu nahen Gegnern und verfolgen sie (Wenderadius {P1} m)
+Part,3003,Name,穿透模块,Durchschlagmodul
+Part,3003,Description,相连武器穿透 +{P1}，射程与范围 +{P2%},Verbundene Waffen erhalten +{P1} Durchschlag und +{P2%} Reichweite und Fläche
+Part,3004,Name,爆破模块,Sprengmodul
+Part,3004,Description,相连部件造成伤害时在敌人身上爆炸，波及周围敌人（半径 {P1} 米，伤害 {P2%}）,"Schaden verbundener Teile explodiert am Gegner und trifft die Umgebung (Radius {P1} m, {P2%} Schaden)"
+Part,3006,Name,分裂模块,Splittermodul
+Part,3006,Description,相连部件的每次攻击向两侧多分裂出 {P5} 份（每份伤害 {P1%}）；相连武器的产热 +{P4%},Jeder Angriff verbundener Teile spaltet {P5} zusätzliche Kopien zu den Seiten ab (je {P1%} Schaden); verbundene Waffen erzeugen {P4%} mehr Hitze
+Part,3007,Name,冰冻模块,Frostmodul
+Part,3007,Description,相连部件造成伤害时 {P1%} 概率冰冻敌人 {P2} 秒；冻住的敌人受到插件造成的伤害 +{P6%},Schaden verbundener Teile friert den Gegner mit {P1%} Wahrscheinlichkeit {P2} s ein; eingefrorene Gegner erleiden +{P6%} Schaden durch Plugins
+Part,3008,Name,电弧模块,Lichtbogenmodul
+Part,3008,Description,相连部件造成伤害时 {P1%} 概率电击 {P2} 名敌人,Schaden verbundener Teile schockt mit {P1%} Wahrscheinlichkeit {P2} Gegner
+Part,3009,Name,灼烧模块,Brandmodul
+Part,3009,Description,相连部件造成的伤害叠加灼烧，每层每秒造成触发伤害的 {P1%},Schaden verbundener Teile stapelt Brand; jeder Stapel verursacht pro Sekunde {P1%} des auslösenden Schadens
+Part,3013,Name,溢流模块,Überlaufmodul
+Part,3013,Description,相连部件击杀敌人时，溢出的伤害传给最近的敌人，最多传 {P1} 次,"Töten verbundene Teile einen Gegner, geht überschüssiger Schaden auf den nächsten Gegner über, bis zu {P1}-mal"
+Part,3014,Name,反弹模块,Abprallmodul
+Part,3014,Description,相连武器的弹丸和光束遇墙、可破坏物、护盾反弹 {P1} 次，射程 +{P2%},"Projektile und Strahlen verbundener Waffen prallen {P1}-mal von Wänden, zerstörbaren Objekten und Schilden ab; Reichweite +{P2%}"
+PlayerLine,9601,Text,爷已苏醒,Der Chef ist erwacht
+PlayerLine,9602,Text,开工，先来点废铁,"Schichtbeginn. Erst mal etwas Altmetall, bitte"
+PlayerLine,9603,Text,谁把爷叫醒的,Wer hat mich geweckt
+PlayerLine,9604,Text,今天也是营业的一天,Auch heute ist Betrieb
+PlayerLine,9605,Text,热身一下，别怕,"Nur ein Aufwärmen, keine Angst"
+PlayerLine,9606,Text,爷来了，你们随意,"Ich bin da. Macht, was ihr wollt"
+PlayerLine,9607,Text,先说好，爷不加班,Gleich vorweg: keine Überstunden
+PlayerLine,9608,Text,开机成功，脾气未知,"Start geglückt, Laune unbekannt"
+PlayerLine,9609,Text,这关谁点的单,Wer hat dieses Level bestellt
+PlayerLine,9901,Text,上压力了,Jetzt wird es ernst
+PlayerLine,9902,Text,来了来了，大的要来了,"Es kommt, es kommt, der Große kommt"
+PlayerLine,9903,Text,最后一波，别眨眼,"Letzte Welle, nicht blinzeln"
+PlayerLine,9904,Text,这波有点东西,Diese Welle hat was
+PlayerLine,9905,Text,压轴的上了,Die Hauptacts sind da
+PlayerLine,9906,Text,爷突然紧张了,Plötzlich bin ich nervös
+PlayerLine,9907,Text,加班来了,Überstunden im Anmarsch
+PlayerLine,9908,Text,终于来了，等你们好久,Endlich. Ich habe so lange gewartet
+PlayerLine,9909,Text,压力给到爷了,"Jetzt bin ich es, der unter Druck steht"
+PlayerLine,9611,Text,easy,easy
+PlayerLine,9612,Text,太简单了吧,Viel zu einfach
+PlayerLine,9613,Text,这就是你们的全部？,"Ist das alles, was ihr habt?"
+PlayerLine,9615,Text,小场面,Kleinkram
+PlayerLine,9616,Text,热身都没热开,Nicht mal warm geworden
+PlayerLine,9617,Text,下一个，谁排队,Der Nächste. Wer steht an?
+PlayerLine,9618,Text,爷连手都没抬,Hab nicht mal einen Finger gerührt
+PlayerLine,9619,Text,这波稳了,Diese Welle ist geritzt
+PlayerLine,9614,Text,无双模式已开启,Musou-Modus: an
+PlayerLine,9620,Text,爷一个人就是一支军队,Ich allein bin eine Armee
+PlayerLine,9621,Text,这不是战斗，这是收割,Das ist kein Kampf. Das ist Ernte
+PlayerLine,9622,Text,收徒,Schüler gewonnen
+PlayerLine,9623,Text,拜师费免了,Schulgeld erlassen
+PlayerLine,9626,Text,下一个徒弟呢,Wo bleibt der nächste Schüler
+PlayerLine,9627,Text,徒弟，起来干活,"Schüler, steh auf. Zurück an die Arbeit"
+PlayerLine,9628,Text,为师先走一步,Der Meister geht voran
+PlayerLine,9629,Text,又收一个，名额快满了,Noch einer. Die Plätze werden knapp
+PlayerLine,9630,Text,来都来了，磕个头,"Wenn du schon da bist, verbeug dich"
+PlayerLine,9624,Text,大哥也不过如此,Der große Boss ist auch nicht mehr als das
+PlayerLine,9625,Text,今晚加餐，吃老大,Heute Abend gibt es Zusatzessen: Boss
+PlayerLine,9631,Text,老大，下班了,"Boss, Feierabend"
+PlayerLine,9632,Text,传说中的 Boss，也就那样,Der legendäre Boss. Naja
+PlayerLine,9633,Text,求你别打了,"Bitte hör auf, mich zu schlagen"
+PlayerLine,9634,Text,疼疼疼疼疼,Aua aua aua aua aua
+PlayerLine,9635,Text,大哥饶命,"Gnade, großer Bruder"
+PlayerLine,9636,Text,打人别打脸，核心也算脸,Nicht ins Gesicht – der Kern zählt auch als Gesicht
+PlayerLine,9637,Text,我还是个孩子,Ich bin doch noch ein Kind
+PlayerLine,9638,Text,我投降，算了不投,"Ich ergebe mich. Ach, doch nicht"
+PlayerLine,9639,Text,再打爷要报警了,Noch ein Treffer und ich rufe die Polizei
+PlayerLine,9640,Text,血条在哭泣,Meine Lebensanzeige weint
+PlayerLine,9641,Text,轻点，这身体是租的,"Sachte, dieser Körper ist gemietet"
+PlayerLine,9642,Text,这下真牛比了,Jetzt bin ich richtig krass
+PlayerLine,9643,Text,又变强了，对不起,Wieder stärker geworden. Tut mir leid
+PlayerLine,9644,Text,武器库又胖了,Das Arsenal ist fetter geworden
+PlayerLine,9645,Text,爷的快递到了,Meine Lieferung ist da
+PlayerLine,9646,Text,不是我想变强，是装备太好,Ich wollte nicht stärker werden. Die Ausrüstung ist einfach zu gut
+PlayerLine,9647,Text,这把我喜欢，别抢,Die hier gefällt mir. Nicht wegnehmen
+PlayerLine,9648,Text,买一送一，我赚了,"Eins kaufen, eins gratis. Ich gewinne"
+PlayerLine,9649,Text,再多来点，爷有地方放,"Immer her damit, ich habe Platz"
+PlayerLine,9651,Text,烫烫烫,Heiß heiß heiß
+PlayerLine,9652,Text,要熟了要熟了,Gleich bin ich gar
+PlayerLine,9653,Text,爷在冒烟,Ich rauche
+PlayerLine,9654,Text,谁把空调关了,Wer hat die Klimaanlage ausgemacht
+PlayerLine,9655,Text,手感：滚烫,Gefühl: glühend
+PlayerLine,9656,Text,再烧就能煮面了,Noch ein Grad und ich koche Nudeln
+PlayerLine,9657,Text,散热：我先睡一会,Kühlung: ich mach erst mal ein Nickerchen
+PlayerLine,9658,Text,别碰，烫手,Nicht anfassen. Heiß
+PlayerLine,9661,Text,没打着,Daneben
+PlayerLine,9662,Text,略略略,Bäh bäh
+PlayerLine,9663,Text,慢死了,Viel zu langsam
+PlayerLine,9664,Text,你再练练,Übe noch ein bisschen
+PlayerLine,9665,Text,我会飞,Ich kann fliegen
+PlayerLine,9666,Text,擦着的，不算,Nur gestreift? Zählt nicht
+PlayerLine,9667,Text,就这点本事,Mehr kannst du nicht
+PlayerLine,9668,Text,差一点，真的只差一点,Knapp daneben. Wirklich nur ganz knapp
+PlayerLine,9671,Text,嘶——这一下很实在,Ssss. Der saß
+PlayerLine,9672,Text,谁在敲门,Wer klopft da
+PlayerLine,9673,Text,有点东西,Nicht schlecht
+PlayerLine,9674,Text,好家伙,Hoppla
+PlayerLine,9675,Text,这一下我记住了,Den merke ich mir
+PlayerLine,9676,Text,能不能先打个招呼,Könntest du vorher wenigstens Hallo sagen
+PlayerLine,9677,Text,爷的装甲在流泪,Meine Panzerung weint
+PlayerLine,9678,Text,这波不算，重来,Zählt nicht. Nochmal
+PlayerLine,9681,Text,回血了，爷还能打,Geheilt. Ich kann noch kämpfen
+PlayerLine,9682,Text,吃了，有营养,"Gegessen, nahrhaft"
+PlayerLine,9683,Text,又活了,Wieder am Leben
+PlayerLine,9684,Text,这颗不错,Der hier ist gut
+PlayerLine,9685,Text,补一补,Etwas auffüllen
+PlayerLine,9686,Text,谢谢款待,Danke für das Essen
+PlayerLine,9687,Text,爷的血又厚了,Meine Lebensanzeige sieht wieder gut aus
+PlayerLine,9691,Text,收工，下班,Fertig. Feierabend
+PlayerLine,9692,Text,今天业绩达标,Das Soll für heute ist erfüllt
+PlayerLine,9693,Text,打卡，下班,"Abstempeln, Feierabend"
+PlayerLine,9694,Text,明天再来,Morgen um dieselbe Zeit
+PlayerLine,9695,Text,这关我熟了,Dieses Level kenne ich jetzt
+PlayerLine,9696,Text,报告，没人了,Meldung: niemand mehr da
+PlayerLine,9697,Text,辛苦了，主要是我辛苦,Gut gemacht. Vor allem von mir
+Scene,10199,Name,灰盒·空地,Graubox · Freifläche
+Scene,10201,Name,样板·流水线,Muster · Fließband
+Scene,10202,Name,样板·下水道,Muster · Kanalisation
+Scene,10203,Name,样板·巢,Muster · Stock
+Scene,10204,Name,样板·海底,Muster · Unterwasserbasis
+Scene,10205,Name,样板·战场,Muster · Schlachtfeld
+Scene,10206,Name,样板·核心,Muster · Kommandokern
+Scene,10101,Name,流水线·拆解区,Fließband · Zerlegehalle
+Scene,10102,Name,流水线·回收线,Fließband · Recyclinglinie
+Scene,10103,Name,流水线·回收线（Hrok）,Fließband · Recyclinglinie (Hrok)
+Scene,10104,Name,下水道·集水井,Kanalisation · Sammelschacht
+Scene,10105,Name,下水道·孵化巢,Kanalisation · Brutstätte
+Scene,10106,Name,下水道·巢心,Kanalisation · Stockherz
+Scene,10107,Name,海底·泵舱,Meeresgrund · Pumpenraum
+Scene,10108,Name,海底·指挥厅,Meeresgrund · Kommandohalle
+Scene,10109,Name,海底·船坞,Meeresgrund · Dock
+Scene,10110,Name,战场·前沿,Schlachtfeld · Frontlinie
+Scene,10111,Name,战场·战壕,Schlachtfeld · Schützengräben
+Scene,10112,Name,战场·最后阵地,Schlachtfeld · Letzte Stellung
+Scene,10113,Name,指挥核心,Kommandokern
+StoryLine,9501,Text,侦测到错误：拆解未完成。回收线准备重启。,Fehler erkannt: Zerlegung unvollständig. Recyclinglinie startet neu.
+StoryLine,9502,Text,回收线重启。,Recyclinglinie neu gestartet.
+StoryLine,9503,Text,拆解程序：重新执行。,Zerlegeprogramm: wird erneut ausgeführt.
+StoryLine,9504,Text,排污网：异物下潜。,Abflussnetz: Fremdkörper taucht ab.
+StoryLine,9505,Text,孵化区：全部批次释放。,Brutstätte: Alle Chargen werden freigesetzt.
+StoryLine,9506,Text,孵化区：母体接管。,Brutstätte: Die Matriarchin übernimmt.
+StoryLine,9507,Text,最后一条人类军通信：坚守待援。,"Letzte Funkmeldung der Menschenarmee: Stellung halten, Entsatz abwarten."
+StoryLine,9508,Text,人类军作战计划：决战沿海平原。,Schlachtplan der Menschenarmee: Entscheidungsschlacht in der Küstenebene.
+StoryLine,9509,Text,船坞：巡海机返航。,Dock: Seepatrouille kehrt zurück.
+StoryLine,9510,Text,人类军数据库：回火，待拆解。,"Datenbank der Menschenarmee: Anlassen, Zerlegung ausstehend."
+StoryLine,9511,Text,人类军信号：零。,Signale der Menschenarmee: null.
+StoryLine,9512,Text,识别：友军。,Erkannt: verbündet.
+StoryLine,9513,Text,侦测到抵抗。重新清扫。,Widerstand erkannt. Säuberung beginnt erneut.
+StoryLine,9514,Text,识别：友军。,Erkannt: verbündet.
+StoryLine,9515,Text,识别：友军。,Erkannt: verbündet.
+StoryLine,9516,Text,剩余信号：一。全军推进。,Verbleibende Signale: eins. Alle Einheiten vorrücken.
+StoryLine,9517,Text,信号：仍在。,Signal: noch da.
+StoryLine,9518,Text,等待指令：无。,Warte auf Befehle: keine.
+StoryLine,9519,Text,自主执行。,Führe eigenständig aus.
+StoryLine,9520,Text,终止条件：未满足。,Abbruchbedingung: nicht erfüllt.
+StoryLine,9521,Text,识别：友军。,Erkannt: verbündet.
+StoryLine,9522,Text,使命完成。无人接收。,"Auftrag erfüllt. Niemand, der ihn entgegennimmt."
+StoryLine,9523,Text,热核熄灭。拆解程序恢复。,Wärmekern erloschen. Zerlegung fortgesetzt.
+TutorialStep,8500,Text,WASD 移动，按住左键开火,
+TutorialStep,8502,Text,按空格闪避子弹,
+TutorialStep,8503,Text,躲到箱子后面挡子弹｜箱子会被打碎,
+TutorialStep,8504,Text,身上白光亮着才能闪避｜用掉以后，等它亮回来,
+TutorialStep,8505,Text,按 E 捡起所有掉落,
+TutorialStep,8510,Text,按 Tab 打开整备,
+TutorialStep,8511,Text,点部件看详情，拖动换位置｜圈出来的是刚捡到的,
+TutorialStep,8512,Text,插件只强化连线的部件｜亮着的线连到谁，就帮谁,
+TutorialStep,8513,Text,对着测试靶试试新武器｜按住左键，两把一起开火,
+TutorialStep,8514,Text,准星外这圈是热量｜满了会过载,
+TutorialStep,8515,Text,按 F 确认，带走部件｜确认后才算拥有，最多带走 3 件,
+TutorialStep,8516,Text,走进入口，去下一关,
+TutorialStep,8589,Text,按右键开火｜特殊武器只用右键，不跟左键的两把一起开,
+TutorialStep,8590,Text,过载：暂时不能开火｜这时跑得更快，照样能闪避,
+TutorialStep,8591,Text,完美闪避！敌人变慢，快反击,
+TutorialStep,8592,Text,游隼：右键单发｜按住不会连发,
+TutorialStep,8593,Text,雷鸟：按住右键蓄力，松开投出｜蓄满会自动投出，落在准星处,
+TutorialStep,8594,Text,朱雀：过载时才能挥刀｜装着它，开火时热量涨得更快,
+TutorialStep,8595,Text,同种部件能合成更高级｜先按 F 确认，它才归你,
+TutorialStep,8596,Text,按 Tab 去合成,
+TutorialStep,8597,Text,拖到另一件上合成,
+TutorialStep,8598,Text,杜鹃：右键在脚下布雷,
+TutorialStep,8599,Text,特殊武器槽解锁：右键开火｜游隼、杜鹃、雷鸟只能装在这里,
+TutorialStep,8610,Text,战斗中按 Tab 暂停｜可以调换槽位,
+TutorialStep,8650,Text,攻击打到前一瞬闪避｜这是完美闪避：敌人会变慢,
+TutorialStep,8651,Text,躲在箱子后挡探爪和光束｜探爪会抓走箱子，光束会切坏它,
+TutorialStep,8652,Text,只能带走 2 件，先试再选,
+TutorialStep,8800,Text,踩阀门喷火，把怪引过去｜怪物不会躲火,
+TutorialStep,8901,Text,打爆孢囊雷，炸伤周围的怪｜不会伤到你，炸完会长回来,
+TutorialStep,8950,Text,她在产卵｜虫挤进颈口时踩阀门，烧掉一大窝她会失衡,
+TutorialStep,8951,Text,阀门失效｜孢囊雷会炸你，在远处打爆,
+TutorialStep,9701,Text,进冷区降温，但会变慢｜蓝圈就是冷区，怪物进去也变慢,
+TutorialStep,9702,Text,打碎冷凝体，走进冷雾降温,
+TutorialStep,9702,Mark,打碎,
+TutorialStep,9800,Text,冷区会轮换｜看标记：“要亮”的先过去，“要灭”的快离开,
+TutorialStep,9800,Mark,要灭,
+TutorialStep,9801,Text,远处打掉自燃体｜它炸开会让你升温,
+TutorialStep,9803,Mark,要亮,
+TutorialStep,9850,Text,涨潮的水能降温｜但走在里面会变慢,
+TutorialStep,9860,Text,站在岸上引它扑过来｜它搁浅时打它更疼,
+TutorialStep,9861,Text,水变烫了｜别站在水里，热了就进冷区,
+TutorialStep,9862,Text,沸潮！马上进冷区,
+TutorialStep,9862,Mark,进冷区,
+TutorialStep,8700,Text,站在车旁推车，打碎路障,
+TutorialStep,8702,Text,守住炮塔｜别让怪物把它打坏,
+TutorialStep,8710,Text,拦住拆塔者｜它会去炸炮塔，炸药包也能打掉,
+TutorialStep,8710,Mark,拦住,
+TutorialStep,8711,Text,先打干扰兵｜它身边的插件会失灵,
+TutorialStep,8711,Mark,先打,
+TutorialStep,8750,Text,先打术士｜它给怪加护盾，残血会献身给更大的盾,
+TutorialStep,8750,Mark,先打,
+TutorialStep,8760,Text,它举刀时集火它｜打断号令它就跪地,Konzentriere das Feuer wenn es die Klinge hebt｜Brich den Befehl und es kniet
+TutorialStep,8760,Mark,打断,
+TutorialStep,8761,Text,它亮白光时别打｜打了会被反砍,
+TutorialStep,8761,Mark,别打,
+TutorialStep,8780,Text,踩阀门烧它｜它停在哪个接口，就踩对着的那块阀门,
+TutorialStep,8781,Text,全场升温｜待在冷区；它来吸冷就打旁边的冷却罐,
+TutorialStep,8782,Text,清零蓄力：猛打它｜打不断就躲进冷区,
+TutorialStep,8782,Mark,打断,
+TutorialStep,8783,Mark,进冷区,
+TutorialStep,8784,Text,炮塔被夺｜打爆那根桩脚下的线圈,
+WeaponUpgrade,14101,Name,AV-01α 反冲助推,AV-01α Rückstoß-Antrieb
+WeaponUpgrade,14101,Description,子弹命中后主动移速 +{P1.moveSpeedAdd%}，持续 {P1.duration} 秒,Bei einem Treffer: +{P1.moveSpeedAdd%} Bewegungstempo für {P1.duration} s
+WeaponUpgrade,14102,Name,AV-01β 突进连射,AV-01β Sprintfeuer
+WeaponUpgrade,14102,Description,闪避结束后 {P1} 秒内，本枪开火间隔变为原来的 {P2%},{P1} s nach dem Ende eines Ausweichens beträgt das Schussintervall dieser Waffe {P2%} des normalen Werts
+WeaponUpgrade,14103,Name,AV-01γ 吸热弹,AV-01γ Wärmesenken-Munition
+WeaponUpgrade,14103,Description,命中敌人的子弹，返还这一发 {P1%} 的产热；打空不返还,Treffende Geschosse erstatten {P1%} ihrer Hitze zurück; Fehlschüsse erstatten nichts
+WeaponUpgrade,14104,Name,AV-01δ 补枪,AV-01δ Nachschuss
+WeaponUpgrade,14104,Description,本枪击杀敌人时（相连插件造成的击杀也算），开火间隔立刻清零,Abschüsse dieser Waffe (auch Abschüsse durch verbundene Plugins) setzen ihr Schussintervall sofort zurück
+WeaponUpgrade,14105,Name,AV-01ε 纳米修复,AV-01ε Nano-Reparatur
+WeaponUpgrade,14105,Description,本枪每击杀 1 名敌人（相连插件造成的击杀也算），回复 {P1} 点生命,Jeder Abschuss dieser Waffe (auch Abschüsse durch verbundene Plugins) heilt {P1} LP
+WeaponUpgrade,14201,Name,AV-02α 液压锚架,AV-02α Hydraulische Stütze
+WeaponUpgrade,14201,Description,开火时实际移速不超过 {P1} 米/秒，本次产热 ×{P2%},"Beim Feuern ist das Bewegungstempo auf {P1} m/s begrenzt, und die Hitze dieses Schusses beträgt ×{P2%}"
+WeaponUpgrade,14202,Name,AV-02β 涡轮供弹,AV-02β Turbo-Zuführung
+WeaponUpgrade,14202,Description,每连续开火 {P2} 秒，开火间隔 −{P1} 秒，最低 {P3} 秒,"Jede {P2} s Dauerfeuer verkürzt das Schussintervall um {P1} s, bis auf {P3} s"
+WeaponUpgrade,14203,Name,AV-02γ 惯性延射,AV-02γ Trägheitsfeuer
+WeaponUpgrade,14203,Description,进入过载后仍可开火 {P1} 秒，产热照常计入,Nach dem Eintritt in die Überlast kannst du noch {P1} s feuern; die Hitze zählt weiterhin
+WeaponUpgrade,14204,Name,AV-02δ 聚焦压制,AV-02δ Gezielte Niederhaltung
+WeaponUpgrade,14204,Description,连续命中同一目标，后续伤害每次 +{P1%}，{P2} 秒未命中清零,Aufeinanderfolgende Treffer auf dasselbe Ziel erhöhen den Schaden jeweils um +{P1%}; nach {P2} s ohne Treffer wird zurückgesetzt
+WeaponUpgrade,14205,Name,AV-02ε 压制射击,AV-02ε Unterdrückungsfeuer
+WeaponUpgrade,14205,Description,被本枪命中的敌人，{P1} 秒内不能发起新的攻击（精英 {P2} 秒，Boss 不受影响）；已经在进行的动作不受影响,Von dieser Waffe getroffene Gegner können {P1} s lang keine neuen Angriffe beginnen ({P2} s bei Elite; Bosse unberührt); bereits laufende Aktionen werden fortgesetzt
+WeaponUpgrade,14301,Name,AV-03α 追击弹射,AV-03α Abprall-Jagd
+WeaponUpgrade,14301,Description,命中后弹射到 {P1} 米内的另一名敌人，造成 {P2%} 伤害，只弹射一次,"Bei einem Treffer springt das Geschoss auf einen weiteren Gegner im Umkreis von {P1} m über und verursacht {P2%} Schaden, nur einmal"
+WeaponUpgrade,14302,Name,AV-03β 屏息蓄力,AV-03β Atem anhalten
+WeaponUpgrade,14302,Description,可以按住蓄力：每 {P2} 秒伤害 +{P3%}，最多蓄 {P1} 秒，松开才开火,"Halten zum Aufladen: +{P3%} Schaden alle {P2} s, bis zu {P1} s; feuert beim Loslassen"
+WeaponUpgrade,14303,Name,AV-03γ 冷枪,AV-03γ Kaltschuss
+WeaponUpgrade,14303,Description,开火时热量不高于上限的 {P2%}，这发子弹伤害 +{P1%},Feuern bei höchstens {P2%} Hitze gibt diesem Geschoss +{P1%} Schaden
+WeaponUpgrade,14304,Name,AV-03δ 穿甲弹头,AV-03δ Panzerbrecher
+WeaponUpgrade,14304,Description,子弹无视盾卫的护盾，穿过掩体和可破坏物，但不能穿过怪物,"Geschosse ignorieren die Schilde der Schildwachen und durchdringen Deckung und zerstörbare Objekte, aber keine Gegner"
+WeaponUpgrade,14305,Name,AV-03ε 爆裂弹头,AV-03ε Sprengspitze
+WeaponUpgrade,14305,Description,击杀敌人 {P1} 秒后在原地爆炸，半径 {P2} 米，造成这发子弹 {P3%} 的伤害,Getötete Gegner explodieren {P1} s später (Radius {P2} m) mit {P3%} des Schadens dieses Geschosses
+WeaponUpgrade,14401,Name,AV-04α 高热聚能,AV-04α Heißer Fokus
+WeaponUpgrade,14401,Description,开火前热量不低于 {P1} 时，伤害 +{P2%}，产热 ×{P3},"Beträgt die Hitze vor dem Feuern mindestens {P1}, gilt +{P2%} Schaden und Hitze ×{P3}"
+WeaponUpgrade,14402,Name,AV-04β 镜面反射,AV-04β Spiegelreflexion
+WeaponUpgrade,14402,Description,光束遇墙或可破坏物反射 {P1} 次，每次折向最近的敌人（找不到就照常镜面反射）；和反弹模块的次数相加,Der Strahl wird {P1}-mal an Wänden und zerstörbaren Objekten reflektiert und knickt jedes Mal zum nächsten Gegner ab (sonst normale Spiegelung); addiert sich mit dem Abprallmodul
+WeaponUpgrade,14403,Name,AV-04γ 收束散热,AV-04γ Bündeln und Abführen
+WeaponUpgrade,14403,Description,松开开火键时，散去这一次连续照射所产热量的 {P1%},"Beim Loslassen der Feuertaste werden {P1%} der Hitze abgeführt, die dieser Dauerstrahl erzeugt hat"
+WeaponUpgrade,14404,Name,AV-04δ 横扫切割,AV-04δ Schwenkschnitt
+WeaponUpgrade,14404,Description,光束扫到新的敌人时，额外造成一次 {P1%} 伤害的切割（同一个敌人 {P2} 秒内最多一次）,"Streicht der Strahl über einen neuen Gegner, verursacht er einen zusätzlichen Schnitt mit {P1%} Schaden (höchstens einmal pro Gegner alle {P2} s)"
+WeaponUpgrade,14405,Name,AV-04ε 余辉爆发,AV-04ε Nachglüh-Ausbruch
+WeaponUpgrade,14405,Description,松开开火键时，在光束最后命中的位置爆炸，半径 {P1} 米，伤害为连续照射时长（最多 {P2} 秒）内光束伤害的 {P3%},"Beim Loslassen der Feuertaste explodiert der Punkt des letzten Strahltreffers (Radius {P1} m) mit {P3%} des Strahlschadens, der während des Dauerstrahls (bis zu {P2} s) verursacht wurde"
+WeaponUpgrade,14601,Name,AV-06α 完美投掷,AV-06α Perfekter Wurf
+WeaponUpgrade,14601,Description,蓄满后 {P1} 秒内松开为完美投掷：球闪落地即爆，伤害 +{P2%},"Lässt du innerhalb von {P1} s nach voller Aufladung los, ist es ein Perfekter Wurf: Der Kugelblitz explodiert beim Aufprall mit +{P2%} Schaden"
+WeaponUpgrade,14602,Name,AV-06β 近炸引信,AV-06β Näherungszünder
+WeaponUpgrade,14602,Description,球闪飞行中离敌人不到 {P1} 米就提前爆开（飞出 {P2} 米后生效），提前爆开时爆炸半径 +{P3%},"Kommt der Kugelblitz im Flug näher als {P1} m an einen Gegner heran, explodiert er früher (wirksam nach {P2} m Flug), mit +{P3%} Explosionsradius"
+WeaponUpgrade,14603,Name,AV-06γ 内爆,AV-06γ Implosion
+WeaponUpgrade,14603,Description,球闪落地后先收缩 {P1} 秒，把范围内的敌人拉近最多 {P2} 米，再爆开（精英、Boss 不受影响）,"Nach dem Aufprall zieht sich der Kugelblitz {P1} s lang zusammen und zieht Gegner in Reichweite bis zu {P2} m näher heran, dann explodiert er (Elite und Boss unberührt)"
+WeaponUpgrade,14604,Name,AV-06δ 预装填,AV-06δ Vorladung
+WeaponUpgrade,14604,Description,开火间隔里也可以开始蓄力，投出仍要等间隔结束；在间隔里开始蓄力的那一投，产热 ×{P1%},"Du kannst schon im Schussintervall mit dem Aufladen beginnen; der Wurf wartet trotzdem auf das Ende des Intervalls, und ein früh aufgeladener Wurf erzeugt {P1%} Hitze"
+WeaponUpgrade,14605,Name,AV-06ε 级联爆破,AV-06ε Kaskadenexplosion
+WeaponUpgrade,14605,Description,每颗球闪连续爆开 {P1} 次，间隔 {P2} 秒，每次 {P3%} 伤害,"Jeder Kugelblitz explodiert {P1}-mal hintereinander, im Abstand von {P2} s, mit je {P3%} Schaden"
+WeaponUpgrade,14701,Name,AV-07α 殉爆引信,AV-07α Mitreißzünder
+WeaponUpgrade,14701,Description,地雷爆炸时，{P1} 米内其他已生效的地雷一起引爆：爆炸范围里有敌人的就地炸，没有的聚到这颗雷的位置炸,"Explodiert eine Mine, detonieren auch andere scharfe Minen im Umkreis von {P1} m: Minen mit Gegnern in ihrem Sprengradius explodieren an Ort und Stelle, die übrigen sammeln sich bei dieser Mine und explodieren dort"
+WeaponUpgrade,14702,Name,AV-07β 爬行雷,AV-07β Kriechmine
+WeaponUpgrade,14702,Description,地雷生效后以 {P1} 米/秒向 {P2} 米内最近的敌人爬去，进入触发范围就引爆,"Scharfe Minen kriechen mit {P1} m/s auf den nächsten Gegner im Umkreis von {P2} m zu und detonieren, sobald er in Auslösereichweite kommt"
+WeaponUpgrade,14703,Name,AV-07γ 行军布雷,AV-07γ Marsch-Minenleger
+WeaponUpgrade,14703,Description,按住开火键时，每移动 {P1} 米额外布设一颗地雷（不受开火间隔限制，产热 ×{P2%}）,Bei gehaltener Feuertaste wird alle {P1} m Bewegung eine zusätzliche Mine gelegt (ohne Schussintervall; Hitze ×{P2%})
+WeaponUpgrade,14704,Name,AV-07δ 绊线,AV-07δ Stolperdraht
+WeaponUpgrade,14704,Description,相邻布设的两颗地雷（{P1} 米内）之间连一条绊线，敌人穿过线时两颗雷都在穿线处引爆,"Zwischen zwei nebeneinander gelegten Minen (im Umkreis von {P1} m) wird ein Stolperdraht gespannt; quert ein Gegner ihn, detonieren beide Minen an der Querungsstelle"
+WeaponUpgrade,14705,Name,AV-07ε 重装雷,AV-07ε Schwere Mine
+WeaponUpgrade,14705,Description,地雷生效后越埋越重：每多等 {P1} 秒长一层，爆炸半径 +{P2%}、伤害 +{P3%}，最多 {P4} 层,"Vergrabene Minen werden immer schwerer: alle {P1} s nach dem Scharfwerden erhalten sie eine Schicht, +{P2%} Explosionsradius und +{P3%} Schaden, bis zu {P4} Schichten"
+WeaponUpgrade,14801,Name,AV-08α 回响,AV-08α Echo
+WeaponUpgrade,14801,Description,光环扩散完后，在原地再扩散一道，伤害 {P1%},"Nachdem sich der Ring ausgebreitet hat, breitet sich vom selben Punkt ein weiterer Ring mit {P1%} Schaden aus"
+WeaponUpgrade,14802,Name,AV-08β 消弹,AV-08β Geschosslöschung
+WeaponUpgrade,14802,Description,光环扩散时，抹掉扫到的敌方子弹（Boss 的子弹不受影响），每抹掉一颗就向最近的敌人反射一发，伤害是光环的 {P1%},"Der sich ausbreitende Ring löscht gegnerische Geschosse, die er streift (Boss-Geschosse unberührt); jedes gelöschte Geschoss wird mit {P1%} des Ringschadens auf den nächsten Gegner zurückgeworfen"
+WeaponUpgrade,14803,Name,AV-08γ 受击反震,AV-08γ Vergeltung
+WeaponUpgrade,14803,Description,被击中时，免费释放一次光环（不产热、不受开火间隔限制），冷却 {P1} 秒,"Wirst du getroffen, setzt du kostenlos einen Ring frei (keine Hitze, ohne Schussintervall); Abklingzeit {P1} s"
+WeaponUpgrade,14804,Name,AV-08δ 冷却光环,AV-08δ Kältering
+WeaponUpgrade,14804,Description,命中的敌人移速 −{P1%}，持续 {P2} 秒,Getroffene Gegner verlieren {P1%} Bewegungstempo für {P2} s
+WeaponUpgrade,14805,Name,AV-08ε 共振,AV-08ε Resonanz
+WeaponUpgrade,14805,Description,每命中 1 名敌人，下次开火间隔缩短 {P1} 秒，每次开火最多缩短 {P2} 秒,"Jeder getroffene Gegner verkürzt das nächste Schussintervall um {P1} s, bis zu {P2} s pro Schuss"
+WeaponUpgrade,14901,Name,AV-09α 尾弹增幅,AV-09α Endschuss-Plus
+WeaponUpgrade,14901,Description,每轮连发的最后一发伤害 +{P1%},Der letzte Schuss jeder Salve verursacht +{P1%} Schaden
+WeaponUpgrade,14902,Name,AV-09β 并排装填,AV-09β Nebeneinander-Ladung
+WeaponUpgrade,14902,Description,连发的几发同时射出，左右各隔 {P1} 米，朝准星收拢；目标被前一发打死时，其余几发转去打 {P2} 米内的下一个敌人,"Die Schüsse einer Salve werden gleichzeitig abgefeuert, mit {P1} m Abstand zu beiden Seiten, und laufen auf das Fadenkreuz zu; stirbt das Ziel vorher, schwenken die übrigen auf den nächsten Gegner im Umkreis von {P2} m"
+WeaponUpgrade,14903,Name,AV-09γ 连击追射,AV-09γ Kombo-Nachsetzer
+WeaponUpgrade,14903,Description,同一轮三发全部命中同一个目标时，立即追加一轮点射，每发 {P1%} 伤害（不产热，不再触发）,"Treffen alle drei Schüsse einer Salve dasselbe Ziel, folgt sofort eine Bonus-Salve mit {P1%} Schaden pro Schuss (keine Hitze, löst nicht erneut aus)"
+WeaponUpgrade,14904,Name,AV-09δ 分火,AV-09δ Feuerteilung
+WeaponUpgrade,14904,Description,第 2、3 发各射向光标附近 {P1} 米内、本轮还没选过的最近的另一个敌人,"Schuss 2 und 3 fliegen jeweils auf den nächsten anderen Gegner im Umkreis von {P1} m um den Cursor, der in dieser Salve noch nicht anvisiert wurde"
+WeaponUpgrade,14905,Name,AV-09ε 速射机构,AV-09ε Schnellmechanik
+WeaponUpgrade,14905,Description,开火间隔 {P1} 秒，每轮产热 ×{P2%},"Schussintervall {P1} s, Hitze pro Salve ×{P2%}"
+WeaponUpgrade,15001,Name,AV-10α 热浪增压,AV-10α Hitzeschub
+WeaponUpgrade,15001,Description,扇形半径随当前热量增加：热量从 0 到上限，半径 +0% 到 +{P1%},Der Fächerradius wächst mit der aktuellen Hitze: +0 % bei null Hitze bis +{P1%} bei voller Hitze
+WeaponUpgrade,15002,Name,AV-10β 贴身炙烤,AV-10β Nahbereichs-Röstung
+WeaponUpgrade,15002,Description,离角色越近伤害越高：从扇形边缘到贴身，这一跳的伤害从 +0% 涨到 +{P1%},"Je näher das Ziel, desto heißer: Vom Rand des Kegels bis zum Nahbereich steigt der Schaden dieses Takts von +0 % auf +{P1%}"
+WeaponUpgrade,15003,Name,AV-10γ 聚焰喷嘴,AV-10γ Bündeldüse
+WeaponUpgrade,15003,Description,夹角变成 {P1%}，半径变成 {P2%}，每跳伤害变成 {P3%}：宽扇变成窄长的火舌,"Der Winkel wird zu {P1%}, der Radius zu {P2%}, der Schaden pro Takt zu {P3%}: Ein breiter Fächer wird zu einer schmalen Flammenzunge"
+WeaponUpgrade,15004,Name,AV-10δ 密焰节流,AV-10δ Flammendichte-Drossel
+WeaponUpgrade,15004,Description,一跳同时命中 {P1} 个敌人时，这一跳的产热减半；{P2} 个及以上时不产热,"Trifft ein Takt gleichzeitig {P1} Gegner, erzeugt dieser Takt nur die halbe Hitze; ab {P2} Gegnern gar keine"
+WeaponUpgrade,15005,Name,AV-10ε 过载喷发,AV-10ε Überlast-Ausbruch
+WeaponUpgrade,15005,Description,进入过载的瞬间向四周喷出一圈火环：半径等于此刻的扇形半径，伤害是 {P1} 跳火焰的伤害，击退 {P2} 米,"Beim Eintritt in die Überlast bricht ein Feuerring um dich aus: Radius gleich dem aktuellen Fächerradius, Schaden gleich {P1} Takten Flamme, Rückstoß {P2} m"

@@ -1,0 +1,202 @@
+﻿File,Path,zh,en
+string,string,string,string
+工具数据文件（Tools/ 下，不带 .json）,要翻译的那个字段在 JSON 里的位置，用点连起来（solids.wall.name）；哪些位置要翻写在代码的 TOOL_TEXT 里,翻译时的中文原文：JSON 里的中文改了以后对不上，校验报“译文过期”，先显示中文；改好译文后把这里也改成新的中文,英文译文；空着时显示中文
+Tools/Maps,solids.wall.name,墙,Wall
+Tools/Maps,solids.pillar.name,承重柱,Support Pillar
+Tools/Maps,solids.column.name,培养柱,Incubation Pillar
+Tools/Maps,solids.hexcolumn.name,六角培养柱,Hex Incubation Pillar
+Tools/Maps,solids.block.name,石台,Stone Platform
+Tools/Maps,solids.machine.name,设备,Machinery
+Tools/Maps,solids.disassembly_bench.name,拆解台,Disassembly Bench
+Tools/Maps,solids.cargo_shell.name,机体外壳,Mech Shell
+Tools/Maps,solids.cargo_crate.name,军用箱,Military Crate
+Tools/Maps,solids.belt_gate.name,传送带开口,Belt Opening
+Tools/Maps,solids.belt_station.name,炮台工位架,Gun Station Frame
+Tools/Maps,solids.crane_hook.name,吊钩,Crane Hook
+Tools/Maps,solids.lamp_fixture.name,顶灯灯具,Ceiling Lamp
+Tools/Maps,solids.rack_mech.name,机体挂架,Mech Rack
+Tools/Maps,solids.pipe_pile.name,塌落的管道堆,Collapsed Pipes
+Tools/Maps,solids.pipe_column.name,管道立柱,Pipe Column
+Tools/Maps,solids.valve.name,阀门,Valve
+Tools/Maps,solids.hive_pillar.name,巢柱,Hive Pillar
+Tools/Maps,solids.spore_pod.name,孢囊,Spore Pod
+Tools/Maps,solids.pump.name,大水泵,Large Pump
+Tools/Maps,solids.console.name,控制台,Control Desk
+Tools/Maps,solids.cooling_unit.name,冷却装置,Cooling Unit
+Tools/Maps,solids.moonpool_gantry.name,月池吊架,Moon Pool Gantry
+Tools/Maps,solids.sandbag.name,沙袋,Sandbags
+Tools/Maps,solids.relay.name,中继,Relay
+Tools/Maps,solids.bunker_ruin.name,塌了一半的掩体,Ruined Bunker
+Tools/Maps,solids.stakes.name,木桩和铁丝网,Stakes and Wire
+Tools/Maps,solids.turret_gun.name,炮塔炮身,Turret Gun
+Tools/Maps,solids.wreck_mech_fallen.name,倒下的机体,Fallen Mech
+Tools/Maps,solids.wreck_mech_torso.name,机体躯干,Mech Torso
+Tools/Maps,solids.wreck_mech_head.name,机体头部,Mech Head
+Tools/Maps,solids.wreck_mech_limb.name,机体断肢,Mech Limb
+Tools/Maps,solids.wreck_gun.name,炮管残骸,Gun Wreck
+Tools/Maps,solids.wreck_vehicle.name,车辆残骸,Vehicle Wreck
+Tools/Maps,solids.fortress_wall.name,要塞残墙,Fortress Ruin Wall
+Tools/Maps,solids.hexcell.name,六角墙块,Hex Wall Block
+Tools/Maps,solids.hexcover.name,六角掩体块,Hex Cover Block
+Tools/Maps,solids.wall.desc,任意大小的墙：挡路、挡子弹和射线，打不坏,"Wall of any size: blocks movement, bullets and beams; indestructible"
+Tools/Maps,solids.pillar.desc,应急掩体；把冲锋的怪物引过来，撞上会晕,Emergency cover; lure charging enemies into it and they get stunned
+Tools/Maps,solids.column.desc,挡视线的粗柱子：怪物会躲在后面，玩家也能借它卡视线,"Thick pillar that blocks line of sight: enemies hide behind it, and so can the player"
+Tools/Maps,solids.hexcolumn.desc,和地面六角格同形的培养柱（孵化温室）：挡视线的粗柱子，怪物会躲在后面。碰撞范围比画出来的六边形略小,"Incubation pillar shaped like the hex floor tiles (Hatchery Greenhouse): a thick pillar that blocks line of sight, enemies hide behind it. Its collision is slightly smaller than the drawn hexagon"
+Tools/Maps,solids.block.desc,场地中央的大块阻挡：围出环路，切断两侧的射线,Large central obstacle: forms a loop and cuts line of fire between the two sides
+Tools/Maps,solids.machine.desc,分割通道的固定设备,Fixed machinery that divides corridors
+Tools/Maps,solids.disassembly_bench.desc,流水线：把人类机体拆开的工作台（第 1 关回火醒来的地方）（老八，新五站贴图第一批）,Assembly line: workbench where human mechs are taken apart (where Temper wakes in level 1) (Laoba; new-station textures batch 1)
+Tools/Maps,solids.cargo_shell.desc,流水线：传送带上被拆下的人类机体外壳（老八，新五站贴图第一批）,Assembly line: human mech shell stripped off on the belt (Laoba; new-station textures batch 1)
+Tools/Maps,solids.cargo_crate.desc,流水线：传送带上的军用箱（老八，新五站贴图第一批）,Assembly line: military crate on the belt (Laoba; new-station textures batch 1)
+Tools/Maps,solids.belt_gate.desc,流水线：传送带穿墙的开口，玩家过不去的栅栏（老八，新五站贴图第一批）,Assembly line: where the belt passes through the wall; a grate the player cannot pass (Laoba; new-station textures batch 1)
+Tools/Maps,solids.belt_station.desc,流水线：卡在传送带上的炮台工位架（老八，新五站贴图第一批）,Assembly line: gun station frame clamped onto the belt (Laoba; new-station textures batch 1)
+Tools/Maps,solids.crane_hook.desc,流水线：传送带上方的吊钩（样板里先当矮物件摆出来看图）（老八，新五站贴图第一批）,Assembly line: crane hook above the belt (placed as a low object in the sample to view the art) (Laoba; new-station textures batch 1)
+Tools/Maps,solids.lamp_fixture.desc,流水线：顶灯灯具（样板里先当矮物件摆出来看图）（老八，新五站贴图第一批）,Assembly line: ceiling lamp fixture (placed as a low object in the sample to view the art) (Laoba; new-station textures batch 1)
+Tools/Maps,solids.rack_mech.desc,流水线：挂着待拆人类机体的架子（老八，新五站贴图第一批）,Assembly line: rack holding human mechs waiting to be stripped (Laoba; new-station textures batch 1)
+Tools/Maps,solids.pipe_pile.desc,下水道：塌下来的管道堆，挡路、收窄通道（老八，新五站贴图第一批）,Sewer: pile of collapsed pipes that blocks and narrows passages (Laoba; new-station textures batch 1)
+Tools/Maps,solids.pipe_column.desc,下水道：挡视线的管道立柱（老八，新五站贴图第一批）,Sewer: pipe column that blocks line of sight (Laoba; new-station textures batch 1)
+Tools/Maps,solids.valve.desc,下水道：人类的老式手动阀（老八，新五站贴图第一批）,Sewer: old human hand-operated valve (Laoba; new-station textures batch 1)
+Tools/Maps,solids.hive_pillar.desc,巢：挡视线的巢柱（老八，新五站贴图第一批）,Hive: pillar that blocks line of sight (Laoba; new-station textures batch 1)
+Tools/Maps,solids.spore_pod.desc,巢：孢囊（样板里先当物件摆出来看图）（老八，新五站贴图第一批）,Hive: spore pod (placed as an object in the sample to view the art) (Laoba; new-station textures batch 1)
+Tools/Maps,solids.pump.desc,海底：人类的大水泵（老八，新五站贴图第一批）,Undersea base: large human water pump (Laoba; new-station textures batch 1)
+Tools/Maps,solids.console.desc,海底：长条的控制台（老八，新五站贴图第一批）,Undersea base: long control desk (Laoba; new-station textures batch 1)
+Tools/Maps,solids.cooling_unit.desc,海底：冷却装置（老八，新五站贴图第一批）,Undersea base: cooling unit (Laoba; new-station textures batch 1)
+Tools/Maps,solids.moonpool_gantry.desc,海底：月池上的吊架（老八，新五站贴图第一批）,Undersea base: gantry over the moon pool (Laoba; new-station textures batch 1)
+Tools/Maps,solids.sandbag.desc,战场：沙袋（老八，新五站贴图第一批）,Battlefield: sandbags (Laoba; new-station textures batch 1)
+Tools/Maps,solids.relay.desc,战场：炮塔的供电中继（老八，新五站贴图第一批）,Battlefield: power relay for turrets (Laoba; new-station textures batch 1)
+Tools/Maps,solids.bunker_ruin.desc,战场：塌了一半的掩体（老八，新五站贴图第一批）,Battlefield: half-collapsed bunker (Laoba; new-station textures batch 1)
+Tools/Maps,solids.stakes.desc,战场：木桩和铁丝网（老八，新五站贴图第一批）,Battlefield: wooden stakes and barbed wire (Laoba; new-station textures batch 1)
+Tools/Maps,solids.turret_gun.desc,战场：炮塔会转的炮身（样板里单独摆出来看图，正式由炮塔的画法叠在底座上）（老八，新五站贴图第一批）,Battlefield: rotating turret gun (shown alone in the sample; in play it is drawn over the turret base) (Laoba; new-station textures batch 1)
+Tools/Maps,solids.wreck_mech_fallen.desc,战场：倒下的人类军机体残骸（老八，新五站贴图第一批）,Battlefield: wreck of a fallen human army mech (Laoba; new-station textures batch 1)
+Tools/Maps,solids.wreck_mech_torso.desc,战场：人类军机体的躯干残骸（老八，新五站贴图第一批）,Battlefield: wrecked human army mech torso (Laoba; new-station textures batch 1)
+Tools/Maps,solids.wreck_mech_head.desc,战场：人类军机体的头部残骸（老八，新五站贴图第一批）,Battlefield: wrecked human army mech head (Laoba; new-station textures batch 1)
+Tools/Maps,solids.wreck_mech_limb.desc,战场：人类军机体的断臂、断腿（老八，新五站贴图第一批）,Battlefield: severed human army mech arm or leg (Laoba; new-station textures batch 1)
+Tools/Maps,solids.wreck_gun.desc,战场：炮管和武器残骸（老八，新五站贴图第一批）,Battlefield: wrecked gun barrels and weapons (Laoba; new-station textures batch 1)
+Tools/Maps,solids.wreck_vehicle.desc,战场：烧毁的车辆（老八，新五站贴图第一批）,Battlefield: burnt-out vehicle (Laoba; new-station textures batch 1)
+Tools/Maps,solids.fortress_wall.desc,核心：人类要塞的残墙（老八，新五站贴图第一批）,Core: ruined wall of the human fortress (Laoba; new-station textures batch 1)
+Tools/Maps,solids.hexcell.desc,六角场景的墙：一格一块，挡路、挡子弹和视线，打不坏（下水道三关）,"Wall of a hex scene: one block per cell; blocks movement, bullets and sight; indestructible (sewer levels)"
+Tools/Maps,solids.hexcover.desc,六角场景的掩体和巢柱：一格一块，7 格或 3 格一簇，挡路、挡子弹和视线，打不坏（下水道三关）,"Cover and hive pillars of a hex scene: one block per cell, in clusters of 7 or 3; blocks movement, bullets and sight; indestructible (sewer levels)"
+Tools/Maps,objects.shelf.name,货架,Shelf
+Tools/Maps,objects.crate.name,木箱,Crate
+Tools/Maps,objects.cart.name,推车,Cart
+Tools/Maps,objects.barrel.name,爆燃桶,Fuel Barrel
+Tools/Maps,objects.cover.name,低矮掩体,Low Cover
+Tools/Maps,objects.pillar_weak.name,朽坏的承重柱,Rotten Support Pillar
+Tools/Maps,objects.coolant_tower.name,冷却塔,Cooling Tower
+Tools/Maps,objects.turret.name,炮塔,Turret
+Tools/Maps,objects.turret_wreck.name,炮塔残骸,Turret Wreck
+Tools/Maps,objects.charge.name,炸药,Explosive Charge
+Tools/Maps,objects.powercart.name,供能车,Power Cart
+Tools/Maps,objects.barricade.name,路障,Barricade
+Tools/Maps,objects.spore_mine.name,孢囊雷,Spore Mine
+Tools/Maps,objects.hive_wall.name,巢壁,Hive Wall
+Tools/Maps,objects.coolant_tank.name,冷却罐,Coolant Tank
+Tools/Maps,objects.pylon_coil.name,桩线圈,Pylon Coil
+Tools/Maps,objects.turret_fortress.name,要塞炮塔,Fortress Turret
+Tools/Maps,objects.shelf.desc,固定的掩体：挡子弹和射线，会被打坏、被冲锋撞碎,Fixed cover: blocks bullets and beams; can be shot apart or smashed by charges
+Tools/Maps,objects.crate.desc,可以推动的掩体：被击退和爆炸推走，也会被打坏,Pushable cover: knocked away by knockback and explosions; can be shot apart
+Tools/Maps,objects.cart.desc,可以推动的长掩体：推去堵住射界,Long pushable cover: push it to block a line of fire
+Tools/Maps,objects.barrel.desc,爆燃桶：被打爆时炸伤周围的怪物，不伤玩家,"Fuel barrel: when shot apart it damages nearby enemies, not the player"
+Tools/Maps,objects.cover.desc,低矮的固定掩体,Low fixed cover
+Tools/Maps,objects.pillar_weak.desc,承重柱换成了会被打坏、被冲锋撞碎的版本：挡子弹和射线，但撑不住拆解者,"A support pillar that can be shot apart or smashed by charges: blocks bullets and beams, but can't withstand the Wrecker"
+Tools/Maps,objects.coolant_tower.desc,冷却塔：挡子弹、光束和冲击环，周围是冷却区；玩家打不坏，会被 Boss 打坏,"Cooling tower: blocks bullets, beams and shockwaves, with a cooling zone around it; the player can't destroy it, the Boss can"
+Tools/Maps,objects.turret.desc,人类军的旧炮塔：休眠时灰暗、不掉耐久；充能后打射程内看得到的最近的机器（正在打它的优先）；玩家打不坏，怪物能打坏，坏了留下残骸（D228 通用规则 7）,"Old human-army turret: dark and undamageable while dormant; once charged it shoots the nearest visible machine in range (ones attacking it first); the player can't break it, machines can, and it leaves a wreck"
+Tools/Maps,objects.turret_wreck.desc,炮塔被打坏后留下的残骸：照样挡路和子弹，不再开火,"What is left of a destroyed turret: still blocks movement and bullets, no longer fires"
+Tools/Maps,objects.charge.desc,拆塔者贴在炮塔脚下的炸药包：倒计时炸开，炸掉炮塔三分之一；玩家能把它打掉（100 点，不乘层倍率）,"A charge the sapper plants at a turret's base: blows after a countdown, taking a third off the turret; the player can shoot it off (100 HP, not scaled by layer)"
+Tools/Maps,objects.powercart.desc,人类军的供能车：玩家在旁边才沿轨道走，旁边有怪就停，路障挡住就停；打不坏。和同名的轨道放在一起,"Human-army power cart: moves along its rail only with the player beside it, stops when machines are near or a roadblock is in the way; can't be destroyed. Place it with the rail of the same name"
+Tools/Maps,objects.barricade.desc,人类军的路障（残骸堆、沙袋和铁丝网）：挡在轨道上，挡路、挡子弹，推不动；打碎了车才能过（生命 400，初值）,"Human-army barricade (wreckage, sandbags and wire): sits on the rail, blocks movement and bullets, can't be pushed; break it before the cart can pass (400 HP, first-pass value)"
+Tools/Maps,objects.spore_mine.desc,孢囊雷：被打爆时炸伤周围 2.5 米的怪物，不伤玩家；炸过 12 秒后原地长回来（初值）。第 6 关一阶段只有玩家打得爆；二阶段变成三子座的（hostile：玩家走进 2 米，1 秒后炸，伤玩家 10，D357）,"Spore mine: when shot open it hurts monsters within 2.5 meters but not you; it grows back in place 12 seconds later (initial value). On level 6, phase one only your shots can pop it; in phase two it belongs to Trinity (hostile: walk within 2 meters and it bursts 1 second later, dealing 10 to you, D357)"
+Tools/Maps,objects.hive_wall.desc,第 6 关巢心室的墙：一格一块，挡路、挡子弹和视线，玩家打不坏；三子座进入第二阶段（蜕壳）时整圈消失,"Wall of the level 6 hive chamber: one block per cell; blocks movement, bullets and sight; the player cannot break it; the whole ring disappears when Trinity enters phase 2 (molting)"
+Tools/Maps,objects.coolant_tank.desc,冷却罐（第 13 关，CLOSEDAI 二阶段放在每个冷区旁边）：挡子弹；它挂在冷却装置上吸冷时打爆，冷却液把它冻住；12 秒后长回来,Coolant tank (level 13; CLOSEDAI places one beside each cold zone in phase 2): blocks shots; burst it while CLOSEDAI is siphoning the cooler and the coolant freezes it; regrows after 12 s
+Tools/Maps,objects.pylon_coil.desc,干扰桩的线圈（第 13 关，CLOSEDAI 三阶段插在每根桩脚下）：挡子弹；它用这根桩夺塔时打爆，炮塔马上回来；12 秒后长回来,Pylon coil (level 13; one at the foot of each pylon in CLOSEDAI phase 3): blocks shots; burst it while that pylon holds a seized turret and the turret comes right back; regrows after 12 s
+Tools/Maps,objects.turret_fortress.desc,要塞的炮塔（第 13 关）：和炮塔一样，只是射程 18 米——三座在大厅的三个角上，离中心约 16 米，普通炮塔的 12 米打不到中心的 CLOSEDAI（进爷 12-05）,Fortress turret (level 13): same as a turret but with an 18 m range; the three sit in the hall corners about 16 m from the center where a normal 12 m turret cannot reach CLOSEDAI
+Tools/Maps,triggers.spawn.name,刷怪口,Spawn Point
+Tools/Maps,triggers.exit.name,入口,Gate
+Tools/Maps,triggers.dummy.name,测试靶位,Dummy Spot
+Tools/Maps,triggers.coolant.name,冷却池,Cooling Pool
+Tools/Maps,triggers.furnace.name,过热炉,Overheating Furnace
+Tools/Maps,triggers.steam.name,蒸汽口,Steam Vent
+Tools/Maps,triggers.boost.name,加速带,Speed Strip
+Tools/Maps,triggers.burner.name,净化喷口,Purge Vent
+Tools/Maps,triggers.jam.name,干扰带,Jamming Field
+Tools/Maps,triggers.ring.name,占领圈,Capture Ring
+Tools/Maps,triggers.plate.name,压力板,Pressure Plate
+Tools/Maps,triggers.spawn.desc,怪物从这里出现；按波次里写的 Near、Far、Edge 规则选用,"Enemies appear here; chosen by the Near, Far and Edge rules in each wave"
+Tools/Maps,triggers.exit.desc,战斗结束后出现，走进去前往下一关；一个场景只摆 1 个,Appears after the battle; walk in to go to the next stage. Place exactly 1 per scene
+Tools/Maps,triggers.dummy.desc,整备阶段测试靶出现的位置,Where the Target Dummy appears during Loadout
+Tools/Maps,triggers.coolant.desc,冷却池：站在里面散热更快，但移动变慢,"Cooling pool: cool down faster inside, but move slower"
+Tools/Maps,triggers.furnace.desc,过热炉：站在里面产热更快，而且不会自然散热,"Overheating furnace: build Heat faster inside, with no natural cooling"
+Tools/Maps,triggers.steam.desc,蒸汽口：按固定节奏喷发，喷发时伤害里面的所有东西；phase 错开各口的节奏,Steam vent: erupts on a fixed rhythm and damages everything inside; phase offsets each vent's rhythm
+Tools/Maps,triggers.boost.desc,加速带：上面的所有东西移动更快,Speed strip: everything on it moves faster
+Tools/Maps,triggers.burner.desc,平时关着；玩家踩下连着它的压力板后先预警再喷火，对怪物的伤害远高于对玩家。group 相同的喷口一起启动,"Off by default; when the player steps on its linked pressure plate it warns, then spews fire, dealing far more damage to enemies than to the player. Vents with the same group fire together"
+Tools/Maps,triggers.jam.desc,电磁干扰带：走进去插件连接断开（第 10 关断一半，之后全断），武器照常；开火的炮塔脚下没有干扰,"Electromagnetic jamming: plugin links are cut inside (half on level 10, all after), weapons still work; no jamming at the foot of a firing turret"
+Tools/Maps,triggers.ring.desc,占领圈：车进圈后和同名的炮塔一起充能，炮塔开火后守住倒计时（30 秒）,"Capture ring: when the cart enters, the turret of the same name charges; once it fires, hold out for the countdown (30 s)"
+Tools/Maps,triggers.plate.desc,玩家踩上去，启动 link 这一组净化喷口；之后要冷却一会儿,Stepping on it fires the purge vents in its link group; then it needs to cool down
+Tools/Sounds,music.bgm_warehouse.name,废弃仓库,Abandoned Warehouse
+Tools/Sounds,music.bgm_hatchery.name,孵化温室,Hatchery Greenhouse
+Tools/Sounds,music.bgm_atrium.name,环形中庭,Ring Atrium
+Tools/Sounds,music.bgm_workshop.name,冷却车间,Cooling Workshop
+Tools/Sounds,music.bgm_furnace.name,熔炉大厅,Furnace Hall
+Tools/Effects,effects.sparks.title,火花,Sparks
+Tools/Effects,effects.shards.title,碎片,Shards
+Tools/Effects,effects.debris.title,落地残片,Ground Debris
+Tools/Effects,effects.smoke.title,烟,Smoke
+Tools/Effects,effects.halo.title,技能光环,Skill Halo
+Tools/Effects,effects.ring.title,扩散的环,Expanding Ring
+Tools/Effects,effects.steam.title,蒸汽,Steam
+Tools/Effects,effects.flash.title,柔光一闪,Soft Flash
+Tools/Effects,effects.impact.title,命中星芒,Impact Flare
+Tools/Effects,effects.muzzle.title,枪口火舌,Muzzle Flame
+Tools/Effects,effects.shock.title,冲击环,Shock Ring
+Tools/Effects,effects.streak.title,淡出的线,Fading Streak
+Tools/Effects,effects.cracks.title,地面裂纹,Ground Cracks
+Tools/Effects,effects.explosion.title,爆炸,Explosion
+Tools/Effects,effects.muzzle_flash.title,枪口星芒,Muzzle Flare
+Tools/Effects,effects.heat_vent.title,过载排热,Overload Vent
+Tools/Effects,effects.enemy_stomp.title,怪物砸地,Enemy Ground Slam
+Tools/Effects,effects.steam_burst.title,白汽喷发,Steam Burst
+Tools/Effects,effects.electric_burst.title,电弧爆点,Arc Burst
+Tools/Effects,effects.pickup_heal.title,捡到生命,Heal Pickup
+Tools/Effects,effects.pipe_burst.title,高压管爆裂,Pipe Burst
+Tools/Effects,effects.steam_leak.title,断口漏汽,Steam Leak
+Tools/Effects,effects.hrok_steam.title,Hrok 喷汽,Hrok Steam Puff
+Tools/Effects,effects.hrok_smoke.title,Hrok 烟,Hrok Smoke
+Tools/Effects,effects.hrok_quake.title,Hrok 震地,Hrok Ground Slam
+Tools/Effects,effects.motor_blast.title,电机爆炸,Motor Blast
+Tools/Effects,effects.panel_rip.title,警示板撕落,Panel Rip
+Tools/Effects,effects.hydraulic_burst.title,液压管爆开,Hydraulic Burst
+Tools/Effects,effects.oil_drip.title,滴油,Oil Drip
+Tools/Effects,effects.crusher_break.title,粉碎机崩齿,Crusher Break
+Tools/Effects,effects.gantry_collapse.title,龙门塌落,Gantry Collapse
+Tools/Effects,effects.head_land.title,吊车头落地,Head Landing
+Tools/Effects,effects.sparks.group,基础,Basic
+Tools/Effects,effects.shards.group,基础,Basic
+Tools/Effects,effects.debris.group,基础,Basic
+Tools/Effects,effects.smoke.group,基础,Basic
+Tools/Effects,effects.halo.group,基础,Basic
+Tools/Effects,effects.ring.group,基础,Basic
+Tools/Effects,effects.steam.group,基础,Basic
+Tools/Effects,effects.flash.group,基础,Basic
+Tools/Effects,effects.impact.group,基础,Basic
+Tools/Effects,effects.muzzle.group,基础,Basic
+Tools/Effects,effects.shock.group,基础,Basic
+Tools/Effects,effects.streak.group,基础,Basic
+Tools/Effects,effects.cracks.group,基础,Basic
+Tools/Effects,effects.explosion.group,武器,Weapons
+Tools/Effects,effects.muzzle_flash.group,武器,Weapons
+Tools/Effects,effects.heat_vent.group,角色,Player
+Tools/Effects,effects.enemy_stomp.group,怪物,Enemies
+Tools/Effects,effects.steam_burst.group,怪物,Enemies
+Tools/Effects,effects.electric_burst.group,武器,Weapons
+Tools/Effects,effects.pickup_heal.group,角色,Player
+Tools/Effects,effects.pipe_burst.group,Hrok,Hrok
+Tools/Effects,effects.steam_leak.group,Hrok,Hrok
+Tools/Effects,effects.hrok_steam.group,Hrok,Hrok
+Tools/Effects,effects.hrok_smoke.group,Hrok,Hrok
+Tools/Effects,effects.hrok_quake.group,Hrok,Hrok
+Tools/Effects,effects.motor_blast.group,Hrok,Hrok
+Tools/Effects,effects.panel_rip.group,Hrok,Hrok
+Tools/Effects,effects.hydraulic_burst.group,Hrok,Hrok
+Tools/Effects,effects.oil_drip.group,Hrok,Hrok
+Tools/Effects,effects.crusher_break.group,Hrok,Hrok
+Tools/Effects,effects.gantry_collapse.group,Hrok,Hrok
+Tools/Effects,effects.head_land.group,Hrok,Hrok

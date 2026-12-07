@@ -1,0 +1,202 @@
+﻿File,Path,zh,ru
+string,string,string,string
+工具数据文件（Tools/ 下，不带 .json）,要翻译的那个字段在 JSON 里的位置，用点连起来（solids.wall.name）；哪些位置要翻写在代码的 TOOL_TEXT 里,翻译时的中文原文：表里的中文改了以后和这里对不上，校验报“译文过期”，游戏里按退回顺序显示；改好译文后把这里也改成新的中文,"ru 译文：{名字}、{P1%} 原样保留，位置可以挪；按数量变的写 {n, plural, one {…} other {…}}；空着时按退回顺序显示（多数语言先退英文）"
+Tools/Maps,solids.wall.name,墙,Стена
+Tools/Maps,solids.pillar.name,承重柱,Несущая колонна
+Tools/Maps,solids.column.name,培养柱,Инкубационная колонна
+Tools/Maps,solids.hexcolumn.name,六角培养柱,Гексагональная инкубационная колонна
+Tools/Maps,solids.block.name,石台,Каменная плита
+Tools/Maps,solids.machine.name,设备,Оборудование
+Tools/Maps,solids.disassembly_bench.name,拆解台,Разборочный стол
+Tools/Maps,solids.cargo_shell.name,机体外壳,Корпус робота
+Tools/Maps,solids.cargo_crate.name,军用箱,Военный ящик
+Tools/Maps,solids.belt_gate.name,传送带开口,Проём конвейера
+Tools/Maps,solids.belt_station.name,炮台工位架,Рама орудийной станции
+Tools/Maps,solids.crane_hook.name,吊钩,Крюк крана
+Tools/Maps,solids.lamp_fixture.name,顶灯灯具,Потолочный светильник
+Tools/Maps,solids.rack_mech.name,机体挂架,Стойка для роботов
+Tools/Maps,solids.pipe_pile.name,塌落的管道堆,Обрушенные трубы
+Tools/Maps,solids.pipe_column.name,管道立柱,Трубная колонна
+Tools/Maps,solids.valve.name,阀门,Вентиль
+Tools/Maps,solids.hive_pillar.name,巢柱,Колонна улья
+Tools/Maps,solids.spore_pod.name,孢囊,Споровая капсула
+Tools/Maps,solids.pump.name,大水泵,Большой насос
+Tools/Maps,solids.console.name,控制台,Пульт управления
+Tools/Maps,solids.cooling_unit.name,冷却装置,Охлаждающая установка
+Tools/Maps,solids.moonpool_gantry.name,月池吊架,Портал лунного бассейна
+Tools/Maps,solids.sandbag.name,沙袋,Мешки с песком
+Tools/Maps,solids.relay.name,中继,Ретранслятор
+Tools/Maps,solids.bunker_ruin.name,塌了一半的掩体,Полуразрушенное укрытие
+Tools/Maps,solids.stakes.name,木桩和铁丝网,Колья и колючая проволока
+Tools/Maps,solids.turret_gun.name,炮塔炮身,Ствол турели
+Tools/Maps,solids.wreck_mech_fallen.name,倒下的机体,Упавший робот
+Tools/Maps,solids.wreck_mech_torso.name,机体躯干,Торс робота
+Tools/Maps,solids.wreck_mech_head.name,机体头部,Голова робота
+Tools/Maps,solids.wreck_mech_limb.name,机体断肢,Оторванная конечность робота
+Tools/Maps,solids.wreck_gun.name,炮管残骸,Обломки орудия
+Tools/Maps,solids.wreck_vehicle.name,车辆残骸,Обломки техники
+Tools/Maps,solids.fortress_wall.name,要塞残墙,Руины стены крепости
+Tools/Maps,solids.hexcell.name,六角墙块,Гексагональный блок стены
+Tools/Maps,solids.hexcover.name,六角掩体块,Гексагональный блок укрытия
+Tools/Maps,solids.wall.desc,任意大小的墙：挡路、挡子弹和射线，打不坏,"Стена любого размера: блокирует движение, пули и лучи; неразрушима"
+Tools/Maps,solids.pillar.desc,应急掩体；把冲锋的怪物引过来，撞上会晕,"Аварийное укрытие; заманите в него бегущих врагов, и они будут оглушены"
+Tools/Maps,solids.column.desc,挡视线的粗柱子：怪物会躲在后面，玩家也能借它卡视线,"Толстая колонна, закрывающая обзор: за ней прячутся враги, и вы тоже можете укрыться"
+Tools/Maps,solids.hexcolumn.desc,和地面六角格同形的培养柱（孵化温室）：挡视线的粗柱子，怪物会躲在后面。碰撞范围比画出来的六边形略小,"Инкубационная колонна формы гексагональных плиток пола (Инкубаторная теплица): толстая колонна, закрывающая обзор; враги прячутся за ней. Зона столкновения чуть меньше нарисованного шестиугольника"
+Tools/Maps,solids.block.desc,场地中央的大块阻挡：围出环路，切断两侧的射线,Крупная преграда в центре площадки: образует кольцо и перерезает линию огня между сторонами
+Tools/Maps,solids.machine.desc,分割通道的固定设备,"Стационарное оборудование, разделяющее проходы"
+Tools/Maps,solids.disassembly_bench.desc,流水线：把人类机体拆开的工作台（第 1 关回火醒来的地方）（老八，新五站贴图第一批）,"Конвейер: стол, на котором разбирают человеческих роботов (здесь просыпается Темпер на 1-м этапе) (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.cargo_shell.desc,流水线：传送带上被拆下的人类机体外壳（老八，新五站贴图第一批）,"Конвейер: снятый корпус человеческого робота на ленте (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.cargo_crate.desc,流水线：传送带上的军用箱（老八，新五站贴图第一批）,"Конвейер: военный ящик на ленте (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.belt_gate.desc,流水线：传送带穿墙的开口，玩家过不去的栅栏（老八，新五站贴图第一批）,"Конвейер: проём, где лента проходит сквозь стену; решётка, через которую игрок не пройдёт (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.belt_station.desc,流水线：卡在传送带上的炮台工位架（老八，新五站贴图第一批）,"Конвейер: рама орудийной станции, зажатая на ленте (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.crane_hook.desc,流水线：传送带上方的吊钩（样板里先当矮物件摆出来看图）（老八，新五站贴图第一批）,"Конвейер: крюк крана над лентой (в образце пока низкий объект, чтобы оценить графику) (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.lamp_fixture.desc,流水线：顶灯灯具（样板里先当矮物件摆出来看图）（老八，新五站贴图第一批）,"Конвейер: потолочный светильник (в образце пока низкий объект, чтобы оценить графику) (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.rack_mech.desc,流水线：挂着待拆人类机体的架子（老八，新五站贴图第一批）,"Конвейер: стойка с человеческими роботами, ожидающими разборки (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.pipe_pile.desc,下水道：塌下来的管道堆，挡路、收窄通道（老八，新五站贴图第一批）,"Канализация: груда обрушенных труб, блокирует путь и сужает проход (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.pipe_column.desc,下水道：挡视线的管道立柱（老八，新五站贴图第一批）,"Канализация: трубная колонна, закрывает обзор (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.valve.desc,下水道：人类的老式手动阀（老八，新五站贴图第一批）,"Канализация: старый ручной вентиль людей (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.hive_pillar.desc,巢：挡视线的巢柱（老八，新五站贴图第一批）,"Улей: колонна улья, закрывает обзор (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.spore_pod.desc,巢：孢囊（样板里先当物件摆出来看图）（老八，新五站贴图第一批）,"Улей: споровая капсула (в образце пока обычный объект, чтобы оценить графику) (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.pump.desc,海底：人类的大水泵（老八，新五站贴图第一批）,"Морское дно: большой человеческий насос (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.console.desc,海底：长条的控制台（老八，新五站贴图第一批）,"Морское дно: длинный пульт управления (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.cooling_unit.desc,海底：冷却装置（老八，新五站贴图第一批）,"Морское дно: охлаждающая установка (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.moonpool_gantry.desc,海底：月池上的吊架（老八，新五站贴图第一批）,"Морское дно: портал над лунным бассейном (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.sandbag.desc,战场：沙袋（老八，新五站贴图第一批）,"Поле боя: мешки с песком (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.relay.desc,战场：炮塔的供电中继（老八，新五站贴图第一批）,"Поле боя: ретранслятор питания для турелей (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.bunker_ruin.desc,战场：塌了一半的掩体（老八，新五站贴图第一批）,"Поле боя: наполовину обрушенное укрытие (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.stakes.desc,战场：木桩和铁丝网（老八，新五站贴图第一批）,"Поле боя: колья и колючая проволока (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.turret_gun.desc,战场：炮塔会转的炮身（样板里单独摆出来看图，正式由炮塔的画法叠在底座上）（老八，新五站贴图第一批）,"Поле боя: вращающийся ствол турели (в образце показан отдельно; в игре рисуется поверх основания турели) (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.wreck_mech_fallen.desc,战场：倒下的人类军机体残骸（老八，新五站贴图第一批）,"Поле боя: обломки упавшего робота человеческой армии (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.wreck_mech_torso.desc,战场：人类军机体的躯干残骸（老八，新五站贴图第一批）,"Поле боя: обломки торса робота человеческой армии (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.wreck_mech_head.desc,战场：人类军机体的头部残骸（老八，新五站贴图第一批）,"Поле боя: обломки головы робота человеческой армии (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.wreck_mech_limb.desc,战场：人类军机体的断臂、断腿（老八，新五站贴图第一批）,"Поле боя: оторванная рука или нога робота человеческой армии (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.wreck_gun.desc,战场：炮管和武器残骸（老八，新五站贴图第一批）,"Поле боя: обломки стволов и оружия (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.wreck_vehicle.desc,战场：烧毁的车辆（老八，新五站贴图第一批）,"Поле боя: сгоревшая техника (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.fortress_wall.desc,核心：人类要塞的残墙（老八，新五站贴图第一批）,"Ядро: руины стены человеческой крепости (Лаоба, текстуры новых станций, партия 1)"
+Tools/Maps,solids.hexcell.desc,六角场景的墙：一格一块，挡路、挡子弹和视线，打不坏（下水道三关）,"Стена гексагональной сцены: по блоку на ячейку; блокирует движение, пули и обзор; неразрушима (три этапа канализации)"
+Tools/Maps,solids.hexcover.desc,六角场景的掩体和巢柱：一格一块，7 格或 3 格一簇，挡路、挡子弹和视线，打不坏（下水道三关）,"Укрытия и колонны улья гексагональной сцены: по блоку на ячейку, группами по 7 или 3; блокируют движение, пули и обзор; неразрушимы (три этапа канализации)"
+Tools/Maps,objects.shelf.name,货架,Стеллаж
+Tools/Maps,objects.crate.name,木箱,Ящик
+Tools/Maps,objects.cart.name,推车,Тележка
+Tools/Maps,objects.barrel.name,爆燃桶,Взрывоопасная бочка
+Tools/Maps,objects.cover.name,低矮掩体,Низкое укрытие
+Tools/Maps,objects.pillar_weak.name,朽坏的承重柱,Гнилая несущая колонна
+Tools/Maps,objects.coolant_tower.name,冷却塔,Градирня
+Tools/Maps,objects.turret.name,炮塔,Турель
+Tools/Maps,objects.turret_wreck.name,炮塔残骸,Обломки турели
+Tools/Maps,objects.charge.name,炸药,Взрывчатка
+Tools/Maps,objects.powercart.name,供能车,Энерготележка
+Tools/Maps,objects.barricade.name,路障,Заграждение
+Tools/Maps,objects.spore_mine.name,孢囊雷,Споровая мина
+Tools/Maps,objects.hive_wall.name,巢壁,Стена улья
+Tools/Maps,objects.coolant_tank.name,冷却罐,Бак охладителя
+Tools/Maps,objects.pylon_coil.name,桩线圈,Катушка пилона
+Tools/Maps,objects.turret_fortress.name,要塞炮塔,Крепостная турель
+Tools/Maps,objects.shelf.desc,固定的掩体：挡子弹和射线，会被打坏、被冲锋撞碎,Неподвижное укрытие: блокирует пули и лучи; можно разбить выстрелами или тараном
+Tools/Maps,objects.crate.desc,可以推动的掩体：被击退和爆炸推走，也会被打坏,Подвижное укрытие: отбрасывается ударами и взрывами; можно разбить выстрелами
+Tools/Maps,objects.cart.desc,可以推动的长掩体：推去堵住射界,"Длинное подвижное укрытие: сдвиньте, чтобы закрыть линию огня"
+Tools/Maps,objects.barrel.desc,爆燃桶：被打爆时炸伤周围的怪物，不伤玩家,"Взрывоопасная бочка: при взрыве ранит врагов вокруг, но не игрока"
+Tools/Maps,objects.cover.desc,低矮的固定掩体,Низкое неподвижное укрытие
+Tools/Maps,objects.pillar_weak.desc,承重柱换成了会被打坏、被冲锋撞碎的版本：挡子弹和射线，但撑不住拆解者,"Несущая колонна, которую можно разбить выстрелами или тараном: блокирует пули и лучи, но не выдержит Сапёра"
+Tools/Maps,objects.coolant_tower.desc,冷却塔：挡子弹、光束和冲击环，周围是冷却区；玩家打不坏，会被 Boss 打坏,"Градирня: блокирует пули, лучи и ударные кольца, вокруг неё зона охлаждения; игрок не может её разрушить, Босс может"
+Tools/Maps,objects.turret.desc,人类军的旧炮塔：休眠时灰暗、不掉耐久；充能后打射程内看得到的最近的机器（正在打它的优先）；玩家打不坏，怪物能打坏，坏了留下残骸（D228 通用规则 7）,"Старая турель человеческой армии: в спящем состоянии тёмная и не получает урон; после зарядки стреляет в ближайшую видимую машину в радиусе (в первую очередь в ту, что атакует её); игрок не может её сломать, машины могут, после поломки остаются обломки (общее правило D228, п. 7)"
+Tools/Maps,objects.turret_wreck.desc,炮塔被打坏后留下的残骸：照样挡路和子弹，不再开火,"Остатки разрушенной турели: по-прежнему блокируют путь и пули, но не стреляют"
+Tools/Maps,objects.charge.desc,拆塔者贴在炮塔脚下的炸药包：倒计时炸开，炸掉炮塔三分之一；玩家能把它打掉（100 点，不乘层倍率）,"Заряд, который Сапёр закладывает у основания турели: взрывается по таймеру, отнимая треть прочности турели; игрок может сбить его выстрелами (100 ед., без множителя этажа)"
+Tools/Maps,objects.powercart.desc,人类军的供能车：玩家在旁边才沿轨道走，旁边有怪就停，路障挡住就停；打不坏。和同名的轨道放在一起,"Энерготележка человеческой армии: движется по рельсам, только когда игрок рядом; останавливается, если рядом враги или путь перекрыт заграждением; неразрушима. Ставится вместе с одноимённым рельсом"
+Tools/Maps,objects.barricade.desc,人类军的路障（残骸堆、沙袋和铁丝网）：挡在轨道上，挡路、挡子弹，推不动；打碎了车才能过（生命 400，初值）,"Заграждение человеческой армии (груда обломков, мешки с песком и проволока): стоит на рельсах, блокирует путь и пули, не сдвигается; тележка проедет, только когда оно разрушено (здоровье 400, начальное значение)"
+Tools/Maps,objects.spore_mine.desc,孢囊雷：被打爆时炸伤周围 2.5 米的怪物，不伤玩家；炸过 12 秒后原地长回来（初值）。第 6 关一阶段只有玩家打得爆；二阶段变成三子座的（hostile：玩家走进 2 米，1 秒后炸，伤玩家 10，D357）,"Споровая мина: при взрыве ранит врагов в радиусе 2,5 м, но не игрока; через 12 с после взрыва отрастает на том же месте (начальное значение). На этапе 6 в первой фазе её взрывают только выстрелы игрока; во второй фазе она принадлежит Тринити (враждебная: если подойти ближе чем на 2 м, через 1 с взрывается и наносит игроку 10 ед. урона, D357)"
+Tools/Maps,objects.hive_wall.desc,第 6 关巢心室的墙：一格一块，挡路、挡子弹和视线，玩家打不坏；三子座进入第二阶段（蜕壳）时整圈消失,"Стена камеры улья на этапе 6: по блоку на ячейку; блокирует движение, пули и обзор, игрок не может её разрушить; всё кольцо исчезает, когда Тринити переходит во вторую фазу (линька)"
+Tools/Maps,objects.coolant_tank.desc,冷却罐（第 13 关，CLOSEDAI 二阶段放在每个冷区旁边）：挡子弹；它挂在冷却装置上吸冷时打爆，冷却液把它冻住；12 秒后长回来,Бак охладителя (уровень 13; CLOSEDAI ставит его у каждой холодной зоны во 2-й фазе): блокирует выстрелы; взорви его пока она высасывает охладитель и жидкость её заморозит; восстанавливается через 12 с
+Tools/Maps,objects.pylon_coil.desc,干扰桩的线圈（第 13 关，CLOSEDAI 三阶段插在每根桩脚下）：挡子弹；它用这根桩夺塔时打爆，炮塔马上回来；12 秒后长回来,Катушка пилона (уровень 13; у основания каждого пилона в 3-й фазе CLOSEDAI): блокирует выстрелы; взорви её пока этот пилон держит захваченную турель и турель сразу вернётся; восстанавливается через 12 с
+Tools/Maps,objects.turret_fortress.desc,要塞的炮塔（第 13 关）：和炮塔一样，只是射程 18 米——三座在大厅的三个角上，离中心约 16 米，普通炮塔的 12 米打不到中心的 CLOSEDAI（进爷 12-05）,Крепостная турель (уровень 13): как обычная турель но с дальностью 18 м; три стоят в углах зала примерно в 16 м от центра где обычная турель с 12 м не достаёт до CLOSEDAI
+Tools/Maps,triggers.spawn.name,刷怪口,Точка появления
+Tools/Maps,triggers.exit.name,入口,Вход
+Tools/Maps,triggers.dummy.name,测试靶位,Место мишени
+Tools/Maps,triggers.coolant.name,冷却池,Охлаждающий бассейн
+Tools/Maps,triggers.furnace.name,过热炉,Перегревающая печь
+Tools/Maps,triggers.steam.name,蒸汽口,Паровой клапан
+Tools/Maps,triggers.boost.name,加速带,Ускоряющая полоса
+Tools/Maps,triggers.burner.name,净化喷口,Очищающее сопло
+Tools/Maps,triggers.jam.name,干扰带,Зона помех
+Tools/Maps,triggers.ring.name,占领圈,Зона захвата
+Tools/Maps,triggers.plate.name,压力板,Нажимная плита
+Tools/Maps,triggers.spawn.desc,怪物从这里出现；按波次里写的 Near、Far、Edge 规则选用,"Здесь появляются враги; выбирается по правилам Near, Far и Edge, указанным в волнах"
+Tools/Maps,triggers.exit.desc,战斗结束后出现，走进去前往下一关；一个场景只摆 1 个,"Появляется после боя; войдите, чтобы перейти на следующий этап. На сцене ровно 1"
+Tools/Maps,triggers.dummy.desc,整备阶段测试靶出现的位置,"Место, где в фазе снаряжения появляется мишень"
+Tools/Maps,triggers.coolant.desc,冷却池：站在里面散热更快，但移动变慢,"Охлаждающий бассейн: внутри тепло сбрасывается быстрее, но движение замедляется"
+Tools/Maps,triggers.furnace.desc,过热炉：站在里面产热更快，而且不会自然散热,"Перегревающая печь: внутри тепло копится быстрее, а естественного охлаждения нет"
+Tools/Maps,triggers.steam.desc,蒸汽口：按固定节奏喷发，喷发时伤害里面的所有东西；phase 错开各口的节奏,Паровой клапан: извергается в постоянном ритме и наносит урон всему внутри; phase сдвигает ритм клапанов
+Tools/Maps,triggers.boost.desc,加速带：上面的所有东西移动更快,Ускоряющая полоса: всё на ней движется быстрее
+Tools/Maps,triggers.burner.desc,平时关着；玩家踩下连着它的压力板后先预警再喷火，对怪物的伤害远高于对玩家。group 相同的喷口一起启动,"По умолчанию выключено; когда игрок наступает на связанную нажимную плиту, сопло предупреждает, затем извергает огонь: врагам урон намного выше, чем игроку. Сопла с одинаковым group срабатывают вместе"
+Tools/Maps,triggers.jam.desc,电磁干扰带：走进去插件连接断开（第 10 关断一半，之后全断），武器照常；开火的炮塔脚下没有干扰,"Электромагнитная зона помех: внутри связи модулей разрываются (на этапе 10 наполовину, затем полностью), оружие работает как обычно; у основания стреляющей турели помех нет"
+Tools/Maps,triggers.ring.desc,占领圈：车进圈后和同名的炮塔一起充能，炮塔开火后守住倒计时（30 秒）,"Зона захвата: когда тележка входит в круг, одноимённая турель заряжается вместе с ней; после первого выстрела турели удерживайте позицию до конца отсчёта (30 с)"
+Tools/Maps,triggers.plate.desc,玩家踩上去，启动 link 这一组净化喷口；之后要冷却一会儿,"Наступите на неё, и сопла очищения группы link сработают; затем плита какое-то время перезаряжается"
+Tools/Sounds,music.bgm_warehouse.name,废弃仓库,Заброшенный склад
+Tools/Sounds,music.bgm_hatchery.name,孵化温室,Инкубаторная теплица
+Tools/Sounds,music.bgm_atrium.name,环形中庭,Кольцевой атриум
+Tools/Sounds,music.bgm_workshop.name,冷却车间,Охлаждающий цех
+Tools/Sounds,music.bgm_furnace.name,熔炉大厅,Зал плавильни
+Tools/Effects,effects.sparks.title,火花,Искры
+Tools/Effects,effects.shards.title,碎片,Осколки
+Tools/Effects,effects.debris.title,落地残片,Упавшие обломки
+Tools/Effects,effects.smoke.title,烟,Дым
+Tools/Effects,effects.halo.title,技能光环,Ореол умения
+Tools/Effects,effects.ring.title,扩散的环,Расходящееся кольцо
+Tools/Effects,effects.steam.title,蒸汽,Пар
+Tools/Effects,effects.flash.title,柔光一闪,Мягкая вспышка
+Tools/Effects,effects.impact.title,命中星芒,Звезда попадания
+Tools/Effects,effects.muzzle.title,枪口火舌,Дульное пламя
+Tools/Effects,effects.shock.title,冲击环,Ударное кольцо
+Tools/Effects,effects.streak.title,淡出的线,Тающий след
+Tools/Effects,effects.cracks.title,地面裂纹,Трещины на земле
+Tools/Effects,effects.explosion.title,爆炸,Взрыв
+Tools/Effects,effects.muzzle_flash.title,枪口星芒,Дульная звезда
+Tools/Effects,effects.heat_vent.title,过载排热,Сброс тепла при перегрузке
+Tools/Effects,effects.enemy_stomp.title,怪物砸地,Удар врага о землю
+Tools/Effects,effects.steam_burst.title,白汽喷发,Выброс белого пара
+Tools/Effects,effects.electric_burst.title,电弧爆点,Вспышка дуги
+Tools/Effects,effects.pickup_heal.title,捡到生命,Подбор здоровья
+Tools/Effects,effects.pipe_burst.title,高压管爆裂,Разрыв трубы высокого давления
+Tools/Effects,effects.steam_leak.title,断口漏汽,Утечка пара из разлома
+Tools/Effects,effects.hrok_steam.title,Hrok 喷汽,Hrok: выброс пара
+Tools/Effects,effects.hrok_smoke.title,Hrok 烟,Hrok: дым
+Tools/Effects,effects.hrok_quake.title,Hrok 震地,Hrok: удар в землю
+Tools/Effects,effects.motor_blast.title,电机爆炸,Взрыв мотора
+Tools/Effects,effects.panel_rip.title,警示板撕落,Срыв предупредительной панели
+Tools/Effects,effects.hydraulic_burst.title,液压管爆开,Разрыв гидротрубы
+Tools/Effects,effects.oil_drip.title,滴油,Капающее масло
+Tools/Effects,effects.crusher_break.title,粉碎机崩齿,Поломка зубьев дробилки
+Tools/Effects,effects.gantry_collapse.title,龙门塌落,Обрушение портала
+Tools/Effects,effects.head_land.title,吊车头落地,Падение головы крана
+Tools/Effects,effects.sparks.group,基础,Базовые
+Tools/Effects,effects.shards.group,基础,Базовые
+Tools/Effects,effects.debris.group,基础,Базовые
+Tools/Effects,effects.smoke.group,基础,Базовые
+Tools/Effects,effects.halo.group,基础,Базовые
+Tools/Effects,effects.ring.group,基础,Базовые
+Tools/Effects,effects.steam.group,基础,Базовые
+Tools/Effects,effects.flash.group,基础,Базовые
+Tools/Effects,effects.impact.group,基础,Базовые
+Tools/Effects,effects.muzzle.group,基础,Базовые
+Tools/Effects,effects.shock.group,基础,Базовые
+Tools/Effects,effects.streak.group,基础,Базовые
+Tools/Effects,effects.cracks.group,基础,Базовые
+Tools/Effects,effects.explosion.group,武器,Оружие
+Tools/Effects,effects.muzzle_flash.group,武器,Оружие
+Tools/Effects,effects.heat_vent.group,角色,Игрок
+Tools/Effects,effects.enemy_stomp.group,怪物,Враги
+Tools/Effects,effects.steam_burst.group,怪物,Враги
+Tools/Effects,effects.electric_burst.group,武器,Оружие
+Tools/Effects,effects.pickup_heal.group,角色,Игрок
+Tools/Effects,effects.pipe_burst.group,Hrok,Hrok
+Tools/Effects,effects.steam_leak.group,Hrok,Hrok
+Tools/Effects,effects.hrok_steam.group,Hrok,Hrok
+Tools/Effects,effects.hrok_smoke.group,Hrok,Hrok
+Tools/Effects,effects.hrok_quake.group,Hrok,Hrok
+Tools/Effects,effects.motor_blast.group,Hrok,Hrok
+Tools/Effects,effects.panel_rip.group,Hrok,Hrok
+Tools/Effects,effects.hydraulic_burst.group,Hrok,Hrok
+Tools/Effects,effects.oil_drip.group,Hrok,Hrok
+Tools/Effects,effects.crusher_break.group,Hrok,Hrok
+Tools/Effects,effects.gantry_collapse.group,Hrok,Hrok
+Tools/Effects,effects.head_land.group,Hrok,Hrok

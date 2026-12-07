@@ -1,0 +1,3 @@
+﻿ID,Group,Order,RewardType,Pool,OptionCount,HealRatio
+int,int,int,enum:BodyUpgrade|Heal,ref:Pool.ID,int,float
+行 ID,所属奖励组，同值的行组成一组,发放顺序,奖励类型,抽取池；本体强化填写,选项数；本体强化填写,回复比例；回复生命填写

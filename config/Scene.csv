@@ -1,0 +1,23 @@
+﻿ID,Name,Map,Width,Height,Bgm,Theme
+int,text,string,float,float,string,string
+场景 ID,名称,地图：Tools/Maps.json 的 maps 里的名称，用关卡编辑器编辑,宽度，米,纵深，米,绑定的音乐：Tools/Sounds.json 的 music 里的名称，一个场景一首,画面主题：地面和物件的配色与纹样
+10199,灰盒·空地,map_greybox,30,20,bgm_warehouse,warehouse
+10201,样板·流水线,map_sample_factory,40,24,bgm_factory,factory
+10202,样板·下水道,map_sample_sewer,40,24,bgm_sewer,sewer
+10203,样板·巢,map_sample_hive,40,24,bgm_sewer,hive
+10204,样板·海底,map_sample_seabase,40,24,bgm_seabase,seabase
+10205,样板·战场,map_sample_battlefield,40,24,bgm_battlefield,battlefield
+10206,样板·核心,map_sample_core,40,24,bgm_furnace,core
+10101,流水线·拆解区,map_redo_01,29.4,17.3,bgm_factory,factory
+10102,流水线·回收线,map_redo_02,36,21,bgm_factory,factory
+10103,流水线·回收线（Hrok）,map_redo_03,32,21,bgm_factory,factory
+10104,下水道·集水井,map_redo_04,34,29.44,bgm_sewer,sewer
+10105,下水道·孵化巢,map_redo_05,32,27.71,bgm_sewer,hive
+10106,下水道·巢心,map_redo_06,36,31.18,bgm_sewer,hive
+10107,海底·泵舱,map_redo_07,32,20,bgm_seabase,seabase
+10108,海底·指挥厅,map_redo_08,33.5,20,bgm_seabase,seabase
+10109,海底·船坞,map_redo_09,32,32,bgm_seabase,seabase
+10110,战场·前沿,map_redo_10,52,28,bgm_battlefield,battlefield
+10111,战场·战壕,map_redo_11,36,46,bgm_battlefield,battlefield
+10112,战场·最后阵地,map_redo_12,59,38,bgm_battlefield,battlefield
+10113,指挥核心,map_redo_13,39.26,34.0,bgm_furnace,core

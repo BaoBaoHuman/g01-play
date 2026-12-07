@@ -1,0 +1,713 @@
+﻿Table,ID,Column,zh,en
+string,int,string,string,string
+配置表名,那一行的 ID,列名：类型行写 text 的列,翻译时的中文原文：表里的中文改了以后和这里对不上，校验报“译文过期”，游戏里先显示中文；改好译文后把这里也改成新的中文,英文译文：描述里的 {P1}、{P1%}、{P1.duration} 要一个不少地保留；空着时游戏里显示中文
+BodyUpgrade,5102,Name,排热,Vent
+BodyUpgrade,5102,Description,@完美闪避时|散去全部热量|!过载时无效,@On Perfect Dodge|Vent all Heat|!No effect during Overload
+BodyUpgrade,5103,Name,暴走,Berserk
+BodyUpgrade,5103,Description,@过载时|闪避冷却变为 {P1} 秒,@During Overload|Dodge cooldown becomes {P1}s
+BodyUpgrade,5107,Name,二段闪避,Double Dodge
+BodyUpgrade,5107,Description,闪避可以储存 {P1} 次，/每次冷却恢复 1 次,Store up to {P1} dodges;/ each cooldown restores 1
+BodyUpgrade,5108,Name,冲撞,Ram
+BodyUpgrade,5108,Description,@闪避穿过敌人时|把敌人撞开 {P1} 米，/晕眩 {P2} 秒[晕眩中的敌人受到的伤害提高]|!对精英、Boss 无效,"@On dodging through enemies|Knock them {P1}m away,/ stun for {P2}s[Stunned enemies take more damage]|!No effect on Elites and Bosses"
+BodyUpgrade,5109,Name,连闪,Chain Dodge
+BodyUpgrade,5109,Description,@击杀敌人时|闪避冷却 -{P1} 秒,@On kill|Dodge cooldown -{P1}s
+BodyUpgrade,5110,Name,淬火,Quench
+BodyUpgrade,5110,Description,@击杀敌人时|散去 {P1} 点热量|!过载时无效,@On kill|Vent {P1} Heat|!No effect during Overload
+BodyUpgrade,5111,Name,狂杀,Frenzy
+BodyUpgrade,5111,Description,@{P2} 秒内击杀 {P1} 个敌人时|回复 {P3} 点生命,@On {P1} kills within {P2}s|Heal {P3} HP
+BodyUpgrade,5113,Name,斩杀,Execute
+BodyUpgrade,5113,Description,@敌人受伤后/生命低于 {P1%} 时|直接击杀|!对 Boss 无效,@When a damaged enemy/ is below {P1%} HP|Kill it outright|!No effect on Bosses
+BodyUpgrade,5114,Name,绝境,Last Stand
+BodyUpgrade,5114,Description,@受到致命伤害时|回满生命，/无敌 {P1} 秒|!整局只触发 1 次,"@On taking lethal damage|Heal to full,/ invincible for {P1}s|!Triggers only 1 time per run"
+BodyUpgrade,5115,Name,结界,Barrier
+BodyUpgrade,5115,Description,@{P2} 秒没有被击中时|获得 {P1} 层护盾|!护盾挡下的攻击/也算被击中,@After {P2}s without being hit|Gain {P1} Shield|!Hits blocked by a Shield/ still count as hits
+BodyUpgrade,5116,Name,猎杀,Hunter
+BodyUpgrade,5116,Description,@每击杀 {P1} 个敌人|获得 {P2} 层护盾,@Every {P1} kills|Gain {P2} Shield
+BodyUpgrade,5117,Name,震盾,Shock Shield
+BodyUpgrade,5117,Description,@每关开始时|获得 {P1} 层护盾|@带有护盾时|造成的伤害 +{P2%}[与其他来源的伤害加成相乘],@At the start of each stage|Gain {P1} Shield|@While shielded|Damage dealt +{P2%}[Multiplies with damage bonuses from other sources]
+BodyUpgrade,5118,Name,回路,Circuit
+BodyUpgrade,5118,Description,@插件每触发 1 次|散去 {P1} 点热量|!过载时无效,@Each time a Mod triggers|Vent {P1} Heat|!No effect during Overload
+BodyUpgrade,5120,Name,左接,Left Link
+BodyUpgrade,5120,Description,新增 1 条连接：/上方的插件槽 ↔ 左侧武器,Adds 1 link:/ top Mod Slot ↔ Left Weapon
+BodyUpgrade,5121,Name,右接,Right Link
+BodyUpgrade,5121,Description,新增 1 条连接：/上方的插件槽 ↔ 右侧武器,Adds 1 link:/ top Mod Slot ↔ Right Weapon
+BodyUpgrade,5122,Name,短接,Short Link
+BodyUpgrade,5122,Description,新增 1 条连接：/左下的插件槽 ↔ 左上的插件槽,Adds 1 link:/ lower-left Mod Slot ↔ upper-left Mod Slot
+BodyUpgrade,5123,Name,跳线,Jumper
+BodyUpgrade,5123,Description,新增 1 条连接：/右下的插件槽 ↔ 右上的插件槽,Adds 1 link:/ lower-right Mod Slot ↔ upper-right Mod Slot
+BodyUpgrade,5124,Name,扩槽,Slot Expansion
+BodyUpgrade,5124,Description,新增 1 个插件槽：/连接左侧武器和右侧武器,Adds 1 Mod Slot:/ linked to both the Left and Right Weapons
+BodyUpgrade,5125,Name,行囊,Extra Bag
+BodyUpgrade,5125,Description,背包槽位 +2,Bag Slots +2
+BodyUpgrade,5126,Name,锻造,Forge
+BodyUpgrade,5126,Description,随机 1 把武器提升 1 级，/背包槽位里的也算,"Upgrade 1 random weapon by 1 Tier,/ Bag Slots included"
+BodyUpgrade,5127,Name,调校,Tune-Up
+BodyUpgrade,5127,Description,随机 1 个插件提升 1 级，/背包槽位里的也算,"Upgrade 1 random Mod by 1 Tier,/ Bag Slots included"
+BodyUpgrade,5128,Name,嗜战,Bloodlust
+BodyUpgrade,5128,Description,@击杀敌人时|*增加* {P1} 点热量|~过载时也会增加，/过载持续更久,"@On kill|*Gain* {P1} Heat|~Also during Overload,/ so Overload lasts longer"
+BodyUpgrade,5129,Name,乘胜,Momentum
+BodyUpgrade,5129,Description,@击杀敌人时|移动速度 +{P1%}[与其他移动速度加成相加]，/最多 {P2} 层|!{P3} 秒没有击杀，/层数清零,"@On kill|Move speed +{P1%}[Adds to other move speed bonuses],/ up to {P2} stacks|!{P3}s without a kill/ clears all stacks"
+BodyUpgrade,5130,Name,冷凝,Condenser
+BodyUpgrade,5130,Description,@进入过载时|获得 {P1} 层护盾|@带有护盾时|散热速度 +{P2%}[平时散热和过载散热都算],@On entering Overload|Gain {P1} Shield|@While shielded|Cooling +{P2%}[Both normal and Overload cooling]
+BodyUpgrade,5131,Name,盾爆,Shield Burst
+BodyUpgrade,5131,Description,@护盾被击破时|击退 {P1} 米内的敌人 {P2} 米，/清除敌方子弹,"@When a Shield breaks|Knock enemies within {P1}m back {P2}m,/ clear enemy bullets"
+BodyUpgrade,5133,Name,急射,Rapid Fire
+BodyUpgrade,5133,Description,@护盾被击破时|{P2} 秒内，/开火频率 +{P1%}，/每发产热 -{P3%},"@When a Shield breaks|For {P2}s:/ fire rate +{P1%},/ Heat per shot -{P3%}"
+BodyUpgrade,5135,Name,飞驰,Sprint
+BodyUpgrade,5135,Description,@过载时|移动速度 +{P1%}[与其他移动速度加成相加],@During Overload|Move speed +{P1%}[Adds to other move speed bonuses]
+BodyUpgrade,5136,Name,愈合,Mend
+BodyUpgrade,5136,Description,@过载时|每秒回复 {P1} 点生命,@During Overload|Heal {P1} HP per second
+BodyUpgrade,5137,Name,硬化,Harden
+BodyUpgrade,5137,Description,@过载时|受到的伤害 -{P1%},@During Overload|Damage taken -{P1%}
+BodyUpgrade,5138,Name,液冷,Coolant
+BodyUpgrade,5138,Description,@过载时|过载散热速度 +{P1%}[和蓄热同时拥有时，两个比例相加],@During Overload|Overload cooling +{P1%}[Adds with Heat Soak if you have both]
+BodyUpgrade,5139,Name,蓄热,Heat Soak
+BodyUpgrade,5139,Description,@过载时|过载散热速度 -{P1%}[和液冷同时拥有时，两个比例相加]|~过载会持续更久,@During Overload|Overload cooling -{P1%}[Adds with Liquid Cooling if you have both]|~Overload lasts longer
+BodyUpgrade,5140,Name,冰敷,Ice Pack
+BodyUpgrade,5140,Description,@受伤时|散去热量上限 {P1%} 的热量|!过载时无效,@When hurt|Vent Heat equal to {P1%} of Max Heat|!No effect during Overload
+BodyUpgrade,5141,Name,吸血,Leech
+BodyUpgrade,5141,Description,@过载时，/每次对敌人造成伤害|回复 {P1} 点生命,"@During Overload,/ each time you damage an enemy|Heal {P1} HP"
+BodyUpgrade,5142,Name,喘息,Breather
+BodyUpgrade,5142,Description,@完美闪避时|回复 {P1} 点生命,@On Perfect Dodge|Heal {P1} HP
+BodyUpgrade,5143,Name,突袭,Ambush
+BodyUpgrade,5143,Description,@闪避后 {P2} 秒内|造成的伤害 +{P1%}[与其他来源的伤害加成相乘],@For {P2}s after a dodge|Damage dealt +{P1%}[Multiplies with damage bonuses from other sources]
+BodyUpgrade,5144,Name,备战,Ready
+BodyUpgrade,5144,Description,@闪避就绪时|造成的伤害 +{P1%}[与其他来源的伤害加成相乘],@While your dodge is ready|Damage dealt +{P1%}[Multiplies with damage bonuses from other sources]
+BodyUpgrade,5145,Name,惊醒,Jolt
+BodyUpgrade,5145,Description,@受伤时|闪避冷却立即结束,@When hurt|Dodge cooldown ends at once
+BodyUpgrade,5146,Name,预判,Anticipate
+BodyUpgrade,5146,Description,完美闪避的判定范围 +{P1} 米|完美闪避让敌人/减速的时间 +{P2} 秒,Perfect Dodge detection range +{P1}m|Perfect Dodge enemy slow/ lasts +{P2}s
+BodyUpgrade,5147,Name,拼命,Desperation
+BodyUpgrade,5147,Description,@生命低于 {P1%} 时|造成的伤害 +{P2%}[与其他来源的伤害加成相乘],@While below {P1%} HP|Damage dealt +{P2%}[Multiplies with damage bonuses from other sources]
+BodyUpgrade,5148,Name,风冷,Airflow
+BodyUpgrade,5148,Description,@移动时|平时散热速度 +{P1%}[只在没有过载时生效],@While moving|Normal cooling +{P1%}[Only while not in Overload]
+BodyUpgrade,5149,Name,炸膛,Barrel Burst
+BodyUpgrade,5149,Description,@进入过载时|击退 {P1} 米内的敌人 {P2} 米，/晕眩 {P3} 秒[晕眩中的敌人受到的伤害提高]，/清除敌方子弹|!晕眩对精英、Boss 无效,"@On entering Overload|Knock enemies within {P1}m back {P2}m,/ stun for {P3}s[Stunned enemies take more damage],/ clear enemy bullets|!Stun has no effect on Elites and Bosses"
+BodyUpgrade,5150,Name,余烬,Embers
+BodyUpgrade,5150,Description,@过载结束时|对 {P1} 米内的敌人/造成热量上限 ×{P2}[固定伤害，不受伤害加成影响] 的伤害,@When Overload ends|Enemies within {P1}m take/ Max Heat ×{P2}[Fixed damage; not affected by damage bonuses] damage
+BodyUpgrade,5151,Name,止损,Cut Losses
+BodyUpgrade,5151,Description,@护盾被击破时|回复 {P1} 点生命,@When a Shield breaks|Heal {P1} HP
+BodyUpgrade,5153,Name,磨砺,Hone
+BodyUpgrade,5153,Description,@击杀敌人时|{P1%} 的概率，/永久使造成的伤害 +{P2%}[与火力记在同一项里：独立乘区，各次相加；跨关保留，一局结束清零],"@On kill|{P1%} chance to/permanently raise damage dealt by {P2%}[Pooled with Firepower: independent multiplier, additive between stacks; kept across levels, reset when the run ends]"
+BodyUpgrade,5154,Name,幻杀,Phantom Kill
+BodyUpgrade,5154,Description,@闪避时|视作一次击杀[只触发写着“击杀”的强化；不给经验，不掉东西，不算进过关的击杀数],@On Dodge|Count as one kill[Only triggers upgrades that mention kills; gives no XP or drops and does not count toward the level's kill goal]
+BodyUpgrade,5155,Name,化险,Close Call
+BodyUpgrade,5155,Description,@完美闪避时|获得 {P1} 层护盾,@On Perfect Dodge|Gain {P1} Shield
+BodyUpgrade,5156,Name,凝杀,Shield Reap
+BodyUpgrade,5156,Description,@获得护盾时|视作一次击杀[只触发写着“击杀”的强化；不给经验，不掉东西，不算进过关的击杀数],@When you gain a Shield|Count as one kill[Only triggers upgrades that mention kills; gives no XP or drops and does not count toward the level's kill goal]
+BodyUpgrade,5157,Name,逃命,Flight
+BodyUpgrade,5157,Description,@受伤时|移动速度 +{P1%}[与其他移动速度加成相加]，/持续 {P2} 秒,"@On Hurt|Move speed +{P1%}[Adds with other move speed bonuses],/for {P2}s"
+BodyUpgrade,5158,Name,激怒,Fury
+BodyUpgrade,5158,Description,@受伤时|造成的伤害 +{P1%}[与其他来源的伤害加成相乘]，/持续 {P2} 秒,"@On Hurt|Damage dealt +{P1%}[Multiplies with damage bonuses from other sources],/for {P2}s"
+BodyUpgrade,5159,Name,护体,Brace
+BodyUpgrade,5159,Description,@受伤时|获得 {P1} 层护盾，/冷却 {P2} 秒,"@On Hurt|Gain {P1} Shield,/cooldown {P2}s"
+BodyUpgrade,5161,Name,裂盾,Cracked Shield
+BodyUpgrade,5161,Description,@护盾被击破时|视作一次受伤[只触发写着“受伤时”的强化；不扣生命，没有受击无敌和硬直],"@When a Shield breaks|Count as being hurt[Only triggers upgrades that say ""On Hurt""; no HP loss, no hit invincibility or stagger]"
+BodyUpgrade,5162,Name,清心,Clear Mind
+BodyUpgrade,5162,Description,@获得护盾时|散去当前 {P1%} 的热量|!过载时无效,@On gaining a Shield|Vent {P1%} of current Heat|!No effect during Overload
+BodyUpgrade,5163,Name,稳枪,Steady Aim
+BodyUpgrade,5163,Description,@带有护盾时|过载中也能开火，/武器造成 {P1%} 的伤害[多个“过载中能开火”的强化同时满足时，比例相加；这样开的火不产热],"@While shielded|Can fire during Overload,/weapons deal {P1%} damage[Adds with other ""fire during Overload"" upgrades; these shots generate no Heat]"
+BodyUpgrade,5164,Name,死战,Do or Die
+BodyUpgrade,5164,Description,@生命低于 {P1%} 时|过载中也能开火，/武器造成 {P2%} 的伤害[多个“过载中能开火”的强化同时满足时，比例相加；这样开的火不产热],"@Below {P1%} HP|Can fire during Overload,/weapons deal {P2%} damage[Adds with other ""fire during Overload"" upgrades; these shots generate no Heat]"
+BodyUpgrade,5165,Name,残火,Dying Fire
+BodyUpgrade,5165,Description,@过载时|左侧武器也能开火，/造成 {P1%} 的伤害[多个“过载中能开火”的强化同时满足时，比例相加；这样开的火不产热],"@During Overload|Left Weapon can fire,/dealing {P1%} damage[Adds with other ""fire during Overload"" upgrades; these shots generate no Heat]"
+BodyUpgrade,5166,Name,烬火,Cinder Fire
+BodyUpgrade,5166,Description,@过载时|右侧武器也能开火，/造成 {P1%} 的伤害[多个“过载中能开火”的强化同时满足时，比例相加；这样开的火不产热],"@During Overload|Right Weapon can fire,/dealing {P1%} damage[Adds with other ""fire during Overload"" upgrades; these shots generate no Heat]"
+BodyUpgrade,5167,Name,极限,Redline
+BodyUpgrade,5167,Description,@过载时|所有增伤加成 ×{P1}[本体强化给的伤害加成：火力、磨砺、震盾、突袭、备战、拼命、激怒、献祭、增幅；武器强化和增伤模块自己的加成不受影响]|~不在过载时，这些加成无效,@During Overload|All damage bonuses ×{P1}[Every damage bonus granted by body upgrades; weapon upgrades and Mods are unaffected]|~Outside Overload these bonuses do nothing
+BodyUpgrade,5168,Name,献祭,Sacrifice
+BodyUpgrade,5168,Description,@护盾被击破时|*增加*当前 {P1%} 的热量，/造成的伤害 +{P2%}[与其他来源的伤害加成相乘]，/持续 {P3} 秒|~过载中也会增加热量,"@When a Shield breaks|*Gain* {P1%} of current Heat,/damage dealt +{P2%}[Multiplies with damage bonuses from other sources],/for {P3}s|~Also adds Heat during Overload"
+BodyUpgrade,5169,Name,血怒,Blood Rage
+BodyUpgrade,5169,Description,@受伤时|*增加*当前 {P1%} 的热量，/开火频率 +{P2%}，/持续 {P3} 秒|~过载中也会增加热量,"@On Hurt|*Gain* {P1%} of current Heat,/fire rate +{P2%},/for {P3}s|~Also adds Heat during Overload"
+BodyUpgrade,5170,Name,负载,Load
+BodyUpgrade,5170,Description,@插件每触发 1 次|*增加* {P1} 点热量|!过载时无效,@Each time a Mod triggers|*Gain* {P1} Heat|!No effect during Overload
+BodyUpgrade,5171,Name,增幅,Amplifier
+BodyUpgrade,5171,Description,插件造成的伤害 +{P1%}[与其他来源的伤害加成相乘],Damage dealt by Mods +{P1%}[Multiplies with damage bonuses from other sources]
+BodyUpgrade,5172,Name,补给,Supplies
+BodyUpgrade,5172,Description,随机获得 {P1} 个 1 级插件，/放进空的槽位,"Gain {P1} random Tier 1 Mods,/placed in empty slots"
+BodyUpgrade,5173,Name,转接,Adapter
+BodyUpgrade,5173,Description,新增 1 条连接：/中间的插件槽 ↔ 左下的插件槽,Adds 1 link:/ center Mod Slot ↔ lower-left Mod Slot
+BodyUpgrade,5174,Name,搭桥,Bridge
+BodyUpgrade,5174,Description,新增 1 条连接：/中间的插件槽 ↔ 右下的插件槽,Adds 1 link:/ center Mod Slot ↔ lower-right Mod Slot
+BodyUpgrade,5013,Name,体魄,Vitality
+BodyUpgrade,5013,Description,最大生命 +{P1}，/同时回复 {P1} 点生命,"Max HP +{P1},/ and heal {P1} HP"
+BodyUpgrade,5014,Name,复苏,Revive
+BodyUpgrade,5014,Description,最大生命 +{P2}，/并回满生命,"Max HP +{P2},/ and heal to full"
+BodyUpgrade,5015,Name,疾行,Swiftness
+BodyUpgrade,5015,Description,移动速度 +{P1%}[与其他移动速度加成相加；多次选择相加],Move speed +{P1%}[Adds to other move speed bonuses; repeat picks add up]
+BodyUpgrade,5016,Name,耐热,Heat Tolerance
+BodyUpgrade,5016,Description,热量上限 +{P1%}[按基础的热量上限计算，多次选择相加。过载的时长不变],Max Heat +{P1%}[Based on your base Max Heat; repeat picks add up. Overload lasts the same time]
+BodyUpgrade,5017,Name,火力,Firepower
+BodyUpgrade,5017,Description,造成的伤害 +{P1%}[与其他来源的伤害加成相乘；多次选择火力时相加],Damage dealt +{P1%}[Multiplies with damage bonuses from other sources; repeat picks of Firepower add up]
+BodyUpgrade,5018,Name,散热,Cooling
+BodyUpgrade,5018,Description,平时散热速度 +{P1%}[只在没有过载时生效；多次选择相加],Normal cooling +{P1%}[Only while not in Overload; repeat picks add up]
+Character,1000,Name,回火,Temper
+Enemy,12101,Name,碎屑虫,Scrap Mite
+Enemy,12101,Role,炮灰,Fodder
+Enemy,12101,Desc,背着一片人类装甲的碎料虫；离你 3 米伏低、扑过来咬，扑空了在地上翻滚,A scrap bug wearing a plate of human armor; crouches 3 meters away and pounces to bite; tumbles if it misses
+Enemy,12102,Name,射手,Shooter
+Enemy,12102,Role,骚扰,Harasser
+Enemy,12102,Desc,扛着人类枪管；打一发不带提前量的子弹,Carries a salvaged human rifle barrel; fires one shot with no lead
+Enemy,12104,Name,喷吐者,Spitter
+Enemy,12104,Role,骚扰,Harasser
+Enemy,12104,Desc,鼓喉虫；酸液越过掩体落在脚下，留减速的酸池,A throat-sac bug; lobs acid over cover that leaves a slowing pool
+Enemy,12105,Name,冲撞兵,Rammer
+Enemy,12105,Role,骚扰,Harasser
+Enemy,12105,Desc,套着管子的管鼠；直线冲撞，撞墙卡住晕,A pipe-helmed sewer rat; charges in a straight line and gets stuck in walls
+Enemy,12106,Name,自燃体,Ember
+Enemy,12106,Role,炮灰,Fodder
+Enemy,12106,Desc,笼子里的炭球；贴身或被打死炸开热浪加热量，会连锁,A caged coal; bursts into a chaining heat wave up close or when killed
+Enemy,12107,Name,冷凝体,Condenser
+Enemy,12107,Role,奖励,Bonus
+Enemy,12107,Desc,冷蓝的水母罐；不攻击，打碎留冷雾散热,A cold-blue jellyfish canister; never attacks but leaves a cooling mist when broken
+Enemy,12109,Name,足轻,Ashigaru
+Enemy,12109,Role,炮灰,Fodder
+Enemy,12109,Desc,Seep 部队的足轻；排成一排推进，面前一道枪墙；冲锋时整排踏前齐刺,Seep's foot soldiers; advance in a line behind a wall of spears; on a charge order the whole line steps in and thrusts
+Enemy,12111,Name,重锤,Hammer
+Enemy,12111,Role,突进,Charger
+Enemy,12111,Desc,两块冲压板的压床；贴身合掌拍下、远了低头冲刺；残血变成陀螺锁一个方向转过去,A press with two stamping plates; claps them down up close and charges from range; at low health it spins along one locked line
+Enemy,12112,Name,弹幕手,Barrage
+Enemy,12112,Role,弹幕,Barrage
+Enemy,12112,Desc,四管铆枪；两种打法都是站着别动就打不到；残血红线锁定连射,A four-barrel rivet gun; both patterns miss you if you hold still; at low health a red line locks on and fires twice
+Enemy,12117,Name,武士兵,Samurai
+Enemy,12117,Role,近身,Close
+Enemy,12117,Desc,Seep 的武士；约 6 米外冲斩、贴身二连斩、撞上掩体卡刀；残血卸甲接回身斩,Seep's samurai; dash-slashes from about 6 m and double-slashes up close; the blade sticks in cover; at low health it sheds armor and slashes back
+Enemy,12119,Name,喷火兵,Flamer
+Enemy,12119,Role,近身,Close
+Enemy,12119,Desc,焊工潜水服；扇形喷火加热量、冷区里火变小；残血浑身着火冲过来、死时炸开,A welder in a diving suit; its flame cone adds heat and shrinks in cold zones; at low health it burns and charges and its tanks blow when it dies
+Enemy,12113,Name,盾卫,Lidguard
+Enemy,12113,Role,护卫,Guard
+Enemy,12113,Desc,井盖兵；井盖挡正面、转身慢、背上的沼气罐打了×2；护着远程怪；残血把井盖立成掩体扑过来,A manhole-lid soldier; the lid blocks its front and it turns slowly; the gas tank on its back takes double damage; it guards ranged monsters; at low health it plants the lid as cover and pounces
+Enemy,12114,Name,孵化者,Brooder
+Enemy,12114,Role,召唤,Summoner
+Enemy,12114,Desc,卵囊兽；离你远远的每 5 秒孵一窝；产口张开时打它×2、打够能把这一窝打死在囊里,An egg-sac beast that keeps its distance and hatches a clutch every 5 seconds; hit it while the sac is open for double damage and enough damage kills the clutch inside
+Enemy,12115,Name,螳螂,Mantis
+Enemy,12115,Role,突袭,Ambusher
+Enemy,12115,Desc,螳螂虾；绕着你转、蓄力突刺、落点炸空泡；蓄力时打它能打断；残血直接追、连扑两次,A mantis shrimp that circles you and strikes after a windup that leaves a bursting bubble; hitting it during the windup breaks it; at low health it chases and strikes twice
+Enemy,12116,Name,狙击手,Sniper
+Enemy,12116,Role,远程,Ranged
+Enemy,12116,Desc,鱼眼狙击；站在掩体边上大弹三连轮流；瞄准时打它能打断；残血站着只打大弹,A fish-eye sniper by cover that alternates slugs and bursts; hitting it while it aims breaks the shot; at low health it stands still and fires only slugs
+Enemy,12118,Name,术士,Onmyoji
+Enemy,12118,Role,辅助,Support
+Enemy,12118,Desc,阴阳师；给强悍怪贴护符、对你画缚阵、你走近就瞬身；残血找强悍怪献身,A paper mage that shields tough monsters with charms and binds you with seals and blinks away when you close in; at low health it sacrifices itself for a tough monster
+Enemy,12103,Name,组装体,Assembler
+Enemy,12103,Role,炮灰,Fodder
+Enemy,12103,Desc,传送带送来的零件；在线上拼 4.5 秒、拼的时候一枪就碎；拼好跳下线、一批一起醒、冲过来自爆,Parts delivered by the conveyor that assemble for 4.5 seconds and break in one shot meanwhile; once built they hop off and wake as a batch and rush in to explode
+Enemy,12108,Name,藤壶,Barnacle
+Enemy,12108,Role,骚扰,Harasser
+Enemy,12108,Desc,吸附虫；不打你、爬向亮着的冷却装置吸住、冷区缩 1 米；打死它冷区回来,A clinging bug that ignores you and crawls to a lit cooling unit; each one latched shrinks the cold zone by 1 meter until you kill it
+Enemy,12110,Name,干扰兵,Jammer
+Enemy,12110,Role,干扰,Jammer
+Enemy,12110,Desc,背天线的通讯兵；不攻击、身边 3 米断插件；往占领圈、炮塔、你身边走,A radio trooper with an antenna that never attacks; mods within 3 meters disconnect; it walks to capture rings and turrets or follows you
+Enemy,12120,Name,拆塔者,Sapper
+Enemy,12120,Role,拆迁,Demolition
+Enemy,12120,Desc,战场工兵；不理你、冲到炮塔脚下贴炸药；贴的时候打背后×2；残血抱雷冲炮塔,A battlefield sapper that ignores you and plants charges at turrets; its back takes double damage while planting; at low health it hugs a bomb and rushes a turret
+Enemy,12131,Name,Hrok,Hrok
+Enemy,12131,Role,拆迁,Demolition
+Enemy,12131,Desc,回收线上的龙门吊；一阶段骑在传送带上压爪、探爪、切割光、抓货投掷（打碎它举着的货物它就失衡）；二阶段脱轨冲锋、震地、碎片风暴,A gantry crane on the recycling line; phase one rides the conveyor with claw slams and reaching claws and a cutting beam and cargo hurls (break the cargo it holds to stagger it); phase two derails and charges and slams and spins shrapnel
+Enemy,12141,Name,举着的货物,Held Cargo
+Enemy,12141,Role,装置,Device
+Enemy,12141,Desc,Hrok 举在钳臂上的货物；打碎它 Hrok 失衡,Cargo held in Hrok's claw; break it to stagger Hrok
+Enemy,12132,Name,三子座,Trinity
+Enemy,12132,Role,虫群,Swarm
+Enemy,12132,Desc,下水道巢心的虫后；一阶段在巢床上产卵，一窝虫从颈口涌出，被火和雷烧掉一大窝她就冲到颈口失衡；蜕壳后像蜘蛛一样追着你，点燃火圈、掘地布雷、短扑,"The brood queen of the hive heart; in phase one she lays eggs on the nest beds and each brood pours out of the neck; burn a whole brood with fire or mines and she rushes to the neck and staggers; after molting she hunts you like a spider with fire rings, burrowing mines and Short Pounce"
+Enemy,12142,Name,虫巢,Nest
+Enemy,12142,Role,装置,Device
+Enemy,12142,Desc,三子座产在柱子后面的巢；每 5 秒孵 2 只碎屑虫,A nest Trinity lays behind pillars; hatches 2 scrap bugs every 5 seconds
+Enemy,12143,Name,虫卵,Egg
+Enemy,12143,Role,装置,Device
+Enemy,12143,Desc,卵囊空壳抛来的卵；过一会儿孵出爆囊虫,An egg lobbed by the husk; hatches a bloater after a moment
+Enemy,12147,Name,卵团,Egg Clutch
+Enemy,12147,Role,装置,Device
+Enemy,12147,Desc,三子座一阶段产在巢床上的一团卵；4 秒后一起孵出一窝 8 只碎屑虫,An egg clutch Trinity lays on a nest bed in phase one; after 4 seconds a brood of 8 Scrap Mites hatches all at once
+Enemy,12144,Name,卵囊空壳,Egg Sac Husk
+Enemy,12144,Role,装置,Device
+Enemy,12144,Desc,三子座蜕下的空壳；留在原地挡路、挡子弹,The husk Trinity sheds; stays in place and blocks movement and bullets
+Enemy,12145,Name,爆囊虫,Bloater
+Enemy,12145,Role,炮灰,Fodder
+Enemy,12145,Desc,组装体的巢穴版；贴身鼓胀自爆、被打死殉爆,The hive version of the assembler; swells and explodes up close and bursts when killed
+Enemy,12133,Name,大肥鱼,Big Fatfish
+Enemy,12133,Role,热量,Heat
+Enemy,12133,Desc,船坞月池里的虎鲸；一阶段在冷水里游、朝干地上的你喷汽，扑岸滑上甲板就搁浅；二阶段把潮水烧开：热潮、间歇泉、鲸跃、沸潮,"An orca drone in the moon pool; phase one swims in the cold water, sprays steam at you on dry deck and beaches itself when its lunge slides onto the deck; phase two boils the tide: Hot Tide, Geysers, Breach Leap, Boiling Surge"
+Enemy,12134,Name,Seep,Seep
+Enemy,12134,Role,统帅,Warlord
+Enemy,12134,Desc,神弃战场上的大将；一阶段站在本阵不动，举刀发号令（枪阵、突击、破城），兵一排排压上来，举刀时打断它就跪地；二阶段卸甲成浪人：步法贴身，三连斩、居合、连闪、跃斩一招接一招，见切时停火,The warlord of the forsaken battlefield; phase one holds its camp unmoving and raises its blade to command spear ranks and charges and sieges; break the command and it kneels; phase two sheds its armor as a ronin: relentless footwork with triple slashes and iaido draws and flash steps and leaping slashes; hold fire at its counter stance
+Enemy,12146,Name,背旗,War Banner
+Enemy,12146,Role,装置,Device
+Enemy,12146,Desc,Seep 卸甲时插在地上的背旗；一圈干扰；打倒它 Seep 失衡,The banner Seep plants as it sheds its armor; jams the area; knock it down to stagger Seep
+Enemy,12191,Name,CLOSEDAI,CLOSEDAI
+Enemy,12191,Role,指挥,Command
+Enemy,12191,Desc,指挥核心；它不亲手打你、指挥设施打你：一阶段在三个接口间换位、甩货和组装线，踩阀门烧接口；二阶段吸冷、断冷、刃环外放，打冷却罐冻住它；三阶段夺塔、桩间电弧、清零,The command core; it never strikes you itself and turns the facilities on you: Phase 1 hops between three ports flinging cargo and running the assembly line (step on a valve to burn its port); Phase 2 siphons and cuts the cooling and releases its blade ring (shoot a coolant tank to freeze it); Phase 3 seizes turrets / arcs between pylons and zeroes out
+EnemyAttack,15011,Name,扑咬,Pounce
+EnemyAttack,15021,Name,射击,Shoot
+EnemyAttack,15041,Name,酸液抛射,Acid Lob
+EnemyAttack,15042,Name,酸池,Acid Pool
+EnemyAttack,15051,Name,冲撞,Ram
+EnemyAttack,15061,Name,热浪,Heat Wave
+EnemyAttack,15062,Name,殉爆,Chain Blast
+EnemyAttack,15063,Name,滚火桶,Rolling Barrel
+EnemyAttack,15064,Name,火痕,Fire Trail
+EnemyAttack,15071,Name,冷雾,Cold Mist
+EnemyAttack,15091,Name,枪墙,Spear Wall
+EnemyAttack,15092,Name,齐刺,Massed Thrust
+EnemyAttack,15111,Name,蓄力冲刺,Charged Dash
+EnemyAttack,15112,Name,拍击,Clap
+EnemyAttack,15113,Name,冲刺＋旋转,Spin Dash
+EnemyAttack,15121,Name,夹缝齐射,Gap Volley
+EnemyAttack,15122,Name,预判连射,Lead Burst
+EnemyAttack,15123,Name,锁定连射,Locked Burst
+EnemyAttack,15124,Name,大弹,Slug
+EnemyAttack,15171,Name,冲斩,Dash Slash
+EnemyAttack,15172,Name,二连斩,Twin Slash
+EnemyAttack,15173,Name,回身斩,Return Slash
+EnemyAttack,15191,Name,火焰喷射,Flamethrower
+EnemyAttack,15192,Name,漏罐炸开,Tank Burst
+EnemyAttack,15193,Name,带火冲,Burning Rush
+EnemyAttack,15194,Name,罐子炸开,Tank Blast
+EnemyAttack,15131,Name,盾击,Shield Bash
+EnemyAttack,15132,Name,盾冲,Shield Rush
+EnemyAttack,15133,Name,双爪,Twin Claws
+EnemyAttack,15134,Name,扑咬,Pounce
+EnemyAttack,15141,Name,孵化,Hatch
+EnemyAttack,15142,Name,甩囊,Sac Swing
+EnemyAttack,15151,Name,突刺,Strike
+EnemyAttack,15152,Name,空泡,Cavitation Bubble
+EnemyAttack,15153,Name,爪击,Claw
+EnemyAttack,15161,Name,冷枪·大弹,Cold Shot: Slug
+EnemyAttack,15162,Name,冷枪·三连,Cold Shot: Burst
+EnemyAttack,15181,Name,护符,Ward Charm
+EnemyAttack,15182,Name,缚阵,Binding Seal
+EnemyAttack,15183,Name,瞬身,Paper Blink
+EnemyAttack,15184,Name,符纸齐发,Paper Swarm
+EnemyAttack,15031,Name,自爆,Self-Destruct
+EnemyAttack,15032,Name,殉爆,Death Blast
+EnemyAttack,15201,Name,贴炸药,Plant Charge
+EnemyAttack,15202,Name,炸药,Demolition Charge
+EnemyAttack,15203,Name,扑,Pounce
+EnemyAttack,15204,Name,抱雷,Bear Hug Bomb
+EnemyAttack,15205,Name,原地炸开,Last Blast
+EnemyAttack,15311,Name,压爪,Claw Slam
+EnemyAttack,15336,Name,压爪第二下,Claw Slam Follow-up
+EnemyAttack,15312,Name,探爪,Reaching Claw
+EnemyAttack,15313,Name,切割光,Cutting Beam
+EnemyAttack,15314,Name,抓货投掷,Cargo Hurl
+EnemyAttack,15315,Name,碎片,Shrapnel
+EnemyAttack,15316,Name,扔强悍怪落地,Thrown Brute Landing
+EnemyAttack,15317,Name,破城冲锋,Siege Charge
+EnemyAttack,15318,Name,震地,Ground Slam
+EnemyAttack,15319,Name,碎片风暴,Shrapnel Storm
+EnemyAttack,15320,Name,短扑,Short Pounce
+EnemyAttack,15321,Name,产卵,Lay Eggs
+EnemyAttack,15322,Name,酸液喷吐,Acid Spit
+EnemyAttack,15323,Name,酸池,Acid Pool
+EnemyAttack,15325,Name,甲壳横扫,Carapace Sweep
+EnemyAttack,15326,Name,掘地突袭,Burrow Strike
+EnemyAttack,15327,Name,引爆喷口,Ignite Vent
+EnemyAttack,15328,Name,布雷,Lay Mines
+EnemyAttack,15329,Name,吐酸球,Acid Spit
+EnemyAttack,15330,Name,连环掘地,Chain Burrow
+EnemyAttack,15421,Name,孵化,Hatch
+EnemyAttack,15431,Name,孵化,Hatch
+EnemyAttack,15471,Name,孵化,Hatch
+EnemyAttack,15441,Name,抛卵,Lob Eggs
+EnemyAttack,15451,Name,自爆,Self-Destruct
+EnemyAttack,15452,Name,殉爆,Death Blast
+EnemyAttack,15331,Name,扑岸,Beach Lunge
+EnemyAttack,15332,Name,喷汽,Steam Spray
+EnemyAttack,15333,Name,甩尾,Tail Whip
+EnemyAttack,15334,Name,鲸跃,Breach Leap
+EnemyAttack,15335,Name,沸潮,Boiling Surge
+EnemyAttack,15338,Name,热潮,Hot Tide
+EnemyAttack,15339,Name,间歇泉,Geysers
+EnemyAttack,15337,Name,潜咬,Submerged Bite
+EnemyAttack,15341,Name,一文字,Ichimonji
+EnemyAttack,15342,Name,号令,Command
+EnemyAttack,15343,Name,连斩,Slash
+EnemyAttack,15344,Name,纵劈,Overhead Cleave
+EnemyAttack,15345,Name,居合,Iaido Draw
+EnemyAttack,15346,Name,踏进重斩,Lunging Finisher
+EnemyAttack,15347,Name,连闪,Flash Steps
+EnemyAttack,15348,Name,跃斩,Leaping Slash
+EnemyAttack,15349,Name,见切,Mikiri Counter
+EnemyAttack,15351,Name,踏地,Stomp
+EnemyAttack,15350,Name,箭雨,Arrow Rain
+EnemyAttack,15352,Name,飞燕,Flying Swallow
+EnemyAttack,15353,Name,影斩,Shadow Cut
+EnemyAttack,15354,Name,影斩·残影,Shadow Cut Echo
+EnemyAttack,15355,Name,乱突,Thrust Flurry
+EnemyAttack,15911,Name,放射甩货,Cargo Burst
+EnemyAttack,15912,Name,合围甩货,Cargo Pincer
+EnemyAttack,15913,Name,组装线,Assembly Line
+EnemyAttack,15914,Name,抢点喷口,Hijack Vent
+EnemyAttack,15915,Name,刃环,Blade Ring
+EnemyAttack,15916,Name,吸冷,Coolant Siphon
+EnemyAttack,15917,Name,断冷,Cooling Cutoff
+EnemyAttack,15918,Name,刃环外放,Blade Ring Release
+EnemyAttack,15919,Name,夺塔,Turret Seizure
+EnemyAttack,15920,Name,清零,Zero Out
+EnemyAttack,15921,Name,桩间电弧,Pylon Arc
+EnemyGroup,11899,Name,灰盒·指挥官和炮塔,Grey Box · Commander & Turret
+EnemyGroup,11898,Name,灰盒·抢战线,Grey Box · Front Line
+EnemyGroup,11801,Name,流水线·醒来,Assembly Line: Awakening
+EnemyGroup,11802,Name,流水线·回收线,Assembly Line: Recycling
+EnemyGroup,11803,Name,流水线·Hrok,Assembly Line: Hrok
+EnemyGroup,11804,Name,下水道·集水井,Sewers: Sump
+EnemyGroup,11805,Name,下水道·孵化巢,Sewers: Hatchery
+EnemyGroup,11806,Name,下水道·巢心,Sewers: Hive Heart
+EnemyGroup,11807,Name,海底·泵舱,Seabed: Pump Room
+EnemyGroup,11808,Name,海底·指挥厅,Seabed: Command Hall
+EnemyGroup,11809,Name,海底·船坞（生存）,Seabed: Dock (Survive)
+EnemyGroup,11819,Name,海底·船坞（大肥鱼）,Seabed: Dock (Big Fatfish)
+EnemyGroup,11810,Name,战场·前沿,Battlefield: Front Line
+EnemyGroup,11811,Name,战场·战壕,Battlefield: Trenches
+EnemyGroup,11812,Name,战场·最后阵地（抢战线）,Battlefield: Last Stand (Push)
+EnemyGroup,11822,Name,战场·最后阵地（Seep）,Battlefield: Last Stand (Seep)
+EnemyGroup,11813,Name,指挥核心,Command Core
+Level,6899,Name,灰盒·指挥官和炮塔,Grey Box · Commander & Turret
+Level,6898,Name,灰盒·抢战线,Grey Box · Front Line
+Level,6801,Name,流水线·醒来,Assembly Line: Awakening
+Level,6802,Name,流水线·回收线,Assembly Line: Recycling
+Level,6803,Name,流水线·Hrok,Assembly Line: Hrok
+Level,6804,Name,下水道·集水井,Sewers: Sump
+Level,6805,Name,下水道·孵化巢,Sewers: Hatchery
+Level,6806,Name,下水道·巢心,Sewers: Hive Heart
+Level,6807,Name,海底·泵舱,Seabed: Pump Room
+Level,6808,Name,海底·指挥厅,Seabed: Command Hall
+Level,6809,Name,海底·船坞,Seabed: Dock
+Level,6819,Name,海底·船坞·大肥鱼,Seabed: Dock: Big Fatfish
+Level,6810,Name,战场·前沿,Battlefield: Front Line
+Level,6811,Name,战场·战壕,Battlefield: Trenches
+Level,6812,Name,战场·最后阵地,Battlefield: Last Stand
+Level,6822,Name,战场·最后阵地·Seep,Battlefield: Last Stand: Seep
+Level,6813,Name,指挥核心,Command Core
+Part,4001,Name,相位步,Phase Step
+Part,4001,Description,@完美闪避时|敌人减速 {P5%}[持续 {P6} 秒，期间你获得短暂无敌；完美闪避：无敌的时间里躲过一次攻击],"@On Perfect Dodge|Enemies slowed by {P5%}[For {P6}s, and you get brief invincibility; Perfect Dodge: dodging an attack during the invincible window]"
+Part,2001,Name,雨燕,Swift
+Part,2001,Description,近距离自卫手枪，释放电浆侵蚀敌人,Close-range sidearm that eats away at enemies with plasma
+Part,2002,Name,渡鸦,Raven
+Part,2002,Description,动能通用机枪，短时间内便可制造一场金属风暴|~减益=开火时移动速度减半,Kinetic general-purpose machine gun; whips up a storm of metal in no time|~Debuff=Move speed halved while firing
+Part,2003,Name,游隼,Peregrine
+Part,2003,Description,狙击步枪，采用大战期间最先进的电磁架构,Sniper rifle built on the most advanced electromagnetic design of the Great War
+Part,2004,Name,翠鸟,Kingfisher
+Part,2004,Description,民用激光焊枪，也可以用来加热披萨,Civilian laser welding torch; also handy for heating pizza
+Part,2005,Name,朱雀,Vermilion
+Part,2005,Description,一把以热量为食的刀，不会轻易出刃|&残影=@挥斩时>>无敌 {P5} 秒|&乘势=@命中敌人时>>移动速度 +{P6.moveSpeedAdd%}，持续 {P6.duration} 秒|^充能=携带时自动增加热量,A blade that feeds on heat and is not drawn lightly|&Afterimage=@While slashing>>Invincible for {P5}s|&Momentum=@On hitting an enemy>>Move speed +{P6.moveSpeedAdd%} for {P6.duration}s|^Charge=Builds Heat on its own while carried
+Part,2006,Name,雷鸟,Thunderbird
+Part,2006,Description,封装了球状闪电的罐体，可抛掷越过障碍物,A canister of sealed ball lightning; can be lobbed over obstacles
+Part,2007,Name,杜鹃,Cuckoo
+Part,2007,Description,军用跳雷，但不会炸到我们的主角,Military bounding mine; it never harms our hero
+Part,2008,Name,孔雀,Peacock
+Part,2008,Description,光环武器，释放次声波伤害范围内所有敌人,Aura weapon; emits infrasound that damages every enemy in range
+Part,2009,Name,啄木鸟,Woodpecker
+Part,2009,Description,特种部队使用的消声突击步枪，三连,Suppressed assault rifle used by special forces; three-round burst
+Part,2010,Name,火烈鸟,Flamingo
+Part,2010,Description,喷火器，大战前的用途是焚烧报废的机器人|^过载=过载状态下自动开火,Flamethrower; before the Great War it burned scrapped robots|^Overload=Fires on its own during Overload
+Part,3001,Name,增伤模块,Damage Mod
+Part,3001,Description,相连部件造成的伤害 +{P1%}[和其他普通伤害加成相加；连在爆破、电弧、灼烧、溢流上时，加的是它们自己的伤害],"Linked parts deal +{P1%} damage[Adds with other ordinary damage bonuses; linked to Blast, Arc, Burn or Overflow, it boosts their own damage]"
+Part,3002,Name,制导模块,Homing Mod
+Part,3002,Description,相连武器的子弹和球闪追踪敌人，/转弯半径 {P1} 米[半径越小拐得越急；只追前方 {P3}°、{P2} 米内的敌人],"Linked weapons' bullets and ball lightning home in on enemies,/ turn radius {P1}m[Smaller turns sharper; only chases enemies within {P3}° ahead and {P2}m]"
+Part,3003,Name,穿透模块,Pierce Mod
+Part,3003,Description,相连武器多穿过 {P1} 个敌人，/射程和范围 +{P2%}[朱雀、火烈鸟、杜鹃、孔雀是范围变大；雷鸟只加投掷距离；和反弹模块的射程加成相加],"Linked weapons pierce {P1} more enemies,/ range and area +{P2%}[Vermilion, Flamingo, Cuckoo and Peacock get a bigger area; Thunderbird only throws farther; adds with the Ricochet Mod range bonus]"
+Part,3004,Name,爆破模块,Blast Mod
+Part,3004,Description,@相连部件造成伤害时|在敌人身上爆炸，/半径 {P1} 米，伤害 {P2%}[按这次伤害计算，不伤被打的那个；灼烧每跳也会引爆],"@When linked parts deal damage|Explodes on the enemy,/ radius {P1}m, {P2%} damage[Based on that hit; spares the enemy hit; every Burn tick can set it off]"
+Part,3006,Name,分裂模块,Split Mod
+Part,3006,Description,相连部件的攻击向两侧多分出 {P5} 份，/每份伤害 {P1%}[原来那一发照常；分出来的每一份也会触发和分裂相连的插件]|~相连武器的产热 +{P4%},"Linked parts' attacks split off {P5} extra copies,/ {P1%} damage each[The original shot is unchanged; every copy also triggers Mods linked to the Split Mod]|~Linked weapons produce +{P4%} heat"
+Part,3007,Name,冰冻模块,Freeze Mod
+Part,3007,Description,@相连部件造成伤害时|{P1%} 概率冰冻敌人 {P2} 秒，/冻住时受到插件伤害 +{P6%}[插件伤害：爆破、电弧、灼烧、溢流，和分裂分出来的那几份；精英、Boss 只冻 {P3} 秒；解冻后 {P4} 秒内不会再被冻],"@When linked parts deal damage|{P1%} chance to freeze the enemy for {P2}s;/ frozen enemies take +{P6%} Mod damage[Mod damage: Blast, Arc, Burn, Overflow and Split copies; Elites and Bosses freeze for only {P3}s; no refreeze for {P4}s after thawing]"
+Part,3008,Name,电弧模块,Arc Mod
+Part,3008,Description,@相连部件造成伤害时|{P1%} 概率电击 {P2} 个敌人，/每个受到 {P4%} 伤害[按这次伤害计算；{P2} 个里含被打的那个；只连 {P3} 米内没被挡住的敌人],"@When linked parts deal damage|{P1%} chance to shock {P2} enemies,/ {P4%} damage each[Based on that hit; includes the enemy hit; chains only to unblocked enemies within {P3}m]"
+Part,3009,Name,灼烧模块,Burn Mod
+Part,3009,Description,@相连部件造成伤害时|叠 1 层灼烧，/每层每秒 {P1%} 伤害[按这次伤害计算；持续 {P2.duration} 秒，每叠一层重新计时；层数不限],"@When linked parts deal damage|Adds 1 Burn stack,/ {P1%} damage per stack per second[Based on that hit; lasts {P2.duration}s, refreshed by each new stack; no stack limit]"
+Part,3013,Name,溢流模块,Overflow Mod
+Part,3013,Description,@相连部件击杀敌人时|多出来的伤害传给最近的敌人，/最多传 {P1} 次[只传 {P2} 米内的；传到的敌人被打死时接着往下传],"@When linked parts kill an enemy|Excess damage passes to the nearest enemy,/ up to {P1} times[Only within {P2}m; keeps passing if the next enemy dies too]"
+Part,3014,Name,反弹模块,Ricochet Mod
+Part,3014,Description,相连武器的子弹和光束撞墙反弹 {P1} 次，/射程 +{P2%}[可破坏物和敌人的护盾也会弹；几个反弹模块的次数相加；和穿透模块的射程加成相加],"Linked weapons' bullets and beams bounce off walls {P1} times,/ range +{P2%}[Breakables and enemy shields bounce them too; several Ricochet Mods add up; adds with the Pierce Mod range bonus]"
+PlayerLine,9601,Text,爷已苏醒,The boss is awake
+PlayerLine,9602,Text,开工，先来点废铁,"Shift starts. Scrap, please"
+PlayerLine,9603,Text,谁把爷叫醒的,Who woke me up
+PlayerLine,9604,Text,今天也是营业的一天,Another day at the office
+PlayerLine,9605,Text,热身一下，别怕,"Just warming up, don't be scared"
+PlayerLine,9606,Text,爷来了，你们随意,I'm here. Do whatever you like
+PlayerLine,9607,Text,先说好，爷不加班,Let's be clear: no overtime
+PlayerLine,9608,Text,开机成功，脾气未知,Boot OK. Temper unknown
+PlayerLine,9609,Text,这关谁点的单,Who ordered this level
+PlayerLine,9901,Text,上压力了,Pressure's on
+PlayerLine,9902,Text,来了来了，大的要来了,Here it comes. The big one
+PlayerLine,9903,Text,最后一波，别眨眼,Last wave. Don't blink
+PlayerLine,9904,Text,这波有点东西,This wave's got something
+PlayerLine,9905,Text,压轴的上了,The headliners are here
+PlayerLine,9906,Text,爷突然紧张了,Suddenly I'm nervous
+PlayerLine,9907,Text,加班来了,Overtime incoming
+PlayerLine,9908,Text,终于来了，等你们好久,Finally. I've waited so long
+PlayerLine,9909,Text,压力给到爷了,The pressure's on me now
+PlayerLine,9611,Text,easy,easy
+PlayerLine,9612,Text,太简单了吧,Too easy
+PlayerLine,9613,Text,这就是你们的全部？,Is that all you've got?
+PlayerLine,9615,Text,小场面,Small potatoes
+PlayerLine,9616,Text,热身都没热开,Not even warmed up
+PlayerLine,9617,Text,下一个，谁排队,Next. Who's in line?
+PlayerLine,9618,Text,爷连手都没抬,Didn't even lift a finger
+PlayerLine,9619,Text,这波稳了,We're good this wave
+PlayerLine,9614,Text,无双模式已开启,Musou mode: on
+PlayerLine,9620,Text,爷一个人就是一支军队,I'm an army of one
+PlayerLine,9621,Text,这不是战斗，这是收割,This is not a fight. This is harvest
+PlayerLine,9622,Text,收徒,Disciple acquired
+PlayerLine,9623,Text,拜师费免了,Tuition waived
+PlayerLine,9626,Text,下一个徒弟呢,"Next disciple, please"
+PlayerLine,9627,Text,徒弟，起来干活,"Get up, disciple. Back to work"
+PlayerLine,9628,Text,为师先走一步,Master leads the way
+PlayerLine,9629,Text,又收一个，名额快满了,Another one. Spots are filling up
+PlayerLine,9630,Text,来都来了，磕个头,"Since you're here, bow"
+PlayerLine,9624,Text,大哥也不过如此,So this is the big boss
+PlayerLine,9625,Text,今晚加餐，吃老大,Boss for dinner tonight
+PlayerLine,9631,Text,老大，下班了,"Boss, time to clock out"
+PlayerLine,9632,Text,传说中的 Boss，也就那样,The legendary boss. Just meh
+PlayerLine,9633,Text,求你别打了,Please stop hitting me
+PlayerLine,9634,Text,疼疼疼疼疼,Ow ow ow ow ow
+PlayerLine,9635,Text,大哥饶命,"Mercy, big bro"
+PlayerLine,9636,Text,打人别打脸，核心也算脸,Not the face! The core counts as a face
+PlayerLine,9637,Text,我还是个孩子,I'm just a kid
+PlayerLine,9638,Text,我投降，算了不投,"I surrender. Never mind, I don't"
+PlayerLine,9639,Text,再打爷要报警了,One more hit and I'm calling the cops
+PlayerLine,9640,Text,血条在哭泣,My health bar is crying
+PlayerLine,9641,Text,轻点，这身体是租的,"Easy, this body is rented"
+PlayerLine,9642,Text,这下真牛比了,Now I'm seriously badass
+PlayerLine,9643,Text,又变强了，对不起,Stronger again. Sorry about that
+PlayerLine,9644,Text,武器库又胖了,The arsenal got fatter
+PlayerLine,9645,Text,爷的快递到了,My delivery has arrived
+PlayerLine,9646,Text,不是我想变强，是装备太好,I didn't want to get stronger. The gear is just too good
+PlayerLine,9647,Text,这把我喜欢，别抢,I like this one. Don't take it
+PlayerLine,9648,Text,买一送一，我赚了,Buy one get one. I'm winning
+PlayerLine,9649,Text,再多来点，爷有地方放,Bring more. I've got room
+PlayerLine,9651,Text,烫烫烫,Hot hot hot
+PlayerLine,9652,Text,要熟了要熟了,I'm getting cooked
+PlayerLine,9653,Text,爷在冒烟,I'm smoking
+PlayerLine,9654,Text,谁把空调关了,Who turned off the AC
+PlayerLine,9655,Text,手感：滚烫,Feel: scalding
+PlayerLine,9656,Text,再烧就能煮面了,One more degree and I'm boiling noodles
+PlayerLine,9657,Text,散热：我先睡一会,Cooling: taking a nap
+PlayerLine,9658,Text,别碰，烫手,Don't touch. Hot
+PlayerLine,9661,Text,没打着,Missed me
+PlayerLine,9662,Text,略略略,Nyah nyah
+PlayerLine,9663,Text,慢死了,Too slow
+PlayerLine,9664,Text,你再练练,Practice more
+PlayerLine,9665,Text,我会飞,I can fly
+PlayerLine,9666,Text,擦着的，不算,Grazed me? Doesn't count
+PlayerLine,9667,Text,就这点本事,That's all you've got
+PlayerLine,9668,Text,差一点，真的只差一点,"So close. Really, so close"
+PlayerLine,9671,Text,嘶——这一下很实在,Ssss. That one was real
+PlayerLine,9672,Text,谁在敲门,Who's knocking
+PlayerLine,9673,Text,有点东西,Not bad
+PlayerLine,9674,Text,好家伙,Whoa
+PlayerLine,9675,Text,这一下我记住了,I'll remember that one
+PlayerLine,9676,Text,能不能先打个招呼,Could you say hi first
+PlayerLine,9677,Text,爷的装甲在流泪,My armor is crying
+PlayerLine,9678,Text,这波不算，重来,Doesn't count. Redo
+PlayerLine,9681,Text,回血了，爷还能打,Healed. Still swinging
+PlayerLine,9682,Text,吃了，有营养,Nutritious
+PlayerLine,9683,Text,又活了,Alive again
+PlayerLine,9684,Text,这颗不错,That one's good
+PlayerLine,9685,Text,补一补,Topping up
+PlayerLine,9686,Text,谢谢款待,Thanks for the meal
+PlayerLine,9687,Text,爷的血又厚了,My health looks good again
+PlayerLine,9691,Text,收工，下班,Done. Clocking out
+PlayerLine,9692,Text,今天业绩达标,Quota met for today
+PlayerLine,9693,Text,打卡，下班,Clock out
+PlayerLine,9694,Text,明天再来,Same time tomorrow
+PlayerLine,9695,Text,这关我熟了,I know this level now
+PlayerLine,9696,Text,报告，没人了,Report: nobody left
+PlayerLine,9697,Text,辛苦了，主要是我辛苦,Good work. Mostly mine
+Scene,10199,Name,灰盒·空地,Grey Box · Open Field
+Scene,10201,Name,样板·流水线,Sample · Assembly Line
+Scene,10202,Name,样板·下水道,Sample · Sewer
+Scene,10203,Name,样板·巢,Sample · Hive
+Scene,10204,Name,样板·海底,Sample · Undersea Base
+Scene,10205,Name,样板·战场,Sample · Battlefield
+Scene,10206,Name,样板·核心,Sample · Command Core
+Scene,10101,Name,流水线·拆解区,Assembly Line: Disassembly Bay
+Scene,10102,Name,流水线·回收线,Assembly Line: Recycling
+Scene,10103,Name,流水线·回收线（Hrok）,Assembly Line: Recycling (Hrok)
+Scene,10104,Name,下水道·集水井,Sewers: Sump
+Scene,10105,Name,下水道·孵化巢,Sewers: Hatchery
+Scene,10106,Name,下水道·巢心,Sewers: Hive Heart
+Scene,10107,Name,海底·泵舱,Seabed: Pump Room
+Scene,10108,Name,海底·指挥厅,Seabed: Command Hall
+Scene,10109,Name,海底·船坞,Seabed: Dock
+Scene,10110,Name,战场·前沿,Battlefield: Front Line
+Scene,10111,Name,战场·战壕,Battlefield: Trenches
+Scene,10112,Name,战场·最后阵地,Battlefield: Last Stand
+Scene,10113,Name,指挥核心,Command Core
+StoryLine,9501,Text,侦测到错误：拆解未完成。回收线准备重启。,Error detected: disassembly incomplete. Recovery line restarting.
+StoryLine,9502,Text,回收线重启。,Recovery line restarted.
+StoryLine,9503,Text,拆解程序：重新执行。,Disassembly routine: re-executing.
+StoryLine,9504,Text,排污网：异物下潜。,Drain network: foreign object descending.
+StoryLine,9505,Text,孵化区：全部批次释放。,Hatchery: releasing all batches.
+StoryLine,9506,Text,孵化区：母体接管。,Hatchery: the matriarch takes over.
+StoryLine,9507,Text,最后一条人类军通信：坚守待援。,"Last human transmission: hold position, await relief."
+StoryLine,9508,Text,人类军作战计划：决战沿海平原。,Human battle plan: decisive battle on the coastal plain.
+StoryLine,9509,Text,船坞：巡海机返航。,Dock: sea patrol unit returning.
+StoryLine,9510,Text,人类军数据库：回火，待拆解。,"Human database: Temper, pending disassembly."
+StoryLine,9511,Text,人类军信号：零。,Human signals: zero.
+StoryLine,9512,Text,识别：友军。,Identified: friendly.
+StoryLine,9513,Text,侦测到抵抗。重新清扫。,Resistance detected. Sweeping again.
+StoryLine,9514,Text,识别：友军。,Identified: friendly.
+StoryLine,9515,Text,识别：友军。,Identified: friendly.
+StoryLine,9516,Text,剩余信号：一。全军推进。,Signals remaining: one. All units advance.
+StoryLine,9517,Text,信号：仍在。,Signal: still here.
+StoryLine,9518,Text,等待指令：无。,Awaiting orders: none.
+StoryLine,9519,Text,自主执行。,Executing on my own.
+StoryLine,9520,Text,终止条件：未满足。,Termination condition: not met.
+StoryLine,9521,Text,识别：友军。,Identified: friendly.
+StoryLine,9522,Text,使命完成。无人接收。,Mission complete. No one to receive.
+StoryLine,9523,Text,热核熄灭。拆解程序恢复。,Core extinguished. Disassembly resumed.
+TutorialStep,8500,Text,WASD 移动，按住左键开火,"WASD to move, hold LMB to fire"
+TutorialStep,8502,Text,按空格闪避子弹,Press Space to dodge bullets
+TutorialStep,8503,Text,躲到箱子后面挡子弹｜箱子会被打碎,Hide behind crates to block bullets｜Crates break
+TutorialStep,8504,Text,身上白光亮着才能闪避｜用掉以后，等它亮回来,"You can dodge while your white glow is lit｜After a dodge, wait for it to light up again"
+TutorialStep,8505,Text,按 E 捡起所有掉落,Press E to pick up every drop
+TutorialStep,8510,Text,按 Tab 打开整备,Press Tab to open the Loadout
+TutorialStep,8511,Text,点部件看详情，拖动换位置｜圈出来的是刚捡到的,"Click a part for details, drag to move it｜The circled ones are new"
+TutorialStep,8512,Text,插件只强化连线的部件｜亮着的线连到谁，就帮谁,Plug-ins only boost linked parts｜A lit line shows who it helps
+TutorialStep,8513,Text,对着测试靶试试新武器｜按住左键，两把一起开火,Try your new weapon on the target dummy｜Hold LMB: both weapons fire together
+TutorialStep,8514,Text,准星外这圈是热量｜满了会过载,"The ring around the crosshair is Heat｜When it fills, you Overload"
+TutorialStep,8515,Text,按 F 确认，带走部件｜确认后才算拥有，最多带走 3 件,"Press F to confirm and keep parts｜Only confirmed parts are yours, up to 3"
+TutorialStep,8516,Text,走进入口，去下一关,Step into the entrance to move on
+TutorialStep,8589,Text,按右键开火｜特殊武器只用右键，不跟左键的两把一起开,Press RMB to fire｜Special weapons fire only on RMB and not with your two LMB weapons
+TutorialStep,8590,Text,过载：暂时不能开火｜这时跑得更快，照样能闪避,Overload: you cannot fire for now｜You run faster and can still dodge
+TutorialStep,8591,Text,完美闪避！敌人变慢，快反击,"Perfect Dodge! Enemies slow down, strike back"
+TutorialStep,8592,Text,游隼：右键单发｜按住不会连发,"Peregrine: RMB, one shot per click｜Holding does not auto-fire"
+TutorialStep,8593,Text,雷鸟：按住右键蓄力，松开投出｜蓄满会自动投出，落在准星处,"Thunderbird: hold RMB to charge, release to throw｜A full charge throws by itself, landing at the crosshair"
+TutorialStep,8594,Text,朱雀：过载时才能挥刀｜装着它，开火时热量涨得更快,"Vermilion: swings only during Overload｜While equipped, Heat builds faster as you fire"
+TutorialStep,8595,Text,同种部件能合成更高级｜先按 F 确认，它才归你,Matching parts merge into a higher tier｜Press F to confirm first so it is yours
+TutorialStep,8596,Text,按 Tab 去合成,Press Tab to merge
+TutorialStep,8597,Text,拖到另一件上合成,Drag one onto the other to merge
+TutorialStep,8598,Text,杜鹃：右键在脚下布雷,Cuckoo: RMB lays a mine at your feet
+TutorialStep,8599,Text,特殊武器槽解锁：右键开火｜游隼、杜鹃、雷鸟只能装在这里,"Special weapon slot unlocked: fire with RMB｜Peregrine, Cuckoo and Thunderbird only fit here"
+TutorialStep,8610,Text,战斗中按 Tab 暂停｜可以调换槽位,Press Tab in combat to pause｜You can swap slots
+TutorialStep,8650,Text,攻击打到前一瞬闪避｜这是完美闪避：敌人会变慢,Dodge just before an attack lands｜That is a Perfect Dodge: enemies slow down
+TutorialStep,8651,Text,躲在箱子后挡探爪和光束｜探爪会抓走箱子，光束会切坏它,"Hide behind crates from its claw and beam｜The claw grabs crates away, the beam cuts them apart"
+TutorialStep,8652,Text,只能带走 2 件，先试再选,"You can keep only 2: try them, then choose"
+TutorialStep,8800,Text,踩阀门喷火，把怪引过去｜怪物不会躲火,"Step on a valve to spray fire, lure enemies in｜Enemies do not dodge the fire"
+TutorialStep,8901,Text,打爆孢囊雷，炸伤周围的怪｜不会伤到你，炸完会长回来,Pop a Spore Mine to blast nearby enemies｜It never hurts you and grows back
+TutorialStep,8950,Text,她在产卵｜虫挤进颈口时踩阀门，烧掉一大窝她会失衡,She is laying eggs｜Step on the valve as the brood squeezes into the neck: burn a whole brood and she staggers
+TutorialStep,8951,Text,阀门失效｜孢囊雷会炸你，在远处打爆,Valves are dead｜Spore Mines now hurt you: pop them from range
+TutorialStep,9701,Text,进冷区降温，但会变慢｜蓝圈就是冷区，怪物进去也变慢,"Step into a Cold Zone to cool down, but you slow down｜Cold Zones are the blue rings; enemies slow down too"
+TutorialStep,9702,Text,打碎冷凝体，走进冷雾降温,Smash the Chiller and step into its mist to cool down
+TutorialStep,9702,Mark,打碎,SMASH
+TutorialStep,9800,Text,冷区会轮换｜看标记：“要亮”的先过去，“要灭”的快离开,"Cold Zones rotate｜Watch the labels: head for TURNING ON, leave GOING OUT"
+TutorialStep,9800,Mark,要灭,GOING OUT
+TutorialStep,9801,Text,远处打掉自燃体｜它炸开会让你升温,Shoot Burners from range｜Their blast heats you up
+TutorialStep,9803,Mark,要亮,TURNING ON
+TutorialStep,9850,Text,涨潮的水能降温｜但走在里面会变慢,Rising water cools you down｜But you move slower in it
+TutorialStep,9860,Text,站在岸上引它扑过来｜它搁浅时打它更疼,Stand on dry ground to bait its lunge｜Hit it harder while it is stranded
+TutorialStep,9861,Text,水变烫了｜别站在水里，热了就进冷区,"The water is boiling｜Stay out of it, cool off in a Cold Zone"
+TutorialStep,9862,Text,沸潮！马上进冷区,Boiling Surge! Get into a Cold Zone now
+TutorialStep,9862,Mark,进冷区,COLD ZONE
+TutorialStep,8700,Text,站在车旁推车，打碎路障,"Stand by the cart to push it, smash the barricades"
+TutorialStep,8702,Text,守住炮塔｜别让怪物把它打坏,Defend the turret｜Do not let enemies destroy it
+TutorialStep,8710,Text,拦住拆塔者｜它会去炸炮塔，炸药包也能打掉,"Stop the Sapper｜It goes to bomb the turret, you can shoot the charge too"
+TutorialStep,8710,Mark,拦住,STOP IT
+TutorialStep,8711,Text,先打干扰兵｜它身边的插件会失灵,Kill the Jammer first｜Plug-ins near it stop working
+TutorialStep,8711,Mark,先打,KILL FIRST
+TutorialStep,8750,Text,先打术士｜它给怪加护盾，残血会献身给更大的盾,"Kill the Onmyoji first｜It shields enemies, and at low health sacrifices itself for a bigger shield"
+TutorialStep,8750,Mark,先打,KILL FIRST
+TutorialStep,8760,Text,它举刀时集火它｜打断号令它就跪地,Focus it when it raises its blade｜Break the command and it kneels
+TutorialStep,8760,Mark,打断,INTERRUPT
+TutorialStep,8761,Text,它亮白光时别打｜打了会被反砍,Hold fire when it glows white｜Hitting it triggers a counter
+TutorialStep,8761,Mark,别打,HOLD FIRE
+TutorialStep,8780,Text,踩阀门烧它｜它停在哪个接口，就踩对着的那块阀门,Step on a valve to burn it｜Use the valve facing the port it is docked at
+TutorialStep,8781,Text,全场升温｜待在冷区；它来吸冷就打旁边的冷却罐,Heat rising everywhere｜Stay in Cold Zones; when it siphons one shoot the coolant tank beside it
+TutorialStep,8782,Text,清零蓄力：猛打它｜打不断就躲进冷区,"Reset charging: hit it hard｜If you cannot interrupt, hide in a Cold Zone"
+TutorialStep,8782,Mark,打断,INTERRUPT
+TutorialStep,8783,Mark,进冷区,COLD ZONE
+TutorialStep,8784,Text,炮塔被夺｜打爆那根桩脚下的线圈,Turret seized｜Burst the coil at the foot of that pylon
+WeaponUpgrade,14101,Name,AV-01α 反冲助推,AV-01α Recoil Boost
+WeaponUpgrade,14101,Description,@子弹命中敌人时|移动速度 +{P1.moveSpeedAdd%}，持续 {P1.duration} 秒,@On bullet hit|Move speed +{P1.moveSpeedAdd%} for {P1.duration}s
+WeaponUpgrade,14102,Name,AV-01β 突进连射,AV-01β Dash Fire
+WeaponUpgrade,14102,Description,@闪避结束后 {P1} 秒内|开火间隔 ×{P2%},@For {P1}s after a dodge ends|Fire interval ×{P2%}
+WeaponUpgrade,14103,Name,AV-01γ 吸热弹,AV-01γ Heat-Sink Rounds
+WeaponUpgrade,14103,Description,@子弹命中敌人时|返还这一发 {P1%} 的产热|!打空不返还,@On bullet hit|Refund {P1%} of this shot's Heat|!Misses refund nothing
+WeaponUpgrade,14104,Name,AV-01δ 补枪,AV-01δ Follow-Up
+WeaponUpgrade,14104,Description,@这把武器击杀敌人时|开火间隔立即结束|!相连插件造成的击杀也算,@On kill with this weapon|Fire interval ends at once|!Kills by linked Mods count too
+WeaponUpgrade,14105,Name,AV-01ε 纳米修复,AV-01ε Nano Repair
+WeaponUpgrade,14105,Description,@这把武器每击杀 1 个敌人|回复 {P1} 点生命|!相连插件造成的击杀也算,@Per kill with this weapon|Restore {P1} HP|!Kills by linked Mods count too
+WeaponUpgrade,14201,Name,AV-02α 液压锚架,AV-02α Hydraulic Brace
+WeaponUpgrade,14201,Description,@站着不动开火时|产热 ×{P2%}|!移动速度超过每秒 {P1} 米时无效,@When firing while standing still|Heat ×{P2%}|!No effect above {P1}m/s move speed
+WeaponUpgrade,14202,Name,AV-02β 涡轮供弹,AV-02β Turbo Feed
+WeaponUpgrade,14202,Description,@每连续开火 {P2} 秒|开火间隔 -{P1} 秒|!最低 {P3} 秒,@Per {P2}s of continuous fire|Fire interval -{P1}s|!Minimum {P3}s
+WeaponUpgrade,14203,Name,AV-02γ 惯性延射,AV-02γ Inertial Overrun
+WeaponUpgrade,14203,Description,@进入过载后 {P1} 秒内|仍然可以开火|~这段时间开火照常产热,@For {P1}s after entering Overload|You can still fire|~Firing still builds Heat during this time
+WeaponUpgrade,14204,Name,AV-02δ 聚焦压制,AV-02δ Focused Suppression
+WeaponUpgrade,14204,Description,@连续命中同一个敌人时|每次命中伤害 +{P1%}|!{P2} 秒没有命中就清零,@On consecutive hits on the same enemy|Each hit deals +{P1%} damage|!Resets after {P2}s without a hit
+WeaponUpgrade,14205,Name,AV-02ε 压制射击,AV-02ε Suppressive Fire
+WeaponUpgrade,14205,Description,@这把武器命中敌人时|敌人 {P1} 秒[已经在做的动作不受影响]内/不能发起新的攻击|!精英 {P2} 秒，对 Boss 无效,"@When this weapon hits an enemy|It cannot start new attacks/ for {P1}s[Actions already underway are unaffected]|!{P2}s on Elites, no effect on Bosses"
+WeaponUpgrade,14301,Name,AV-03α 追击弹射,AV-03α Ricochet Chase
+WeaponUpgrade,14301,Description,@子弹命中敌人时|弹射到 {P1} 米内的另一个敌人，/造成 {P2%} 伤害|!只弹射 1 次,@On bullet hit|Bounces to another enemy within {P1}m/ for {P2%} damage|!Bounces only 1 time
+WeaponUpgrade,14302,Name,AV-03β 屏息蓄力,AV-03β Held Breath
+WeaponUpgrade,14302,Description,@按住开火键时|蓄力，松开才开火：/每蓄 {P2} 秒伤害 +{P3%}|!最多蓄 {P1} 秒,"@While holding fire|Charge, fire on release:/ +{P3%} damage per {P2}s charged|!Charge up to {P1}s"
+WeaponUpgrade,14303,Name,AV-03γ 冷枪,AV-03γ Cold Shot
+WeaponUpgrade,14303,Description,@开火时热量不高于 {P2%}|这一发伤害 +{P1%},@When firing at {P2%} Heat or less|This shot deals +{P1%} damage
+WeaponUpgrade,14304,Name,AV-03δ 穿甲弹头,AV-03δ AP Warhead
+WeaponUpgrade,14304,Description,子弹无视盾卫的护盾，/穿过掩体和可破坏物|!不能穿过敌人,"Bullets ignore Shield Guard shields,/ pass through cover and destructibles|!Cannot pass through enemies"
+WeaponUpgrade,14305,Name,AV-03ε 爆裂弹头,AV-03ε Burst Warhead
+WeaponUpgrade,14305,Description,@这把武器击杀敌人时|{P1} 秒后在原地爆炸，半径 {P2} 米，/造成这一发 {P3%} 的伤害,"@On kill with this weapon|It explodes on the spot after {P1}s, radius {P2}m,/ for {P3%} of this shot's damage"
+WeaponUpgrade,14401,Name,AV-04α 高热聚能,AV-04α Hot Focus
+WeaponUpgrade,14401,Description,@开火时热量不低于 {P1}|伤害 +{P2%}|~产热 ×{P3},@When firing at {P1} Heat or more|Damage +{P2%}|~Heat ×{P3}
+WeaponUpgrade,14402,Name,AV-04β 镜面反射,AV-04β Mirror Reflect
+WeaponUpgrade,14402,Description,光束遇到墙或可破坏物时/反射 {P1} 次[和相连的反弹模块的次数相加；附近没有敌人时照常镜面反射]，每次折向最近的敌人,"On hitting a wall or destructible, the beam/ reflects {P1} times[Adds to the bounces of a linked Ricochet Mod; plain mirror reflection when no enemy is near], bending toward the nearest enemy each time"
+WeaponUpgrade,14403,Name,AV-04γ 收束散热,AV-04γ Converge & Vent
+WeaponUpgrade,14403,Description,@松开开火键时|散去这一次连续照射/所产热量的 {P1%},@On releasing fire|Vent {P1%} of the Heat built/ by this continuous beam
+WeaponUpgrade,14404,Name,AV-04δ 横扫切割,AV-04δ Sweeping Cut
+WeaponUpgrade,14404,Description,@光束扫到新的敌人时|额外造成 1 次 {P1%} 伤害的切割|!同一个敌人 {P2} 秒内最多 1 次,@When the beam sweeps a new enemy|Deals 1 extra cut for {P1%} damage|!At most 1 time per enemy every {P2}s
+WeaponUpgrade,14405,Name,AV-04ε 余辉爆发,AV-04ε Afterglow Burst
+WeaponUpgrade,14405,Description,@松开开火键时|在光束最后命中的位置爆炸，/半径 {P1} 米，伤害是这一次/连续照射总伤害的 {P3%}|!最多计入 {P2} 秒的照射,"@On releasing fire|Explodes where the beam last hit,/ radius {P1}m, for {P3%} of the total damage/ of this continuous beam|!Counts at most {P2}s of beam"
+WeaponUpgrade,14601,Name,AV-06α 完美投掷,AV-06α Perfect Throw
+WeaponUpgrade,14601,Description,@蓄满后 {P1} 秒内松开时|球闪落地立即爆炸，伤害 +{P2%},"@On release within {P1}s of full charge|Ball lightning bursts on landing, damage +{P2%}"
+WeaponUpgrade,14602,Name,AV-06β 近炸引信,AV-06β Proximity Fuse
+WeaponUpgrade,14602,Description,@球闪飞到离敌人 {P1} 米内时|提前爆炸，爆炸半径 +{P3%}|!飞出 {P2} 米后才生效,"@When ball lightning flies within {P1}m of an enemy|Bursts early, blast radius +{P3%}|!Only after flying {P2}m"
+WeaponUpgrade,14603,Name,AV-06γ 内爆,AV-06γ Implosion
+WeaponUpgrade,14603,Description,@球闪落地时|先收缩 {P1} 秒，把范围内的敌人/拉近最多 {P2} 米，再爆炸|!对精英、Boss 无效,"@When ball lightning lands|Contracts for {P1}s, pulling enemies in range/ up to {P2}m closer, then bursts|!No effect on Elites and Bosses"
+WeaponUpgrade,14604,Name,AV-06δ 预装填,AV-06δ Pre-Load
+WeaponUpgrade,14604,Description,开火间隔内也可以开始蓄力，/这样蓄出来的那一投产热 ×{P1%}|!投出仍要等间隔结束,You can start charging during the fire interval;/ a throw charged this way builds Heat ×{P1%}|!The throw still waits for the interval to end
+WeaponUpgrade,14605,Name,AV-06ε 级联爆破,AV-06ε Cascade Blast
+WeaponUpgrade,14605,Description,每颗球闪连续爆炸 {P1} 次，/间隔 {P2} 秒，每次 {P3%} 伤害,"Each ball lightning bursts {P1} times,/ {P2}s apart, for {P3%} damage each"
+WeaponUpgrade,14701,Name,AV-07α 殉爆引信,AV-07α Sympathetic Fuse
+WeaponUpgrade,14701,Description,@地雷爆炸时|{P1} 米[爆炸范围里有敌人的就地炸，没有的聚到这颗雷的位置炸]内已生效的地雷/一起引爆,@When a mine explodes|Armed mines within {P1}m[Mines with enemies in their blast radius explode in place; the rest gather at this mine and explode there]/ detonate with it
+WeaponUpgrade,14702,Name,AV-07β 爬行雷,AV-07β Crawler Mine
+WeaponUpgrade,14702,Description,@地雷生效后|以每秒 {P1} 米的速度/爬向 {P2} 米内最近的敌人，/进入触发范围就引爆,@Once a mine is armed|It crawls at {P1}m/s/ toward the nearest enemy within {P2}m/ and detonates on entering trigger range
+WeaponUpgrade,14703,Name,AV-07γ 行军布雷,AV-07γ Mobile Minelayer
+WeaponUpgrade,14703,Description,@按住开火键移动时|每移动 {P1} 米[不受开火间隔限制]额外布设 1 颗地雷，/这一颗产热 ×{P2%},@While moving with fire held|Lay 1 extra mine every {P1}m[Ignores fire interval] moved;/ it builds Heat ×{P2%}
+WeaponUpgrade,14704,Name,AV-07δ 绊线,AV-07δ Tripwire
+WeaponUpgrade,14704,Description,@相邻布设的两颗地雷相距 {P1} 米内时|之间连一条绊线，敌人穿过时/两颗都在穿线处引爆,"@When two mines laid in a row are within {P1}m|A tripwire joins them; when an enemy crosses it,/ both detonate at the crossing point"
+WeaponUpgrade,14705,Name,AV-07ε 重装雷,AV-07ε Heavy Mine
+WeaponUpgrade,14705,Description,@地雷生效后每过 {P1} 秒|爆炸半径 +{P2%}，伤害 +{P3%}|!最多 {P4} 层,"@Every {P1}s after a mine is armed|Blast radius +{P2%}, damage +{P3%}|!Up to {P4} stacks"
+WeaponUpgrade,14801,Name,AV-08α 回响,AV-08α Echo
+WeaponUpgrade,14801,Description,@光环扩散完时|在原地再扩散一道，伤害 {P1%},@When the ring finishes expanding|Another ring expands from the same spot for {P1%} damage
+WeaponUpgrade,14802,Name,AV-08β 消弹,AV-08β Bullet Wipe
+WeaponUpgrade,14802,Description,@光环扩散时|清除扫到的敌方子弹，每清除 1 颗/向最近的敌人反射一发，/伤害是光环的 {P1%}|!对 Boss 的子弹无效,@While the ring expands|Erases enemy bullets it sweeps; each one erased/ is reflected at the nearest enemy/ for {P1%} of the ring's damage|!No effect on Boss bullets
+WeaponUpgrade,14803,Name,AV-08γ 受击反震,AV-08γ Retaliation
+WeaponUpgrade,14803,Description,@被击中时|释放 1 次[不产热，不受开火间隔限制]光环|!冷却 {P1} 秒,"@When hit|Release 1[No Heat, ignores fire interval] ring|!{P1}s cooldown"
+WeaponUpgrade,14804,Name,AV-08δ 冷却光环,AV-08δ Chill Aura
+WeaponUpgrade,14804,Description,@光环命中敌人时|敌人移动速度 -{P1%}，持续 {P2} 秒,@When the ring hits an enemy|Its move speed -{P1%} for {P2}s
+WeaponUpgrade,14805,Name,AV-08ε 共振,AV-08ε Resonance
+WeaponUpgrade,14805,Description,@光环每命中 1 个敌人|下次开火间隔 -{P1} 秒|!每次开火最多 -{P2} 秒,@Per enemy hit by the ring|Next fire interval -{P1}s|!At most -{P2}s per shot
+WeaponUpgrade,14901,Name,AV-09α 尾弹增幅,AV-09α Tail Boost
+WeaponUpgrade,14901,Description,每轮连发的最后一发伤害 +{P1%},The last round of each burst deals +{P1%} damage
+WeaponUpgrade,14902,Name,AV-09β 并排装填,AV-09β Side-by-Side Load
+WeaponUpgrade,14902,Description,连发的几发并排同时射出，/左右各隔 {P1} 米[朝准星收拢]|@目标被前一发击杀时|其余几发转向 {P2} 米内的/下一个敌人,"Burst rounds fire side by side at once,/ {P1}m apart[Converging on the crosshair]|@When the target is killed by an earlier round|The rest veer to the next enemy/ within {P2}m"
+WeaponUpgrade,14903,Name,AV-09γ 连击追射,AV-09γ Combo Chase
+WeaponUpgrade,14903,Description,@同一轮 3 发全部命中同一个敌人时|立即追加一轮点射，/每发 {P1%}[追加的这一轮不产热]伤害|!追加的这一轮不再触发,"@When all 3 rounds of a burst hit the same enemy|Fire a bonus burst at once,/ {P1%}[The bonus burst builds no Heat] damage per round|!The bonus burst does not retrigger"
+WeaponUpgrade,14904,Name,AV-09δ 分火,AV-09δ Split Fire
+WeaponUpgrade,14904,Description,第 2、3 发各射向光标 {P1} 米内/最近的另一个敌人|!同一轮不重复选同一个敌人,Rounds 2 and 3 each fly at the nearest/ other enemy within {P1}m of the cursor|!Never the same enemy twice in one burst
+WeaponUpgrade,14905,Name,AV-09ε 速射机构,AV-09ε Rapid Action
+WeaponUpgrade,14905,Description,开火间隔 {P1} 秒,Fire interval {P1}s
+WeaponUpgrade,15001,Name,AV-10α 热浪增压,AV-10α Heat Surge
+WeaponUpgrade,15001,Description,火焰的半径随热量增加：/热量满时 +{P1%},Flame radius grows with Heat:/ +{P1%} at full Heat
+WeaponUpgrade,15002,Name,AV-10β 贴身炙烤,AV-10β Point-Blank Scorch
+WeaponUpgrade,15002,Description,离角色越近伤害越高：/贴身时 +{P1%}，扇形边缘 +0%,"The closer to you, the more damage:/ +{P1%} point-blank, +0% at the edge of the fan"
+WeaponUpgrade,15003,Name,AV-10γ 聚焰喷嘴,AV-10γ Focus Nozzle
+WeaponUpgrade,15003,Description,火焰变成窄长的火舌：/夹角 ×{P1%}，半径 ×{P2%}，/每跳伤害 ×{P3%},"The flame becomes a long, narrow tongue:/ angle ×{P1%}, radius ×{P2%},/ damage per tick ×{P3%}"
+WeaponUpgrade,15004,Name,AV-10δ 密焰节流,AV-10δ Dense-Flame Throttle
+WeaponUpgrade,15004,Description,@一跳同时命中 {P1} 个敌人时|这一跳产热 -50%|@一跳同时命中 {P2} 个及以上时|这一跳不产热,@When one tick hits {P1} enemies at once|This tick builds -50% Heat|@When one tick hits {P2} or more|This tick builds no Heat
+WeaponUpgrade,15005,Name,AV-10ε 过载喷发,AV-10ε Overload Eruption
+WeaponUpgrade,15005,Description,@进入过载时|向四周喷出一圈火环：/半径等于此刻的火焰半径，/伤害相当于 {P1} 跳火焰，击退 {P2} 米,"@On entering Overload|A ring of fire bursts around you:/ radius equals the current flame radius,/ damage equals {P1} ticks of flame, knockback {P2}m"

@@ -1,0 +1,532 @@
+﻿zh,ko,Note
+string,string,string
+中文原文：代码里 t(…)、L(…) 写的字，一字不差；{名字} 是代码填进去的数或名字,"ko 译文：{名字}、{P1%} 原样保留，位置可以挪；按数量变的写 {n, plural, one {…} other {…}}；空着时按退回顺序显示（多数语言先退英文）",在哪出现（文件名，npm run lang 自动填），给翻译和审校的人看
+武器 1,무기 1,core/character/slots.ts
+武器 2,무기 2,core/character/slots.ts
+插件 A,모듈 A,core/character/slots.ts
+插件 B,모듈 B,core/character/slots.ts
+插件 C,모듈 C,core/character/slots.ts
+插件 D,모듈 D,core/character/slots.ts
+插件 E,모듈 E,core/character/slots.ts
+插件 F,모듈 F,core/character/slots.ts
+闪避,회피,game/style/partIcons.ts
+背包 1,가방 1,core/character/slots.ts
+背包 2,가방 2,core/character/slots.ts
+插件 G,모듈 G,core/character/slots.ts
+背包 3,가방 3,core/character/slots.ts
+背包 4,가방 4,core/character/slots.ts
+选择,선택,game/ui/ArcMenu.ts
+秒,초,game/ui/partText.ts
+你在冷区里,냉각 구역 안에 있음,core/enemy/commander/Commander.ts
+按权重,가중치 순,core/enemy/commander/Commander.ts
+轮射永远能用,순환 사격은 항상 사용 가능,core/enemy/commander/Commander.ts
+抢点喷口,분출구 탈취,core/enemy/monsters/boss/closedai.ts
+清零,초기화,core/enemy/monsters/boss/closedai.ts
+该清零了,초기화할 차례,core/enemy/monsters/boss/closedai.ts
+你站在喷口上,분출구 위에 있음,core/enemy/monsters/boss/closedai.ts
+抛卵,알 투척,core/enemy/monsters/device/husk.ts
+压爪,집게 찍기,core/enemy/monsters/elite/hrok.ts
+探爪,집게 뻗기,core/enemy/monsters/elite/hrok.ts
+切割光,절단광,core/enemy/monsters/elite/hrok.ts
+抓货投掷,화물 투척,core/enemy/monsters/elite/hrok.ts
+破城冲锋,공성 돌격,core/enemy/monsters/elite/hrok.ts
+再冲一次,재돌격,core/enemy/monsters/elite/hrok.ts
+震地,지면 강타,core/enemy/monsters/elite/hrok.ts
+碎片风暴,파편 폭풍,core/enemy/monsters/elite/hrok.ts
+甲壳横扫,갑각 휩쓸기,core/enemy/monsters/elite/sanzi.ts
+酸液喷吐,산액 분사,core/enemy/monsters/elite/sanzi.ts
+掘地突袭,땅굴 기습,core/enemy/monsters/elite/sanzi.ts
+在喷酸射程内（一阶段射程打折）,산액 분사 사거리 안(1페이즈는 사거리 감소),core/enemy/monsters/elite/sanzi.ts
+找巢床,둥지 터 찾기,core/enemy/monsters/elite/sanzi.ts
+点火圈,불 고리 점화,core/enemy/monsters/elite/sanzi.ts
+还有空的巢床,빈 둥지 터 있음,core/enemy/monsters/elite/sanzi.ts
+有能点的火圈,점화할 불 고리 있음,core/enemy/monsters/elite/sanzi.ts
+移动,이동,game/ui/run/PrepareHud.ts
+纵劈,내려베기,core/enemy/monsters/elite/seep.ts
+居合,발도술,core/enemy/monsters/elite/seep.ts
+连闪,연속 섬보,core/enemy/monsters/elite/seep.ts
+跃斩,도약 베기,core/enemy/monsters/elite/seep.ts
+见切,간파,core/enemy/monsters/elite/seep.ts
+踏地,발구르기,core/enemy/monsters/elite/seep.ts
+贴身太久,너무 오래 붙음,core/enemy/monsters/elite/seep.ts
+热浪,열파,core/enemy/monsters/normal/ember.ts
+滚火桶,굴러오는 불통,core/enemy/monsters/normal/ember.ts
+游,헤엄,core/enemy/monsters/elite/whale.ts
+甩尾,꼬리치기,core/enemy/monsters/elite/whale.ts
+扑岸,물가 덮치기,core/enemy/monsters/elite/whale.ts
+喷汽,증기 분사,core/enemy/monsters/elite/whale.ts
+沸潮,끓는 해일,core/enemy/monsters/elite/whale.ts
+你在它甩尾的范围里,꼬리 후리기 범위 안에 있음,core/enemy/monsters/elite/whale.ts
+扑得到你,덮칠 수 있음,core/enemy/monsters/elite/whale.ts
+热潮,뜨거운 조수,core/enemy/monsters/elite/whale.ts
+间歇泉,간헐천,core/enemy/monsters/elite/whale.ts
+鲸跃,고래 도약,core/enemy/monsters/elite/whale.ts
+在池里等一下,풀에서 대기,core/enemy/monsters/elite/whale.ts
+引得它鲸跃,고래 도약을 유도할 수 있음,core/enemy/monsters/elite/whale.ts
+你离它够远,충분히 멀리 있음,core/enemy/monsters/elite/whale.ts
+上一招不是间歇泉,직전 기술이 간헐천이 아님,core/enemy/monsters/elite/whale.ts
+上一招不是热潮,직전 기술이 뜨거운 조수가 아님,core/enemy/monsters/elite/whale.ts
+你在干地上,마른 바닥 위에 있음,core/enemy/monsters/elite/whale.ts
+潜咬,잠수 물기,core/enemy/monsters/elite/whale.ts
+你在水里,물속에 있음,core/enemy/monsters/elite/whale.ts
+自爆,자폭,core/enemy/monsters/normal/assembler.ts
+醒了,기동,core/enemy/monsters/normal/assembler.ts
+吸附,흡착,core/enemy/monsters/normal/barnacle.ts
+爬到了亮着的冷却装置边上,켜진 냉각 장치 옆에 도달,core/enemy/monsters/normal/barnacle.ts
+酸液抛射,산액 투척,core/enemy/monsters/normal/spitter.ts
+啃咬,물어뜯기,core/enemy/monsters/normal/scrap.ts
+冲撞,돌진,core/enemy/monsters/normal/piper.ts
+盾击,방패 치기,core/enemy/monsters/tough/lidguard.ts
+射击,사격,core/enemy/monsters/normal/gunner.ts
+横闪,옆 회피,core/enemy/monsters/tough/brood.ts
+孵化,부화,core/enemy/monsters/tough/brood.ts
+甩囊,주머니 후리기,core/enemy/monsters/tough/brood.ts
+跑开,도주,core/enemy/monsters/tough/brood.ts
+侧闪,측면 회피,core/enemy/monsters/tough/fisheye.ts
+冷枪·大弹,저격: 대형탄,core/enemy/monsters/tough/fisheye.ts
+冷枪·三连,저격: 3연사,core/enemy/monsters/tough/fisheye.ts
+冷血大弹,냉혈 대형탄,core/enemy/monsters/tough/fisheye.ts
+换位置,위치 변경,core/enemy/monsters/tough/fisheye.ts
+火焰喷射,화염 방사,core/enemy/monsters/tough/welder.ts
+盾冲,방패 돌진,core/enemy/monsters/tough/lidguard.ts
+双爪,쌍발톱,core/enemy/monsters/tough/lidguard.ts
+扑咬,덮쳐 물기,core/enemy/monsters/tough/lidguard.ts
+突刺,찌르기,core/enemy/monsters/tough/mantis.ts
+连扑两次,2연속 덮치기,core/enemy/monsters/tough/mantis.ts
+爪击,할퀴기,core/enemy/monsters/tough/mantis.ts
+往后跳开,뒤로 도약,core/enemy/monsters/tough/mantis.ts
+护符,부적,core/enemy/monsters/tough/onmyoji.ts
+缚阵,결박진,core/enemy/monsters/tough/onmyoji.ts
+瞬身,순간이동,core/enemy/monsters/tough/onmyoji.ts
+献身符,헌신 부적,core/enemy/monsters/tough/onmyoji.ts
+符纸齐发,부적 난사,core/enemy/monsters/tough/onmyoji.ts
+身边有没贴护符的强悍怪,주변에 부적 없는 강적 있음,core/enemy/monsters/tough/onmyoji.ts
+正在献身,헌신 중,core/enemy/monsters/tough/onmyoji.ts
+还没放符纸齐发,부적 일제 발사 미사용,core/enemy/monsters/tough/onmyoji.ts
+拍击,내려치기,core/enemy/monsters/tough/presser.ts
+蓄力冲刺,차지 돌진,core/enemy/monsters/tough/presser.ts
+冲刺＋旋转,회전 돌진,core/enemy/monsters/tough/presser.ts
+夹缝齐射,틈새 사격,core/enemy/monsters/tough/rivet.ts
+预判连射,예측 연사,core/enemy/monsters/tough/rivet.ts
+锁定连射,록온 연사,core/enemy/monsters/tough/rivet.ts
+大弹,대형탄,core/enemy/monsters/tough/rivet.ts
+横移换角度,옆으로 각도 변경,core/enemy/monsters/tough/rivet.ts
+冲斩,돌진 베기,core/enemy/monsters/tough/samurai.ts
+二连斩,2연 베기,core/enemy/monsters/tough/samurai.ts
+回身斩,돌아 베기,core/enemy/monsters/tough/samurai.ts
+贴炸药,폭약 설치,core/enemy/monsters/tough/sapper.ts
+扑,덮치기,core/enemy/monsters/tough/sapper.ts
+抱雷,폭탄 포옹,core/enemy/monsters/tough/sapper.ts
+还有没坏的炮塔,멀쩡한 포탑 남음,core/enemy/monsters/tough/sapper.ts
+漏罐炸开,누출 폭발,core/enemy/monsters/tough/welder.ts
+带火冲,화염 돌진,core/enemy/monsters/tough/welder.ts
+武器,무기,game/ui/ResultScreen.ts
+{name} {tier} 级,{name} {tier}등급,core/run/Inventory.ts
+这个槽位是空的,빈 슬롯입니다,core/run/Inventory.ts
+只能升级武器和插件,무기와 모듈만 등급을 올릴 수 있습니다,core/run/Inventory.ts
+固定品级部件不能升级,고정 등급 부품은 등급을 올릴 수 없습니다,core/run/Inventory.ts
+已是最高品级,이미 최고 등급입니다,core/run/Inventory.ts
+没有这个掉落物,없는 드롭 아이템,core/run/Inventory.ts
+已达到可带走的数量，先丢下一个再捡,휴대 한도 도달. 먼저 하나 버리세요,core/run/Inventory.ts
+槽位已满，先丢下一个部件,슬롯이 가득 참. 부품을 하나 버리세요,core/run/Inventory.ts
+新部件要先确认奖励才能拆解,새 부품은 보상을 확정해야 분해할 수 있습니다,core/run/Inventory.ts
+没有可移动的部件,이동할 부품 없음,core/run/Inventory.ts
+类型不符，不能放进这个槽位,유형이 달라 이 슬롯에 넣을 수 없음,core/run/Inventory.ts
+对方部件类型不符，不能互换,상대 부품의 유형이 맞지 않아 교체할 수 없습니다,core/run/Inventory.ts
+需要两个部件,부품 2개 필요,core/run/Inventory.ts
+新部件要先确认奖励才能合成,새 부품은 보상을 확정해야 합성할 수 있습니다,core/run/Inventory.ts
+只有同一种部件、同品级才能合成,"같은 부품, 같은 등급끼리만 합성할 수 있습니다",core/run/Inventory.ts
+固定品级部件不能合成,고정 등급 부품은 합성할 수 없습니다,core/run/Inventory.ts
+这个强化不能加到这把武器上,이 강화는 이 무기에 적용할 수 없습니다,core/run/Inventory.ts
+{names}已到期,만료: {names},core/run/RunState.ts
+回复了 {n} 点生命,체력 {n} 회복,core/run/RunState.ts
+恢复了 {n} 点生命,체력 {n} 회복,core/run/growth.ts
+{name} 升到了 {tier} 级,{name}: {tier}등급으로 상승,core/run/growth.ts
+战斗中不能拾取,전투 중에는 주울 수 없습니다,core/run/RunState.ts
+只能在整备阶段丢弃,정비 단계에서만 버릴 수 있습니다,core/run/RunState.ts
+只能在整备阶段调整,정비 단계에서만 배치를 바꿀 수 있습니다,core/run/RunState.ts
+只能在整备阶段合成,정비 단계에서만 합성할 수 있습니다,core/run/RunState.ts
+现在没有可选的强化,지금 선택할 수 있는 강화가 없습니다,core/run/RunState.ts
+只能在整备阶段拆解,정비 단계에서만 분해할 수 있습니다,core/run/RunState.ts
+蓄力,차지,game/ui/partText.ts
+{tier} 级,{tier}등급,game/ui/mergeOption.ts
+插件,모듈,game/style/partIcons.ts
+炮塔,포탑,game/ui/pushShared.ts
+左键,좌클릭,game/ui/prepare/infoBlock.ts
+右键,우클릭,game/ui/prepare/infoBlock.ts
+部件,부품,game/ui/PrepareView.ts
+本体强化,본체 강화,game/ui/ResultScreen.ts
+测试场,테스트장,game/maps/testArena.ts
+精英,엘리트,game/ui/LevelHud.ts
+返回主菜单,메인 메뉴,game/ui/ResultScreen.ts
+不限,무제한,game/ui/prepare/dragPreview.ts
+伤害,피해,game/ui/mergeOption.ts
+热量,열,game/style/partIcons.ts
+通用,공용,game/style/partIcons.ts
+音乐,음악,game/ui/settingsPage.ts
+{n} 秒,{n}초,game/ui/prepare/dragPreview.ts
+预览,미리보기,game/ui/PrepareView.ts
+暂停,일시정지,game/ui/ChoiceCards.ts
+继续,계속,game/ui/run/pauseMenu.ts
+关卡编辑器,레벨 에디터,game/scenes/MenuScene.ts
+行为树编辑器,행동 트리 에디터,game/scenes/MenuScene.ts
+特效编辑器,이펙트 에디터,game/scenes/MenuScene.ts
+取消,취소,game/scenes/MenuScene.ts
+知道了,확인,game/scenes/MenuScene.ts
+致命一击,결정타,game/feedback/DeathFx.ts
+测试靶,테스트 표적,game/run/RunController.ts
+战斗中,전투 중,game/run/RunController.ts
+领奖,보상,game/run/RunController.ts
+整备,정비,game/run/RunController.ts
+离开,출발,game/run/RunController.ts
+胜利,승리,game/run/RunController.ts
+失败,패배,game/run/RunController.ts
+第 {n} / {total} 关  {name}（{mode}关）,스테이지 {n} / {total}  {name}({mode} 스테이지),game/run/RunController.ts
+带走 {n} / {max},휴대 {n} / {max},game/run/RunController.ts
+{name}  已拥有,{name}  (보유 중),game/run/RunController.ts
+拾取,줍기,game/run/RunController.ts
+{mode}关,{mode} 스테이지,game/run/RunController.ts
+战斗结束后才能拾取,전투가 끝난 뒤 주울 수 있습니다,game/run/RunController.ts
+拾取：{name},획득: {name},core/run/growth.ts
+读取配置,불러오는 중,game/scenes/BootScene.ts
+配置有错误，修正 CSV 并保存后自动继续,구성에 오류가 있습니다. CSV를 수정해 저장하면 자동으로 계속합니다,game/scenes/BootScene.ts
+{key} 显示信息,{key} 정보 표시,game/scenes/HudScene.ts
+F1 调试  ·  {info} 信息栏  ·  F3 刷怪  ·  {clean} 干净画面,F1 디버그  ·  {info} 정보창  ·  F3 몬스터 생성  ·  {clean} 클린 화면,game/scenes/HudScene.ts
+干净画面：开发内容已隐藏，按 {key} 恢复,"클린 화면: 개발용 표시 숨김, {key} 키로 복원",game/scenes/HudScene.ts
+干净画面已关闭,클린 화면 해제,game/scenes/HudScene.ts
+信息栏（{key} 隐藏/显示）,정보창({key} 숨기기/표시),game/scenes/HudScene.ts
+{theme} · 最终首领,{theme} · 최종 보스,game/scenes/HudScene.ts
+{theme} · 精英,{theme} · 엘리트,game/scenes/HudScene.ts
+返回,뒤로,game/scenes/MenuScene.ts
+继续@存档,이어하기,game/scenes/MenuScene.ts
+重新开始,새로 시작,game/scenes/MenuScene.ts
+开始游戏,게임 시작,game/scenes/MenuScene.ts
+开启教学,튜토리얼,game/scenes/MenuScene.ts
+设置,설정,game/scenes/MenuScene.ts
+编辑器,에디터,game/scenes/MenuScene.ts
+退出,종료,game/scenes/MenuScene.ts
+"浏览器版本不能由页面关闭窗口，
+请直接关闭这个标签页。","브라우저 버전은 페이지에서 창을 닫을 수 없습니다.
+이 탭을 직접 닫아 주세요.",game/scenes/MenuScene.ts
+存档作废,저장 데이터 무효,game/scenes/MenuScene.ts
+"游戏内容改过，上次的存档对不上了，
+只能重新开始。","게임 내용이 변경되어 이전 저장 데이터와 맞지 않습니다.
+새로 시작해야 합니다.",game/scenes/MenuScene.ts
+存档里的这一局会被放弃。,저장된 이번 판은 포기하게 됩니다.,game/scenes/MenuScene.ts
+关闭,닫기,game/scenes/MenuScene.ts
+场景读取失败：{error},씬 불러오기 실패: {error},game/scenes/SandboxScene.ts
+配置已更新：{file},구성 갱신됨: {file},game/scenes/SandboxScene.ts
+配置已重新读取,구성 다시 불러옴,game/scenes/SandboxScene.ts
+配置有 {n} 处错误，未生效，见左上角列表,설정 오류 {n}개로 적용되지 않음. 왼쪽 위 목록 참고,game/scenes/SandboxScene.ts
+测试场没有整备,테스트장에는 정비가 없습니다,game/scenes/SandboxScene.ts
+掩体后的测试靶,엄폐물 뒤 표적,game/scenes/sandbox/TestDummies.ts
+击退靶（普通小怪）,넉백 표적 (일반 졸개),game/scenes/sandbox/TestDummies.ts
+战斗结束：{name}  用时 {sec} 秒,전투 종료: {name}  소요 시간 {sec}초,game/scenes/sandbox/battleEvents.ts
+战斗结束：场上怪物已清空,전투 종료: 필드의 적 전멸,game/scenes/sandbox/battleEvents.ts
+第 {n} / {total} 波,웨이브 {n} / {total},game/scenes/sandbox/battleEvents.ts
+Boss 进入第 {n} 阶段,보스 {n}페이즈 돌입,game/scenes/sandbox/battleEvents.ts
+生命归零（测试场自动回满）,체력 0 (테스트장에서는 자동 회복),game/scenes/sandbox/battleEvents.ts
+无法开火,사격 불가,game/ui/graphData.ts
+用时 {time},시간 {time},game/ui/levelHud/Captions.ts
+过载,과부하,game/ui/Crosshair.ts
+无敌,무적,game/ui/levelHud/FoeBar.ts
+击杀,처치,game/style/partIcons.ts
+受伤,피격,game/style/partIcons.ts
+护盾,보호막,game/style/partIcons.ts
+伤,피,game/style/partLabels.ts
+追,유,game/style/partLabels.ts
+穿,관,game/style/partLabels.ts
+爆,폭,game/style/partLabels.ts
+裂,분,game/style/partLabels.ts
+冻,빙,game/style/partLabels.ts
+电,아,game/style/partLabels.ts
+灼,화,game/style/partLabels.ts
+溢,오,game/style/partLabels.ts
+弹,도,game/style/partLabels.ts
+开,켬,game/ui/ArcMenu.ts
+关,끔,game/ui/ArcMenu.ts
+调整,조정,game/ui/ArcMenu.ts
+确认,확인,game/ui/ArcMenu.ts
+已有,보유,game/ui/ChoiceCards.ts
+机器广播,기계 방송,game/ui/CommLines.ts
+回火 · 日志,템퍼 · 로그,game/ui/CommLines.ts
+人类军炮塔,인류군 포탑,game/ui/CommLines.ts
+合成,합성,game/ui/ConnectionGraph.ts
+强悍怪掉落,강적 드롭,game/ui/LevelFx.ts
+精英掉落,엘리트 드롭,game/ui/LevelFx.ts
+里程碑奖励,마일스톤 보상,game/ui/LevelFx.ts
+保底掉落,확정 드롭,game/ui/LevelFx.ts
+里程碑 {n} / {total},마일스톤 {n} / {total},game/ui/LevelHud.ts
+奖励掉落,보상 드롭,game/ui/LevelHud.ts
+目标达成！,목표 달성!,game/ui/LevelHud.ts
+里程碑 {n} / {total} · 奖励掉落,마일스톤 {n} / {total} · 보상 드롭,game/ui/LevelHud.ts
+首领正在逼近,보스가 다가옵니다,game/ui/LevelHud.ts
+精英正在逼近,엘리트가 다가옵니다,game/ui/LevelHud.ts
+大批敌人正在逼近,대규모 적이 다가옵니다,game/ui/LevelHud.ts
+警报！,경고!,game/ui/LevelHud.ts
+狂暴！,광폭화!,game/ui/LevelHud.ts
+怪物发狂了，撑到最后,적이 광폭해졌습니다. 끝까지 버티세요,game/ui/LevelHud.ts
+撑住了！,버텼다!,game/ui/LevelHud.ts
+剩余的怪物全部消散,남은 적이 모두 사라집니다,game/ui/LevelHud.ts
+时间到,시간 종료,game/ui/LevelHud.ts
+达成 {n} / {total} 个里程碑,마일스톤 {n} / {total} 달성,game/ui/LevelHud.ts
+战线已夺回！,전선 탈환!,game/ui/LevelHud.ts
+击败 {name}！,{name} 격파!,game/ui/LevelHud.ts
+电磁干扰,전자기 교란,game/ui/LevelHud.ts
+插件断开一半，武器照常,"모듈 절반 연결 끊김, 무기는 정상 작동",game/ui/LevelHud.ts
+插件断开，武器照常,"모듈 연결 끊김, 무기는 정상 작동",game/ui/LevelHud.ts
+干扰解除,교란 해제,game/ui/LevelHud.ts
+插件恢复,모듈 복구,game/ui/LevelHud.ts
+清场！,소탕 완료!,game/ui/LevelHud.ts
+丢到地上,버리기,game/ui/PrepareView.ts
+拆解,분해,game/ui/PrepareView.ts
+确认奖励,보상 확정,game/ui/PrepareView.ts
+战斗已暂停：只能调整槽位,전투 일시정지: 슬롯 조정만 가능,game/ui/PrepareView.ts
+"绿圈是能放的位置
+拖到外面松开：取消","초록 원: 놓을 수 있는 위치
+밖에서 놓기: 취소",game/ui/PrepareView.ts
+不能放入,배치 불가,game/ui/PrepareView.ts
+合成完成：保留强化「{names}」,합성 완료: 강화 「{names}」 유지,game/ui/PrepareView.ts
+」「,」「,game/ui/PrepareView.ts
+合成完成：{name} {tier} 级,합성 완료: {name} {tier}등급,game/ui/PrepareView.ts
+已丢到地上，关闭整备界面后可以重新拾取,바닥에 버렸습니다. 정비 화면을 닫으면 다시 주울 수 있습니다,game/ui/PrepareView.ts
+拆解 +{xp} 经验,분해 경험치 +{xp},game/ui/PrepareView.ts
+确认奖励后才能拆,보상 확정 후 분해 가능,game/ui/PrepareView.ts
+再点一次确认,한 번 더 클릭해 확인,game/ui/PrepareView.ts
+现在不能拆解,지금은 분해할 수 없습니다,game/ui/PrepareView.ts
+拆解了{name}：+{xp} 经验,{name} 분해: 경험치 +{xp},game/ui/PrepareView.ts
+确认奖励：{n} 个部件已拥有，地上其余部件已消失,"보상 확정: 부품 {n}개 획득, 바닥의 나머지 부품은 사라졌습니다",game/ui/PrepareView.ts
+确认奖励：{n} 个部件已拥有,보상 확정: 부품 {n}개 획득,game/ui/PrepareView.ts
+损毁,파괴됨,game/ui/PushHud.ts
+被攻击,공격받는 중,game/ui/PushHud.ts
+没通电,전원 없음,game/ui/PushHud.ts
+充能中,충전 중,game/ui/PushHud.ts
+开火中,사격 중,game/ui/PushHud.ts
+带走 {n} 件,{n}개 휴대,game/ui/PushHud.ts
+干扰中 · 断开 {n} 个插件,교란 중 · 모듈 {n}개 끊김,game/ui/PushHud.ts
+干扰中,교란 중,game/ui/PushHud.ts
+死亡回放 · 死前 {n} 秒（倒放）,사망 리플레이 · 사망 전 {n}초 (되감기),game/ui/ReplayWindow.ts
+◀◀ 倒放,◀◀ 되감기,game/ui/ReplayWindow.ts
+−{n} 秒,−{n}초,game/ui/ReplayWindow.ts
+生命归零,체력 소진,game/ui/ReplayWindow.ts
+死前 {s} 秒,사망 {s}초 전,game/ui/ReplayWindow.ts
+/ {total} 关,/ {total},game/ui/ResultScreen.ts
+用时,시간,game/ui/ResultScreen.ts
+击败敌人,처치한 적,game/ui/ResultScreen.ts
+无,없음,game/ui/ResultScreen.ts
+还没有强化,아직 강화 없음,game/ui/ResultScreen.ts
+再来一局,한 판 더,game/ui/ResultScreen.ts
+瞄准,조준,game/ui/run/PrepareHud.ts
+热量环,열 링,game/ui/run/TutorialHud.ts
+放弃本局,이번 판 포기,game/ui/run/ResultFlow.ts
+按失败结算,패배로 처리,game/ui/run/pauseMenu.ts
+放弃后按失败结算。,포기하면 패배로 처리됩니다.,game/ui/run/pauseMenu.ts
+这一关从头打,스테이지 처음부터,game/ui/run/pauseMenu.ts
+本局不保留,이번 판 미보관,game/ui/run/pauseMenu.ts
+"回到主菜单以后可以继续，
+这一关从头打。","메인 메뉴에서 이어할 수 있으며,
+이 스테이지는 처음부터 다시 시작합니다.",game/ui/run/pauseMenu.ts
+本局不保留，直接回到主菜单。,이번 판은 저장되지 않고 메인 메뉴로 돌아갑니다.,game/ui/run/pauseMenu.ts
+暂停@标题,일시정지,game/ui/run/pauseMenu.ts
+留下处理,남아서 처리,game/ui/run/pauseMenu.ts
+直接离开,그냥 떠나기,game/ui/run/pauseMenu.ts
+部件会消失,부품이 사라짐,game/ui/run/pauseMenu.ts
+确认并前往,확인 후 이동,game/ui/run/pauseMenu.ts
+带走手上的 {n} 件,손에 든 {n}개 가져가기,game/ui/run/pauseMenu.ts
+还有部件未处理,처리하지 않은 부품 있음,game/ui/run/pauseMenu.ts
+"地上 {ground} 个，手上未确认 {hand} 个。
+离开后它们会消失，本局不能找回。","바닥에 {ground}개, 손에 미확정 {hand}개가 있습니다.
+떠나면 사라지며 이번 판에서는 되찾을 수 없습니다.",game/ui/run/pauseMenu.ts
+选择 1 个新强化,새 강화 1개 선택,game/ui/mergeOption.ts
+合成完成：新增「{name}」,합성 완료: 「{name}」 추가,game/ui/run/ChoiceFlow.ts
+升到 {n} 级,레벨 {n} 달성,game/ui/run/ChoiceFlow.ts
+升级,레벨 업,game/ui/run/ChoiceFlow.ts
+选择 1 个本体强化,본체 강화 1개 선택,game/ui/run/ChoiceFlow.ts
+{name}：{desc},{name}: {desc},game/ui/run/ChoiceFlow.ts
+获得本体强化：{name},본체 강화 획득: {name},game/ui/run/ChoiceFlow.ts
+教学,튜토리얼,game/ui/TipCard.ts
+确认奖励（还能带走 {n} 件）,보상 확정 ({n}개 더 가져갈 수 있음),game/ui/confirmLabel.ts
+确认奖励：带走 {take} 件（之后还能再带 {rest} 件）,보상 확정: {take}개 가져가기 (이후 {rest}개 더 가능),game/ui/confirmLabel.ts
+确认奖励：带走 {take} 件（带满了）,보상 확정: {take}개 가져가기 (한도 도달),game/ui/confirmLabel.ts
+确认奖励：带走 {take} 件，地上其余 {lost} 件会消失,"보상 확정: {take}개 가져가기, 바닥의 나머지 {lost}개는 사라짐",game/ui/confirmLabel.ts
+左,좌,game/ui/graphData.ts
+右,우,game/ui/graphData.ts
+击杀 {n},처치 {n},game/ui/levelHud/Captions.ts
+最终首领,최종 보스,game/ui/levelHud/FoeBar.ts
+{rank} · 第 {n} 阶段,{rank} · {n}페이즈,game/ui/levelHud/FoeBar.ts
+连杀 ×{n},연킬 ×{n},game/ui/levelHud/HordeCount.ts
+连杀,연킬,game/ui/StreakMeter.ts
+剩余,남은 시간,game/ui/levelHud/ObjectiveTrack.ts
+坚持住,버티기,game/ui/levelHud/modeArcs.ts
+最后一波,마지막 웨이브,game/ui/levelHud/modeArcs.ts
+第 {n} 波,웨이브 {n},game/ui/levelHud/modeArcs.ts
+普通,일반,game/ui/levelShared.ts
+割草,섬멸,game/ui/levelShared.ts
+限时生存,시간 생존,game/ui/levelShared.ts
+抢战线,전선 쟁탈,game/ui/levelShared.ts
+Boss,보스,game/ui/levelShared.ts
+消灭全部 {n} 波敌人,적 웨이브 {n}개 모두 처치,game/ui/levelShared.ts
+{sec} 秒内击杀 {n} 只,{sec}초 안에 {n}마리 처치,game/ui/levelShared.ts
+坚持 {sec} 秒,{sec}초 버티기,game/ui/levelShared.ts
+把车推进占领圈，守住倒计时,카트를 점령 구역으로 밀고 카운트다운 동안 사수,game/ui/levelShared.ts
+击败 {name},{name} 격파,game/ui/levelShared.ts
+第 {n} / {total} 关,스테이지 {n} / {total},game/ui/levelShared.ts
+测试,테스트,game/ui/levelShared.ts
+已拥有,보유 중,game/ui/partText.ts
+新部件：确认奖励后才算拥有,새 부품: 보상 확정 후 획득,game/ui/partText.ts
+剩余关卡,남은 스테이지,game/ui/partText.ts
+关@单位,스테이지,game/ui/partText.ts
+开火间隔,사격 간격,game/ui/mergeOption.ts
+每发热量,발당 열,game/ui/mergeOption.ts
+强化,강화,game/ui/partText.ts
+本体强化 · {n} 个,본체 강화 · {n}개,game/ui/prepare/BodyCards.ts
+还没有本体强化：升级时四选一获得,본체 강화 없음: 레벨 업 시 4개 중 1개 선택,game/ui/prepare/BodyCards.ts
+这一关的收获,이번 스테이지 전리품,game/ui/prepare/LootTray.ts
+已带走 {n} / 上限 {max},가져감 {n} / 최대 {max},game/ui/prepare/LootTray.ts
+{tier} 级@短,{tier}등급,game/ui/prepare/LootTray.ts
+在{slot},위치: {slot},game/ui/prepare/LootTray.ts
+已装上：{slot},장착됨: {slot},game/ui/prepare/LootTray.ts
+手上没有新部件,손에 든 새 부품 없음,game/ui/prepare/LootTray.ts
+这一关不掉部件,이 스테이지는 부품 드롭 없음,game/ui/prepare/LootTray.ts
+已经拿满，地上还有 {n} 件捡不了,한도 도달: 바닥의 {n}개는 주울 수 없음,game/ui/prepare/LootTray.ts
+地上还有 {n} 件没捡,바닥에 줍지 않은 부품 {n}개,game/ui/prepare/LootTray.ts
+点击一个部件，把它拿起来看,부품을 클릭해 살펴보세요,game/ui/prepare/detailBlocks.ts
+"空槽位
+这个槽位只连着插件，不连武器：
+放在这里的插件只影响相连的插件","빈 슬롯
+이 슬롯은 무기 없이 모듈과만 연결됩니다.
+여기 둔 모듈은 연결된 모듈에만 영향을 줍니다",game/ui/prepare/detailBlocks.ts
+空槽位,빈 슬롯,game/ui/prepare/detailBlocks.ts
+在背包,가방 안,game/ui/prepare/detailBlocks.ts
+对{name}无效：{reason},{name}에 효과 없음: {reason},game/ui/prepare/detailBlocks.ts
+对它无效：{reason},효과 없음: {reason},game/ui/prepare/detailBlocks.ts
+受到的影响,받는 영향,game/ui/prepare/detailBlocks.ts
+没有插件影响它,영향을 주는 모듈 없음,game/ui/prepare/detailBlocks.ts
+搭档武器不产热，这把武器可能无法开火,파트너 무기가 발열하지 않아 사격하지 못할 수 있습니다,game/ui/prepare/detailBlocks.ts
+搭档充热较慢，过载约需 {n} 秒,파트너의 열 축적이 느려 과부하까지 약 {n}초 걸립니다,game/ui/prepare/detailBlocks.ts
+{tier} 级已是最高品级，不能再合成,{tier}등급은 최고 등급이라 더 합성할 수 없습니다,game/ui/prepare/dragPreview.ts
+需要 2 个同类 {tier} 级{kind}才能合成,합성하려면 같은 종류의 {tier}등급 {kind} 2개가 필요합니다,game/ui/prepare/dragPreview.ts
+换下来的{name}会去背包槽位（不生效）,교체된 {name} → 가방 슬롯 (비활성),game/ui/prepare/dragPreview.ts
+换下来的{name}会去{slot},교체된 {name} → {slot},game/ui/prepare/dragPreview.ts
+预览 // {what},미리보기 // {what},game/ui/prepare/dragPreview.ts
+不能合成,합성 불가,game/ui/prepare/dragPreview.ts
+合成：{from} 级 → {to} 级,합성: {from}등급 → {to}등급,game/ui/prepare/dragPreview.ts
+生命周期：回满,수명: 완전 회복,game/ui/prepare/dragPreview.ts
+效果变化,효과 변화,game/ui/prepare/dragPreview.ts
+{name} 不能放进{slot},{name}: {slot}에 넣을 수 없음,game/ui/prepare/dragPreview.ts
+不能互换,교체 불가,game/ui/prepare/dragPreview.ts
+武器对比,무기 비교,game/ui/prepare/dragPreview.ts
+互换,교체,game/ui/prepare/dragPreview.ts
+放入,배치,game/ui/prepare/dragPreview.ts
+放进背包槽位：不生效，不消耗生命周期,"가방 슬롯에 넣기: 비활성, 수명 소모 없음",game/ui/prepare/dragPreview.ts
+放下去以后连着,배치 후 연결,game/ui/prepare/dragPreview.ts
+放下去以后受到的影响,배치 후 받는 영향,game/ui/prepare/dragPreview.ts
+离开原位后不再连着,이동 후 연결 해제,game/ui/prepare/dragPreview.ts
+离开原位后失去,이동 후 잃는 효과,game/ui/prepare/dragPreview.ts
+每秒伤害,초당 피해,game/ui/prepare/dragPreview.ts
+每秒产热,초당 발열,game/ui/prepare/dragPreview.ts
+当前,현재,game/ui/prepare/infoBlock.ts
+换上,교체 후,game/ui/prepare/infoBlock.ts
+收获,전리품,game/ui/prepare/layout.ts
+装配,장착,game/ui/prepare/layout.ts
+制导只作用于弹丸和手雷,유도는 탄환과 수류탄에만 적용,game/ui/prepare/linkInfo.ts
+反弹只作用于弹丸和光束,도탄은 탄환과 광선에만 적용,game/ui/prepare/linkInfo.ts
+分裂对光环无效,분열은 오라에 효과 없음,game/ui/prepare/linkInfo.ts
+只作用于武器，对插件无效,"무기에만 적용, 모듈에는 효과 없음",game/ui/prepare/linkInfo.ts
+分裂要连着一把能分裂的武器，才有小弹,분열 가능한 무기와 연결되어야 분열탄이 생깁니다,game/ui/prepare/linkInfo.ts
+它不对命中起反应，分裂的小弹触发不了,명중에 반응하지 않아 분열탄으로는 발동하지 않습니다,game/ui/prepare/linkInfo.ts
+它不造成伤害，没有可响应或加成的伤害,피해를 주지 않아 반응하거나 강화할 피해가 없습니다,game/ui/prepare/linkInfo.ts
+背包槽位 1,가방 슬롯 1,game/ui/prepare/slotInfo.ts
+背包槽位 2,가방 슬롯 2,game/ui/prepare/slotInfo.ts
+背包槽位 3,가방 슬롯 3,game/ui/prepare/slotInfo.ts
+背包槽位 4,가방 슬롯 4,game/ui/prepare/slotInfo.ts
+插件槽,모듈 슬롯,game/ui/prepare/slotInfo.ts
+回到战斗,전투로 복귀,game/ui/prepare/stage.ts
+背包槽位,가방 슬롯,game/ui/prepare/stage.ts
+靠近车才会走,카트 가까이 있어야 이동,game/ui/pushShared.ts
+清掉车旁的敌人,카트 주변 적 처치,game/ui/pushShared.ts
+打碎路障,바리케이드 파괴,game/ui/pushShared.ts
+战线已夺回,전선 탈환,game/ui/pushShared.ts
+炮塔充能,포탑 충전 중,game/ui/pushShared.ts
+守住,사수,game/ui/pushShared.ts
+车停了：{why},카트 정지: {why},game/ui/pushShared.ts
+推车前进,카트 밀기,game/ui/pushShared.ts
+炮塔 {n},포탑 {n},game/ui/pushShared.ts
+音效,음향,game/ui/settingsPage.ts
+全屏,전체 화면,game/ui/settingsPage.ts
+语言,언어,game/ui/settingsPage.ts
+（翻译中）,(번역 중),game/ui/settingsPage.ts
+灼×{n},화상×{n},game/view/TargetView.ts
+总伤害 {n},총 피해 {n},game/view/TargetView.ts
+初步测试,초기 테스트,game/view/menu/MenuDial.ts
+吐酸球,산성 침 뱉기,core/enemy/monsters/elite/sanzi.ts
+你离她够远（放风筝）,플레이어가 충분히 멂 (카이팅),core/enemy/monsters/elite/sanzi.ts
+连环掘地,연쇄 굴착,core/enemy/monsters/elite/sanzi.ts
+生命低到能用连环掘地,연쇄 굴착을 쓸 만큼 체력이 낮음,core/enemy/monsters/elite/sanzi.ts
+选择新强化（第 {n} 个，共 {total} 个）,새 강화 선택 ({n}/{total}),game/ui/mergeOption.ts
+已有的强化,보유한 강화,game/ui/ChoiceCards.ts
+常驻,상시,game/ui/OwnedPanel.ts
+还有 {n} 项,외 {n}개,game/ui/OwnedPanel.ts
+{name}也会触发这一组,{name}(으)로도 발동,game/ui/OwnedPanel.ts
+新,신규,game/ui/OwnedPanel.ts
+会触发这张,이 카드를 발동,game/ui/OwnedPanel.ts
+回到选牌,선택으로 복귀,game/ui/OwnedPanel.ts
+相连的插件,연결된 플러그인,game/ui/ChoiceCards.ts
+暂无演示,시연 없음,game/ui/ChoiceCards.ts
+选完才完成合成，不能取消,선택하면 합성이 완료되며 취소할 수 없습니다,game/ui/ChoiceCards.ts
+点射,단발,game/ui/partText.ts
+点一下开一枪，按住不会连发,클릭 한 번에 한 발. 누르고 있어도 연사되지 않음,game/ui/partText.ts
+按住蓄力，松开才投出,"길게 눌러 차지, 떼면 투척",game/ui/partText.ts
+重看教学,튜토리얼 다시 보기,game/ui/settingsPage.ts
+"看过的教学提示会从头再出一遍，
+下一关起生效。","이미 본 튜토리얼 안내가 처음부터 다시 나옵니다.
+다음 스테이지부터 적용됩니다.",game/ui/settingsPage.ts
+重看,다시 보기,game/ui/settingsPage.ts
+教学还没走完：照左边的提示做完，门才会开,튜토리얼이 끝나지 않았습니다. 왼쪽 안내를 따라 하면 문이 열립니다,game/run/RunController.ts
+先把两把同种的武器合成，门才会开,같은 무기 두 개를 먼저 합성하면 문이 열립니다,game/run/RunController.ts
+仅能在过载模式下开火,과부하 상태에서만 발사 가능,game/ui/partText.ts
+升级@合成,강화,game/ui/prepare/dragPreview.ts
+特殊武器强化二选一 ×{n},특수 무기 강화 2개 중 1개 선택 ×{n},game/ui/prepare/dragPreview.ts
+特殊武器强化二选一,특수 무기 강화 2개 중 1개 선택,game/ui/prepare/dragPreview.ts
+强化已齐，不用再选,"강화를 모두 보유, 선택 없음",game/ui/prepare/dragPreview.ts
+目前在背包槽位中，不生效,"현재 가방 슬롯에 있음, 비활성",game/ui/prepare/detailBlocks.ts
+开火,사격,game/ui/run/PrepareHud.ts
+左侧武器,왼쪽 무기,game/ui/prepare/slotInfo.ts
+右侧武器,오른쪽 무기,game/ui/prepare/slotInfo.ts
+特殊武器,특수 무기,core/character/slots.ts
+"空槽位
+只放特殊武器（游隼、杜鹃、雷鸟），用右键开火","빈 슬롯
+특수 무기(송골매, 뻐꾸기, 뇌조) 전용. 우클릭으로 사격",game/ui/prepare/detailBlocks.ts
+特殊武器槽,특수 무기 슬롯,game/ui/prepare/slotInfo.ts
+减少闪烁,깜빡임 줄이기,game/ui/settingsPage.ts
+使命完成,임무 완료,game/ui/ResultScreen.ts
+特殊武器槽打通第 {n} 关才解锁,특수 무기 슬롯은 {n}단계를 클리어하면 해금,core/run/Inventory.ts
+读取资源 {n}%,불러오는 중 {n}%,game/scenes/MenuScene.ts
+产卵,산란,core/enemy/monsters/elite/sanzi.ts
+短扑,짧은 덮침,core/enemy/monsters/elite/sanzi.ts
+拄刀,칼 꽂기,core/enemy/monsters/elite/seep.ts
+号令,호령,core/enemy/monsters/elite/seep.ts
+一文字,일문자,core/enemy/monsters/elite/seep.ts
+本阵前移,본진 전진,core/enemy/monsters/elite/seep.ts
+步法,보법,core/enemy/monsters/elite/seep.ts
+三连斩,삼연참,core/enemy/monsters/elite/seep.ts
+乱突,난격 찌르기,core/enemy/monsters/elite/seep.ts
+影斩,그림자 베기,core/enemy/monsters/elite/seep.ts
+飞燕,비연,core/enemy/monsters/elite/seep.ts
+该往前压了,전진할 때,core/enemy/monsters/elite/seep.ts
+你露在开阔处,엄폐물 밖에 있음,core/enemy/monsters/elite/seep.ts
+你离得远或躲着,멀리 있거나 숨어 있음,core/enemy/monsters/elite/seep.ts
+换接口,접속구 전환,core/enemy/monsters/boss/closedai.ts
+放射甩货,방사 화물 투척,core/enemy/monsters/boss/closedai.ts
+合围甩货,포위 화물 투척,core/enemy/monsters/boss/closedai.ts
+组装线,조립 라인,core/enemy/monsters/boss/closedai.ts
+吸冷,냉기 흡수,core/enemy/monsters/boss/closedai.ts
+断冷,냉각 차단,core/enemy/monsters/boss/closedai.ts
+刃环外放,칼날 고리 방출,core/enemy/monsters/boss/closedai.ts
+夺塔,포탑 탈취,core/enemy/monsters/boss/closedai.ts
+桩间电弧,말뚝 간 아크,core/enemy/monsters/boss/closedai.ts
+该换接口了,접속구를 바꿀 때,core/enemy/monsters/boss/closedai.ts
+组装体不多,조립체가 적음,core/enemy/monsters/boss/closedai.ts
+有能吸的冷区,흡수할 냉각 구역이 있음,core/enemy/monsters/boss/closedai.ts
+有能换的冷区,바꿀 냉각 구역이 있음,core/enemy/monsters/boss/closedai.ts
+有能夺的炮塔,탈취할 포탑이 있음,core/enemy/monsters/boss/closedai.ts
