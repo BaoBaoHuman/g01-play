@@ -1,20 +1,19 @@
 ﻿ID,Level,Trigger,TriggerParam,Target,Text,Mark,CompleteCondition,CompleteParam
 int,ref:Level.ID,enum:LevelStart|EnemyAppear|PartDropped|EnterPrepare|FirstPickup|CloseLoadout|AfterPrevious|HeatAbove|EnterZone|WaveStart|CombatEnd|ExitsShown|Overload|UpgradeChoice|CanMerge|ColdWarn|LevelEvent|Jammed|FirstDash|PerfectDodge|UsePart|HavePart|EnemySeen|EnemyAnim|EnemyPhase|PairInHand|CarryShort|TurretState|Unseen|SlotUnlocked,string,string,text,text,enum:KillEnemy|Dash|CombatEnd|Pickup|PickupAll|Acknowledge|FireWeapon|ConfirmReward|EnterExit|FireSeconds|HeatBelow|LeaveZone|WaveCleared|ChooseUpgrade|Merge|Seconds|PressPlate|BreakProp|OpenLoadout|AnimEnd|CanMerge,string
-步骤 ID,所在关卡；空着表示哪一关都算（这种步骤一律“发生了才出”，看过一次就不再出，D397）,触发条件。排在顺序里的（同一关按 ID 顺序，上一步完成后才判断这一步）：LevelStart、EnemyAppear、EnterPrepare、CloseLoadout、AfterPrevious、HeatAbove、WaveStart、ColdWarn（参数 off 要熄灭、on 要亮起）、LevelEvent（参数写事件名）、CarryShort（整备时地上和手上没确认的比还能带走的多）、Unseen（参数那一条步骤还没看过才出，例：到第 3 关还没打出过完美闪避就补讲）。发生了才出的（不进顺序，显示时盖过顺序里的）：Overload 第一次过载、FirstDash 第一次闪避、PerfectDodge 第一次完美闪避、UsePart 第一次用这把武器开火（参数部件 ID）、HavePart 武器槽里装着这把武器而且整备界面没开着（参数部件 ID）、EnemySeen 这种怪第一次在场上（参数怪物 ID）、EnemyAnim 这种怪第一次进这个状态（参数“怪物 ID:状态名”，如 12134:mikiri）、EnemyPhase 这种怪换到第几阶段（参数“怪物 ID:阶段”，二阶段是 1）、PairInHand 整备时手上有同种能合成的一对（没确认也算）、Jammed 第一次进电磁干扰、TurretState 炮塔第一次到这个状态（参数 charging、firing、broken）、SlotUnlocked 特殊武器槽刚解锁、在整备阶段（D457）,触发参数：怪物 ID、热量、区域类型、第几波、关卡事件名、部件 ID、“怪物 ID:状态名”、“怪物 ID:阶段”、步骤 ID,高亮的界面元素或场景对象：Drop、Dummy、ConfirmButton、Exit、HeatRing、NewParts（整备界面里刚拾取的部件）、NewLinks（新插件连着的线）、MergePair（能合成的一对）、Key:键名（右下角键位表里的一行，如 Key:Tab）、Player（角色自己）、Zone:类型、Plate（所有阀门）、Prop:物件类型、Enemy:怪物 ID（场上这种怪）、Turret（没坏的炮塔）、SpecialSlot（连接图上的特殊武器槽，D457）。Banner 表示这一条不出卡片，在屏幕上方播大字，文字写成“大字｜小字”。有标字（Mark）的步骤，这一列是标在哪：Self 它自己身边、Self! 同上但用红色（别做）、Zone:coolant 亮着的冷区、Plate 阀门,提示文字；空着表示这一行只标字、不出卡片,标字（D397）：EnemyAnim 触发的步骤，怪每次进这个状态，都在 Target 指的东西上标这两三个字；ColdWarn 触发的标在正在预警的冷区上（每次预警都有）；EnemySeen 触发的标在每只刚出来的这种怪身上几秒（12-04）。不受“看过就不再出”影响。提示文字写成“大字｜小字”时卡片分两层：大字讲做什么，小字讲为什么,完成条件：PickupAll 是地上的掉落物全部捡起（捡不了的也算）；Seconds 是显示之后过了几秒；PressPlate 踩响阀门；BreakProp 打碎指定类型的物件；OpenLoadout 显示之后打开了整备界面；AnimEnd 触发它的那个状态结束（至少显示参数那么多秒）,完成参数：数量、武器槽（1、2 或 3，3 是特殊武器槽）、秒数、热量、区域类型、第几波、物件类型
-8500,6801,LevelStart,,,WASD 移动，按住左键开火,,WaveCleared,1
+步骤 ID,所在关卡；空着表示哪一关都算（这种步骤一律“发生了才出”，看过一次就不再出，D397）,触发条件。排在顺序里的（同一关按 ID 顺序，上一步完成后才判断这一步）：LevelStart、EnemyAppear、EnterPrepare、CloseLoadout、AfterPrevious、HeatAbove、WaveStart、ColdWarn（参数 off 要熄灭、on 要亮起）、LevelEvent（参数写事件名）、CarryShort（整备时地上和手上没确认的比还能带走的多）、Unseen（参数那一条步骤还没看过才出，例：到第 3 关还没打出过完美闪避就补讲）。发生了才出的（不进顺序，显示时盖过顺序里的）：Overload 第一次过载、FirstDash 第一次闪避、PerfectDodge 第一次完美闪避、UsePart 第一次用这把武器开火（参数部件 ID）、HavePart 武器槽里装着这把武器而且整备界面没开着（参数部件 ID）、EnemySeen 这种怪第一次在场上（参数怪物 ID）、EnemyAnim 这种怪第一次进这个状态（参数“怪物 ID:状态名”，如 12134:mikiri）、EnemyPhase 这种怪换到第几阶段（参数“怪物 ID:阶段”，二阶段是 1）、PairInHand 整备时手上有同种能合成的一对（没确认也算）、Jammed 第一次进电磁干扰、TurretState 炮塔第一次到这个状态（参数 charging、firing、broken）、SlotUnlocked 特殊武器槽刚解锁、在整备阶段（D457）,触发参数：怪物 ID、热量、区域类型、第几波、关卡事件名、部件 ID、“怪物 ID:状态名”、“怪物 ID:阶段”、步骤 ID,高亮的界面元素或场景对象：Drop、Dummy、ConfirmButton、Exit、HeatRing、NewParts（整备界面里刚拾取的部件）、NewLinks（新插件连着的线）、MergePair（能合成的一对）、Key:键名（右下角键位表里的一行，如 Key:Tab）、Player（角色自己）、Zone:类型、Plate（所有阀门）、Prop:物件类型、Enemy:怪物 ID（场上这种怪）、Turret（没坏的炮塔）、SpecialSlot（连接图上的特殊武器槽，D457）。Banner 表示这一条不出卡片，在屏幕上方播大字，文字写成“大字｜小字”。有标字（Mark）的步骤，这一列是标在哪：Self 它自己身边、Self! 同上但用红色（别做）、Zone:coolant 亮着的冷区、Plate 阀门,提示文字；空着表示这一行只标字、不出卡片,标字（D397）：EnemyAnim 触发的步骤，怪每次进这个状态，都在 Target 指的东西上标这两三个字；ColdWarn 触发的标在正在预警的冷区上（每次预警都有）；EnemySeen 触发的标在每只刚出来的这种怪身上几秒（12-04）。不受“看过就不再出”影响。提示文字写成“大字｜小字”时卡片分两层：大字讲做什么，小字讲为什么,完成条件：PickupAll 是地上的掉落物全部捡起（捡不了的也算）；Seconds 是显示之后过了几秒；PressPlate 踩响阀门；BreakProp 打碎指定类型的物件；OpenLoadout 显示之后打开了整备界面；AnimEnd 触发它的那个状态结束（至少显示参数那么多秒）,完成参数：数量、武器槽（1、2 或 3，3 是特殊武器槽；any 是左键的两把随便哪一把）、秒数、热量、区域类型、第几波、物件类型
+8500,6801,LevelStart,,,WASD 移动，按住左键开火｜双持后升温更快,,WaveCleared,1
 8502,6801,EnemyAppear,12102,,按空格闪避子弹,,Seconds,6
 8503,6801,WaveStart,4,Prop:crate,躲到箱子后面挡子弹｜箱子会被打碎,,WaveCleared,4
 8504,6801,FirstDash,,Player,身上白光亮着才能闪避｜用掉以后，等它亮回来,,Seconds,6
 8505,6801,EnterPrepare,,Drop,按 E 捡起所有掉落,,PickupAll,
 8510,6801,AfterPrevious,,Key:Tab,按 Tab 打开整备,,OpenLoadout,
-8511,6801,AfterPrevious,,NewParts,点部件看详情，拖动换位置｜圈出来的是刚捡到的,,Acknowledge,
-8512,6801,AfterPrevious,,NewLinks,插件只强化连线的部件｜亮着的线连到谁，就帮谁,,Acknowledge,
-8513,6801,CloseLoadout,,Dummy,对着测试靶试试新武器｜按住左键，两把一起开火,,FireWeapon,2
-8514,6801,AfterPrevious,,HeatRing,准星外这圈是热量｜满了会过载,,Seconds,8
+8511,6801,AfterPrevious,,NewParts,拖动部件换位｜插件只强化连线的部件,,Acknowledge,
+8513,6801,CloseLoadout,,Dummy,按住左键试射｜瞄准测试靶，看准星外的热量环,,FireWeapon,any
+8514,6801,AfterPrevious,,HeatRing,松开左键散热，打满会过载｜按 F 确认奖励，直接出发,,Seconds,8
 8515,6801,AfterPrevious,,ConfirmButton,按 F 确认，带走部件｜确认后才算拥有，最多带走 3 件,,ConfirmReward,
 8516,6801,AfterPrevious,,Exit,走进入口，去下一关,,EnterExit,
 8589,,HavePart,Special,Key:MR,按右键开火｜特殊武器只用右键，不跟左键的两把一起开,,FireWeapon,3
-8590,,Overload,,HeatRing,过载：暂时不能开火｜这时跑得更快，照样能闪避,,HeatBelow,1
+8590,,Overload,,HeatRing,过载时多数武器停火｜这时跑得更快，照样能闪避,,HeatBelow,1
 8591,,PerfectDodge,,Player,完美闪避！敌人变慢，快反击,,Seconds,6
 8592,,HavePart,2003,Key:MR,游隼：右键单发｜按住不会连发,,Seconds,8
 8593,,HavePart,2006,Key:MR,雷鸟：按住右键蓄力，松开投出｜蓄满会自动投出，落在准星处,,Seconds,8
@@ -24,7 +23,7 @@ int,ref:Level.ID,enum:LevelStart|EnemyAppear|PartDropped|EnterPrepare|FirstPicku
 8597,,CanMerge,open,MergePair,拖到另一件上合成,,Merge,1
 8598,,HavePart,2007,Key:MR,杜鹃：右键在脚下布雷,,Seconds,8
 8599,,SlotUnlocked,,SpecialSlot,特殊武器槽解锁：右键开火｜游隼、杜鹃、雷鸟只能装在这里,,Seconds,10
-8610,6802,LevelStart,,,战斗中按 Tab 暂停｜可以调换槽位,,Seconds,10
+8610,6802,LevelStart,,,按 Tab 暂停整备｜过载时试着在下方空地来回跑,,Seconds,10
 8650,6803,Unseen,8591,,攻击打到前一瞬闪避｜这是完美闪避：敌人会变慢,,Seconds,10
 8651,6803,EnemyAppear,12131,Prop:crate,躲在箱子后挡探爪和光束｜探爪会抓走箱子，光束会切坏它,,Seconds,10
 8652,6803,CarryShort,,,只能带走 2 件，先试再选,,Seconds,10

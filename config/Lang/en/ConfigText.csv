@@ -560,20 +560,19 @@ StoryLine,9520,Text,终止条件：未满足。,Termination condition: not met.
 StoryLine,9521,Text,识别：友军。,Identified: friendly.
 StoryLine,9522,Text,使命完成。无人接收。,Mission complete. No one to receive.
 StoryLine,9523,Text,热核熄灭。拆解程序恢复。,Core extinguished. Disassembly resumed.
-TutorialStep,8500,Text,WASD 移动，按住左键开火,"WASD to move, hold LMB to fire"
+TutorialStep,8500,Text,WASD 移动，按住左键开火｜双持后升温更快,"WASD to move, hold LMB to fire｜Two weapons build heat faster"
 TutorialStep,8502,Text,按空格闪避子弹,Press Space to dodge bullets
 TutorialStep,8503,Text,躲到箱子后面挡子弹｜箱子会被打碎,Hide behind crates to block bullets｜Crates break
 TutorialStep,8504,Text,身上白光亮着才能闪避｜用掉以后，等它亮回来,"You can dodge while your white glow is lit｜After a dodge, wait for it to light up again"
 TutorialStep,8505,Text,按 E 捡起所有掉落,Press E to pick up every drop
 TutorialStep,8510,Text,按 Tab 打开整备,Press Tab to open the Loadout
-TutorialStep,8511,Text,点部件看详情，拖动换位置｜圈出来的是刚捡到的,"Click a part for details, drag to move it｜The circled ones are new"
-TutorialStep,8512,Text,插件只强化连线的部件｜亮着的线连到谁，就帮谁,Plug-ins only boost linked parts｜A lit line shows who it helps
-TutorialStep,8513,Text,对着测试靶试试新武器｜按住左键，两把一起开火,Try your new weapon on the target dummy｜Hold LMB: both weapons fire together
-TutorialStep,8514,Text,准星外这圈是热量｜满了会过载,"The ring around the crosshair is Heat｜When it fills, you Overload"
+TutorialStep,8511,Text,拖动部件换位｜插件只强化连线的部件,Drag to move parts｜Plug-ins only boost linked parts
+TutorialStep,8513,Text,按住左键试射｜瞄准测试靶，看准星外的热量环,Hold LMB to test fire｜Aim at the dummy and watch the heat ring
+TutorialStep,8514,Text,松开左键散热，打满会过载｜按 F 确认奖励，直接出发,Release LMB to cool. A full ring overloads｜Press F to confirm rewards and go
 TutorialStep,8515,Text,按 F 确认，带走部件｜确认后才算拥有，最多带走 3 件,"Press F to confirm and keep parts｜Only confirmed parts are yours, up to 3"
 TutorialStep,8516,Text,走进入口，去下一关,Step into the entrance to move on
 TutorialStep,8589,Text,按右键开火｜特殊武器只用右键，不跟左键的两把一起开,Press RMB to fire｜Special weapons fire only on RMB and not with your two LMB weapons
-TutorialStep,8590,Text,过载：暂时不能开火｜这时跑得更快，照样能闪避,Overload: you cannot fire for now｜You run faster and can still dodge
+TutorialStep,8590,Text,过载时多数武器停火｜这时跑得更快，照样能闪避,Most weapons stop firing during overload｜You run faster and can still dodge
 TutorialStep,8591,Text,完美闪避！敌人变慢，快反击,"Perfect Dodge! Enemies slow down, strike back"
 TutorialStep,8592,Text,游隼：右键单发｜按住不会连发,"Peregrine: RMB, one shot per click｜Holding does not auto-fire"
 TutorialStep,8593,Text,雷鸟：按住右键蓄力，松开投出｜蓄满会自动投出，落在准星处,"Thunderbird: hold RMB to charge, release to throw｜A full charge throws by itself, landing at the crosshair"
@@ -583,7 +582,7 @@ TutorialStep,8596,Text,按 Tab 去合成,Press Tab to merge
 TutorialStep,8597,Text,拖到另一件上合成,Drag one onto the other to merge
 TutorialStep,8598,Text,杜鹃：右键在脚下布雷,Cuckoo: RMB lays a mine at your feet
 TutorialStep,8599,Text,特殊武器槽解锁：右键开火｜游隼、杜鹃、雷鸟只能装在这里,"Special weapon slot unlocked: fire with RMB｜Peregrine, Cuckoo and Thunderbird only fit here"
-TutorialStep,8610,Text,战斗中按 Tab 暂停｜可以调换槽位,Press Tab in combat to pause｜You can swap slots
+TutorialStep,8610,Text,按 Tab 暂停整备｜过载时试着在下方空地来回跑,"Tab pauses for loadout｜When overloaded, run back and forth along the bottom"
 TutorialStep,8650,Text,攻击打到前一瞬闪避｜这是完美闪避：敌人会变慢,Dodge just before an attack lands｜That is a Perfect Dodge: enemies slow down
 TutorialStep,8651,Text,躲在箱子后挡探爪和光束｜探爪会抓走箱子，光束会切坏它,"Hide behind crates from its claw and beam｜The claw grabs crates away, the beam cuts them apart"
 TutorialStep,8652,Text,只能带走 2 件，先试再选,"You can keep only 2: try them, then choose"

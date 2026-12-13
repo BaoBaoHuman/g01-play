@@ -530,3 +530,32 @@ Armes spéciales uniquement (Pèlerin, Coucou, Oiseau-tonnerre). Tir au RMB",gam
 有能吸的冷区,Zone froide à siphonner,core/enemy/monsters/boss/closedai.ts
 有能换的冷区,Zone froide à basculer,core/enemy/monsters/boss/closedai.ts
 有能夺的炮塔,Tourelle à prendre,core/enemy/monsters/boss/closedai.ts
+加载中断,Chargement interrompu,game/scenes/MenuScene.ts
+部分资源未就绪，继续游戏可能缺少画面或声音。,Des images ou des sons peuvent manquer si vous continuez.,game/scenes/MenuScene.ts
+重试,Réessayer,game/scenes/MenuScene.ts
+控热试射,Essai thermique,game/scenes/MenuScene.ts
+去试射,Essayer,game/ui/run/TutorialHud.ts
+预设,Préréglage,game/ui/run/HeatPracticeHud.ts
+瞄准靶子，按住左键｜双持升温快，先打到半圈,"Vise la cible et maintiens LMB｜Avec deux armes, remplis la moitié du cercle",game/ui/run/HeatPracticeHud.ts
+松开左键｜看准星外的热量环回落,Relâche LMB｜Regarde baisser la chaleur autour du viseur,game/ui/run/HeatPracticeHud.ts
+现在再按左键｜没过载，散热途中也能开火,"Appuie encore sur LMB｜Sans surcharge, tu peux tirer en refroidissant",game/ui/run/HeatPracticeHud.ts
+按住左键打满热量｜这次试试过载,Maintiens LMB pour remplir le cercle｜Essaie la surcharge,game/ui/run/HeatPracticeHud.ts
+过载，试试 WASD 移动｜暂时停火，跑得更快,"Surcharge ! Déplace-toi avec WASD｜Le tir s’arrête, tu accélères",game/ui/run/HeatPracticeHud.ts
+试射完成，可继续练习｜松手保留火力，过载加速脱身,Essai terminé. Continue si tu veux｜Relâche pour rester prêt ou surcharge pour fuir,game/ui/run/HeatPracticeHud.ts
+击碎钳上的货物,Brise la cargaison dans sa pince,game/ui/levelHud/CounterStrip.ts
+侧闪，引它撞墙,Esquive de côté pour le faire percuter le mur,game/ui/levelHud/CounterStrip.ts
+货物击碎，集火,Cargaison détruite ! Feu nourri,game/ui/levelHud/CounterStrip.ts
+撞墙失衡，集火,Choc contre le mur ! Tire,game/ui/levelHud/CounterStrip.ts
+踩阀烧虫,Brûle les insectes avec les vannes,game/ui/levelHud/CounterStrip.ts
+虫群反噬，等她倒下,Le couvain se retourne contre elle. Attends sa chute,game/ui/levelHud/CounterStrip.ts
+仅打断，护甲仍在,"Action interrompue, armure intacte",game/ui/levelHud/CounterStrip.ts
+反噬卸甲，集火,Armure brisée par le contrecoup ! Tire,game/ui/levelHud/CounterStrip.ts
+孢囊雷反炸，集火,Sa mine l’a touchée ! Tire,game/ui/levelHud/CounterStrip.ts
+集火打断号令,Concentre les tirs pour interrompre l’ordre,game/ui/levelHud/CounterStrip.ts
+场景伤害,Environnement,game/ui/levelHud/CounterStrip.ts
+令断，集火,Ordre interrompu ! Tire,game/ui/levelHud/CounterStrip.ts
+破绽，集火,Une ouverture ! Tire,game/ui/levelHud/CounterStrip.ts
+存档已变更,Sauvegarde modifiée,game/scenes/MenuScene.ts
+其他页面已更新存档，请重新选择。,Un autre onglet a sauvegardé la partie. Refaites votre choix.,game/scenes/MenuScene.ts
+本关未保存,Non enregistré,game/ui/run/pauseMenu.ts
+本关进度未保存，仍要返回主菜单吗？,Ce niveau n’a pas été sauvegardé. Revenir au menu principal ?,game/ui/run/pauseMenu.ts

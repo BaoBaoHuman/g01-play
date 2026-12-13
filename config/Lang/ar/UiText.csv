@@ -530,3 +530,32 @@ Boss,زعيم,game/ui/levelShared.ts
 有能吸的冷区,توجد منطقة باردة للسحب,core/enemy/monsters/boss/closedai.ts
 有能换的冷区,توجد منطقة باردة للتبديل,core/enemy/monsters/boss/closedai.ts
 有能夺的炮塔,يوجد برج للاستيلاء,core/enemy/monsters/boss/closedai.ts
+加载中断,توقف التحميل,game/scenes/MenuScene.ts
+部分资源未就绪，继续游戏可能缺少画面或声音。,قد تختفي بعض الصور أو الأصوات إذا تابعت اللعب.,game/scenes/MenuScene.ts
+重试,إعادة المحاولة,game/scenes/MenuScene.ts
+控热试射,تدريب الحرارة,game/scenes/MenuScene.ts
+去试射,جرّب,game/ui/run/TutorialHud.ts
+预设,تجهيز مسبق,game/ui/run/HeatPracticeHud.ts
+瞄准靶子，按住左键｜双持升温快，先打到半圈,صوّب نحو الهدف واضغط مطولاً زر الفأرة الأيسر｜املأ نصف الحلقة بالسلاحين,game/ui/run/HeatPracticeHud.ts
+松开左键｜看准星外的热量环回落,أفلت زر الفأرة الأيسر｜راقب تراجع حلقة الحرارة حول المؤشر,game/ui/run/HeatPracticeHud.ts
+现在再按左键｜没过载，散热途中也能开火,اضغط الزر الأيسر مجدداً｜يمكنك الإطلاق أثناء التبريد قبل الحمل الزائد,game/ui/run/HeatPracticeHud.ts
+按住左键打满热量｜这次试试过载,استمر بالضغط على الزر الأيسر لملء الحلقة｜جرّب الحمل الزائد,game/ui/run/HeatPracticeHud.ts
+过载，试试 WASD 移动｜暂时停火，跑得更快,حمل زائد! تحرّك باستخدام WASD｜يتوقف الإطلاق مؤقتاً وتزداد سرعتك,game/ui/run/HeatPracticeHud.ts
+试射完成，可继续练习｜松手保留火力，过载加速脱身,اكتمل التدريب، يمكنك المتابعة｜أفلت الزر لتبقى مستعداً أو اهرب بسرعة بالحمل الزائد,game/ui/run/HeatPracticeHud.ts
+击碎钳上的货物,حطّم الحمولة في المخلب,game/ui/levelHud/CounterStrip.ts
+侧闪，引它撞墙,تفادَ جانباً ليصطدم بالجدار,game/ui/levelHud/CounterStrip.ts
+货物击碎，集火,تحطّمت الحمولة! ركّز النيران,game/ui/levelHud/CounterStrip.ts
+撞墙失衡，集火,اصطدام بالجدار! ركّز النيران,game/ui/levelHud/CounterStrip.ts
+踩阀烧虫,استخدم الصمامات لحرق الحشرات,game/ui/levelHud/CounterStrip.ts
+虫群反噬，等她倒下,ارتدّت عليها الحشرات! انتظر سقوطها,game/ui/levelHud/CounterStrip.ts
+仅打断，护甲仍在,توقفت الحركة والدرع ما زال قائماً,game/ui/levelHud/CounterStrip.ts
+反噬卸甲，集火,أزال الارتداد الدرع! ركّز النيران,game/ui/levelHud/CounterStrip.ts
+孢囊雷反炸，集火,انفجر لغمها بها! ركّز النيران,game/ui/levelHud/CounterStrip.ts
+集火打断号令,ركّز النيران لقطع الأمر,game/ui/levelHud/CounterStrip.ts
+场景伤害,ضرر البيئة,game/ui/levelHud/CounterStrip.ts
+令断，集火,قُطع الأمر! ركّز النيران,game/ui/levelHud/CounterStrip.ts
+破绽，集火,ثغرة! ركّز النيران,game/ui/levelHud/CounterStrip.ts
+存档已变更,تغيّر الحفظ,game/scenes/MenuScene.ts
+其他页面已更新存档，请重新选择。,تم تحديث الحفظ في علامة تبويب أخرى. اختر من جديد.,game/scenes/MenuScene.ts
+本关未保存,لم يتم الحفظ,game/ui/run/pauseMenu.ts
+本关进度未保存，仍要返回主菜单吗？,لم يتم حفظ تقدم المرحلة. هل تريد العودة إلى القائمة الرئيسية؟,game/ui/run/pauseMenu.ts

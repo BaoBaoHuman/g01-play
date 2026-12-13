@@ -529,3 +529,32 @@ Boss,Босс,game/ui/levelShared.ts
 有能吸的冷区,Есть холодная зона для отсоса,core/enemy/monsters/boss/closedai.ts
 有能换的冷区,Есть холодная зона для переключения,core/enemy/monsters/boss/closedai.ts
 有能夺的炮塔,Есть турель для захвата,core/enemy/monsters/boss/closedai.ts
+加载中断,Загрузка прервана,game/scenes/MenuScene.ts
+部分资源未就绪，继续游戏可能缺少画面或声音。,При продолжении могут отсутствовать изображения или звуки.,game/scenes/MenuScene.ts
+重试,Повторить,game/scenes/MenuScene.ts
+控热试射,Теплотренировка,game/scenes/MenuScene.ts
+去试射,К мишени,game/ui/run/TutorialHud.ts
+预设,Набор,game/ui/run/HeatPracticeHud.ts
+瞄准靶子，按住左键｜双持升温快，先打到半圈,Целься и зажми ЛКМ｜Два оружия греются быстро. Заполни полкольца,game/ui/run/HeatPracticeHud.ts
+松开左键｜看准星外的热量环回落,Отпусти ЛКМ｜Следи за кольцом нагрева у прицела,game/ui/run/HeatPracticeHud.ts
+现在再按左键｜没过载，散热途中也能开火,Снова нажми ЛКМ｜До перегрузки можно стрелять при охлаждении,game/ui/run/HeatPracticeHud.ts
+按住左键打满热量｜这次试试过载,Удерживай ЛКМ до полного нагрева｜Попробуй перегрузку,game/ui/run/HeatPracticeHud.ts
+过载，试试 WASD 移动｜暂时停火，跑得更快,"Перегрузка! Двигайся на WASD｜Стрельба недоступна, скорость выше",game/ui/run/HeatPracticeHud.ts
+试射完成，可继续练习｜松手保留火力，过载加速脱身,Готово! Можно продолжить｜Отпусти для стрельбы или перегрузись для рывка,game/ui/run/HeatPracticeHud.ts
+击碎钳上的货物,Разбей груз в клешне,game/ui/levelHud/CounterStrip.ts
+侧闪，引它撞墙,"Уйди вбок, заманив его в стену",game/ui/levelHud/CounterStrip.ts
+货物击碎，集火,Груз разбит! Сосредоточь огонь,game/ui/levelHud/CounterStrip.ts
+撞墙失衡，集火,Удар о стену! Огонь,game/ui/levelHud/CounterStrip.ts
+踩阀烧虫,Сожги жуков вентилями,game/ui/levelHud/CounterStrip.ts
+虫群反噬，等她倒下,"Отдача роя! Жди, пока она упадёт",game/ui/levelHud/CounterStrip.ts
+仅打断，护甲仍在,"Действие прервано, броня цела",game/ui/levelHud/CounterStrip.ts
+反噬卸甲，集火,Отдача сняла броню! Огонь,game/ui/levelHud/CounterStrip.ts
+孢囊雷反炸，集火,Подрыв на своей мине! Огонь,game/ui/levelHud/CounterStrip.ts
+集火打断号令,Сорви приказ шквалом огня,game/ui/levelHud/CounterStrip.ts
+场景伤害,Окружение,game/ui/levelHud/CounterStrip.ts
+令断，集火,Приказ сорван! Огонь,game/ui/levelHud/CounterStrip.ts
+破绽，集火,Брешь! Огонь,game/ui/levelHud/CounterStrip.ts
+存档已变更,Сохранение изменено,game/scenes/MenuScene.ts
+其他页面已更新存档，请重新选择。,Игра сохранена в другой вкладке. Сделайте выбор ещё раз.,game/scenes/MenuScene.ts
+本关未保存,Не сохранено,game/ui/run/pauseMenu.ts
+本关进度未保存，仍要返回主菜单吗？,Уровень не сохранён. Вернуться в главное меню?,game/ui/run/pauseMenu.ts

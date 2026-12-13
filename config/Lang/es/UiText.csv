@@ -530,3 +530,32 @@ Solo armas especiales (Peregrino, Cuco, Pájaro del trueno). Dispara con RMB",ga
 有能吸的冷区,Hay zona fría que absorber,core/enemy/monsters/boss/closedai.ts
 有能换的冷区,Hay zona fría que cambiar,core/enemy/monsters/boss/closedai.ts
 有能夺的炮塔,Hay torreta que tomar,core/enemy/monsters/boss/closedai.ts
+加载中断,Carga interrumpida,game/scenes/MenuScene.ts
+部分资源未就绪，继续游戏可能缺少画面或声音。,Si continúas pueden faltar imágenes o sonidos.,game/scenes/MenuScene.ts
+重试,Reintentar,game/scenes/MenuScene.ts
+控热试射,Prueba térmica,game/scenes/MenuScene.ts
+去试射,Probar,game/ui/run/TutorialHud.ts
+预设,Preajuste,game/ui/run/HeatPracticeHud.ts
+瞄准靶子，按住左键｜双持升温快，先打到半圈,Apunta y mantén LMB｜Con dos armas llena medio anillo,game/ui/run/HeatPracticeHud.ts
+松开左键｜看准星外的热量环回落,Suelta LMB｜Observa el calor del anillo de la mira,game/ui/run/HeatPracticeHud.ts
+现在再按左键｜没过载，散热途中也能开火,Pulsa LMB otra vez｜Sin sobrecarga puedes disparar al enfriarte,game/ui/run/HeatPracticeHud.ts
+按住左键打满热量｜这次试试过载,Mantén LMB hasta llenar el anillo｜Prueba la sobrecarga,game/ui/run/HeatPracticeHud.ts
+过载，试试 WASD 移动｜暂时停火，跑得更快,"¡Sobrecarga! Muévete con WASD｜No disparas, pero corres más",game/ui/run/HeatPracticeHud.ts
+试射完成，可继续练习｜松手保留火力，过载加速脱身,¡Listo! Sigue practicando｜Suelta para poder disparar o sobrecarga para escapar,game/ui/run/HeatPracticeHud.ts
+击碎钳上的货物,Destruye la carga de la pinza,game/ui/levelHud/CounterStrip.ts
+侧闪，引它撞墙,Esquiva para que choque con la pared,game/ui/levelHud/CounterStrip.ts
+货物击碎，集火,¡Carga destruida! Concentra el fuego,game/ui/levelHud/CounterStrip.ts
+撞墙失衡，集火,¡Choque con la pared! Dispara,game/ui/levelHud/CounterStrip.ts
+踩阀烧虫,Quema bichos con válvulas,game/ui/levelHud/CounterStrip.ts
+虫群反噬，等她倒下,¡Reacción de la cría! Espera a que caiga,game/ui/levelHud/CounterStrip.ts
+仅打断，护甲仍在,"Interrumpida, armadura intacta",game/ui/levelHud/CounterStrip.ts
+反噬卸甲，集火,¡Sin armadura por la reacción! Dispara,game/ui/levelHud/CounterStrip.ts
+孢囊雷反炸，集火,¡Su propia mina! Concentra el fuego,game/ui/levelHud/CounterStrip.ts
+集火打断号令,Dispara para interrumpir la orden,game/ui/levelHud/CounterStrip.ts
+场景伤害,Entorno,game/ui/levelHud/CounterStrip.ts
+令断，集火,¡Orden interrumpida! Dispara,game/ui/levelHud/CounterStrip.ts
+破绽，集火,¡Punto débil! Dispara,game/ui/levelHud/CounterStrip.ts
+存档已变更,Partida actualizada,game/scenes/MenuScene.ts
+其他页面已更新存档，请重新选择。,Otra pestaña actualizó la partida. Vuelve a elegir.,game/scenes/MenuScene.ts
+本关未保存,Sin guardar,game/ui/run/pauseMenu.ts
+本关进度未保存，仍要返回主菜单吗？,No se guardó esta fase. ¿Volver al menú principal?,game/ui/run/pauseMenu.ts

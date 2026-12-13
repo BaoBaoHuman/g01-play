@@ -530,3 +530,32 @@ Chỉ dành cho vũ khí đặc biệt (Chim cắt, Cu cu, Chim sấm). Bắn b�
 有能吸的冷区,Có vùng lạnh để hút,core/enemy/monsters/boss/closedai.ts
 有能换的冷区,Có vùng lạnh để đổi,core/enemy/monsters/boss/closedai.ts
 有能夺的炮塔,Có tháp pháo để chiếm,core/enemy/monsters/boss/closedai.ts
+加载中断,Tải bị gián đoạn,game/scenes/MenuScene.ts
+部分资源未就绪，继续游戏可能缺少画面或声音。,Một số hình ảnh hoặc âm thanh có thể bị thiếu nếu tiếp tục.,game/scenes/MenuScene.ts
+重试,Thử lại,game/scenes/MenuScene.ts
+控热试射,Tập kiểm soát nhiệt,game/scenes/MenuScene.ts
+去试射,Bắn thử,game/ui/run/TutorialHud.ts
+预设,Thiết lập sẵn,game/ui/run/HeatPracticeHud.ts
+瞄准靶子，按住左键｜双持升温快，先打到半圈,Ngắm bia và giữ chuột trái｜Hai vũ khí nóng nhanh. Bắn đến nửa vòng,game/ui/run/HeatPracticeHud.ts
+松开左键｜看准星外的热量环回落,Thả chuột trái｜Quan sát vòng nhiệt quanh tâm ngắm giảm,game/ui/run/HeatPracticeHud.ts
+现在再按左键｜没过载，散热途中也能开火,Bấm chuột trái lần nữa｜Chưa quá tải vẫn bắn được khi hạ nhiệt,game/ui/run/HeatPracticeHud.ts
+按住左键打满热量｜这次试试过载,Giữ chuột trái cho đầy vòng｜Thử quá tải lần này,game/ui/run/HeatPracticeHud.ts
+过载，试试 WASD 移动｜暂时停火，跑得更快,"Quá tải! Di chuyển bằng WASD｜Tạm ngừng bắn, di chuyển nhanh hơn",game/ui/run/HeatPracticeHud.ts
+试射完成，可继续练习｜松手保留火力，过载加速脱身,"Đã tập xong, có thể tập tiếp｜Thả để sẵn sàng bắn, quá tải để chạy thoát",game/ui/run/HeatPracticeHud.ts
+击碎钳上的货物,Phá kiện hàng trong càng,game/ui/levelHud/CounterStrip.ts
+侧闪，引它撞墙,Né ngang để dụ nó đâm tường,game/ui/levelHud/CounterStrip.ts
+货物击碎，集火,"Hàng đã vỡ, tập trung bắn",game/ui/levelHud/CounterStrip.ts
+撞墙失衡，集火,"Choáng do đâm tường, tập trung bắn",game/ui/levelHud/CounterStrip.ts
+踩阀烧虫,Đạp van đốt bọ,game/ui/levelHud/CounterStrip.ts
+虫群反噬，等她倒下,"Bầy bọ phản phệ, đợi nó ngã",game/ui/levelHud/CounterStrip.ts
+仅打断，护甲仍在,"Đã ngắt đòn, giáp vẫn còn",game/ui/levelHud/CounterStrip.ts
+反噬卸甲，集火,"Phản phệ phá giáp, tập trung bắn",game/ui/levelHud/CounterStrip.ts
+孢囊雷反炸，集火,"Trúng mìn bào tử, tập trung bắn",game/ui/levelHud/CounterStrip.ts
+集火打断号令,Tập trung bắn để ngắt hiệu lệnh,game/ui/levelHud/CounterStrip.ts
+场景伤害,Sát thương môi trường,game/ui/levelHud/CounterStrip.ts
+令断，集火,"Đã ngắt lệnh, tập trung bắn",game/ui/levelHud/CounterStrip.ts
+破绽，集火,"Sơ hở, tập trung bắn",game/ui/levelHud/CounterStrip.ts
+存档已变更,Đã cập nhật bản lưu,game/scenes/MenuScene.ts
+其他页面已更新存档，请重新选择。,Một thẻ khác đã cập nhật bản lưu. Hãy chọn lại.,game/scenes/MenuScene.ts
+本关未保存,Chưa lưu,game/ui/run/pauseMenu.ts
+本关进度未保存，仍要返回主菜单吗？,Màn này chưa được lưu. Vẫn quay lại menu chính?,game/ui/run/pauseMenu.ts

@@ -560,20 +560,19 @@ StoryLine,9520,Text,终止条件：未满足。,Условие завершен�
 StoryLine,9521,Text,识别：友军。,Опознано: свои.
 StoryLine,9522,Text,使命完成。无人接收。,Задание выполнено. Принимать некому.
 StoryLine,9523,Text,热核熄灭。拆解程序恢复。,Термоядро погасло. Разборка возобновлена.
-TutorialStep,8500,Text,WASD 移动，按住左键开火,
+TutorialStep,8500,Text,WASD 移动，按住左键开火｜双持后升温更快,"WASD — движение, зажми ЛКМ для стрельбы｜Два оружия нагреваются быстрее"
 TutorialStep,8502,Text,按空格闪避子弹,
 TutorialStep,8503,Text,躲到箱子后面挡子弹｜箱子会被打碎,
 TutorialStep,8504,Text,身上白光亮着才能闪避｜用掉以后，等它亮回来,
 TutorialStep,8505,Text,按 E 捡起所有掉落,
 TutorialStep,8510,Text,按 Tab 打开整备,
-TutorialStep,8511,Text,点部件看详情，拖动换位置｜圈出来的是刚捡到的,
-TutorialStep,8512,Text,插件只强化连线的部件｜亮着的线连到谁，就帮谁,
-TutorialStep,8513,Text,对着测试靶试试新武器｜按住左键，两把一起开火,
-TutorialStep,8514,Text,准星外这圈是热量｜满了会过载,
+TutorialStep,8511,Text,拖动部件换位｜插件只强化连线的部件,Перетаскивай детали｜Модули усиливают только связанные детали
+TutorialStep,8513,Text,按住左键试射｜瞄准测试靶，看准星外的热量环,Зажми ЛКМ для пробы｜Целься в мишень и смотри на кольцо нагрева
+TutorialStep,8514,Text,松开左键散热，打满会过载｜按 F 确认奖励，直接出发,Отпусти ЛКМ для охлаждения. Полное кольцо — перегрузка｜F — забрать награды и идти
 TutorialStep,8515,Text,按 F 确认，带走部件｜确认后才算拥有，最多带走 3 件,
 TutorialStep,8516,Text,走进入口，去下一关,
 TutorialStep,8589,Text,按右键开火｜特殊武器只用右键，不跟左键的两把一起开,
-TutorialStep,8590,Text,过载：暂时不能开火｜这时跑得更快，照样能闪避,
+TutorialStep,8590,Text,过载时多数武器停火｜这时跑得更快，照样能闪避,При перегрузке большинство орудий не стреляет｜Вы двигаетесь быстрее и можете уклоняться
 TutorialStep,8591,Text,完美闪避！敌人变慢，快反击,
 TutorialStep,8592,Text,游隼：右键单发｜按住不会连发,
 TutorialStep,8593,Text,雷鸟：按住右键蓄力，松开投出｜蓄满会自动投出，落在准星处,
@@ -583,7 +582,7 @@ TutorialStep,8596,Text,按 Tab 去合成,
 TutorialStep,8597,Text,拖到另一件上合成,
 TutorialStep,8598,Text,杜鹃：右键在脚下布雷,
 TutorialStep,8599,Text,特殊武器槽解锁：右键开火｜游隼、杜鹃、雷鸟只能装在这里,
-TutorialStep,8610,Text,战斗中按 Tab 暂停｜可以调换槽位,
+TutorialStep,8610,Text,按 Tab 暂停整备｜过载时试着在下方空地来回跑,Tab — пауза и снаряжение｜При перегрузке бегай туда-сюда внизу
 TutorialStep,8650,Text,攻击打到前一瞬闪避｜这是完美闪避：敌人会变慢,
 TutorialStep,8651,Text,躲在箱子后挡探爪和光束｜探爪会抓走箱子，光束会切坏它,
 TutorialStep,8652,Text,只能带走 2 件，先试再选,

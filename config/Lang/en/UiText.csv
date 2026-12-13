@@ -1602,3 +1602,32 @@ U 界面  ·  V 检查视图  ·  Enter 存图  ·  R 录像  ·  H 藏这条提
 有能吸的冷区,A cold zone to siphon,core/enemy/monsters/boss/closedai.ts
 有能换的冷区,A cold zone to switch,core/enemy/monsters/boss/closedai.ts
 有能夺的炮塔,A turret to seize,core/enemy/monsters/boss/closedai.ts
+加载中断,Loading interrupted,game/scenes/MenuScene.ts
+部分资源未就绪，继续游戏可能缺少画面或声音。,Some visuals or sounds may be missing if you continue.,game/scenes/MenuScene.ts
+重试,Retry,game/scenes/MenuScene.ts
+控热试射,Heat Practice,game/scenes/MenuScene.ts
+去试射,Try it,game/ui/run/TutorialHud.ts
+预设,Preset,game/ui/run/HeatPracticeHud.ts
+瞄准靶子，按住左键｜双持升温快，先打到半圈,Aim at the dummy and hold LMB｜Two weapons heat up fast. Fill half the ring,game/ui/run/HeatPracticeHud.ts
+松开左键｜看准星外的热量环回落,Release LMB｜Watch the heat ring around the crosshair drop,game/ui/run/HeatPracticeHud.ts
+现在再按左键｜没过载，散热途中也能开火,Press LMB again｜You can fire while cooling before overload,game/ui/run/HeatPracticeHud.ts
+按住左键打满热量｜这次试试过载,Hold LMB to fill the ring｜Try overloading this time,game/ui/run/HeatPracticeHud.ts
+过载，试试 WASD 移动｜暂时停火，跑得更快,Overload! Move with WASD｜Firing stops but you move faster,game/ui/run/HeatPracticeHud.ts
+试射完成，可继续练习｜松手保留火力，过载加速脱身,Practice complete. Keep playing!｜Release to stay ready or overload to escape,game/ui/run/HeatPracticeHud.ts
+击碎钳上的货物,Break the cargo in its claw,game/ui/levelHud/CounterStrip.ts
+侧闪，引它撞墙,Dodge sideways to bait a wall hit,game/ui/levelHud/CounterStrip.ts
+货物击碎，集火,Cargo destroyed! Focus fire,game/ui/levelHud/CounterStrip.ts
+撞墙失衡，集火,Wall stun! Focus fire,game/ui/levelHud/CounterStrip.ts
+踩阀烧虫,Burn bugs with valves,game/ui/levelHud/CounterStrip.ts
+虫群反噬，等她倒下,Brood backlash! Wait for her to fall,game/ui/levelHud/CounterStrip.ts
+仅打断，护甲仍在,"Interrupted, armor still up",game/ui/levelHud/CounterStrip.ts
+反噬卸甲，集火,Backlash stripped armor! Focus fire,game/ui/levelHud/CounterStrip.ts
+孢囊雷反炸，集火,Mine backfired! Focus fire,game/ui/levelHud/CounterStrip.ts
+集火打断号令,Focus fire to interrupt the order,game/ui/levelHud/CounterStrip.ts
+场景伤害,Environment,game/ui/levelHud/CounterStrip.ts
+令断，集火,Order broken! Focus fire,game/ui/levelHud/CounterStrip.ts
+破绽，集火,Opening! Focus fire,game/ui/levelHud/CounterStrip.ts
+存档已变更,Save updated,game/scenes/MenuScene.ts
+其他页面已更新存档，请重新选择。,Another tab updated the save. Please select again.,game/scenes/MenuScene.ts
+本关未保存,Stage not saved,game/ui/run/pauseMenu.ts
+本关进度未保存，仍要返回主菜单吗？,This stage was not saved. Return to the main menu anyway?,game/ui/run/pauseMenu.ts

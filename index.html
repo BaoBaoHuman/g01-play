@@ -4,10 +4,34 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>球球传奇</title>
-    <script type="module" crossorigin src="./assets/index-musS3tYR.js"></script>
+    <style>body{background:#0b0f17;margin:0}#startup{color:#effbff;place-content:center;justify-items:center;gap:22px;font:900 clamp(32px,4vw,56px) system-ui,sans-serif;display:grid;position:fixed;inset:0}#startup strong{transform:skew(-10deg)}#startup progress{accent-color:#3ad7ff;width:100%;height:6px}#startup button{cursor:pointer;color:#071821;background:#3ad7ff;border:none;padding:12px 26px;font:700 20px system-ui,sans-serif}#startup p{color:#ffcf85;margin:0;font:18px system-ui,sans-serif}</style>
+    <script type="module" crossorigin src="./assets/index-DxExl_uN.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-CCABH_YT.css">
   </head>
   <body>
     <div id="app"></div>
+    <div id="startup" role="status">
+      <strong>球球传奇</strong>
+      <progress aria-label="Loading"></progress>
+      <p hidden></p>
+      <button type="button" hidden></button>
+    </div>
+    <script>
+      // 脚本或配置本身没有读到时，译文表也还没到。此处只依赖首个 HTML。
+      const splash = document.getElementById('startup');
+      const failed = () => {
+        if (!splash.isConnected) return;
+        const zh = navigator.language.startsWith('zh');
+        const msg = splash.querySelector('p'), button = splash.querySelector('button');
+        splash.querySelector('progress').hidden = true;
+        msg.textContent = zh ? '加载遇到问题，请检查网络后重试' : 'Check your connection and try again.';
+        button.textContent = zh ? '重新加载' : 'Retry';
+        msg.hidden = button.hidden = false;
+        button.onclick = () => location.reload();
+      };
+      splash.addEventListener('loadfailed', failed);
+      window.addEventListener('error', e => { if (e.target instanceof HTMLScriptElement) failed(); }, true);
+      setTimeout(failed, 45000);
+    </script>
   </body>
 </html>
