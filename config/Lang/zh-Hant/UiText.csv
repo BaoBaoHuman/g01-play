@@ -559,3 +559,85 @@ Boss,Boss,game/ui/levelShared.ts
 其他页面已更新存档，请重新选择。,其他分頁已更新存檔，請重新選擇。,game/scenes/MenuScene.ts
 本关未保存,本關未儲存,game/ui/run/pauseMenu.ts
 本关进度未保存，仍要返回主菜单吗？,本關進度未儲存，仍要返回主選單嗎？,game/ui/run/pauseMenu.ts
+更新日志,更新日誌,game/ui/UpdatePanel.ts
+当前版本,目前版本,game/ui/UpdatePanel.ts
+选择版本,選擇版本,game/ui/UpdatePanel.ts
+翻页,換頁,game/ui/UpdatePanel.ts
+控热试射与战斗反馈,控熱試射與戰鬥回饋,game/state/updateNotes.ts
+在主菜单就能试出什么时候该松开扳机。,在主選單就能試出什麼時候該鬆開扳機。,game/state/updateNotes.ts
+新增,新增,game/state/updateNotes.ts
+打开「控热试射」，用雨燕和渡鸦练习停火散热，再试试连续开火进入过载。,開啟「控熱試射」，用雨燕和渡鴉練習停火散熱，再試試持續開火進入過載。,game/state/updateNotes.ts
+战斗,戰鬥,game/state/updateNotes.ts
+连续击破敌人时，镜头推近和停顿更少。过载时也能看清周围的危险。,連續擊破敵人時，鏡頭拉近和停頓更少。過載時也能看清周圍的危險。,game/state/updateNotes.ts
+首次整备时一起讲解部件和连线。试射成功后，确认就能继续。,首次整備時一起講解部件和連線。試射成功後，確認就能繼續。,game/state/updateNotes.ts
+第 3、6、12 关会提示破绽的来源和剩余集火时间。,第 3、6、12 關會提示破綻的來源和剩餘集火時間。,game/state/updateNotes.ts
+修复,修正,game/state/updateNotes.ts
+修复首关空手卡门的问题，防止旧页面覆盖另一页的新进度。,修正首關空手卡門的問題，防止舊頁面覆蓋另一頁的新進度。,game/state/updateNotes.ts
+首次试玩,首次試玩,game/state/updateNotes.ts
+从流水线出发，穿过 13 关，打进指挥核心。,從生產線出發，穿過 13 關，打進指揮核心。,game/state/updateNotes.ts
+左键同时发射两把普通武器。打通第 3 关后，右键发动特殊武器。,左鍵同時發射兩把普通武器。打通第 3 關後，右鍵發動特殊武器。,game/state/updateNotes.ts
+拾取武器和插件，在整备界面连接部件，试出自己的搭配。,拾取武器和外掛，在整備介面連接部件，試出自己的搭配。,game/state/updateNotes.ts
+关卡,關卡,game/state/updateNotes.ts
+从清理虫群到限时生存、抢战线，最后挑战指挥核心。,從清理蟲群到限時生存、搶戰線，最後挑戰指揮核心。,game/state/updateNotes.ts
+回火工坊,回火工坊,game/scenes/MenuScene.ts
+闪冷,閃冷,game/scenes/sandbox/Workshop.ts
+燃命,燃命,game/scenes/sandbox/Workshop.ts
+铸盾,鑄盾,game/scenes/sandbox/Workshop.ts
+原装,原裝,game/scenes/sandbox/Workshop.ts
+回收材料,回收材料,game/scenes/sandbox/Workshop.ts
+初始生命,初始生命,game/scenes/sandbox/Workshop.ts
+已满级,已滿級,game/scenes/sandbox/Workshop.ts
+无法写入浏览器，本次改动仅本页有效。,無法寫入瀏覽器，本次改動僅本頁有效。,game/scenes/sandbox/Workshop.ts
+开始新一局,開始新一局,game/scenes/sandbox/Workshop.ts
+撤回工坊,撤回工坊,game/scenes/sandbox/Workshop.ts
+排热 {n}　返还 {r},排熱 {n}　返還 {r},game/scenes/sandbox/Workshop.ts
+护盾生效,護盾生效,game/scenes/sandbox/Workshop.ts
+续射中,續射中,game/scenes/sandbox/Workshop.ts
+已消耗 {n} 生命,已消耗 {n} 生命,game/scenes/sandbox/Workshop.ts
+无改装,無改裝,game/scenes/sandbox/Workshop.ts
+回火工坊与虫群反扑,回火工坊與蟲群反撲,game/state/updateNotes.ts
+带着上局回收的材料，给下一局换个打法。,帶著上局回收的材料，給下一局換個打法。,game/state/updateNotes.ts
+碎屑虫连续进攻会从扑咬变成截击，第三次跳向前路自爆。强悍怪也学会了新招。,碎屑蟲連續進攻會從撲咬變成截擊，第三次跳向前路自爆。強悍怪也學會了新招。,game/state/updateNotes.ts
+割草和生存关越往后怪越密，清得快会提前补怪。调整了巢心和战场的增援节奏。,割草和生存關越往後怪越密，清得快會提前補怪。調整了巢心和戰場的增援節奏。,game/state/updateNotes.ts
+成长,成長,game/state/updateNotes.ts
+调整插件联动、复苏和完美闪避回血的收益。,調整插件聯動、復甦和完美閃避回血的收益。,game/state/updateNotes.ts
+本局未存档,本局未存檔,game/ui/ResultScreen.ts
+回收材料 +{n},回收材料 +{n},game/ui/ResultScreen.ts
+核心,核心,game/scenes/sandbox/Workshop.ts
+随机,隨機,game/scenes/sandbox/Workshop.ts
+攻击力,攻擊力,game/scenes/sandbox/Workshop.ts
+已返还生命,已返還生命,game/scenes/sandbox/Workshop.ts
+闪避时,閃避時,game/scenes/sandbox/Workshop.ts
+散去 {v} 点热量,散去 {v} 點熱量,game/scenes/sandbox/Workshop.ts
+完美闪避时,完美閃避時,game/scenes/sandbox/Workshop.ts
+回满闪避次数,回滿閃避次數,game/scenes/sandbox/Workshop.ts
+过载时,過載時,game/scenes/sandbox/Workshop.ts
+左右两把武器仍可开火,左右兩把武器仍可開火,game/scenes/sandbox/Workshop.ts
+回复失去的 {n} 点生命,回復失去的 {n} 點生命,game/scenes/sandbox/Workshop.ts
+每击杀 {n} 个敌人,每擊殺 {n} 個敵人,game/scenes/sandbox/Workshop.ts
+获得 1 层护盾,獲得 1 層護盾,game/scenes/sandbox/Workshop.ts
+最多 {m} 层，满了暂停计数,最多 {m} 層，滿了暫停計數,game/scenes/sandbox/Workshop.ts
+已选,已選,game/scenes/sandbox/Workshop.ts
+天赋等级,天賦等級,game/scenes/sandbox/Workshop.ts
+三种天赋共用,三種天賦共用,game/scenes/sandbox/Workshop.ts
+升到 {n} 级@工坊,升到 {n} 級,game/scenes/sandbox/Workshop.ts
+天赋升到 {n} 级后开放,天賦升到 {n} 級後開放,game/scenes/sandbox/Workshop.ts
+开局插件,開局插件,game/scenes/sandbox/Workshop.ts
+从三枚里随机带一枚,從三枚裡隨機帶一枚,game/scenes/sandbox/Workshop.ts
+每轮首次开火失去 {n} 点生命,每輪首次開火失去 {n} 點生命,game/scenes/sandbox/Workshop.ts
+本轮过载内再击杀 {k} 个敌人,本輪過載內再擊殺 {k} 個敵人,game/scenes/sandbox/Workshop.ts
+MAX@工坊,MAX,game/scenes/sandbox/Workshop.ts
+首次通关开放回火工坊。三种天赋共享等级，免费切换。升满三级后可继续强化生命和攻击。,首次通關開放回火工坊。三種天賦共享等級，免費切換。升滿三級後可繼續強化生命和攻擊。,game/state/updateNotes.ts
+首通后开放回火工坊,首通後開放回火工坊,game/ui/ResultScreen.ts
+工坊已解锁　材料 +{n},工坊已解鎖　材料 +{n},game/ui/ResultScreen.ts
+待修复,待修復,game/scenes/sandbox/GoldHud.ts
+单翼,單翼,game/scenes/sandbox/GoldHud.ts
+双翼,雙翼,game/scenes/sandbox/GoldHud.ts
+完全体,完全體,game/scenes/sandbox/GoldHud.ts
+重明,重明,game/scenes/sandbox/GoldHud.ts
+追猎 {n} 次,追獵 {n} 次,game/scenes/sandbox/GoldHud.ts
+重明与驮金蟹,重明與馱金蟹,game/state/updateNotes.ts
+收集金羽，修复重明。完美闪避后，向准星发动反击。,收集金羽，修復重明。完美閃避後，向準星發動反擊。,game/state/updateNotes.ts
+击杀敌人积累金羽。重明会自动出击，逐步展开单翼、双翼和完全体。,擊殺敵人累積金羽。重明會自動出擊，逐步展開單翼、雙翼和完全體。,game/state/updateNotes.ts
+第 4 关解锁重明。第 4、5、8、11 关可限时追击驮金蟹。,第 4 關解鎖重明。第 4、5、8、11 關可限時追擊馱金蟹。,game/state/updateNotes.ts
+完美闪避后敌人逐渐恢复速度，重明额外出击一次。,完美閃避後敵人逐漸恢復速度，重明額外出擊一次。,game/state/updateNotes.ts

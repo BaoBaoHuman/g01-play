@@ -559,3 +559,85 @@ Boss,ボス,game/ui/levelShared.ts
 其他页面已更新存档，请重新选择。,別のタブでセーブが更新されました。選び直してください。,game/scenes/MenuScene.ts
 本关未保存,未保存,game/ui/run/pauseMenu.ts
 本关进度未保存，仍要返回主菜单吗？,このステージは未保存です。メインメニューに戻りますか？,game/ui/run/pauseMenu.ts
+更新日志,更新履歴,game/ui/UpdatePanel.ts
+当前版本,現行版,game/ui/UpdatePanel.ts
+选择版本,バージョン選択,game/ui/UpdatePanel.ts
+翻页,ページ移動,game/ui/UpdatePanel.ts
+控热试射与战斗反馈,熱管理の試射と戦闘演出,game/state/updateNotes.ts
+在主菜单就能试出什么时候该松开扳机。,メインメニューで引き金を離すタイミングを試せます。,game/state/updateNotes.ts
+新增,追加,game/state/updateNotes.ts
+打开「控热试射」，用雨燕和渡鸦练习停火散热，再试试连续开火进入过载。,熱管理の試射でアマツバメとワタリガラスを使い、射撃を止めて冷却したり、連射で過負荷にしたりできます。,game/state/updateNotes.ts
+战斗,戦闘,game/state/updateNotes.ts
+连续击破敌人时，镜头推近和停顿更少。过载时也能看清周围的危险。,連続撃破時のズームと停止を軽減。過負荷中も周りの危険を見渡せます。,game/state/updateNotes.ts
+首次整备时一起讲解部件和连线。试射成功后，确认就能继续。,初回の整備でパーツと接続をまとめて説明。試射に成功したら確認して先へ進めます。,game/state/updateNotes.ts
+第 3、6、12 关会提示破绽的来源和剩余集火时间。,ステージ3、6、12で隙が生じた理由と集中攻撃の残り時間を表示。,game/state/updateNotes.ts
+修复,修正,game/state/updateNotes.ts
+修复首关空手卡门的问题，防止旧页面覆盖另一页的新进度。,最初の扉で武器がないと進めない問題と、古いタブが新しい進行状況を上書きする問題を修正。,game/state/updateNotes.ts
+首次试玩,初回体験版,game/state/updateNotes.ts
+从流水线出发，穿过 13 关，打进指挥核心。,生産ラインから全13ステージを突破して指揮中枢へ。,game/state/updateNotes.ts
+左键同时发射两把普通武器。打通第 3 关后，右键发动特殊武器。,左クリックで通常武器2本を同時発射。ステージ3クリア後は右クリックで特殊武器を発動。,game/state/updateNotes.ts
+拾取武器和插件，在整备界面连接部件，试出自己的搭配。,武器とプラグインを拾い、整備画面でパーツをつないで組み合わせを試そう。,game/state/updateNotes.ts
+关卡,ステージ,game/state/updateNotes.ts
+从清理虫群到限时生存、抢战线，最后挑战指挥核心。,群れの一掃、時間制の生存、前線の奪取を経て指揮中枢に挑もう。,game/state/updateNotes.ts
+回火工坊,鍛造工房,game/scenes/MenuScene.ts
+闪冷,瞬冷,game/scenes/sandbox/Workshop.ts
+燃命,燃命,game/scenes/sandbox/Workshop.ts
+铸盾,鋳盾,game/scenes/sandbox/Workshop.ts
+原装,標準,game/scenes/sandbox/Workshop.ts
+回收材料,回収素材,game/scenes/sandbox/Workshop.ts
+初始生命,初期HP,game/scenes/sandbox/Workshop.ts
+已满级,最大,game/scenes/sandbox/Workshop.ts
+无法写入浏览器，本次改动仅本页有效。,保存できません。変更はこのページのみ有効です。,game/scenes/sandbox/Workshop.ts
+开始新一局,新たに出撃,game/scenes/sandbox/Workshop.ts
+撤回工坊,工房へ戻る,game/scenes/sandbox/Workshop.ts
+排热 {n}　返还 {r},排熱 {n} · 回復 {r},game/scenes/sandbox/Workshop.ts
+护盾生效,シールド中,game/scenes/sandbox/Workshop.ts
+续射中,続射中,game/scenes/sandbox/Workshop.ts
+已消耗 {n} 生命,消費HP {n},game/scenes/sandbox/Workshop.ts
+无改装,未改造,game/scenes/sandbox/Workshop.ts
+回火工坊与虫群反扑,鍛造工房と虫の逆襲,game/state/updateNotes.ts
+带着上局回收的材料，给下一局换个打法。,前回の素材で次の戦い方を変えよう。,game/state/updateNotes.ts
+碎屑虫连续进攻会从扑咬变成截击，第三次跳向前路自爆。强悍怪也学会了新招。,小型の虫は噛みつき、迎撃、進路への飛び込み自爆と攻撃を変えます。強敵にも新技を追加。,game/state/updateNotes.ts
+割草和生存关越往后怪越密，清得快会提前补怪。调整了巢心和战场的增援节奏。,殲滅と生存では後半ほど敵が増え、早く倒すと補充も早まります。巣と戦場の増援も調整。,game/state/updateNotes.ts
+成长,成長,game/state/updateNotes.ts
+调整插件联动、复苏和完美闪避回血的收益。,パーツ連携と復活、完璧回避の回復量を調整。,game/state/updateNotes.ts
+本局未存档,未保存,game/ui/ResultScreen.ts
+回收材料 +{n},回収素材 +{n},game/ui/ResultScreen.ts
+核心,コア,game/scenes/sandbox/Workshop.ts
+随机,ランダム,game/scenes/sandbox/Workshop.ts
+攻击力,攻撃力,game/scenes/sandbox/Workshop.ts
+已返还生命,HP返還,game/scenes/sandbox/Workshop.ts
+闪避时,回避時,game/scenes/sandbox/Workshop.ts
+散去 {v} 点热量,ヒートを{v}放出,game/scenes/sandbox/Workshop.ts
+完美闪避时,ジャスト回避時,game/scenes/sandbox/Workshop.ts
+回满闪避次数,回避回数を全回復,game/scenes/sandbox/Workshop.ts
+过载时,過熱中,game/scenes/sandbox/Workshop.ts
+左右两把武器仍可开火,左右の武器は射撃を続けられる,game/scenes/sandbox/Workshop.ts
+回复失去的 {n} 点生命,失ったHP{n}を回復,game/scenes/sandbox/Workshop.ts
+每击杀 {n} 个敌人,{n}体撃破するごとに,game/scenes/sandbox/Workshop.ts
+获得 1 层护盾,シールドを1枚獲得,game/scenes/sandbox/Workshop.ts
+最多 {m} 层，满了暂停计数,最大{m}枚。上限で計数を停止,game/scenes/sandbox/Workshop.ts
+已选,選択中,game/scenes/sandbox/Workshop.ts
+天赋等级,才能レベル,game/scenes/sandbox/Workshop.ts
+三种天赋共用,3つの才能で共通,game/scenes/sandbox/Workshop.ts
+升到 {n} 级@工坊,Lv.{n}に強化,game/scenes/sandbox/Workshop.ts
+天赋升到 {n} 级后开放,才能Lv.{n}で解放,game/scenes/sandbox/Workshop.ts
+开局插件,初期モジュール,game/scenes/sandbox/Workshop.ts
+从三枚里随机带一枚,3つの中からランダムに1つ持ち込む,game/scenes/sandbox/Workshop.ts
+每轮首次开火失去 {n} 点生命,毎回最初の射撃でHPを{n}失う,game/scenes/sandbox/Workshop.ts
+本轮过载内再击杀 {k} 个敌人,今回の過熱中にさらに{k}体撃破,game/scenes/sandbox/Workshop.ts
+MAX@工坊,MAX,game/scenes/sandbox/Workshop.ts
+首次通关开放回火工坊。三种天赋共享等级，免费切换。升满三级后可继续强化生命和攻击。,初クリアで鍛造工房が解放。3つの才能はレベル共通で変更無料。Lv.3でHPと攻撃力の強化が可能に。,game/state/updateNotes.ts
+首通后开放回火工坊,初クリアで工房解放,game/ui/ResultScreen.ts
+工坊已解锁　材料 +{n},工房解放　素材 +{n},game/ui/ResultScreen.ts
+待修复,未修復,game/scenes/sandbox/GoldHud.ts
+单翼,片翼,game/scenes/sandbox/GoldHud.ts
+双翼,双翼,game/scenes/sandbox/GoldHud.ts
+完全体,完全体,game/scenes/sandbox/GoldHud.ts
+重明,重明,game/scenes/sandbox/GoldHud.ts
+追猎 {n} 次,追撃成功 {n} 回,game/scenes/sandbox/GoldHud.ts
+重明与驮金蟹,重明と金羽ガニ,game/state/updateNotes.ts
+收集金羽，修复重明。完美闪避后，向准星发动反击。,金羽を集めて重明を修復。ジャスト回避後、照準に向けて反撃する。,game/state/updateNotes.ts
+击杀敌人积累金羽。重明会自动出击，逐步展开单翼、双翼和完全体。,敵を倒すと金羽を獲得。重明は自動攻撃を行い、片翼、双翼、完全体へと進化する。,game/state/updateNotes.ts
+第 4 关解锁重明。第 4、5、8、11 关可限时追击驮金蟹。,ステージ4で重明を解放。ステージ4、5、8、11で金羽ガニを逃げる前に倒そう。,game/state/updateNotes.ts
+完美闪避后敌人逐渐恢复速度，重明额外出击一次。,ジャスト回避後、敵が徐々に元の速さに戻り、重明が追加攻撃を行う。,game/state/updateNotes.ts

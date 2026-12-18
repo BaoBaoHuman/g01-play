@@ -559,3 +559,85 @@ Boss,زعيم,game/ui/levelShared.ts
 其他页面已更新存档，请重新选择。,تم تحديث الحفظ في علامة تبويب أخرى. اختر من جديد.,game/scenes/MenuScene.ts
 本关未保存,لم يتم الحفظ,game/ui/run/pauseMenu.ts
 本关进度未保存，仍要返回主菜单吗？,لم يتم حفظ تقدم المرحلة. هل تريد العودة إلى القائمة الرئيسية؟,game/ui/run/pauseMenu.ts
+更新日志,سجل التحديثات,game/ui/UpdatePanel.ts
+当前版本,الإصدار الحالي,game/ui/UpdatePanel.ts
+选择版本,اختر الإصدار,game/ui/UpdatePanel.ts
+翻页,الصفحة,game/ui/UpdatePanel.ts
+控热试射与战斗反馈,تدريب الحرارة ومؤثرات القتال,game/state/updateNotes.ts
+在主菜单就能试出什么时候该松开扳机。,تعلّم متى تترك الزناد من القائمة الرئيسية.,game/state/updateNotes.ts
+新增,جديد,game/state/updateNotes.ts
+打开「控热试射」，用雨燕和渡鸦练习停火散热，再试试连续开火进入过载。,تدرّب بسلاحي السمامة والغراب. توقف عن الإطلاق للتبريد ثم واصل الرمي حتى فرط الحمل.,game/state/updateNotes.ts
+战斗,القتال,game/state/updateNotes.ts
+连续击破敌人时，镜头推近和停顿更少。过载时也能看清周围的危险。,تقريب وتوقف أقل عند القضاء على أعداء متتاليين لتمييز الأخطار أثناء فرط الحمل.,game/state/updateNotes.ts
+首次整备时一起讲解部件和连线。试射成功后，确认就能继续。,يشرح التجهيز الأول القطع وروابطها. أكّد بعد نجاح تجربة الإطلاق للمتابعة.,game/state/updateNotes.ts
+第 3、6、12 关会提示破绽的来源和剩余集火时间。,توضح المراحل 3 و6 و12 سبب ظهور الثغرة والوقت المتبقي لتركيز النيران.,game/state/updateNotes.ts
+修复,إصلاحات,game/state/updateNotes.ts
+修复首关空手卡门的问题，防止旧页面覆盖另一页的新进度。,أُصلح التعليق عند البوابة الأولى بلا سلاح ومُنع التبويب القديم من محو التقدم الأحدث.,game/state/updateNotes.ts
+首次试玩,أول تجربة,game/state/updateNotes.ts
+从流水线出发，穿过 13 关，打进指挥核心。,اخترق 13 مرحلة من خط التجميع إلى مركز القيادة.,game/state/updateNotes.ts
+左键同时发射两把普通武器。打通第 3 关后，右键发动特殊武器。,أطلق السلاحين العاديين بزر الفأرة الأيسر. بعد المرحلة 3 استخدم الزر الأيمن للسلاح الخاص.,game/state/updateNotes.ts
+拾取武器和插件，在整备界面连接部件，试出自己的搭配。,اجمع الأسلحة والوحدات واربط القطع في شاشة التجهيز لاكتشاف تشكيلتك.,game/state/updateNotes.ts
+关卡,المراحل,game/state/updateNotes.ts
+从清理虫群到限时生存、抢战线，最后挑战指挥核心。,اقض على الأسراب واصمد حتى نهاية الوقت وسيطر على الجبهة ثم تحدّ مركز القيادة.,game/state/updateNotes.ts
+回火工坊,المسبك,game/scenes/MenuScene.ts
+闪冷,تبريد,game/scenes/sandbox/Workshop.ts
+燃命,لهيب,game/scenes/sandbox/Workshop.ts
+铸盾,درع,game/scenes/sandbox/Workshop.ts
+原装,أساسي,game/scenes/sandbox/Workshop.ts
+回收材料,الخردة,game/scenes/sandbox/Workshop.ts
+初始生命,صحة البدء,game/scenes/sandbox/Workshop.ts
+已满级,الحد الأقصى,game/scenes/sandbox/Workshop.ts
+无法写入浏览器，本次改动仅本页有效。,تعذر الحفظ. التغييرات سارية في هذه الصفحة فقط.,game/scenes/sandbox/Workshop.ts
+开始新一局,جولة جديدة,game/scenes/sandbox/Workshop.ts
+撤回工坊,العودة للمسبك,game/scenes/sandbox/Workshop.ts
+排热 {n}　返还 {r},تبريد {n} · استعادة {r},game/scenes/sandbox/Workshop.ts
+护盾生效,درع نشط,game/scenes/sandbox/Workshop.ts
+续射中,إطلاق مستمر,game/scenes/sandbox/Workshop.ts
+已消耗 {n} 生命,استهلكت {n} صحة,game/scenes/sandbox/Workshop.ts
+无改装,بلا تعديل,game/scenes/sandbox/Workshop.ts
+回火工坊与虫群反扑,المسبك وهجوم السرب,game/state/updateNotes.ts
+带着上局回收的材料，给下一局换个打法。,استخدم خردة الجولة السابقة لتغيير أسلوبك.,game/state/updateNotes.ts
+碎屑虫连续进攻会从扑咬变成截击，第三次跳向前路自爆。强悍怪也学会了新招。,تعض الحشرات ثم تعترضك وفي الهجوم الثالث تقفز لتنفجر في طريقك. اكتسب الأعداء الأقوياء حركات جديدة.,game/state/updateNotes.ts
+割草和生存关越往后怪越密，清得快会提前补怪。调整了巢心和战场的增援节奏。,تزداد كثافة الحشود مع الوقت وفي مراحل البقاء. الإطاحة السريعة تعجل التعزيزات. تغير توقيت الدعم في العش والميدان.,game/state/updateNotes.ts
+成长,التقدم,game/state/updateNotes.ts
+调整插件联动、复苏和完美闪避回血的收益。,تعديلات على تآزر الوحدات والإنعاش والشفاء بالتفادي المثالي.,game/state/updateNotes.ts
+本局未存档,لم تحفظ الجولة,game/ui/ResultScreen.ts
+回收材料 +{n},خردة +{n},game/ui/ResultScreen.ts
+核心,نواة,game/scenes/sandbox/Workshop.ts
+随机,عشوائي,game/scenes/sandbox/Workshop.ts
+攻击力,الهجوم,game/scenes/sandbox/Workshop.ts
+已返还生命,استعيدت الصحة,game/scenes/sandbox/Workshop.ts
+闪避时,عند المراوغة,game/scenes/sandbox/Workshop.ts
+散去 {v} 点热量,تصرف {v} من الحرارة,game/scenes/sandbox/Workshop.ts
+完美闪避时,عند المراوغة المثالية,game/scenes/sandbox/Workshop.ts
+回满闪避次数,تستعيد كل مرات المراوغة,game/scenes/sandbox/Workshop.ts
+过载时,أثناء فرط الحرارة,game/scenes/sandbox/Workshop.ts
+左右两把武器仍可开火,يواصل السلاحان الأيسر والأيمن الإطلاق,game/scenes/sandbox/Workshop.ts
+回复失去的 {n} 点生命,تستعيد {n} من الصحة المفقودة,game/scenes/sandbox/Workshop.ts
+每击杀 {n} 个敌人,مع كل {n} من الأعداء تقضي عليهم,game/scenes/sandbox/Workshop.ts
+获得 1 层护盾,تحصل على درع ×1,game/scenes/sandbox/Workshop.ts
+最多 {m} 层，满了暂停计数,{m} كحد أقصى. يتوقف العد عند الامتلاء,game/scenes/sandbox/Workshop.ts
+已选,مختارة,game/scenes/sandbox/Workshop.ts
+天赋等级,مستوى الموهبة,game/scenes/sandbox/Workshop.ts
+三种天赋共用,مشترك بين الثلاث,game/scenes/sandbox/Workshop.ts
+升到 {n} 级@工坊,ترقية إلى المستوى {n},game/scenes/sandbox/Workshop.ts
+天赋升到 {n} 级后开放,تُفتح عند المستوى {n} للموهبة,game/scenes/sandbox/Workshop.ts
+开局插件,إضافة البدء,game/scenes/sandbox/Workshop.ts
+从三枚里随机带一枚,تحمل واحدة من الثلاث عشوائيًا,game/scenes/sandbox/Workshop.ts
+每轮首次开火失去 {n} 点生命,أول إطلاق في كل دورة يكلّف {n} من الصحة,game/scenes/sandbox/Workshop.ts
+本轮过载内再击杀 {k} 个敌人,بعد قتل {k} أعداء آخرين في فترة فرط الحرارة هذه,game/scenes/sandbox/Workshop.ts
+MAX@工坊,MAX,game/scenes/sandbox/Workshop.ts
+首次通关开放回火工坊。三种天赋共享等级，免费切换。升满三级后可继续强化生命和攻击。,يفتح المسبك بعد إنهاء اللعبة للمرة الأولى. المواهب الثلاث لها مستوى مشترك والتبديل مجاني. عند المستوى 3 يمكنك تعزيز الصحة والهجوم.,game/state/updateNotes.ts
+首通后开放回火工坊,أكمل اللعبة لفتح المسبك,game/ui/ResultScreen.ts
+工坊已解锁　材料 +{n},فتح المسبك · خردة +{n},game/ui/ResultScreen.ts
+待修复,معطّل,game/scenes/sandbox/GoldHud.ts
+单翼,جناح واحد,game/scenes/sandbox/GoldHud.ts
+双翼,جناحان,game/scenes/sandbox/GoldHud.ts
+完全体,هيئة كاملة,game/scenes/sandbox/GoldHud.ts
+重明,تشونغ مينغ,game/scenes/sandbox/GoldHud.ts
+追猎 {n} 次,صيد ناجح × {n},game/scenes/sandbox/GoldHud.ts
+重明与驮金蟹,تشونغ مينغ وسلطعون الذهب,game/state/updateNotes.ts
+收集金羽，修复重明。完美闪避后，向准星发动反击。,اجمع الريش لإصلاح تشونغ مينغ. يطلق التفادي المثالي هجومًا مضادًا باتجاه المؤشر.,game/state/updateNotes.ts
+击杀敌人积累金羽。重明会自动出击，逐步展开单翼、双翼和完全体。,اهزم الأعداء لجمع الريش. يهاجم تشونغ مينغ تلقائيًا وينشر جناحًا ثم جناحين ثم يبلغ هيئته الكاملة.,game/state/updateNotes.ts
+第 4 关解锁重明。第 4、5、8、11 关可限时追击驮金蟹。,يُفتح تشونغ مينغ في المرحلة 4. اهزم سلطعون الذهب قبل أن يهرب في المراحل 4 و5 و8 و11.,game/state/updateNotes.ts
+完美闪避后敌人逐渐恢复速度，重明额外出击一次。,بعد التفادي المثالي يستعيد الأعداء سرعتهم تدريجيًا ويهاجم تشونغ مينغ مرة إضافية.,game/state/updateNotes.ts

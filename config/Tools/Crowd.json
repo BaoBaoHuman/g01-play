@@ -1,0 +1,24 @@
+{
+  "enemyId": 12101,
+  "interval": 0.18,
+  "batch": 3,
+  "reserve": 6,
+  "groups": {
+    "11805": {
+      "targets": [13, 26, 48],
+      "hpMul": 1
+    },
+    "11807": {
+      "targets": [7, 17, 36],
+      "hpMul": 0.5
+    },
+    "11808": {
+      "targets": [9, 21, 40],
+      "hpMul": 0.5
+    },
+    "11809": {
+      "targets": [7, 17, 36],
+      "hpMul": 1
+    }
+  }
+}

@@ -587,6 +587,9 @@ TutorialStep,8650,Text,攻击打到前一瞬闪避｜这是完美闪避：敌人
 TutorialStep,8651,Text,躲在箱子后挡探爪和光束｜探爪会抓走箱子，光束会切坏它,
 TutorialStep,8652,Text,只能带走 2 件，先试再选,
 TutorialStep,8800,Text,踩阀门喷火，把怪引过去｜怪物不会躲火,
+TutorialStep,8801,Text,击杀敌人收集金羽｜左侧每点亮一枚图标，重明就会变强,Hạ địch để thu thập lông vàng｜Mỗi biểu tượng sáng bên trái giúp Trùng Minh mạnh hơn
+TutorialStep,8802,Text,抢在金环耗尽前击破驮金蟹｜最多获得 100 金羽,Hạ cua vàng trước khi vòng vàng biến mất｜Nhận tối đa 100 lông vàng
+TutorialStep,8803,Text,重明会自动攻击｜完美闪避后，朝准星额外反击一次,Trùng Minh tự tấn công｜Né hoàn hảo để bắn thêm một phát về phía tâm ngắm
 TutorialStep,8901,Text,打爆孢囊雷，炸伤周围的怪｜不会伤到你，炸完会长回来,
 TutorialStep,8950,Text,她在产卵｜虫挤进颈口时踩阀门，烧掉一大窝她会失衡,
 TutorialStep,8951,Text,阀门失效｜孢囊雷会炸你，在远处打爆,

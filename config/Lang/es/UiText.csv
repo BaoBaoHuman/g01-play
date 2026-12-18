@@ -559,3 +559,85 @@ Solo armas especiales (Peregrino, Cuco, Pájaro del trueno). Dispara con RMB",ga
 其他页面已更新存档，请重新选择。,Otra pestaña actualizó la partida. Vuelve a elegir.,game/scenes/MenuScene.ts
 本关未保存,Sin guardar,game/ui/run/pauseMenu.ts
 本关进度未保存，仍要返回主菜单吗？,No se guardó esta fase. ¿Volver al menú principal?,game/ui/run/pauseMenu.ts
+更新日志,Historial de cambios,game/ui/UpdatePanel.ts
+当前版本,Versión actual,game/ui/UpdatePanel.ts
+选择版本,Elegir versión,game/ui/UpdatePanel.ts
+翻页,Página,game/ui/UpdatePanel.ts
+控热试射与战斗反馈,Práctica de calor y efectos de combate,game/state/updateNotes.ts
+在主菜单就能试出什么时候该松开扳机。,Aprende cuándo soltar el gatillo desde el menú principal.,game/state/updateNotes.ts
+新增,Nuevo,game/state/updateNotes.ts
+打开「控热试射」，用雨燕和渡鸦练习停火散热，再试试连续开火进入过载。,Practica con Vencejo y Cuervo. Deja de disparar para enfriar y mantén el fuego para provocar una sobrecarga.,game/state/updateNotes.ts
+战斗,Combate,game/state/updateNotes.ts
+连续击破敌人时，镜头推近和停顿更少。过载时也能看清周围的危险。,Menos zoom y pausas al encadenar bajas para ver mejor el peligro durante la sobrecarga.,game/state/updateNotes.ts
+首次整备时一起讲解部件和连线。试射成功后，确认就能继续。,La primera preparación explica las piezas y conexiones. Confirma tras acertar el disparo de prueba.,game/state/updateNotes.ts
+第 3、6、12 关会提示破绽的来源和剩余集火时间。,"Las fases 3, 6 y 12 indican qué abrió la brecha y cuánto tiempo queda para atacar.",game/state/updateNotes.ts
+修复,Corrección,game/state/updateNotes.ts
+修复首关空手卡门的问题，防止旧页面覆盖另一页的新进度。,Se corrigieron el bloqueo sin armas en la primera puerta y la pérdida de progreso por pestañas antiguas.,game/state/updateNotes.ts
+首次试玩,Primera prueba,game/state/updateNotes.ts
+从流水线出发，穿过 13 关，打进指挥核心。,Supera 13 fases desde la cadena de montaje hasta el núcleo de mando.,game/state/updateNotes.ts
+左键同时发射两把普通武器。打通第 3 关后，右键发动特殊武器。,"Clic izquierdo para disparar ambas armas normales. Tras la fase 3, clic derecho para el arma especial.",game/state/updateNotes.ts
+拾取武器和插件，在整备界面连接部件，试出自己的搭配。,Recoge armas y módulos. Conecta piezas en la pantalla de equipo y prueba combinaciones.,game/state/updateNotes.ts
+关卡,Fases,game/state/updateNotes.ts
+从清理虫群到限时生存、抢战线，最后挑战指挥核心。,"Elimina enjambres, sobrevive a contrarreloj, toma el frente y asalta el núcleo de mando.",game/state/updateNotes.ts
+回火工坊,Forja,game/scenes/MenuScene.ts
+闪冷,Enfriar,game/scenes/sandbox/Workshop.ts
+燃命,Sacrificio,game/scenes/sandbox/Workshop.ts
+铸盾,Escudo,game/scenes/sandbox/Workshop.ts
+原装,Base,game/scenes/sandbox/Workshop.ts
+回收材料,Chatarra,game/scenes/sandbox/Workshop.ts
+初始生命,Vida inicial,game/scenes/sandbox/Workshop.ts
+已满级,Máximo,game/scenes/sandbox/Workshop.ts
+无法写入浏览器，本次改动仅本页有效。,No se puede guardar. Los cambios duran hasta recargar.,game/scenes/sandbox/Workshop.ts
+开始新一局,Nueva partida,game/scenes/sandbox/Workshop.ts
+撤回工坊,Volver a la forja,game/scenes/sandbox/Workshop.ts
+排热 {n}　返还 {r},Disipado {n} · Recargas {r},game/scenes/sandbox/Workshop.ts
+护盾生效,Escudo activo,game/scenes/sandbox/Workshop.ts
+续射中,Fuego extra,game/scenes/sandbox/Workshop.ts
+已消耗 {n} 生命,Vida gastada {n},game/scenes/sandbox/Workshop.ts
+无改装,Sin cambios,game/scenes/sandbox/Workshop.ts
+回火工坊与虫群反扑,Forja y enjambre,game/state/updateNotes.ts
+带着上局回收的材料，给下一局换个打法。,Usa la chatarra para cambiar de estilo en la próxima partida.,game/state/updateNotes.ts
+碎屑虫连续进攻会从扑咬变成截击，第三次跳向前路自爆。强悍怪也学会了新招。,"Los bichos muerden, interceptan y luego saltan para explotar en tu camino. Los enemigos fuertes tienen ataques nuevos.",game/state/updateNotes.ts
+割草和生存关越往后怪越密，清得快会提前补怪。调整了巢心和战场的增援节奏。,Las hordas y la supervivencia se intensifican. Las bajas rápidas adelantan refuerzos. Ajustamos las oleadas del nido y el campo de batalla.,game/state/updateNotes.ts
+成长,Progreso,game/state/updateNotes.ts
+调整插件联动、复苏和完美闪避回血的收益。,"Ajustamos los combos, la reanimación y la curación al esquivar a la perfección.",game/state/updateNotes.ts
+本局未存档,Sin guardar,game/ui/ResultScreen.ts
+回收材料 +{n},Chatarra +{n},game/ui/ResultScreen.ts
+核心,Núcleo,game/scenes/sandbox/Workshop.ts
+随机,Al azar,game/scenes/sandbox/Workshop.ts
+攻击力,Ataque,game/scenes/sandbox/Workshop.ts
+已返还生命,Vida devuelta,game/scenes/sandbox/Workshop.ts
+闪避时,Al esquivar,game/scenes/sandbox/Workshop.ts
+散去 {v} 点热量,Purga {v} de Calor,game/scenes/sandbox/Workshop.ts
+完美闪避时,Al hacer una Esquiva perfecta,game/scenes/sandbox/Workshop.ts
+回满闪避次数,Recarga todas las esquivas,game/scenes/sandbox/Workshop.ts
+过载时,En Sobrecarga,game/scenes/sandbox/Workshop.ts
+左右两把武器仍可开火,Las armas izquierda y derecha siguen disparando,game/scenes/sandbox/Workshop.ts
+回复失去的 {n} 点生命,Recupera los {n} PV gastados,game/scenes/sandbox/Workshop.ts
+每击杀 {n} 个敌人,Cada {n} bajas,game/scenes/sandbox/Workshop.ts
+获得 1 层护盾,Gana 1 de Escudo,game/scenes/sandbox/Workshop.ts
+最多 {m} 层，满了暂停计数,Máximo {m}. La cuenta se pausa al llenarse,game/scenes/sandbox/Workshop.ts
+已选,Elegido,game/scenes/sandbox/Workshop.ts
+天赋等级,Nivel de talento,game/scenes/sandbox/Workshop.ts
+三种天赋共用,Común a los tres,game/scenes/sandbox/Workshop.ts
+升到 {n} 级@工坊,Subir a Nv. {n},game/scenes/sandbox/Workshop.ts
+天赋升到 {n} 级后开放,Se abre con talento Nv. {n},game/scenes/sandbox/Workshop.ts
+开局插件,Módulo inicial,game/scenes/sandbox/Workshop.ts
+从三枚里随机带一枚,Lleva uno de los tres al azar,game/scenes/sandbox/Workshop.ts
+每轮首次开火失去 {n} 点生命,El primer disparo de cada ciclo cuesta {n} PV,game/scenes/sandbox/Workshop.ts
+本轮过载内再击杀 {k} 个敌人,{k} bajas más en esta Sobrecarga,game/scenes/sandbox/Workshop.ts
+MAX@工坊,MAX,game/scenes/sandbox/Workshop.ts
+首次通关开放回火工坊。三种天赋共享等级，免费切换。升满三级后可继续强化生命和攻击。,La primera victoria abre la Forja. Los tres talentos comparten nivel y se cambian gratis. Al nivel 3 puedes mejorar vida y ataque.,game/state/updateNotes.ts
+首通后开放回火工坊,Gana una vez para abrir la Forja,game/ui/ResultScreen.ts
+工坊已解锁　材料 +{n},Forja abierta · Chatarra +{n},game/ui/ResultScreen.ts
+待修复,Inactivo,game/scenes/sandbox/GoldHud.ts
+单翼,Un ala,game/scenes/sandbox/GoldHud.ts
+双翼,Dos alas,game/scenes/sandbox/GoldHud.ts
+完全体,Forma final,game/scenes/sandbox/GoldHud.ts
+重明,Chongming,game/scenes/sandbox/GoldHud.ts
+追猎 {n} 次,Cazas logradas · {n},game/scenes/sandbox/GoldHud.ts
+重明与驮金蟹,Chongming y el cangrejo de oro,game/state/updateNotes.ts
+收集金羽，修复重明。完美闪避后，向准星发动反击。,Recoge plumas para reparar a Chongming. Una esquiva perfecta lanza un contraataque hacia la mira.,game/state/updateNotes.ts
+击杀敌人积累金羽。重明会自动出击，逐步展开单翼、双翼和完全体。,"Derrota enemigos para ganar plumas. Chongming dispara solo y despliega un ala, luego dos y por fin su forma final.",game/state/updateNotes.ts
+第 4 关解锁重明。第 4、5、8、11 关可限时追击驮金蟹。,"Chongming se desbloquea en el nivel 4. Caza al cangrejo de oro antes de que escape en los niveles 4, 5, 8 y 11.",game/state/updateNotes.ts
+完美闪避后敌人逐渐恢复速度，重明额外出击一次。,Tras una esquiva perfecta los enemigos recuperan velocidad poco a poco y Chongming vuelve a disparar.,game/state/updateNotes.ts

@@ -559,3 +559,85 @@ Chỉ dành cho vũ khí đặc biệt (Chim cắt, Cu cu, Chim sấm). Bắn b�
 其他页面已更新存档，请重新选择。,Một thẻ khác đã cập nhật bản lưu. Hãy chọn lại.,game/scenes/MenuScene.ts
 本关未保存,Chưa lưu,game/ui/run/pauseMenu.ts
 本关进度未保存，仍要返回主菜单吗？,Màn này chưa được lưu. Vẫn quay lại menu chính?,game/ui/run/pauseMenu.ts
+更新日志,Lịch sử cập nhật,game/ui/UpdatePanel.ts
+当前版本,Bản hiện tại,game/ui/UpdatePanel.ts
+选择版本,Chọn phiên bản,game/ui/UpdatePanel.ts
+翻页,Trang,game/ui/UpdatePanel.ts
+控热试射与战斗反馈,Tập kiểm soát nhiệt và hiệu ứng chiến đấu,game/state/updateNotes.ts
+在主菜单就能试出什么时候该松开扳机。,Thử thời điểm nhả cò ngay trong menu chính.,game/state/updateNotes.ts
+新增,Mới,game/state/updateNotes.ts
+打开「控热试射」，用雨燕和渡鸦练习停火散热，再试试连续开火进入过载。,Tập với Chim Yến và Quạ. Ngừng bắn để tản nhiệt rồi bắn liên tục để quá tải.,game/state/updateNotes.ts
+战斗,Chiến đấu,game/state/updateNotes.ts
+连续击破敌人时，镜头推近和停顿更少。过载时也能看清周围的危险。,Giảm thu phóng và khựng hình khi hạ liên tiếp để dễ thấy nguy hiểm lúc quá tải.,game/state/updateNotes.ts
+首次整备时一起讲解部件和连线。试射成功后，确认就能继续。,Lần chuẩn bị đầu giải thích linh kiện và kết nối. Xác nhận sau khi bắn thử thành công để tiếp tục.,game/state/updateNotes.ts
+第 3、6、12 关会提示破绽的来源和剩余集火时间。,"Màn 3, 6 và 12 cho biết nguyên nhân lộ sơ hở và thời gian còn lại để tập trung hỏa lực.",game/state/updateNotes.ts
+修复,Sửa lỗi,game/state/updateNotes.ts
+修复首关空手卡门的问题，防止旧页面覆盖另一页的新进度。,Sửa lỗi kẹt cửa đầu khi không có vũ khí và ngăn thẻ cũ ghi đè tiến trình mới.,game/state/updateNotes.ts
+首次试玩,Chơi thử lần đầu,game/state/updateNotes.ts
+从流水线出发，穿过 13 关，打进指挥核心。,Vượt 13 màn từ dây chuyền lắp ráp tới lõi chỉ huy.,game/state/updateNotes.ts
+左键同时发射两把普通武器。打通第 3 关后，右键发动特殊武器。,"Nhấp trái bắn đồng thời hai vũ khí thường. Sau màn 3, nhấp phải để dùng vũ khí đặc biệt.",game/state/updateNotes.ts
+拾取武器和插件，在整备界面连接部件，试出自己的搭配。,Nhặt vũ khí và mô-đun. Nối linh kiện trên màn hình trang bị để thử cách kết hợp riêng.,game/state/updateNotes.ts
+关卡,Màn chơi,game/state/updateNotes.ts
+从清理虫群到限时生存、抢战线，最后挑战指挥核心。,"Dọn đàn quái, sinh tồn theo giờ, chiếm tuyến đầu rồi đánh vào lõi chỉ huy.",game/state/updateNotes.ts
+回火工坊,Lò rèn,game/scenes/MenuScene.ts
+闪冷,Tản nhiệt,game/scenes/sandbox/Workshop.ts
+燃命,Đốt máu,game/scenes/sandbox/Workshop.ts
+铸盾,Đúc khiên,game/scenes/sandbox/Workshop.ts
+原装,Gốc,game/scenes/sandbox/Workshop.ts
+回收材料,Vật liệu,game/scenes/sandbox/Workshop.ts
+初始生命,Máu đầu trận,game/scenes/sandbox/Workshop.ts
+已满级,Tối đa,game/scenes/sandbox/Workshop.ts
+无法写入浏览器，本次改动仅本页有效。,Không thể lưu. Thay đổi chỉ có hiệu lực trên trang này.,game/scenes/sandbox/Workshop.ts
+开始新一局,Chơi lượt mới,game/scenes/sandbox/Workshop.ts
+撤回工坊,Về lò rèn,game/scenes/sandbox/Workshop.ts
+排热 {n}　返还 {r},Xả {n} · Hồi {r},game/scenes/sandbox/Workshop.ts
+护盾生效,Có khiên,game/scenes/sandbox/Workshop.ts
+续射中,Bắn tiếp,game/scenes/sandbox/Workshop.ts
+已消耗 {n} 生命,Đã tốn {n} máu,game/scenes/sandbox/Workshop.ts
+无改装,Bản gốc,game/scenes/sandbox/Workshop.ts
+回火工坊与虫群反扑,Lò rèn và bầy sâu,game/state/updateNotes.ts
+带着上局回收的材料，给下一局换个打法。,Dùng vật liệu thu hồi để đổi lối chơi ở lượt sau.,game/state/updateNotes.ts
+碎屑虫连续进攻会从扑咬变成截击，第三次跳向前路自爆。强悍怪也学会了新招。,"Sâu vụn cắn, đón đầu rồi nhảy tới nổ trên đường đi. Quái mạnh có thêm chiêu mới.",game/state/updateNotes.ts
+割草和生存关越往后怪越密，清得快会提前补怪。调整了巢心和战场的增援节奏。,Quái đông dần trong màn càn quét và sinh tồn. Hạ nhanh thì tiếp viện tới sớm. Đã chỉnh nhịp tiếp viện ở tổ và chiến trường.,game/state/updateNotes.ts
+成长,Tiến bộ,game/state/updateNotes.ts
+调整插件联动、复苏和完美闪避回血的收益。,"Điều chỉnh liên kết mô-đun, hồi sinh và hồi máu khi né hoàn hảo.",game/state/updateNotes.ts
+本局未存档,Chưa lưu lượt này,game/ui/ResultScreen.ts
+回收材料 +{n},Vật liệu +{n},game/ui/ResultScreen.ts
+核心,Lõi,game/scenes/sandbox/Workshop.ts
+随机,Ngẫu nhiên,game/scenes/sandbox/Workshop.ts
+攻击力,Tấn công,game/scenes/sandbox/Workshop.ts
+已返还生命,Đã hoàn máu,game/scenes/sandbox/Workshop.ts
+闪避时,Khi Né,game/scenes/sandbox/Workshop.ts
+散去 {v} 点热量,Xả {v} nhiệt,game/scenes/sandbox/Workshop.ts
+完美闪避时,Khi Né hoàn hảo,game/scenes/sandbox/Workshop.ts
+回满闪避次数,Hồi đầy lượt né,game/scenes/sandbox/Workshop.ts
+过载时,Khi Quá tải,game/scenes/sandbox/Workshop.ts
+左右两把武器仍可开火,Vũ khí trái và phải vẫn bắn được,game/scenes/sandbox/Workshop.ts
+回复失去的 {n} 点生命,Hồi lại {n} máu đã mất,game/scenes/sandbox/Workshop.ts
+每击杀 {n} 个敌人,Cứ mỗi {n} địch bị hạ,game/scenes/sandbox/Workshop.ts
+获得 1 层护盾,Nhận 1 lớp khiên,game/scenes/sandbox/Workshop.ts
+最多 {m} 层，满了暂停计数,Tối đa {m} lớp. Đầy thì ngừng đếm,game/scenes/sandbox/Workshop.ts
+已选,Đã chọn,game/scenes/sandbox/Workshop.ts
+天赋等级,Cấp thiên phú,game/scenes/sandbox/Workshop.ts
+三种天赋共用,Dùng chung cho cả ba,game/scenes/sandbox/Workshop.ts
+升到 {n} 级@工坊,Nâng lên cấp {n},game/scenes/sandbox/Workshop.ts
+天赋升到 {n} 级后开放,Mở khi thiên phú đạt cấp {n},game/scenes/sandbox/Workshop.ts
+开局插件,Mô-đun đầu trận,game/scenes/sandbox/Workshop.ts
+从三枚里随机带一枚,Mang ngẫu nhiên một trong ba,game/scenes/sandbox/Workshop.ts
+每轮首次开火失去 {n} 点生命,Phát bắn đầu mỗi đợt tốn {n} máu,game/scenes/sandbox/Workshop.ts
+本轮过载内再击杀 {k} 个敌人,Hạ thêm {k} địch trong lần Quá tải này,game/scenes/sandbox/Workshop.ts
+MAX@工坊,MAX,game/scenes/sandbox/Workshop.ts
+首次通关开放回火工坊。三种天赋共享等级，免费切换。升满三级后可继续强化生命和攻击。,Phá đảo lần đầu để mở lò rèn. Ba thiên phú dùng chung cấp và đổi miễn phí. Đạt cấp 3 để nâng máu và tấn công.,game/state/updateNotes.ts
+首通后开放回火工坊,Phá đảo để mở lò rèn,game/ui/ResultScreen.ts
+工坊已解锁　材料 +{n},Đã mở lò rèn · Vật liệu +{n},game/ui/ResultScreen.ts
+待修复,Chưa sửa,game/scenes/sandbox/GoldHud.ts
+单翼,Một cánh,game/scenes/sandbox/GoldHud.ts
+双翼,Hai cánh,game/scenes/sandbox/GoldHud.ts
+完全体,Toàn thể,game/scenes/sandbox/GoldHud.ts
+重明,Trùng Minh,game/scenes/sandbox/GoldHud.ts
+追猎 {n} 次,Săn được {n} con,game/scenes/sandbox/GoldHud.ts
+重明与驮金蟹,Trùng Minh và cua vàng,game/state/updateNotes.ts
+收集金羽，修复重明。完美闪避后，向准星发动反击。,Nhặt lông vàng để sửa Trùng Minh. Né hoàn hảo để phản công về phía tâm ngắm.,game/state/updateNotes.ts
+击杀敌人积累金羽。重明会自动出击，逐步展开单翼、双翼和完全体。,"Hạ địch để nhận lông vàng. Trùng Minh tự tấn công và lần lượt mở một cánh, hai cánh rồi đạt dạng toàn thể.",game/state/updateNotes.ts
+第 4 关解锁重明。第 4、5、8、11 关可限时追击驮金蟹。,"Mở Trùng Minh ở màn 4. Hạ cua vàng trước khi nó trốn ở các màn 4, 5, 8 và 11.",game/state/updateNotes.ts
+完美闪避后敌人逐渐恢复速度，重明额外出击一次。,"Sau khi né hoàn hảo, địch dần lấy lại tốc độ và Trùng Minh tấn công thêm một lần.",game/state/updateNotes.ts

@@ -559,3 +559,85 @@ Boss,보스,game/ui/levelShared.ts
 其他页面已更新存档，请重新选择。,다른 탭에서 저장 데이터를 갱신했습니다. 다시 선택하세요.,game/scenes/MenuScene.ts
 本关未保存,저장 안 됨,game/ui/run/pauseMenu.ts
 本关进度未保存，仍要返回主菜单吗？,이 스테이지는 저장되지 않았습니다. 메인 메뉴로 돌아갈까요?,game/ui/run/pauseMenu.ts
+更新日志,업데이트 내역,game/ui/UpdatePanel.ts
+当前版本,현재 버전,game/ui/UpdatePanel.ts
+选择版本,버전 선택,game/ui/UpdatePanel.ts
+翻页,페이지 이동,game/ui/UpdatePanel.ts
+控热试射与战斗反馈,열 관리 사격 연습과 전투 연출,game/state/updateNotes.ts
+在主菜单就能试出什么时候该松开扳机。,메인 메뉴에서 방아쇠를 놓을 타이밍을 익혀 보세요.,game/state/updateNotes.ts
+新增,추가,game/state/updateNotes.ts
+打开「控热试射」，用雨燕和渡鸦练习停火散热，再试试连续开火进入过载。,열 관리 사격 연습에서 칼새와 큰까마귀로 사격을 멈춰 열을 식히거나 연사로 과부하를 일으켜 보세요.,game/state/updateNotes.ts
+战斗,전투,game/state/updateNotes.ts
+连续击破敌人时，镜头推近和停顿更少。过载时也能看清周围的危险。,연속 처치 시 확대와 화면 정지가 줄어 과부하 상태에서도 주변 위험을 파악하기 쉽습니다.,game/state/updateNotes.ts
+首次整备时一起讲解部件和连线。试射成功后，确认就能继续。,첫 정비 시 부품과 연결을 함께 설명합니다. 사격 연습 성공 후 확인을 누르면 계속 진행됩니다.,game/state/updateNotes.ts
+第 3、6、12 关会提示破绽的来源和剩余集火时间。,"3, 6, 12단계에서 빈틈이 생긴 이유와 집중 공격 가능 시간을 표시합니다.",game/state/updateNotes.ts
+修复,수정,game/state/updateNotes.ts
+修复首关空手卡门的问题，防止旧页面覆盖另一页的新进度。,무기 없이 첫 문에 갇히는 문제와 이전 탭이 새 진행 상황을 덮어쓰는 문제를 수정했습니다.,game/state/updateNotes.ts
+首次试玩,첫 체험판,game/state/updateNotes.ts
+从流水线出发，穿过 13 关，打进指挥核心。,생산 라인부터 지휘 핵심부까지 13개 단계를 돌파하세요.,game/state/updateNotes.ts
+左键同时发射两把普通武器。打通第 3 关后，右键发动特殊武器。,좌클릭으로 일반 무기 2개를 동시에 발사하세요. 3단계 클리어 후 우클릭으로 특수 무기를 사용하세요.,game/state/updateNotes.ts
+拾取武器和插件，在整备界面连接部件，试出自己的搭配。,무기와 플러그인을 모아 정비 화면에서 부품을 연결하고 나만의 조합을 찾아보세요.,game/state/updateNotes.ts
+关卡,단계,game/state/updateNotes.ts
+从清理虫群到限时生存、抢战线，最后挑战指挥核心。,"무리 소탕, 제한 시간 생존, 전선 점령을 거쳐 지휘 핵심부에 도전하세요.",game/state/updateNotes.ts
+回火工坊,단조 공방,game/scenes/MenuScene.ts
+闪冷,급랭,game/scenes/sandbox/Workshop.ts
+燃命,생명 연소,game/scenes/sandbox/Workshop.ts
+铸盾,방벽,game/scenes/sandbox/Workshop.ts
+原装,기본,game/scenes/sandbox/Workshop.ts
+回收材料,회수 자재,game/scenes/sandbox/Workshop.ts
+初始生命,시작 체력,game/scenes/sandbox/Workshop.ts
+已满级,최고 레벨,game/scenes/sandbox/Workshop.ts
+无法写入浏览器，本次改动仅本页有效。,저장할 수 없습니다. 이 페이지에서만 유지됩니다.,game/scenes/sandbox/Workshop.ts
+开始新一局,새로 출격,game/scenes/sandbox/Workshop.ts
+撤回工坊,공방 복귀,game/scenes/sandbox/Workshop.ts
+排热 {n}　返还 {r},방열 {n} · 회복 {r},game/scenes/sandbox/Workshop.ts
+护盾生效,보호막 작동,game/scenes/sandbox/Workshop.ts
+续射中,연장 사격,game/scenes/sandbox/Workshop.ts
+已消耗 {n} 生命,체력 {n} 소모,game/scenes/sandbox/Workshop.ts
+无改装,개조 없음,game/scenes/sandbox/Workshop.ts
+回火工坊与虫群反扑,단조 공방과 벌레의 반격,game/state/updateNotes.ts
+带着上局回收的材料，给下一局换个打法。,회수한 자재로 다음 전투의 방식을 바꾸세요.,game/state/updateNotes.ts
+碎屑虫连续进攻会从扑咬变成截击，第三次跳向前路自爆。强悍怪也学会了新招。,잔해벌레는 첫 공격에 물고 두 번째에 가로막으며 세 번째에 앞길로 뛰어들어 폭발합니다. 강적에게도 새 기술이 생겼습니다.,game/state/updateNotes.ts
+割草和生存关越往后怪越密，清得快会提前补怪。调整了巢心和战场的增援节奏。,섬멸과 생존 후반에 적이 늘어납니다. 빨리 처치하면 충원도 빨라집니다. 둥지와 전장 지원 주기를 조정했습니다.,game/state/updateNotes.ts
+成长,성장,game/state/updateNotes.ts
+调整插件联动、复苏和完美闪避回血的收益。,모듈 연계와 부활 및 완벽 회피의 회복량을 조정했습니다.,game/state/updateNotes.ts
+本局未存档,저장되지 않음,game/ui/ResultScreen.ts
+回收材料 +{n},회수 자재 +{n},game/ui/ResultScreen.ts
+核心,코어,game/scenes/sandbox/Workshop.ts
+随机,무작위,game/scenes/sandbox/Workshop.ts
+攻击力,공격력,game/scenes/sandbox/Workshop.ts
+已返还生命,체력 반환,game/scenes/sandbox/Workshop.ts
+闪避时,회피 시,game/scenes/sandbox/Workshop.ts
+散去 {v} 点热量,열 {v} 방출,game/scenes/sandbox/Workshop.ts
+完美闪避时,완벽 회피 시,game/scenes/sandbox/Workshop.ts
+回满闪避次数,회피 횟수 전부 회복,game/scenes/sandbox/Workshop.ts
+过载时,과부하 중,game/scenes/sandbox/Workshop.ts
+左右两把武器仍可开火,좌우 무기 계속 발사 가능,game/scenes/sandbox/Workshop.ts
+回复失去的 {n} 点生命,소모한 체력 {n} 회복,game/scenes/sandbox/Workshop.ts
+每击杀 {n} 个敌人,적 {n}마리 처치할 때마다,game/scenes/sandbox/Workshop.ts
+获得 1 层护盾,보호막 1겹 획득,game/scenes/sandbox/Workshop.ts
+最多 {m} 层，满了暂停计数,최대 {m}겹. 가득 차면 집계 중단,game/scenes/sandbox/Workshop.ts
+已选,선택됨,game/scenes/sandbox/Workshop.ts
+天赋等级,특성 레벨,game/scenes/sandbox/Workshop.ts
+三种天赋共用,세 특성 공유,game/scenes/sandbox/Workshop.ts
+升到 {n} 级@工坊,{n}레벨로 강화,game/scenes/sandbox/Workshop.ts
+天赋升到 {n} 级后开放,특성 {n}레벨에 개방,game/scenes/sandbox/Workshop.ts
+开局插件,시작 모듈,game/scenes/sandbox/Workshop.ts
+从三枚里随机带一枚,셋 중 하나를 무작위로 장착,game/scenes/sandbox/Workshop.ts
+每轮首次开火失去 {n} 点生命,매번 첫 사격에 체력 {n} 소모,game/scenes/sandbox/Workshop.ts
+本轮过载内再击杀 {k} 个敌人,이번 과부하 중 {k}마리 더 처치,game/scenes/sandbox/Workshop.ts
+MAX@工坊,MAX,game/scenes/sandbox/Workshop.ts
+首次通关开放回火工坊。三种天赋共享等级，免费切换。升满三级后可继续强化生命和攻击。,첫 클리어 시 단조 공방이 열립니다. 세 특성은 레벨을 공유하며 무료로 교체할 수 있습니다. 3레벨부터 체력과 공격력 강화가 가능합니다.,game/state/updateNotes.ts
+首通后开放回火工坊,첫 클리어 시 공방 개방,game/ui/ResultScreen.ts
+工坊已解锁　材料 +{n},공방 개방 · 자재 +{n},game/ui/ResultScreen.ts
+待修复,미수리,game/scenes/sandbox/GoldHud.ts
+单翼,외날개,game/scenes/sandbox/GoldHud.ts
+双翼,쌍날개,game/scenes/sandbox/GoldHud.ts
+完全体,완전체,game/scenes/sandbox/GoldHud.ts
+重明,중명,game/scenes/sandbox/GoldHud.ts
+追猎 {n} 次,사냥 성공 {n}회,game/scenes/sandbox/GoldHud.ts
+重明与驮金蟹,중명과 금깃 게,game/state/updateNotes.ts
+收集金羽，修复重明。完美闪避后，向准星发动反击。,금깃을 모아 중명을 수리하세요. 완벽 회피 후 조준점으로 반격합니다.,game/state/updateNotes.ts
+击杀敌人积累金羽。重明会自动出击，逐步展开单翼、双翼和完全体。,"적을 처치하면 금깃을 얻습니다. 중명은 자동으로 공격하며 외날개, 쌍날개, 완전체로 성장합니다.",game/state/updateNotes.ts
+第 4 关解锁重明。第 4、5、8、11 关可限时追击驮金蟹。,"4 스테이지에서 중명이 열립니다. 4, 5, 8, 11 스테이지에서 금깃 게가 도망치기 전에 처치하세요.",game/state/updateNotes.ts
+完美闪避后敌人逐渐恢复速度，重明额外出击一次。,완벽 회피 후 적의 속도가 서서히 돌아오며 중명이 한 번 더 공격합니다.,game/state/updateNotes.ts

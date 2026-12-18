@@ -1631,3 +1631,131 @@ U 界面  ·  V 检查视图  ·  Enter 存图  ·  R 录像  ·  H 藏这条提
 其他页面已更新存档，请重新选择。,Another tab updated the save. Please select again.,game/scenes/MenuScene.ts
 本关未保存,Stage not saved,game/ui/run/pauseMenu.ts
 本关进度未保存，仍要返回主菜单吗？,This stage was not saved. Return to the main menu anyway?,game/ui/run/pauseMenu.ts
+更新日志,Update history,game/ui/UpdatePanel.ts
+当前版本,Current version,game/ui/UpdatePanel.ts
+选择版本,Choose version,game/ui/UpdatePanel.ts
+翻页,Page,game/ui/UpdatePanel.ts
+控热试射与战斗反馈,Heat practice and combat feedback,game/state/updateNotes.ts
+在主菜单就能试出什么时候该松开扳机。,Try releasing the trigger at the right time straight from the main menu.,game/state/updateNotes.ts
+新增,New,game/state/updateNotes.ts
+打开「控热试射」，用雨燕和渡鸦练习停火散热，再试试连续开火进入过载。,"Open Heat Practice. Fire Swift and Raven, pause to cool down, then hold fire to overload.",game/state/updateNotes.ts
+战斗,Combat,game/state/updateNotes.ts
+连续击破敌人时，镜头推近和停顿更少。过载时也能看清周围的危险。,Less zoom and fewer pauses on consecutive kills make it easier to spot threats during overload.,game/state/updateNotes.ts
+首次整备时一起讲解部件和连线。试射成功后，确认就能继续。,The first loadout explains parts and connections together. Confirm a successful test shot to continue.,game/state/updateNotes.ts
+第 3、6、12 关会提示破绽的来源和剩余集火时间。,"Stages 3, 6 and 12 show what created an opening and how long it lasts.",game/state/updateNotes.ts
+修复,Fixes,game/state/updateNotes.ts
+修复首关空手卡门的问题，防止旧页面覆盖另一页的新进度。,Fixed the first gate trapping unarmed players and older tabs overwriting newer progress.,game/state/updateNotes.ts
+首次试玩,First playtest,game/state/updateNotes.ts
+从流水线出发，穿过 13 关，打进指挥核心。,Fight through 13 stages from the assembly line to the Command Core.,game/state/updateNotes.ts
+左键同时发射两把普通武器。打通第 3 关后，右键发动特殊武器。,"Left-click to fire both regular weapons. After stage 3, right-click to use your special weapon.",game/state/updateNotes.ts
+拾取武器和插件，在整备界面连接部件，试出自己的搭配。,Collect weapons and plugins. Connect parts on the loadout screen to try different builds.,game/state/updateNotes.ts
+从清理虫群到限时生存、抢战线，最后挑战指挥核心。,"Clear swarms, survive the timer, take the front line and challenge the Command Core.",game/state/updateNotes.ts
+碎屑虫,Scrap bug,game/scenes/sandbox/PressurePreview.ts
+射手,Gunner,game/scenes/sandbox/PressurePreview.ts
+组装体,Assembler,game/scenes/sandbox/PressurePreview.ts
+爆囊虫,Bloater,game/scenes/sandbox/PressurePreview.ts
+冲撞兵,Ram,game/scenes/sandbox/PressurePreview.ts
+自燃体,Ember,game/scenes/sandbox/PressurePreview.ts
+足轻,Spearmen,game/scenes/sandbox/PressurePreview.ts
+喷吐者,Spitter,game/scenes/sandbox/PressurePreview.ts
+干扰兵,Jammer,game/scenes/sandbox/PressurePreview.ts
+藤壶,Barnacle,game/scenes/sandbox/PressurePreview.ts
+冷凝体,Chiller,game/scenes/sandbox/PressurePreview.ts
+重锤 · 回身横扫,Hammer · Back sweep,game/scenes/sandbox/PressurePreview.ts
+交替封锁,Alternating volley,game/scenes/sandbox/PressurePreview.ts
+横向推盾,Shield slide,game/scenes/sandbox/PressurePreview.ts
+假突刺,Feint,game/scenes/sandbox/PressurePreview.ts
+封锁射击,Lane shot,game/scenes/sandbox/PressurePreview.ts
+追步斩,Step slash,game/scenes/sandbox/PressurePreview.ts
+符阵扩散,Charm band,game/scenes/sandbox/PressurePreview.ts
+焊接火线,Weld,game/scenes/sandbox/PressurePreview.ts
+拆塔布雷,Turret mine,game/scenes/sandbox/PressurePreview.ts
+完整动作,Full sequence,game/scenes/sandbox/PressurePreview.ts
+第二招,Second attack,game/scenes/sandbox/PressurePreview.ts
+第三招,Third attack,game/scenes/sandbox/PressurePreview.ts
+混群,Group,game/scenes/sandbox/PressurePreview.ts
+普通直射,Straight,game/scenes/sandbox/PressurePreview.ts
+预判,Lead,game/scenes/sandbox/PressurePreview.ts
+有限转弯,Limited curve,game/scenes/sandbox/PressurePreview.ts
+成熟对比,Growth,game/scenes/sandbox/PressurePreview.ts
+有墙,Wall,game/scenes/sandbox/PressurePreview.ts
+近身,Close,game/scenes/sandbox/PressurePreview.ts
+无货,Empty,game/scenes/sandbox/PressurePreview.ts
+双人阵,Pair,game/scenes/sandbox/PressurePreview.ts
+错峰,Staggered,game/scenes/sandbox/PressurePreview.ts
+前置快照,Quick start,game/scenes/sandbox/PressurePreview.ts
+单步,Step,game/scenes/sandbox/PressurePreview.ts
+绕圈,Orbit,game/scenes/sandbox/PressurePreview.ts
+反向,Reverse,game/scenes/sandbox/PressurePreview.ts
+补枪,Shoot,game/scenes/sandbox/PressurePreview.ts
+观察,Inspect,game/scenes/sandbox/PressurePreview.ts
+灰度,Grayscale,game/scenes/sandbox/PressurePreview.ts
+盲看,Hide,game/scenes/sandbox/PressurePreview.ts
+手操,Manual,game/scenes/sandbox/PressurePreview.ts
+锁定,Locked,game/scenes/sandbox/PressurePreview.ts
+随动,Tracking,game/scenes/sandbox/PressurePreview.ts
+未触发,Not triggered,game/scenes/sandbox/PressurePreview.ts
+残血,Low HP,game/scenes/sandbox/PressurePreview.ts
+直行,Straight ahead,game/scenes/sandbox/PressurePreview.ts
+自然开场,Natural start,game/scenes/sandbox/PressurePreview.ts
+对照,Compare,game/scenes/sandbox/PressurePreview.ts
+回火工坊,Forge,game/scenes/MenuScene.ts
+闪冷,Flash Cool,game/scenes/sandbox/Workshop.ts
+燃命,Bloodfire,game/scenes/sandbox/Workshop.ts
+铸盾,Aegis,game/scenes/sandbox/Workshop.ts
+原装,Stock,game/scenes/sandbox/Workshop.ts
+回收材料,Scrap,game/scenes/sandbox/Workshop.ts
+初始生命,Starting HP,game/scenes/sandbox/Workshop.ts
+已满级,Max level,game/scenes/sandbox/Workshop.ts
+无法写入浏览器，本次改动仅本页有效。,Storage unavailable. Changes last until reload.,game/scenes/sandbox/Workshop.ts
+开始新一局,Start run,game/scenes/sandbox/Workshop.ts
+撤回工坊,Back to forge,game/scenes/sandbox/Workshop.ts
+排热 {n}　返还 {r},Vented {n} · Refills {r},game/scenes/sandbox/Workshop.ts
+护盾生效,Shield up,game/scenes/sandbox/Workshop.ts
+续射中,Firing through,game/scenes/sandbox/Workshop.ts
+已消耗 {n} 生命,Spent {n} HP,game/scenes/sandbox/Workshop.ts
+无改装,Stock,game/scenes/sandbox/Workshop.ts
+回火工坊与虫群反扑,Forge and Swarm,game/state/updateNotes.ts
+带着上局回收的材料，给下一局换个打法。,Salvage scrap and change how you play next run.,game/state/updateNotes.ts
+碎屑虫连续进攻会从扑咬变成截击，第三次跳向前路自爆。强悍怪也学会了新招。,"Scrap bugs bite, intercept and then leap ahead to explode. Tough foes gain new moves.",game/state/updateNotes.ts
+割草和生存关越往后怪越密，清得快会提前补怪。调整了巢心和战场的增援节奏。,Later hordes and survival waves grow denser. Fast kills call reinforcements sooner. Retimed support at the nest and battlefield.,game/state/updateNotes.ts
+成长,Growth,game/state/updateNotes.ts
+调整插件联动、复苏和完美闪避回血的收益。,"Retuned module combos, revival and perfect dodge healing.",game/state/updateNotes.ts
+本局未存档,Run not saved,game/ui/ResultScreen.ts
+回收材料 +{n},Scrap +{n},game/ui/ResultScreen.ts
+攻击力,Attack,game/scenes/sandbox/Workshop.ts
+已返还生命,HP refunded,game/scenes/sandbox/Workshop.ts
+闪避时,On Dodge,game/scenes/sandbox/Workshop.ts
+散去 {v} 点热量,Vent {v} Heat,game/scenes/sandbox/Workshop.ts
+完美闪避时,On Perfect Dodge,game/scenes/sandbox/Workshop.ts
+回满闪避次数,Restore all Dodge charges,game/scenes/sandbox/Workshop.ts
+过载时,During Overload,game/scenes/sandbox/Workshop.ts
+左右两把武器仍可开火,Left and Right Weapons can still fire,game/scenes/sandbox/Workshop.ts
+回复失去的 {n} 点生命,Regain the {n} HP spent,game/scenes/sandbox/Workshop.ts
+每击杀 {n} 个敌人,Every {n} kills,game/scenes/sandbox/Workshop.ts
+获得 1 层护盾,Gain 1 Shield,game/scenes/sandbox/Workshop.ts
+最多 {m} 层，满了暂停计数,Max {m}. Counting pauses when full,game/scenes/sandbox/Workshop.ts
+已选,Selected,game/scenes/sandbox/Workshop.ts
+天赋等级,Talent level,game/scenes/sandbox/Workshop.ts
+三种天赋共用,Shared by all three,game/scenes/sandbox/Workshop.ts
+升到 {n} 级@工坊,Upgrade to Lv. {n},game/scenes/sandbox/Workshop.ts
+天赋升到 {n} 级后开放,Opens at talent Lv. {n},game/scenes/sandbox/Workshop.ts
+开局插件,Starting Mod,game/scenes/sandbox/Workshop.ts
+从三枚里随机带一枚,Brings one of the three at random,game/scenes/sandbox/Workshop.ts
+每轮首次开火失去 {n} 点生命,First shot each cycle costs {n} HP,game/scenes/sandbox/Workshop.ts
+本轮过载内再击杀 {k} 个敌人,Kill {k} more during this Overload,game/scenes/sandbox/Workshop.ts
+MAX@工坊,MAX,game/scenes/sandbox/Workshop.ts
+首次通关开放回火工坊。三种天赋共享等级，免费切换。升满三级后可继续强化生命和攻击。,Clear the game to open the Forge. All talents share one level. Swap for free and raise HP and attack after Lv. 3.,game/state/updateNotes.ts
+首通后开放回火工坊,Clear once to open the Forge,game/ui/ResultScreen.ts
+工坊已解锁　材料 +{n},Forge open · Scrap +{n},game/ui/ResultScreen.ts
+待修复,Offline,game/scenes/sandbox/GoldHud.ts
+单翼,One wing,game/scenes/sandbox/GoldHud.ts
+双翼,Twin wings,game/scenes/sandbox/GoldHud.ts
+完全体,Full form,game/scenes/sandbox/GoldHud.ts
+重明,Chongming,game/scenes/sandbox/GoldHud.ts
+追猎 {n} 次,Hunts won · {n},game/scenes/sandbox/GoldHud.ts
+重明与驮金蟹,Chongming and the Gold Crab,game/state/updateNotes.ts
+收集金羽，修复重明。完美闪避后，向准星发动反击。,Collect plumes to rebuild Chongming. Perfect dodges fire a counter at your cursor.,game/state/updateNotes.ts
+击杀敌人积累金羽。重明会自动出击，逐步展开单翼、双翼和完全体。,Kills grant plumes. Chongming fires automatically and grows from one wing to twin wings and then its full form.,game/state/updateNotes.ts
+第 4 关解锁重明。第 4、5、8、11 关可限时追击驮金蟹。,"Chongming unlocks in stage 4. Hunt Gold Crabs in stages 4, 5, 8 and 11 before they escape.",game/state/updateNotes.ts
+完美闪避后敌人逐渐恢复速度，重明额外出击一次。,Enemies gradually regain speed after a perfect dodge. Chongming fires an extra shot.,game/state/updateNotes.ts

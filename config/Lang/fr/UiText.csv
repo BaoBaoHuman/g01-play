@@ -559,3 +559,85 @@ Armes spéciales uniquement (Pèlerin, Coucou, Oiseau-tonnerre). Tir au RMB",gam
 其他页面已更新存档，请重新选择。,Un autre onglet a sauvegardé la partie. Refaites votre choix.,game/scenes/MenuScene.ts
 本关未保存,Non enregistré,game/ui/run/pauseMenu.ts
 本关进度未保存，仍要返回主菜单吗？,Ce niveau n’a pas été sauvegardé. Revenir au menu principal ?,game/ui/run/pauseMenu.ts
+更新日志,Historique des mises à jour,game/ui/UpdatePanel.ts
+当前版本,Version actuelle,game/ui/UpdatePanel.ts
+选择版本,Choisir la version,game/ui/UpdatePanel.ts
+翻页,Page,game/ui/UpdatePanel.ts
+控热试射与战斗反馈,Entraînement thermique et effets de combat,game/state/updateNotes.ts
+在主菜单就能试出什么时候该松开扳机。,Apprenez quand relâcher la détente depuis le menu principal.,game/state/updateNotes.ts
+新增,Ajout,game/state/updateNotes.ts
+打开「控热试射」，用雨燕和渡鸦练习停火散热，再试试连续开火进入过载。,"Testez Martinet et Corbeau. Cessez le tir pour refroidir, puis maintenez-le pour passer en surcharge.",game/state/updateNotes.ts
+战斗,Combat,game/state/updateNotes.ts
+连续击破敌人时，镜头推近和停顿更少。过载时也能看清周围的危险。,Moins de zooms et de pauses lors des éliminations en série pour mieux voir les dangers en surcharge.,game/state/updateNotes.ts
+首次整备时一起讲解部件和连线。试射成功后，确认就能继续。,La première préparation explique les pièces et leurs liens. Validez après un tir réussi pour continuer.,game/state/updateNotes.ts
+第 3、6、12 关会提示破绽的来源和剩余集火时间。,"Les niveaux 3, 6 et 12 indiquent la cause et la durée restante de chaque ouverture.",game/state/updateNotes.ts
+修复,Correctifs,game/state/updateNotes.ts
+修复首关空手卡门的问题，防止旧页面覆盖另一页的新进度。,Correction du blocage sans arme à la première porte et de la perte de progression due aux anciens onglets.,game/state/updateNotes.ts
+首次试玩,Premier essai,game/state/updateNotes.ts
+从流水线出发，穿过 13 关，打进指挥核心。,Traversez 13 niveaux de la chaîne de montage au cœur de commandement.,game/state/updateNotes.ts
+左键同时发射两把普通武器。打通第 3 关后，右键发动特殊武器。,"Clic gauche pour tirer avec les deux armes normales. Après le niveau 3, clic droit pour utiliser l’arme spéciale.",game/state/updateNotes.ts
+拾取武器和插件，在整备界面连接部件，试出自己的搭配。,Collectez armes et modules. Reliez les pièces dans le menu d’équipement et testez vos combinaisons.,game/state/updateNotes.ts
+关卡,Niveaux,game/state/updateNotes.ts
+从清理虫群到限时生存、抢战线，最后挑战指挥核心。,"Éliminez les nuées, survivez au chrono, prenez le front et défiez le cœur de commandement.",game/state/updateNotes.ts
+回火工坊,Forge,game/scenes/MenuScene.ts
+闪冷,Refroidir,game/scenes/sandbox/Workshop.ts
+燃命,Sacrifice,game/scenes/sandbox/Workshop.ts
+铸盾,Rempart,game/scenes/sandbox/Workshop.ts
+原装,Série,game/scenes/sandbox/Workshop.ts
+回收材料,Ferraille,game/scenes/sandbox/Workshop.ts
+初始生命,PV initiaux,game/scenes/sandbox/Workshop.ts
+已满级,Maximum,game/scenes/sandbox/Workshop.ts
+无法写入浏览器，本次改动仅本页有效。,Sauvegarde impossible. Changements limités à cette page.,game/scenes/sandbox/Workshop.ts
+开始新一局,Nouvelle partie,game/scenes/sandbox/Workshop.ts
+撤回工坊,Retour à la forge,game/scenes/sandbox/Workshop.ts
+排热 {n}　返还 {r},Chaleur −{n} · Recharges {r},game/scenes/sandbox/Workshop.ts
+护盾生效,Bouclier actif,game/scenes/sandbox/Workshop.ts
+续射中,Tir prolongé,game/scenes/sandbox/Workshop.ts
+已消耗 {n} 生命,{n} PV utilisés,game/scenes/sandbox/Workshop.ts
+无改装,De série,game/scenes/sandbox/Workshop.ts
+回火工坊与虫群反扑,Forge et essaim,game/state/updateNotes.ts
+带着上局回收的材料，给下一局换个打法。,Changez de style avec la ferraille récupérée.,game/state/updateNotes.ts
+碎屑虫连续进攻会从扑咬变成截击，第三次跳向前路自爆。强悍怪也学会了新招。,"Les insectes mordent, interceptent puis sautent pour exploser sur votre trajet. Les ennemis coriaces gagnent de nouvelles attaques.",game/state/updateNotes.ts
+割草和生存关越往后怪越密，清得快会提前补怪。调整了巢心和战场的增援节奏。,Les hordes se densifient aussi en survie. Enchaîner les éliminations accélère les renforts. Rythme ajusté au nid et au champ de bataille.,game/state/updateNotes.ts
+成长,Progression,game/state/updateNotes.ts
+调整插件联动、复苏和完美闪避回血的收益。,"Réglage des synergies, de la résurrection et des soins par esquive parfaite.",game/state/updateNotes.ts
+本局未存档,Partie non sauvée,game/ui/ResultScreen.ts
+回收材料 +{n},Ferraille +{n},game/ui/ResultScreen.ts
+核心,Noyau,game/scenes/sandbox/Workshop.ts
+随机,Aléatoire,game/scenes/sandbox/Workshop.ts
+攻击力,Attaque,game/scenes/sandbox/Workshop.ts
+已返还生命,PV rendus,game/scenes/sandbox/Workshop.ts
+闪避时,Sur Esquive,game/scenes/sandbox/Workshop.ts
+散去 {v} 点热量,Évacue {v} de Chaleur,game/scenes/sandbox/Workshop.ts
+完美闪避时,Sur Esquive parfaite,game/scenes/sandbox/Workshop.ts
+回满闪避次数,Recharge toutes les esquives,game/scenes/sandbox/Workshop.ts
+过载时,Pendant la Surchauffe,game/scenes/sandbox/Workshop.ts
+左右两把武器仍可开火,Les armes gauche et droite tirent encore,game/scenes/sandbox/Workshop.ts
+回复失去的 {n} 点生命,Récupère les {n} PV dépensés,game/scenes/sandbox/Workshop.ts
+每击杀 {n} 个敌人,Toutes les {n} éliminations,game/scenes/sandbox/Workshop.ts
+获得 1 层护盾,Bouclier +1,game/scenes/sandbox/Workshop.ts
+最多 {m} 层，满了暂停计数,Maximum {m}. Le compte s'arrête au maximum,game/scenes/sandbox/Workshop.ts
+已选,Choisi,game/scenes/sandbox/Workshop.ts
+天赋等级,Niveau de talent,game/scenes/sandbox/Workshop.ts
+三种天赋共用,Commun aux trois,game/scenes/sandbox/Workshop.ts
+升到 {n} 级@工坊,Passer au niv. {n},game/scenes/sandbox/Workshop.ts
+天赋升到 {n} 级后开放,Dès le niveau {n} de talent,game/scenes/sandbox/Workshop.ts
+开局插件,Module initial,game/scenes/sandbox/Workshop.ts
+从三枚里随机带一枚,Emporte l'un des trois au hasard,game/scenes/sandbox/Workshop.ts
+每轮首次开火失去 {n} 点生命,Le premier tir de chaque cycle coûte {n} PV,game/scenes/sandbox/Workshop.ts
+本轮过载内再击杀 {k} 个敌人,{k} éliminations de plus pendant cette Surchauffe,game/scenes/sandbox/Workshop.ts
+MAX@工坊,MAX,game/scenes/sandbox/Workshop.ts
+首次通关开放回火工坊。三种天赋共享等级，免费切换。升满三级后可继续强化生命和攻击。,Terminez le jeu pour ouvrir la forge. Les talents partagent leur niveau et sont interchangeables gratuitement. Améliorez les PV et l’attaque dès le niveau 3.,game/state/updateNotes.ts
+首通后开放回火工坊,Une victoire ouvre la forge,game/ui/ResultScreen.ts
+工坊已解锁　材料 +{n},Forge ouverte · Ferraille +{n},game/ui/ResultScreen.ts
+待修复,Inactif,game/scenes/sandbox/GoldHud.ts
+单翼,Une aile,game/scenes/sandbox/GoldHud.ts
+双翼,Deux ailes,game/scenes/sandbox/GoldHud.ts
+完全体,Forme ultime,game/scenes/sandbox/GoldHud.ts
+重明,Chongming,game/scenes/sandbox/GoldHud.ts
+追猎 {n} 次,Chasses réussies · {n},game/scenes/sandbox/GoldHud.ts
+重明与驮金蟹,Chongming et le crabe doré,game/state/updateNotes.ts
+收集金羽，修复重明。完美闪避后，向准星发动反击。,Réparez Chongming avec des plumes. Une esquive parfaite déclenche une riposte vers le viseur.,game/state/updateNotes.ts
+击杀敌人积累金羽。重明会自动出击，逐步展开单翼、双翼和完全体。,"Tuez des ennemis pour obtenir des plumes. Chongming tire seul et déploie une aile, puis deux, puis sa forme ultime.",game/state/updateNotes.ts
+第 4 关解锁重明。第 4、5、8、11 关可限时追击驮金蟹。,"Chongming se débloque au niveau 4. Chassez les crabes dorés avant leur fuite aux niveaux 4, 5, 8 et 11.",game/state/updateNotes.ts
+完美闪避后敌人逐渐恢复速度，重明额外出击一次。,"Après une esquive parfaite, les ennemis reprennent peu à peu leur vitesse et Chongming tire une fois de plus.",game/state/updateNotes.ts
